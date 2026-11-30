@@ -17,7 +17,8 @@
         "7595dddf575e1c82cf9deeea168ac2a9fac5365a7f83788284995711b8f0a29c",
         "9c79dcbba15d1015426c7d407246249a0a47bafc3ec95c0e9fc03f504194dd4d",
         "b4f261e5ca8c3b34730cc373f50875f106bd0bde3e7ab98beb7ceb7f37c58bba",
-        "b55dd5d20c009a61c3b2aeba35b93b6dff263e82d18cc58b607c1776b15f0cad"
+        "b55dd5d20c009a61c3b2aeba35b93b6dff263e82d18cc58b607c1776b15f0cad",
+        "bc882807c7e6c44f68945cc24d6dddb17a4d2cef82b8eba66e5f9e74f7e76b1f"
       ],
       "requiredExisting": true
     },
@@ -42,7 +43,8 @@
       "knownOld": [
         "08503f2695e9f8d739eb3c61263389f5ec37dbf8fbeac1e24f524c7fb89b99f2",
         "c13a07d0a7347f0bf8445a934607b68a55d7bfda6380c28373b0702de1e51684",
-        "ef8a820d08130419d6a20a6619dd35aa655c176f763101b9bd0dd8c4a5c21fa9"
+        "ef8a820d08130419d6a20a6619dd35aa655c176f763101b9bd0dd8c4a5c21fa9",
+        "fb958773592da7da6d1b863c7492f12ff9215ba1b6e8259a94796b0af3a7bfff"
       ],
       "requiredExisting": true
     },
@@ -79,6 +81,7 @@
         "25b7ff73a32372c0ac4c557f1cc6707d33377ad2eb1192333ced732bb9e3c330",
         "3146ba12a9edb903b43901a3e911e6763a42631251539a96bb7419ac8aad4d06",
         "7382c124b11d3e4a54e0642743b6bc38bfbf651f17af0499efd8d33b9888b7f5",
+        "8b67c8aa514d858c0007f936aca1864c96fe3084fbbca85230ec98d364fe3408",
         "c57bc2eb57786ae3d2ca8ea34db3fec78f1f0b25d183e658b74ae89d4f06f48f"
       ],
       "requiredExisting": true
@@ -153,6 +156,7 @@
       "sha256": "80207755cef1958ca73813b3a06d1450ce769de21bdb3701225ef3afa39b2cd9",
       "knownOld": [
         "173a315be64c580852eb2c7022194286236446eb130a6af50abf7a1bf721ad47",
+        "80207755cef1958ca73813b3a06d1450ce769de21bdb3701225ef3afa39b2cd9",
         "f2d38ecb9fef43254a062728c90fe43327c4cb1a793c2ee01c186c803098b128"
       ],
       "requiredExisting": true
@@ -184,7 +188,7 @@
       "requiredExisting": true
     },
     "BirdingCompanion/Features/SpeciesGuide/SpeciesComponents.swift": {
-      "sha256": "9730cf1656965e141d974484f905233a72b58f7c9f3113b8ef4ddb03f64f48ab",
+      "sha256": "3060bd6ef5cc5303bb9d119370556494dfba4e2d09ff8388918e499c38fc1301",
       "knownOld": [
         "1ef7ef09dfc24099f5141fac8a1c8404c1044cabff53760b8acf0ca84d01ed0f",
         "1ff863fa51c81f562d048c4007c6053d325120682fe1f0059a95958a704c53ef",
@@ -196,9 +200,10 @@
       "requiredExisting": true
     },
     "BirdingCompanion/Features/Sessions/SessionEnhancements.swift": {
-      "sha256": "1487a7586b1ae455eee232971e8f4c41c896ef11d312292f447d369a2aeff99d",
+      "sha256": "454ae151946d6cefdbfa532976a11b996a67de8568386b2e41e9371a9def4269",
       "knownOld": [
         "11e6d09dea31ff84747c420b4cff105c4d68c982b80f2dad644ade22b7ec925b",
+        "1487a7586b1ae455eee232971e8f4c41c896ef11d312292f447d369a2aeff99d",
         "1bb12f628d86a139ce51e16f76217198aeb914f9bc5bd7e3742be3727244af12",
         "438c238f0d44923ffee7e0bcce53d3e74ec9e327aa965806c0ce00f8ffcdb2a0",
         "c5845aa21b96360fd14b1fb61c0c3fee2f8912cbb2f7466f2226ddad175dd340"
@@ -217,7 +222,8 @@
       "sha256": "a56906f4d6b21206ec372e72309248fd9611863ecb7118eeab2757bc80b022fc",
       "knownOld": [
         "4048bd95a61718abe9d26270243a813a07161b0a48c4226cfb546fc3ce8bfef7",
-        "4adb01dc42f9e7c07f558f8bb19355dd9c89d34ba7257e0aa68542836a2b99e8"
+        "4adb01dc42f9e7c07f558f8bb19355dd9c89d34ba7257e0aa68542836a2b99e8",
+        "a56906f4d6b21206ec372e72309248fd9611863ecb7118eeab2757bc80b022fc"
       ],
       "requiredExisting": true
     },
@@ -233,6 +239,7 @@
       "sha256": "3f080b6e6cbe07c5927618e6b053783150c1f9a93121e33bfddd7e10af6f4e42",
       "knownOld": [
         "319cc650eb3cdaf55cff379b27e1d5b000ce7cad50a282a372426c48bf38007a",
+        "3f080b6e6cbe07c5927618e6b053783150c1f9a93121e33bfddd7e10af6f4e42",
         "66af8c68f535348b86fb9fa0b9ff4b807c67aec681ea52f6000091da5d8e986c",
         "6721e99a9172f2292be931e970582f5169dc3cb34777936abccbdb2860a1bdd5",
         "6f4a2081fe6e44e8820fa6a8a94b7c9360864724e27a23e3512330d1971c927d",

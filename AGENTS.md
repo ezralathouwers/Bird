@@ -284,3 +284,9 @@ of date. Habitat choices use actual atlas thumbnails in a separate picker (nativ
 menus cannot reliably render the async SwiftUI artwork). Keep automatic selection,
 draft-only changes until saving, and the fine shared current-location arrow.
 See Docs/INTERFACE_UPDATE_20261130.md. Preserve prior photo-ID behavior and local data.
+
+Habitat picker thumbnail correction: no beige tile backdrop; use a separately
+cached transparent-paper variant of HabitatArtworkCache. Only edge-connected
+white/ivory paper becomes zero premultiplied RGBA; preserve enclosed whites,
+existing alpha and all source masters/manifest hashes. Other habitat views keep
+their original default ivory-normalized rendering. No generation required.

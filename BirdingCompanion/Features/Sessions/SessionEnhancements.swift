@@ -96,8 +96,7 @@ struct SessionHabitatPicker: View {
                     ForEach(HabitatSceneCatalog.scenes.sorted { $0.name.localizedStandardCompare($1.name) == .orderedAscending }) { scene in
                         Button { selection = scene.id; dismiss() } label: {
                             HStack(spacing: 12) {
-                                SessionHabitatArtwork(scene: scene).frame(width: 72, height: 48)
-                                    .background(FieldGuideTheme.beige.opacity(0.4), in: RoundedRectangle(cornerRadius: 8))
+                                SessionHabitatArtwork(scene: scene, transparentPaper: true).frame(width: 72, height: 48)
                                 Text(scene.name).frame(maxWidth: .infinity, alignment: .leading)
                                 if selection == scene.id { Image(systemName: "checkmark").font(.system(size: 18, weight: .ultraLight)).accessibilityHidden(true) }
                             }.padding(.vertical, 8).frame(minHeight: 64).contentShape(Rectangle())
@@ -113,15 +112,16 @@ struct SessionHabitatPicker: View {
 
 struct SessionHabitatArtwork: View {
     let scene: HabitatScene
+    var transparentPaper = false
     @State private var image: UIImage?
     var body: some View {
         // Keep a concrete view mounted while image is nil, so the loading task
         // also starts on the first appearance of a session row.
         Color.clear.overlay {
             if let image { Image(uiImage: image).resizable().scaledToFit() }
-        }.task(id: scene.id) {
+        }.task(id: "\(scene.id):\(transparentPaper)") {
             image = nil
-            guard let source = await HabitatArtworkCache.image(for: scene), !Task.isCancelled else { return }
+            guard let source = await HabitatArtworkCache.image(for: scene, transparentPaper: transparentPaper), !Task.isCancelled else { return }
             image = source
             let thumbnail = await source.byPreparingThumbnail(ofSize: CGSize(width: 400, height: 240))
             guard !Task.isCancelled else { return }

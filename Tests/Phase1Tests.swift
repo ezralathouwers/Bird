@@ -1875,6 +1875,26 @@ final class SpeciesRangeLoadingTests: XCTestCase {
 }
 
 final class ArtworkPaperBackdropTests: XCTestCase {
+    func testTransparentThumbnailClearsWhiteAndIvoryEdgesButKeepsEnclosedHighlights() {
+        let width = 7, height = 7
+        var pixels: [UInt8] = []
+        for y in 0..<height {
+            for x in 0..<width {
+                let edge = x == 0 || x == width - 1 || y == 0 || y == height - 1
+                pixels += edge ? (x % 2 == 0 ? [255, 255, 255, 255] : [245, 241, 232, 255]) : [30, 100, 50, 255]
+            }
+        }
+        let white = (3 * width + 3) * 4
+        pixels.replaceSubrange(white..<(white + 4), with: [255, 255, 255, 255])
+        let partial = (2 * width + 2) * 4
+        pixels.replaceSubrange(partial..<(partial + 4), with: [24, 40, 10, 100])
+        ArtworkPaperBackdrop.normalize(&pixels, width: width, height: height, transparentPaper: true)
+        XCTAssertEqual(Array(pixels[0..<8]), [0, 0, 0, 0, 0, 0, 0, 0])
+        XCTAssertEqual(Array(pixels[white..<(white + 4)]), [255, 255, 255, 255])
+        XCTAssertEqual(Array(pixels[partial..<(partial + 4)]), [24, 40, 10, 100])
+        XCTAssertEqual(Array(pixels[(width + 1) * 4..<(width + 2) * 4]), [30, 100, 50, 255])
+    }
+
     func testOnlyEdgeConnectedPaperChangesAndEnclosedWhiteAndAlphaSurvive() {
         let width = 7, height = 7
         var pixels = [UInt8](repeating: 0, count: width * height * 4)

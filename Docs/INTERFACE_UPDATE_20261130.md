@@ -1,5 +1,13 @@
 # Foto ID, locatiekeuze en sessieformulieren — 30 november 2026
 
+Laatste thumbnailcorrectie: de leefomgevingskeuzelijst toont de illustraties
+zonder het beige achtergrondvak. Randverbonden witte/ivoren papierpixels worden
+alleen voor deze thumbnails transparant weergegeven, met een aparte cachevariant.
+Ingesloten witte details en bestaande alpha blijven behouden. De bronatlassen,
+manifesthashes en overige leefomgevingsweergaven blijven intact. Geen nieuwe
+beelden of hergeneratie nodig. Een native pixelregressie is toegevoegd; die en
+de visuele alphaweergave vereisen nog Xcode/iPhone-controle.
+
 1. Pak `Birder-Interface-update-20261130.zip` uit.
 2. Open `Scripts/Installeer-Veldupdate.command`, kies **1** en selecteer je
    **huidige volledige app-projectmap** met alle illustraties en privékaarten.

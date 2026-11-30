@@ -489,11 +489,11 @@ enum HabitatArtworkCache {
         images.setObject(result, forKey: cacheKey)
         return result
     }
-    static func image(for scene: HabitatScene) async -> UIImage? {
-        let cacheKey = key(for: scene) as NSString
+    static func image(for scene: HabitatScene, transparentPaper: Bool = false) async -> UIImage? {
+        let cacheKey = (key(for: scene) + (transparentPaper ? ":transparent" : "")) as NSString
         if let cached = images.object(forKey: cacheKey) { return cached }
         guard let source = sourceImage(for: scene) else { return nil }
-        let result = await ArtworkPaperBackdrop.image(source)
+        let result = await ArtworkPaperBackdrop.image(source, transparentPaper: transparentPaper)
         guard !Task.isCancelled else { return nil }
         images.setObject(result, forKey: cacheKey)
         return result
@@ -666,14 +666,18 @@ struct SpeciesCatalogSourcesView: View {
 // Display compositing only: source masters and their review hashes stay intact.
 // Flatten the edge-connected light paper to the app's exact ivory; enclosed
 // white feathers, bark detail, foliage and the illustration's alpha are kept.
+// The habitat picker opts into transparent paper with a separately cached image.
 enum ArtworkPaperBackdrop {
-    static func normalize(_ pixels: inout [UInt8], width: Int, height: Int) {
+    static func normalize(_ pixels: inout [UInt8], width: Int, height: Int, transparentPaper: Bool = false) {
         guard width > 0, height > 0, pixels.count == width * height * 4 else { return }
         var visited = [Bool](repeating: false, count: width * height)
         var queue: [Int] = []
         func isPaper(_ index: Int) -> Bool {
             let offset = index * 4
             let r = Int(pixels[offset]), g = Int(pixels[offset + 1]), b = Int(pixels[offset + 2])
+            if transparentPaper && pixels[offset + 3] == 255 && min(r, g, b) >= 245 && max(r, g, b) - min(r, g, b) <= 8 {
+                return true // Include neutral white paper, without removing enclosed highlights.
+            }
             return pixels[offset + 3] == 255 && r >= 230 && g >= 225 && b >= 215
                 && abs(r - 245) <= 18 && abs(g - 241) <= 18 && abs(b - 232) <= 18
                 && max(r, g, b) - min(r, g, b) <= 25 && r >= g - 3 && g >= b - 3
@@ -698,11 +702,17 @@ enum ArtworkPaperBackdrop {
         // Match FieldGuideTheme.ivory in the sRGB bitmap used below.
         for index in queue {
             let offset = index * 4
-            pixels[offset] = 245; pixels[offset + 1] = 242; pixels[offset + 2] = 235
+            if transparentPaper {
+                // The output is premultiplied RGBA: fully transparent pixels
+                // must also have zero RGB to avoid pale resampling fringes.
+                pixels[offset] = 0; pixels[offset + 1] = 0; pixels[offset + 2] = 0; pixels[offset + 3] = 0
+            } else {
+                pixels[offset] = 245; pixels[offset + 1] = 242; pixels[offset + 2] = 235
+            }
         }
     }
 
-    @MainActor static func image(_ source: UIImage) async -> UIImage {
+    @MainActor static func image(_ source: UIImage, transparentPaper: Bool = false) async -> UIImage {
         guard let cg = source.cgImage, source.imageOrientation == .up,
               let space = CGColorSpace(name: CGColorSpace.sRGB) else { return source }
         let width = cg.width, height = cg.height
@@ -718,7 +728,7 @@ enum ArtworkPaperBackdrop {
         let input = pixels
         let normalized = await Task.detached(priority: .userInitiated) {
             var output = input
-            normalize(&output, width: width, height: height)
+            normalize(&output, width: width, height: height, transparentPaper: transparentPaper)
             return output
         }.value
         guard !Task.isCancelled else { return source }
