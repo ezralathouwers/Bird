@@ -155,6 +155,7 @@ struct PhotoIdentificationView: View {
     @State private var importing = false
     @State private var error: String?
     @State private var cameraPhoto: Data?
+    @State private var originalPhoto: Data?
     @State private var crop: PhotoCropSelection?
     @State private var recognitionTask: Task<Void, Never>?
     @State private var selectedSpecies: Species?
@@ -189,6 +190,9 @@ struct PhotoIdentificationView: View {
                 }
                 if importing { ProgressView("Foto openen…") }
                 if model.photo != nil {
+                    Button("Uitsnede aanpassen") {
+                        if let data = originalPhoto ?? model.photo { crop = PhotoCropSelection(data: data) }
+                    }.buttonStyle(PhotoChoiceStyle()).disabled(model.isLoading)
                     if let location {
                         PhotoLocationBadge(name: location.name, edit: { showLocation = true })
                     } else {
@@ -219,6 +223,7 @@ struct PhotoIdentificationView: View {
                     guard !Task.isCancelled else { return }
                     guard let data = loaded, data.count <= 20 * 1024 * 1024,
                           UIImage(data: data) != nil else { throw IdentificationError.invalidPhoto }
+                    originalPhoto = data
                     crop = PhotoCropSelection(data: data)
                     self.selectedPhoto = nil // Consume the import; returning from a cover must not reopen cropping.
                 } catch { if !Task.isCancelled { self.error = error.localizedDescription } }
@@ -230,6 +235,7 @@ struct PhotoIdentificationView: View {
                     showCamera = false; selectedPhoto = nil
                     guard let data else { return }
                     error = nil
+                    originalPhoto = data
                     cameraPhoto = data
                 }
             }
@@ -367,6 +373,10 @@ private struct IdentificationResults: View {
                     VStack(alignment: .leading, spacing: 6) {
                         SerifText(candidate.species.dutchName, size: 18, relativeTo: .body)
                         Text(candidate.species.englishDisplayName).font(FieldGuideTheme.sans(12, relativeTo: .caption))
+                        if candidate.isTentative {
+                            Text("Onzekere suggestie").font(FieldGuideTheme.sans(11, relativeTo: .caption))
+                                .foregroundStyle(FieldGuideTheme.taupe)
+                        }
                     }.frame(maxWidth: .infinity, alignment: .leading)
                     Image(systemName: "chevron.right").font(.system(size: 14, weight: .light))
                 }.frame(minHeight: 64).contentShape(Rectangle())

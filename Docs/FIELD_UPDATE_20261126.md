@@ -1,5 +1,10 @@
 # Veldfeedback — 26 november 2026
 
+Foto ID, 30 november: RGB-rasteroriëntatie, minder strenge selectie met expliciet
+onzekere suggesties, aparte niet-ondersteunde vogelcompetitors, één beperkte
+extra uitsnede bij nul resultaten en een knop om de oorspronkelijke foto opnieuw
+uit te snijden. Zie PHOTO_ID_UPDATE_20261130.md en Birder-FotoID-update-20261130.zip.
+
 Aanvulling 27 november: doelstellingdetails nog 30pt extra onderruimte bovenop
 de vorige 35pt. Dynamische Pijlstaart en Grauwe gans 35% groter. Rosse sibia en
 de acht nieuwe vleugelherstelsoorten passen binnen de schermbreedte, zodat de

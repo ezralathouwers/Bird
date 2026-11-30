@@ -56,15 +56,22 @@
       "requiredExisting": true
     },
     "BirdingCompanion/Features/Identification/IdentificationModels.swift": {
-      "sha256": "cd9ffa90e106f41015fecc179411bc518182dd2f49b05263ec1e5b012d097d6b",
+      "sha256": "e32612e14d8ff64435126407821295b13ec50ef2bce61081642fa7244fcf362a",
       "knownOld": [
         "8a225128c69519d48f7be7fe88deff288ea0075b13ba667c2b0c39bb6036804e",
         "cd9ffa90e106f41015fecc179411bc518182dd2f49b05263ec1e5b012d097d6b"
       ],
       "requiredExisting": true
     },
+    "BirdingCompanion/Features/Identification/BioCLIPRuntime.swift": {
+      "sha256": "38428a1fc69b50d6d2e31f2fad57e02a3a2f4435eca05bb9a60f8896373f31b9",
+      "knownOld": [
+        "41bb76d8bb84b4ae924e976669c225bc021f4297d1ccfbb2b2792bb0022c8505"
+      ],
+      "requiredExisting": true
+    },
     "BirdingCompanion/Features/Identification/IdentificationViews.swift": {
-      "sha256": "7382c124b11d3e4a54e0642743b6bc38bfbf651f17af0499efd8d33b9888b7f5",
+      "sha256": "25b7ff73a32372c0ac4c557f1cc6707d33377ad2eb1192333ced732bb9e3c330",
       "knownOld": [
         "0e8440bdff22f677cc765efedd3ff9387cb3deaa78e8b8db4f896dbee802a26a",
         "3146ba12a9edb903b43901a3e911e6763a42631251539a96bb7419ac8aad4d06",
@@ -85,6 +92,7 @@
       "sha256": "8b9e1cc5e7d8c2cfcc0467c3ebe25182b056af37ea071457aa0e0d073cc144b5",
       "knownOld": [
         "5f2ec7c488226f4fdeba38d9bbb0b5fbadaa4cbd4ff2b665cbb9229d4763cf52",
+        "8b9e1cc5e7d8c2cfcc0467c3ebe25182b056af37ea071457aa0e0d073cc144b5",
         "c04437ddc7b2c9e1cddf084073fe7ecf5edad085e4998689bbe647d9251674e6",
         "dc7bf863343214a8ed1218b30d827ef63d1b03f453593b53b78566b81f743f95"
       ],
@@ -171,6 +179,7 @@
         "1ff863fa51c81f562d048c4007c6053d325120682fe1f0059a95958a704c53ef",
         "4a1cc4ddbf08c2ea26eee4aea6a1f5f846751bffc951ad1ae1413e989b97d5f4",
         "8e8b91eae11d076817cb876f48744fb6b9f6c2845268f5b7f16f778c6b91b83a",
+        "9730cf1656965e141d974484f905233a72b58f7c9f3113b8ef4ddb03f64f48ab",
         "b8db1ddf4621893dc6f8d66f39cbaad9258308270e554dbce0e79c9ef459aa78"
       ],
       "requiredExisting": true

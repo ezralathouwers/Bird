@@ -841,7 +841,7 @@ final class IdentificationAnalysisTests: XCTestCase {
 
 @MainActor
 final class PhotoIdentificationTests: XCTestCase {
-    func testUnconfiguredProviderDoesNotInventResults() async {
+    func testUnreadablePhotoDoesNotInventResults() async {
         let model = PhotoIdentificationModel()
         await model.identify(Data([1]))
         XCTAssertTrue(model.candidates.isEmpty)
@@ -857,6 +857,29 @@ final class PhotoIdentificationTests: XCTestCase {
         XCTAssertNil(model.photo); XCTAssertTrue(model.candidates.isEmpty); XCTAssertFalse(model.isLoading)
         await model.identify(Data())
         XCTAssertNotNil(model.message); XCTAssertNil(model.photo)
+    }
+    func testNearRejectionScoresReachThePhotoScreenAsTentativeSuggestions() async throws {
+        let crow = try XCTUnwrap(SpeciesGuideCatalog.species(id: "birdnet-v3:BN02619"))
+        let bushchat = try XCTUnwrap(SpeciesGuideCatalog.species(id: "birdnet-v3:BN09056"))
+        let model = PhotoIdentificationModel(service: AmbiguousPhotoIdentificationFixture(birds: [crow, bushchat]))
+        await model.identify(Data([1]))
+        XCTAssertEqual(model.candidates.map(\.id), [crow.id, bushchat.id])
+        XCTAssertTrue(model.candidates.allSatisfy(\.isTentative))
+        XCTAssertTrue(model.message?.contains("Geen duidelijke match") == true)
+        XCTAssertFalse(model.isLoading)
+    }
+}
+
+private struct AmbiguousPhotoIdentificationFixture: PhotoIdentificationService {
+    let birds: [Species]
+    func identify(photo: Data) async throws -> [IdentificationCandidate] {
+        let matches = PhotoSimilarity.accepted([(birds[0].id, 0.235), (birds[1].id, 0.225), (nil, 0.24)],
+                                               unmappedBirdScores: [0.25])
+        return matches.compactMap { id, similarity in
+            guard let bird = birds.first(where: { $0.id == id }) else { return nil }
+            return IdentificationCandidate(species: bird, score: Double((similarity + 1) / 2),
+                isTentative: PhotoSimilarity.tentative(similarity, competing: 0.25))
+        }
     }
 }
 
@@ -1107,19 +1130,32 @@ final class SpeciesRangeSourceTests: XCTestCase {
 }
 
 final class PhotoSimilarityTests: XCTestCase {
-    func testUnknownOrNonBirdWinnerAbstains() {
+    func testClearNonBirdWinnerAndExtremelyWeakBirdStillAbstain() {
         XCTAssertTrue(PhotoSimilarity.accepted([("bird", 0.4), (nil, 0.6)]).isEmpty)
         XCTAssertTrue(PhotoSimilarity.accepted([("bird", 0.005)]).isEmpty)
-        XCTAssertTrue(PhotoSimilarity.accepted([("bird", 0.5), (nil, 0.499)]).isEmpty)
+        XCTAssertTrue(PhotoSimilarity.accepted([("bird", 0.5)], unmappedBirdScores: [0.7]).isEmpty)
+    }
+    func testCloseRejectionCompetitorKeepsTentativeSuggestions() {
+        let scores: [(String?, Float)] = [("crow", 0.235), ("bushchat", 0.225), (nil, 0.24)]
+        let matches = PhotoSimilarity.accepted(scores, unmappedBirdScores: [0.25])
+        XCTAssertEqual(matches.map(\.0), ["crow", "bushchat"])
+        XCTAssertTrue(PhotoSimilarity.tentative(0.235, competing: 0.25))
+        XCTAssertFalse(PhotoSimilarity.tentative(0.4, competing: 0.3))
     }
     func testDuplicateSpeciesDoNotOccupyMultipleResults() {
         let ranked = PhotoSimilarity.accepted([("a", 0.7), ("a", 0.8), ("b", 0.76), (nil, 0.3)])
         XCTAssertEqual(ranked.map(\.0), ["a", "b"])
         XCTAssertEqual(ranked.first?.1, 0.8)
     }
-    func testAtMostThreeFiniteSuggestions() {
+    func testAtMostFiveFiniteSuggestions() {
         let rows: [(String?, Float)] = (0..<10).map { ("bird-\($0)", Float(0.9 - Double($0) * 0.01)) }
-        XCTAssertEqual(PhotoSimilarity.accepted(rows + [("invalid", .nan)]).count, 3)
+        XCTAssertEqual(PhotoSimilarity.accepted(rows + [("invalid", .nan)]).count, 5)
+    }
+    func testBothReportedTestSpeciesAreCovered() throws {
+        let url = try XCTUnwrap(Bundle.main.url(forResource: "BioCLIPLabels", withExtension: "json"))
+        let labels = try JSONDecoder().decode([String?].self, from: Data(contentsOf: url))
+        XCTAssertTrue(labels.contains("birdnet-v3:BN02619")) // Zwarte kraai.
+        XCTAssertTrue(labels.contains("birdnet-v3:BN09056")) // Grijs paapje.
     }
     func testInvalidEmbeddingsAreRejected() {
         XCTAssertNil(PhotoSimilarity.normalized([0, 0]))
@@ -1140,6 +1176,36 @@ final class PhotoSimilarityTests: XCTestCase {
 
 @MainActor
 final class PhotoPreprocessingTests: XCTestCase {
+    func testTensorPreservesTopBottomAndLeftRightInsteadOfMirroringThePhoto() throws {
+        let format = UIGraphicsImageRendererFormat(); format.scale = 1
+        let image = UIGraphicsImageRenderer(size: CGSize(width: 64, height: 64), format: format).image { context in
+            for (color, rect) in [
+                (UIColor.red, CGRect(x: 0, y: 0, width: 32, height: 32)),
+                (UIColor.green, CGRect(x: 32, y: 0, width: 32, height: 32)),
+                (UIColor.blue, CGRect(x: 0, y: 32, width: 32, height: 32)),
+                (UIColor.white, CGRect(x: 32, y: 32, width: 32, height: 32))
+            ] { color.setFill(); context.fill(rect) }
+        }
+        let pixels = try BioCLIPPhotoService.pixels(XCTUnwrap(image.pngData()))
+        let mean: [Float] = [0.48145466, 0.4578275, 0.40821073]
+        let std: [Float] = [0.26862954, 0.26130258, 0.27577711]
+        for (x, y, rgb) in [(40, 40, [Float(1), 0, 0]), (180, 40, [Float(0), 1, 0]),
+                            (40, 180, [Float(0), 0, 1]), (180, 180, [Float(1), 1, 1])] {
+            for channel in 0..<3 {
+                XCTAssertEqual(pixels[channel * 224 * 224 + y * 224 + x].floatValue,
+                               (rgb[channel] - mean[channel]) / std[channel], accuracy: 0.01)
+            }
+        }
+    }
+    func testTransparentPhotoBackgroundCompositesToWhite() throws {
+        let format = UIGraphicsImageRendererFormat(); format.scale = 1; format.opaque = false
+        let image = UIGraphicsImageRenderer(size: CGSize(width: 64, height: 64), format: format).image { context in
+            UIColor.red.setFill(); context.fill(CGRect(x: 20, y: 20, width: 24, height: 24))
+        }
+        let pixels = try BioCLIPPhotoService.pixels(XCTUnwrap(image.pngData()))
+        XCTAssertEqual(pixels[0].floatValue, (1 - 0.48145466) / 0.26862954, accuracy: 0.01)
+        XCTAssertEqual(pixels[224 * 224].floatValue, (1 - 0.4578275) / 0.26130258, accuracy: 0.01)
+    }
     func testRGBNormalizationOfUniformRedPhoto() throws {
         let format = UIGraphicsImageRendererFormat(); format.scale = 1
         let image = UIGraphicsImageRenderer(size: CGSize(width: 40, height: 80), format: format).image { context in

@@ -26,8 +26,8 @@ enum PhotoRuntimeError: LocalizedError {
     }
 }
 
-// Similarity is not a calibrated probability. Unknown species, mammals and
-// background rows compete with birds, so the classifier need not force a match.
+// Cosine similarity is not a calibrated probability. Close competitors produce
+// tentative suggestions; a clear non-bird/unsupported-bird winner still abstains.
 enum PhotoSimilarity {
     static func normalized(_ input: [Float]) -> [Float]? {
         guard !input.isEmpty, input.allSatisfy(\.isFinite) else { return nil }
@@ -35,7 +35,8 @@ enum PhotoSimilarity {
         guard norm.isFinite, norm > 0 else { return nil }
         return input.map { $0 / norm }
     }
-    static func accepted(_ scores: [(String?, Float)], minimum: Float = 0.25, rejectionMargin: Float = 0.025) -> [(String, Float)] {
+    static func accepted(_ scores: [(String?, Float)], unmappedBirdScores: [Float] = [],
+                         minimum: Float = 0.20) -> [(String, Float)] {
         let valid = scores.filter { $0.1.isFinite && (-1.001...1.001).contains($0.1) }
         let rejection = valid.filter { $0.0 == nil }.map(\.1).max() ?? -1
         var best: [String: Float] = [:]
@@ -44,8 +45,15 @@ enum PhotoSimilarity {
             best[id] = max(best[id] ?? -1, score)
         }
         let ranked = best.sorted { $0.value == $1.value ? $0.key < $1.key : $0.value > $1.value }
-        guard let first = ranked.first, first.value >= minimum, first.value >= rejection + rejectionMargin else { return [] }
-        return ranked.filter { $0.value >= minimum && $0.value >= first.value - 0.06 && $0.value >= rejection + rejectionMargin }.prefix(3).map { ($0.key, $0.value) }
+        let unsupported = unmappedBirdScores.filter { $0.isFinite && (-1.001...1.001).contains($0) }.max() ?? -1
+        guard let first = ranked.first, first.value >= minimum,
+              first.value >= rejection - 0.03, first.value >= unsupported - 0.04 else { return [] }
+        return ranked.filter { $0.value >= minimum && $0.value >= first.value - 0.08 &&
+            $0.value >= rejection - 0.03 && $0.value >= unsupported - 0.04 }
+            .prefix(5).map { ($0.key, $0.value) }
+    }
+    static func tentative(_ similarity: Float, competing: Float) -> Bool {
+        similarity < 0.25 || similarity < competing + 0.025
     }
 }
 
@@ -53,6 +61,7 @@ actor BioCLIPPhotoService: PhotoIdentificationService {
     private var model: MLModel?
     private var vectors: [Float] = []
     private var labels: [String?] = []
+    private var birdRows: [Bool] = []
     private var preparation: Task<Void, Error>?
 
     // The synchronous scope selects Core ML's synchronous overload and keeps
@@ -62,29 +71,47 @@ actor BioCLIPPhotoService: PhotoIdentificationService {
     }
 
     func identify(photo: Data) async throws -> [IdentificationCandidate] {
+        // Reject unreadable images before any model download or compilation.
+        try Task.checkCancellation()
+        let pixels = try Self.pixels(photo)
         try await prepare()
         try Task.checkCancellation()
+        // Keep the user's full crop first. Only an abstention tries one bounded
+        // tighter center crop; never pool unrelated scores from different views.
+        let normal = try identifyCrop(pixels: pixels)
+        if !normal.isEmpty { return normal }
+        try Task.checkCancellation()
+        return try identifyCrop(pixels: Self.pixels(photo, zoom: 1.25))
+    }
+
+    private func identifyCrop(pixels: MLMultiArray) throws -> [IdentificationCandidate] {
         guard let model else { throw PhotoRuntimeError.schema }
-        let pixels = try Self.pixels(photo)
         let result = try predict(model: model, input: MLDictionaryFeatureProvider(dictionary: ["pixels": MLFeatureValue(multiArray: pixels)]))
         try Task.checkCancellation()
         guard let output = result.featureValue(for: "embedding")?.multiArrayValue, output.count == 768,
               let embedding = PhotoSimilarity.normalized((0..<768).map { output[$0].floatValue }) else { throw PhotoRuntimeError.schema }
         var scores: [(String?, Float)] = []
+        var unmappedBirdScores: [Float] = []
         vectors.withUnsafeBufferPointer { all in
             embedding.withUnsafeBufferPointer { image in
                 for row in labels.indices {
                     var similarity: Float = 0
                     vDSP_dotpr(all.baseAddress! + row * 768, 1, image.baseAddress!, 1, &similarity, 768)
-                    scores.append((labels[row], similarity))
+                    if labels[row] == nil && birdRows[row] {
+                        unmappedBirdScores.append(similarity)
+                    } else {
+                        scores.append((labels[row], similarity))
+                    }
                 }
             }
         }
         try Task.checkCancellation()
-        return PhotoSimilarity.accepted(scores).compactMap { id, similarity in
+        let competitor = (scores.filter { $0.0 == nil }.map(\.1) + unmappedBirdScores).filter(\.isFinite).max() ?? -1
+        return PhotoSimilarity.accepted(scores, unmappedBirdScores: unmappedBirdScores).compactMap { id, similarity in
             guard let species = SpeciesGuideCatalog.species(id: id),
                   SpeciesGuideCatalog.record(id: id)?.isExtinct != true else { return nil }
-            return IdentificationCandidate(species: species, score: Double(min(1, max(0, (similarity + 1) / 2))))
+            return IdentificationCandidate(species: species, score: Double(min(1, max(0, (similarity + 1) / 2))),
+                isTentative: PhotoSimilarity.tentative(similarity, competing: competitor))
         }
     }
 
@@ -139,6 +166,8 @@ actor BioCLIPPhotoService: PhotoIdentificationService {
         guard headerSize > 0, headerSize <= data.count - 8,
               let header = try JSONSerialization.jsonObject(with: data.subdata(in: 8..<(8 + headerSize))) as? [String: Any],
               header["rows"] as? Int == decoded.count, header["dim"] as? Int == 768,
+              let taxonomy = header["labels"] as? [[String]], taxonomy.count == decoded.count,
+              taxonomy.allSatisfy({ $0.count >= 7 }),
               header["dtype"] as? String == "f16", data.count - 8 - headerSize == decoded.count * 768 * 2 else { throw PhotoRuntimeError.schema }
         var matrix: [Float] = []; matrix.reserveCapacity(decoded.count * 768)
         let start = 8 + headerSize
@@ -150,7 +179,7 @@ actor BioCLIPPhotoService: PhotoIdentificationService {
             guard let normalized = PhotoSimilarity.normalized(vector) else { throw PhotoRuntimeError.schema }
             matrix.append(contentsOf: normalized)
         }
-        vectors = matrix; labels = decoded; model = loaded
+        vectors = matrix; labels = decoded; birdRows = taxonomy.map { $0[2] == "Aves" }; model = loaded
     }
 
     private static func hash(_ data: Data) -> String { SHA256.hash(data: data).map { String(format: "%02x", $0) }.joined() }
@@ -175,7 +204,7 @@ actor BioCLIPPhotoService: PhotoIdentificationService {
 
     // Decode a bounded thumbnail and draw with orientation applied before RGB
     // conversion. Match CLIP's center crop, RGB channels, and mean/std exactly.
-    static func pixels(_ photo: Data) throws -> MLMultiArray {
+    static func pixels(_ photo: Data, zoom: CGFloat = 1) throws -> MLMultiArray {
         guard let source = CGImageSourceCreateWithData(photo as CFData, nil),
               let image = CGImageSourceCreateThumbnailAtIndex(source, 0, [
                 kCGImageSourceCreateThumbnailFromImageAlways: true,
@@ -188,9 +217,11 @@ actor BioCLIPPhotoService: PhotoIdentificationService {
                 bytesPerRow: 224 * 4, space: CGColorSpace(name: CGColorSpace.sRGB)!,
                 bitmapInfo: CGImageAlphaInfo.noneSkipLast.rawValue | CGBitmapInfo.byteOrder32Big.rawValue) else { return false }
             context.interpolationQuality = .high
-            // Quartz image draw uses a lower-left origin; flip to top-left RGB rows.
-            context.translateBy(x: 0, y: 224); context.scaleBy(x: 1, y: -1)
-            let scale = 224 / CGFloat(min(image.width, image.height))
+            // Copy CGImage raster rows directly. A UIKit view-coordinate flip
+            // would vertically mirror the RGB tensor sent to the encoder.
+            context.setFillColor(red: 1, green: 1, blue: 1, alpha: 1)
+            context.fill(CGRect(x: 0, y: 0, width: 224, height: 224))
+            let scale = 224 * min(1.25, max(1, zoom)) / CGFloat(min(image.width, image.height))
             let width = CGFloat(image.width) * scale, height = CGFloat(image.height) * scale
             context.draw(image, in: CGRect(x: (224 - width) / 2, y: (224 - height) / 2, width: width, height: height))
             return true

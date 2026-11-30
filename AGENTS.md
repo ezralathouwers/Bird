@@ -265,3 +265,12 @@ right crop; preserve the old 15/77-role recipes and checkpoints. Use both wings
 folded for these eight corrections, true transparent edges and exact local
 source hashes/backups. See Docs/ILLUSTRATIECORRECTIES_20261127.md. No new originals
 are present here, so do not claim full-image review or completed generation.
+
+Photo ID follow-up, 30 November: both reported test species (Corvus corone,
+Saxicola ferreus) have existing reference coverage. Preserve pinned model/labels
+and local-only inference. Keep raster RGB orientation, separate unmapped Aves
+from non-bird rejection classes, retain tentative close matches with explicit
+uncertainty and up to five results, and keep clear non-bird/very weak abstention.
+One 1.25x center-crop retry only after no matches; no pooled cross-crop scores.
+Allow re-cropping the original photo. Never claim measured accuracy or a native
+build without Apple runtime. See Docs/PHOTO_ID_UPDATE_20261130.md.

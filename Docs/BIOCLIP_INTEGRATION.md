@@ -1,5 +1,18 @@
 # Photo identification — BioCLIP 2
 
+## Runtime correction — 30 November 2026
+
+See PHOTO_ID_UPDATE_20261130.md for the current scoring/preprocessing behavior.
+The former runtime had drifted to cosine >=0.25, a positive 0.025 rejection
+margin and three results, stricter than the original description below. Current
+runtime separates unmapped Aves from non-birds using the existing pack header,
+allows explicitly tentative close competitors, returns up to five close results,
+removes the extra vertical raster flip, and tries one 1.25x center crop only
+after abstaining on the full crop. No measured accuracy gain is claimed; native
+quadrant/regression tests and real-photo inference require Xcode. Model assets,
+label hashes and downloads are unchanged. The earlier coverage/pinning record
+below remains applicable; its original scoring thresholds are historical.
+
 Implemented 20 November 2026. The photo service default is now
 `BioCLIPPhotoService`, replacing the unavailable placeholder. Capture or photo
 selection opens a square crop editor (pan/zoom plus accessible zoom buttons).

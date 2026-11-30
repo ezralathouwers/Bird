@@ -4,7 +4,12 @@ import Combine
 struct IdentificationCandidate: Identifiable, Sendable {
     let species: Species
     let score: Double
+    let isTentative: Bool
     var id: String { species.id }
+
+    init(species: Species, score: Double, isTentative: Bool = false) {
+        self.species = species; self.score = score; self.isTentative = isTentative
+    }
 
     static func ranked(_ input: [IdentificationCandidate]) -> [IdentificationCandidate] {
         var best: [String: IdentificationCandidate] = [:]
@@ -64,7 +69,11 @@ final class PhotoIdentificationModel: ObservableObject {
             let results = try await service.identify(photo: data)
             guard requestID == id, !Task.isCancelled else { return }
             candidates = IdentificationCandidate.ranked(results)
-            if candidates.isEmpty { message = "Geen herkenningssuggesties gevonden. Probeer een andere foto." }
+            if candidates.isEmpty {
+                message = "Geen herkenningssuggesties gevonden. Snijd de vogel dichter uit of kies een andere foto."
+            } else if candidates.allSatisfy(\.isTentative) {
+                message = "Geen duidelijke match. Dit zijn de beste visuele suggesties; controleer ze of pas de uitsnede aan."
+            }
         } catch {
             guard requestID == id, !Task.isCancelled else { return }
             message = error.localizedDescription
