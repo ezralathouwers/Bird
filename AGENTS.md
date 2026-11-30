@@ -274,3 +274,13 @@ uncertainty and up to five results, and keep clear non-bird/very weak abstention
 One 1.25x center-crop retry only after no matches; no pooled cross-crop scores.
 Allow re-cropping the original photo. Never claim measured accuracy or a native
 build without Apple runtime. See Docs/PHOTO_ID_UPDATE_20261130.md.
+
+Interface follow-up 30 November: photo controls/photo/crop/location gaps 12pt;
+Mogelijke vogels +10pt above and -20pt below (4pt). Photo location has debounced
+place/address search with explicit result selection, stale-response protection,
+a flexible smaller map and non-scrolling footer actions. Session header gap
+-20pt; creation map/name/GPS/habitat gaps 16pt instead of 24pt; time fields right
+of date. Habitat choices use actual atlas thumbnails in a separate picker (native
+menus cannot reliably render the async SwiftUI artwork). Keep automatic selection,
+draft-only changes until saving, and the fine shared current-location arrow.
+See Docs/INTERFACE_UPDATE_20261130.md. Preserve prior photo-ID behavior and local data.

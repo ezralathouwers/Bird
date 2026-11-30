@@ -68,6 +68,7 @@ class FieldInstallerTests(unittest.TestCase):
         after=self.snapshot()
         changed={name for name in after if after[name]!=before.get(name)}
         self.assertEqual(changed,{
+            'BirdingCompanion/Features/Observations/ObservationForm.swift',
             'BirdingCompanion/Features/Identification/BioCLIPRuntime.swift',
             'BirdingCompanion/Features/Identification/IdentificationModels.swift',
             'BirdingCompanion/Features/Discover/DiscoverView.swift',

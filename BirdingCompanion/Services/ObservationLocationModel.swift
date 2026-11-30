@@ -7,6 +7,68 @@ struct PlaceSuggestion: Sendable {
     let countryCode: String?
 }
 
+struct PlaceSearchResult: Identifiable, Sendable, Equatable {
+    let name: String
+    let detail: String
+    let latitude: Double
+    let longitude: Double
+    var id: String { "\(latitude),\(longitude):\(name)" }
+    var isValid: Bool {
+        !name.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty &&
+        latitude.isFinite && longitude.isFinite && (-90...90).contains(latitude) && (-180...180).contains(longitude)
+    }
+}
+
+@MainActor protocol PlaceSearchService {
+    func search(_ query: String) async throws -> [PlaceSearchResult]
+}
+
+@MainActor struct ApplePlaceSearchService: PlaceSearchService {
+    func search(_ query: String) async throws -> [PlaceSearchResult] {
+        let geocoder = CLGeocoder()
+        return try await withTaskCancellationHandler {
+            let places = try await geocoder.geocodeAddressString(query, in: nil, preferredLocale: Locale(identifier: "nl_BE"))
+            try Task.checkCancellation()
+            return places.compactMap { place in
+                guard let coordinate = place.location?.coordinate else { return nil }
+                let name = place.name ?? place.locality ?? query
+                let detail = [place.locality, place.administrativeArea, place.country]
+                    .compactMap { $0 }.filter { $0 != name }.joined(separator: ", ")
+                return PlaceSearchResult(name: name, detail: detail, latitude: coordinate.latitude, longitude: coordinate.longitude)
+            }
+        } onCancel: { Task { @MainActor in geocoder.cancelGeocode() } }
+    }
+}
+
+@MainActor final class PlaceSearchModel: ObservableObject {
+    @Published private(set) var results: [PlaceSearchResult] = []
+    @Published private(set) var isSearching = false
+    @Published private(set) var message: String?
+    private let service: any PlaceSearchService
+    private var requestID = UUID()
+    init(service: any PlaceSearchService = ApplePlaceSearchService()) { self.service = service }
+
+    func find(_ query: String) async {
+        cancel()
+        let query = query.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !query.isEmpty else { return }
+        let id = UUID(); requestID = id; isSearching = true
+        do {
+            let found = try await service.search(query)
+            guard requestID == id, !Task.isCancelled else { return }
+            var seen = Set<String>()
+            results = Array(found.filter { $0.isValid && seen.insert($0.id).inserted }.prefix(5))
+            isSearching = false
+            if results.isEmpty { message = "Geen plaats gevonden. Probeer een plaatsnaam of volledig adres." }
+        } catch {
+            guard requestID == id, !Task.isCancelled else { return }
+            isSearching = false
+            message = "Zoeken is niet gelukt. Controleer je verbinding of kies de plek op de kaart."
+        }
+    }
+    func cancel() { requestID = UUID(); results = []; isSearching = false; message = nil }
+}
+
 @MainActor
 protocol PlaceNamingService {
     func suggestion(latitude: Double, longitude: Double) async throws -> PlaceSuggestion

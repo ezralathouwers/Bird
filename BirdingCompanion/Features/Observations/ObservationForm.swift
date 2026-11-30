@@ -58,7 +58,7 @@ struct ObservationForm: View {
                                 .accessibilityAddTraits(.updatesFrequently)
                         }
                         Button { location.useCurrentLocation() } label: {
-                            Label("Gebruik huidige locatie", systemImage: "location")
+                            CurrentLocationLabel()
                                 .frame(minHeight: 44)
                         }.disabled(location.isLocating)
                     }

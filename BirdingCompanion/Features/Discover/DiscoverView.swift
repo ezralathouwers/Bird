@@ -197,7 +197,7 @@ struct DiscoverView: View {
                 }
                 VStack(alignment: .leading, spacing: 0) {
                     Button { demo = false; selectedLocationData = Data(); location.useCurrentLocation() } label: {
-                        Label("Gebruik huidige locatie", systemImage: "location").frame(minHeight: 44)
+                        CurrentLocationLabel().frame(minHeight: 44)
                     }
                 }
 

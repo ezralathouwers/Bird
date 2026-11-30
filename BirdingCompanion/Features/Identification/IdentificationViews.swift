@@ -171,47 +171,50 @@ struct PhotoIdentificationView: View {
             CenteredPageHeader(title: "Foto ID") { dismiss() }.background(FieldGuideTheme.ivory)
         }) {
             LazyVStack(alignment: .leading, spacing: 24) {
-                HStack(spacing: 16) {
-                    Button { Task { await openCamera() } } label: {
-                        HStack { CameraOutlineMark().stroke(style: FieldGuideTheme.navigationStroke).frame(width: 24, height: 24); Text("Maak foto") }.frame(maxWidth: .infinity, minHeight: 52)
-                    }
-                    PhotosPicker(selection: $selectedPhoto, matching: .images, photoLibrary: .shared()) {
-                        HStack { Image(systemName: "photo").font(.system(size: 20.7, weight: .ultraLight)); Text("Kies foto") }.frame(maxWidth: .infinity, minHeight: 52)
-                    }
-                }.buttonStyle(PhotoChoiceStyle())
-                if let data = model.photo, let image = UIImage(data: data) {
-                    Image(uiImage: image).resizable().scaledToFit().frame(maxWidth: .infinity)
-                        .clipShape(RoundedRectangle(cornerRadius: 20)).accessibilityLabel("Geselecteerde vogelfoto")
-                        .overlay { if model.isLoading { ProgressView("Foto analyseren…").padding(16).background(FieldGuideTheme.beige, in: RoundedRectangle(cornerRadius: 14)) } }
-                        .padding(.bottom, -12)
-                } else {
-                    RoundedRectangle(cornerRadius: 16).fill(FieldGuideTheme.beige.opacity(0.22)).frame(height: 240)
-                        .overlay { NavigationOutlineMark(kind: .bird).stroke(style: FieldGuideTheme.navigationStroke).frame(width: 48, height: 48).foregroundStyle(FieldGuideTheme.taupe).accessibilityLabel("Kies een vogelfoto") }
-                }
-                if importing { ProgressView("Foto openen…") }
-                if model.photo != nil {
-                    Button("Uitsnede aanpassen") {
-                        if let data = originalPhoto ?? model.photo { crop = PhotoCropSelection(data: data) }
-                    }.buttonStyle(PhotoChoiceStyle()).disabled(model.isLoading)
-                    if let location {
-                        PhotoLocationBadge(name: location.name, edit: { showLocation = true })
+                VStack(spacing: 12) {
+                    HStack(spacing: 12) {
+                        Button { Task { await openCamera() } } label: {
+                            HStack { CameraOutlineMark().stroke(style: FieldGuideTheme.navigationStroke).frame(width: 24, height: 24); Text("Maak foto") }.frame(maxWidth: .infinity, minHeight: 52)
+                        }
+                        PhotosPicker(selection: $selectedPhoto, matching: .images, photoLibrary: .shared()) {
+                            HStack { Image(systemName: "photo").font(.system(size: 20.7, weight: .ultraLight)); Text("Kies foto") }.frame(maxWidth: .infinity, minHeight: 52)
+                        }
+                    }.buttonStyle(PhotoChoiceStyle())
+                    if let data = model.photo, let image = UIImage(data: data) {
+                        Image(uiImage: image).resizable().scaledToFit().frame(maxWidth: .infinity)
+                            .clipShape(RoundedRectangle(cornerRadius: 20)).accessibilityLabel("Geselecteerde vogelfoto")
+                            .overlay { if model.isLoading { ProgressView("Foto analyseren…").padding(16).background(FieldGuideTheme.beige, in: RoundedRectangle(cornerRadius: 14)) } }
                     } else {
-                        Button("Locatie toevoegen") { showLocation = true }.buttonStyle(PhotoChoiceStyle())
+                        RoundedRectangle(cornerRadius: 16).fill(FieldGuideTheme.beige.opacity(0.22)).frame(height: 240)
+                            .overlay { NavigationOutlineMark(kind: .bird).stroke(style: FieldGuideTheme.navigationStroke).frame(width: 48, height: 48).foregroundStyle(FieldGuideTheme.taupe).accessibilityLabel("Kies een vogelfoto") }
+                    }
+                    if importing { ProgressView("Foto openen…") }
+                    if model.photo != nil {
+                        Button("Uitsnede aanpassen") {
+                            if let data = originalPhoto ?? model.photo { crop = PhotoCropSelection(data: data) }
+                        }.buttonStyle(PhotoChoiceStyle()).disabled(model.isLoading)
+                        if let location {
+                            PhotoLocationBadge(name: location.name, edit: { showLocation = true })
+                        } else {
+                            Button("Locatie toevoegen") { showLocation = true }.buttonStyle(PhotoChoiceStyle())
+                        }
                     }
                 }
                 if let error { Text(error).foregroundStyle(.red) }
                 if let message = model.message { Text(message).font(FieldGuideTheme.sans(14, relativeTo: .subheadline)) }
-                Text("Mogelijke vogels").font(FieldGuideTheme.sans(24, relativeTo: .title2)).accessibilityAddTraits(.isHeader)
-                if model.photo == nil { Text("Maak of kies een foto om herkenningssuggesties te bekijken.") }
-                VStack(spacing: 4) {
-                    if location != nil && checkingLocation {
-                        ProgressView("Verspreiding controleren…")
-                    } else if location != nil {
-                        photoGroup("Waarschijnlijk op deze locatie", likelihood: .likely)
-                        photoGroup("Onwaarschijnlijk op deze locatie", likelihood: .unlikely)
-                        photoGroup("Geen verspreidingsgegevens beschikbaar", likelihood: .unknown)
-                    } else { IdentificationResults(candidates: model.candidates) { selectedSpecies = $0 } }
-                }
+                VStack(alignment: .leading, spacing: 4) {
+                    Text("Mogelijke vogels").font(FieldGuideTheme.sans(24, relativeTo: .title2)).accessibilityAddTraits(.isHeader)
+                    if model.photo == nil { Text("Maak of kies een foto om herkenningssuggesties te bekijken.") }
+                    VStack(spacing: 4) {
+                        if location != nil && checkingLocation {
+                            ProgressView("Verspreiding controleren…")
+                        } else if location != nil {
+                            photoGroup("Waarschijnlijk op deze locatie", likelihood: .likely)
+                            photoGroup("Onwaarschijnlijk op deze locatie", likelihood: .unlikely)
+                            photoGroup("Geen verspreidingsgegevens beschikbaar", likelihood: .unknown)
+                        } else { IdentificationResults(candidates: model.candidates) { selectedSpecies = $0 } }
+                    }
+                }.padding(.top, 10)
             }.padding(20).padding(.bottom, 104)
         }.background(FieldGuideTheme.ivory).toolbar(.hidden, for: .navigationBar)
             .task(id: selectedPhoto) {
@@ -401,25 +404,76 @@ struct PhotoLocationPicker: View {
     var title = "Fotolocatie"
     let save: (PhotoLocationSelection?) -> Void
     @StateObject private var location = ObservationLocationModel(locationPolicy: .browsing)
+    @StateObject private var search = PlaceSearchModel()
+    @State private var query = ""
+    @FocusState private var searchFocused: Bool
     @Environment(\.dismiss) private var dismiss
     var body: some View {
-        VStack(spacing: 16) {
+        VStack(spacing: 12) {
             CenteredPageHeader(title: title) { dismiss() }
-            ObservationLocationPicker(location: location).clipShape(RoundedRectangle(cornerRadius: 20)).padding(.horizontal, 20)
-            Button("Gebruik huidige locatie") { location.useCurrentLocation() }
-            if location.isLocating || location.isNaming { ProgressView() }
-            if let message = location.message { Text(message).font(FieldGuideTheme.sans(14)).padding(.horizontal, 20) }
+            BirdTextField("Zoek een plaats of adres", text: $query)
+                .modifier(RoundedSearchField()).autocorrectionDisabled()
+                .focused($searchFocused).submitLabel(.search)
+                .onSubmit { searchFocused = false }
+                .padding(.horizontal, 20).accessibilityLabel("Zoek een locatie")
+            ObservationLocationPicker(location: location)
+                .frame(minHeight: 0, maxHeight: .infinity).layoutPriority(-1)
+                .overlay(alignment: .top) { searchResults }
+                .clipShape(RoundedRectangle(cornerRadius: 20)).contentShape(Rectangle())
+                .padding(.horizontal, 20)
+            Button { query = ""; searchFocused = false; search.cancel(); location.useCurrentLocation() } label: {
+                CurrentLocationLabel().frame(minHeight: 44)
+            }.disabled(location.isLocating)
+            if location.isLocating || location.isNaming { ProgressView().accessibilityLabel("Locatie ophalen") }
+            if let message = location.message { Text(message).font(FieldGuideTheme.sans(14)).lineLimit(2).padding(.horizontal, 20) }
             Button("Locatie gebruiken") {
                 guard let latitude = location.latitude, let longitude = location.longitude else { return }
                 save(PhotoLocationSelection(latitude: latitude, longitude: longitude,
                     name: location.locationName.isEmpty ? String(format: "%.3f, %.3f", latitude, longitude) : location.locationName,
                     countryCode: location.countryCode))
                 dismiss()
-            }.buttonStyle(PhotoChoiceStyle()).padding(.horizontal, 20).disabled(location.latitude == nil)
-            if selection != nil { Button("Locatie verwijderen") { save(nil); dismiss() } }
+            }.buttonStyle(PhotoChoiceStyle()).padding(.horizontal, 20).disabled(location.latitude == nil || location.isNaming || location.isLocating)
+            if selection != nil { Button("Locatie verwijderen") { save(nil); dismiss() }.frame(minHeight: 44) }
         }.padding(.bottom, 24).foregroundStyle(FieldGuideTheme.charcoal).background(FieldGuideTheme.ivory.ignoresSafeArea())
+            .presentationDetents([.large])
             .task { if let selection { location.select(latitude: selection.latitude, longitude: selection.longitude) } }
-            .onDisappear { location.stop() }
+            .task(id: query) {
+                search.cancel()
+                guard !query.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { return }
+                do { try await Task.sleep(for: .milliseconds(400)) } catch { return }
+                await search.find(query)
+            }
+            .onChange(of: location.latitude) { _, _ in query = ""; search.cancel(); searchFocused = false }
+            .onChange(of: location.longitude) { _, _ in query = ""; search.cancel(); searchFocused = false }
+            .onDisappear { location.stop(); search.cancel() }
+    }
+
+    @ViewBuilder private var searchResults: some View {
+        if search.isSearching {
+            ProgressView("Plaatsen zoeken…").padding(12).frame(maxWidth: .infinity)
+                .background(FieldGuideTheme.ivory, in: RoundedRectangle(cornerRadius: 12))
+        } else if !search.results.isEmpty {
+            ScrollView {
+                VStack(spacing: 0) {
+                    ForEach(search.results) { place in
+                        Button {
+                            query = ""; searchFocused = false; search.cancel()
+                            location.select(latitude: place.latitude, longitude: place.longitude)
+                            location.editName(place.name)
+                        } label: {
+                            VStack(alignment: .leading, spacing: 3) {
+                                Text(place.name).font(FieldGuideTheme.sans(15))
+                                if !place.detail.isEmpty { Text(place.detail).font(FieldGuideTheme.sans(12)).foregroundStyle(FieldGuideTheme.taupe) }
+                            }.frame(maxWidth: .infinity, minHeight: 44, alignment: .leading).padding(8).contentShape(Rectangle())
+                        }.buttonStyle(.plain)
+                        Divider()
+                    }
+                }
+            }.frame(maxHeight: 180).background(FieldGuideTheme.ivory, in: RoundedRectangle(cornerRadius: 12))
+        } else if let message = search.message {
+            Text(message).font(FieldGuideTheme.sans(14)).padding(12).frame(maxWidth: .infinity)
+                .background(FieldGuideTheme.ivory, in: RoundedRectangle(cornerRadius: 12))
+        }
     }
 }
 

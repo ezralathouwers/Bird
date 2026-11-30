@@ -132,6 +132,29 @@ struct MapCloseButton: View {
     }
 }
 
+struct CurrentLocationLabel: View {
+    var title = "Gebruik huidige locatie"
+    var body: some View {
+        HStack(spacing: 8) {
+            CurrentLocationOutlineMark().stroke(style: FieldGuideTheme.navigationStroke)
+                .frame(width: 22, height: 22).accessibilityHidden(true)
+            Text(title)
+        }
+    }
+}
+
+struct CurrentLocationOutlineMark: Shape {
+    func path(in rect: CGRect) -> Path {
+        var path = Path()
+        path.move(to: CGPoint(x: 21, y: 3))
+        path.addLine(to: CGPoint(x: 14, y: 21))
+        path.addLine(to: CGPoint(x: 10, y: 14))
+        path.addLine(to: CGPoint(x: 3, y: 10))
+        path.closeSubpath()
+        return path.applying(CGAffineTransform(scaleX: rect.width / 24, y: rect.height / 24))
+    }
+}
+
 struct LocationOutlineMark: Shape {
     func path(in rect: CGRect) -> Path {
         var path = Path()

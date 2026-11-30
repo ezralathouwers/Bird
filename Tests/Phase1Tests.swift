@@ -1129,6 +1129,72 @@ final class SpeciesRangeSourceTests: XCTestCase {
     }
 }
 
+@MainActor
+final class PlaceSearchTests: XCTestCase {
+    func testSearchTrimsQueryDeduplicatesAndRejectsInvalidCoordinates() async {
+        let valid = PlaceSearchResult(name: "Voorbeeldpark", detail: "Voorbeeldstad", latitude: 51, longitude: 4)
+        let fixture = ImmediatePlaceSearchFixture(results: [valid, valid,
+            .init(name: "Onmogelijk", detail: "", latitude: 200, longitude: 0)])
+        let model = PlaceSearchModel(service: fixture)
+        await model.find("  Voorbeeldpark  ")
+        XCTAssertEqual(fixture.queries, ["Voorbeeldpark"])
+        XCTAssertEqual(model.results, [valid]); XCTAssertNil(model.message); XCTAssertFalse(model.isSearching)
+        await model.find("   ")
+        XCTAssertEqual(fixture.queries.count, 1); XCTAssertTrue(model.results.isEmpty)
+    }
+
+    func testOlderSearchCannotReplaceNewerResults() async throws {
+        let fixture = ControlledPlaceSearchFixture()
+        let model = PlaceSearchModel(service: fixture)
+        let old = Task { await model.find("oud") }
+        try await waitForRequest("oud", fixture: fixture)
+        let current = Task { await model.find("nieuw") }
+        try await waitForRequest("nieuw", fixture: fixture)
+        fixture.pending.removeValue(forKey: "nieuw")?.resume(returning: [.init(name: "Nieuwe plaats", detail: "", latitude: 52, longitude: 5)])
+        await current.value
+        fixture.pending.removeValue(forKey: "oud")?.resume(returning: [.init(name: "Oude plaats", detail: "", latitude: 51, longitude: 4)])
+        await old.value
+        XCTAssertEqual(model.results.map(\.name), ["Nieuwe plaats"])
+    }
+
+    func testCancelDiscardsLateResultsAndEmptySearchExplainsNoResult() async throws {
+        let fixture = ControlledPlaceSearchFixture()
+        let model = PlaceSearchModel(service: fixture)
+        let task = Task { await model.find("plaats") }
+        try await waitForRequest("plaats", fixture: fixture)
+        model.cancel()
+        fixture.pending.removeValue(forKey: "plaats")?.resume(returning: [.init(name: "Late plaats", detail: "", latitude: 51, longitude: 4)])
+        await task.value
+        XCTAssertTrue(model.results.isEmpty); XCTAssertNil(model.message); XCTAssertFalse(model.isSearching)
+        let empty = PlaceSearchModel(service: ImmediatePlaceSearchFixture(results: []))
+        await empty.find("onbekend")
+        XCTAssertNotNil(empty.message); XCTAssertTrue(empty.results.isEmpty)
+    }
+    private func waitForRequest(_ query: String, fixture: ControlledPlaceSearchFixture) async throws {
+        for _ in 0..<200 {
+            if fixture.pending[query] != nil { return }
+            await Task.yield()
+        }
+        XCTFail("Expected pending location search: \(query)")
+        throw URLError(.timedOut)
+    }
+
+}
+
+@MainActor private final class ImmediatePlaceSearchFixture: PlaceSearchService {
+    let results: [PlaceSearchResult]
+    private(set) var queries: [String] = []
+    init(results: [PlaceSearchResult]) { self.results = results }
+    func search(_ query: String) async throws -> [PlaceSearchResult] { queries.append(query); return results }
+}
+
+@MainActor private final class ControlledPlaceSearchFixture: PlaceSearchService {
+    var pending: [String: CheckedContinuation<[PlaceSearchResult], Error>] = [:]
+    func search(_ query: String) async throws -> [PlaceSearchResult] {
+        try await withCheckedThrowingContinuation { pending[query] = $0 }
+    }
+}
+
 final class PhotoSimilarityTests: XCTestCase {
     func testClearNonBirdWinnerAndExtremelyWeakBirdStillAbstain() {
         XCTAssertTrue(PhotoSimilarity.accepted([("bird", 0.4), (nil, 0.6)]).isEmpty)

@@ -73,7 +73,7 @@ struct SessionsView: View {
                     }.frame(width: 44, height: 44).background(FieldGuideTheme.searchControlBackground, in: Circle())
                 }.accessibilityLabel(showSearch ? "Sluit zoeken in sessies" : "Zoek in je sessies")
             }
-            .padding(.horizontal, 20).padding(.top, 8).padding(.bottom, 24)
+            .padding(.horizontal, 20).padding(.top, 8).padding(.bottom, 4)
             .fixedSize(horizontal: false, vertical: true)
             if showSearch {
                 BirdTextField("Zoek sessies, plaatsen of vogelsoorten", text: $search).modifier(RoundedSearchField())
@@ -158,6 +158,7 @@ struct SessionForm: View {
     @State private var showSearch = false
     @State private var confirmDelete = false
     @State private var confirmConvert = false
+    @State private var showHabitats = false
     @State private var habitatSceneID = ""
     init(live: Bool, reviewing: BirdSession? = nil, onSaved: @escaping () -> Void) {
         self.live = live; self.reviewing = reviewing; self.onSaved = onSaved
@@ -191,48 +192,45 @@ struct SessionForm: View {
     }
     @ViewBuilder private var dateFields: some View {
         DateTimeField(title: "Datum", selection: day, isDate: true, latestDate: Date())
-        DateTimeField(title: "Startuur", selection: startTime, isDate: false)
-        DateTimeField(title: "Einduur", selection: $end, isDate: false)
+            .fixedSize(horizontal: true, vertical: false)
+        if reviewing == nil { Spacer(minLength: 16) }
+        DateTimeField(title: "Startuur", selection: startTime, isDate: false).fixedSize(horizontal: true, vertical: false)
+        DateTimeField(title: "Einduur", selection: $end, isDate: false).fixedSize(horizontal: true, vertical: false)
     }
     var body: some View {
         VStack(spacing: 0) {
             CenteredPageHeader(title: title) { dismiss() }
             CatalogResultsScroll(resetKey: "sessionsview-page") {
                 VStack(alignment: .leading, spacing: 24) {
-                    if !live {
-                        ViewThatFits(in: .horizontal) {
-                            HStack(spacing: 6) { dateFields }
-                            ScrollView(.horizontal, showsIndicators: false) { HStack(spacing: 6) { dateFields } }
-                        }
-                    }
-                    ObservationLocationPicker(location: location).frame(height: 220)
-                        .clipShape(RoundedRectangle(cornerRadius: 16))
-                    BirdTextField("Naam van natuurgebied of plaats", text: Binding(get: { location.locationName }, set: { location.editName($0) }))
-                        .font(FieldGuideTheme.sans(22, relativeTo: .title2)).modifier(RoundedSearchField())
-                    if location.isLocating { ProgressView("Huidige locatie ophalen…") }
-                    if let message = location.message { Text(message).font(FieldGuideTheme.sans(13, relativeTo: .footnote)) }
-                    if reviewing == nil {
-                        Button { location.useCurrentLocation() } label: { Label("Gebruik huidige locatie", systemImage: "location").frame(minHeight: 44) }
-                            .disabled(location.isLocating)
-                    }
-                    Menu {
-                        Picker("Leefomgeving", selection: $habitatSceneID) {
-                            Text("Automatisch op basis van vogelsoorten").tag("")
-                            ForEach(HabitatSceneCatalog.scenes.sorted { $0.name.localizedStandardCompare($1.name) == .orderedAscending }) { scene in
-                                Text(scene.name).tag(scene.id)
+                    VStack(alignment: .leading, spacing: reviewing == nil ? 16 : 24) {
+                        if !live {
+                            ViewThatFits(in: .horizontal) {
+                                HStack(spacing: 6) { dateFields }
+                                ScrollView(.horizontal, showsIndicators: false) { HStack(spacing: 6) { dateFields } }
                             }
                         }
-                    } label: {
-                        HStack(spacing: 12) {
-                            Text(HabitatSceneCatalog.scenes.first { $0.id == habitatSceneID }?.name ?? "Automatisch op basis van vogelsoorten")
-                                .font(FieldGuideTheme.sans(16)).frame(maxWidth: .infinity, alignment: .leading)
-                            FineControlIcon(symbol: "chevron.down", size: 18)
-                        }.padding(14).frame(maxWidth: .infinity, minHeight: 48)
-                            .background(FieldGuideTheme.beige.opacity(0.7), in: RoundedRectangle(cornerRadius: FieldGuideTheme.controlCornerRadius, style: .continuous))
-                            .contentShape(RoundedRectangle(cornerRadius: FieldGuideTheme.controlCornerRadius))
-                    }.buttonStyle(.plain).accessibilityLabel("Leefomgeving")
-                        .accessibilityValue(HabitatSceneCatalog.scenes.first { $0.id == habitatSceneID }?.name ?? "Automatisch")
-                        .offset(y: reviewing == nil ? 0 : -5)
+                        ObservationLocationPicker(location: location).frame(height: 220)
+                            .clipShape(RoundedRectangle(cornerRadius: 16))
+                        BirdTextField("Naam van natuurgebied of plaats", text: Binding(get: { location.locationName }, set: { location.editName($0) }))
+                            .font(FieldGuideTheme.sans(22, relativeTo: .title2)).modifier(RoundedSearchField())
+                        if location.isLocating { ProgressView("Huidige locatie ophalen…") }
+                        if let message = location.message { Text(message).font(FieldGuideTheme.sans(13, relativeTo: .footnote)) }
+                        if reviewing == nil {
+                            Button { location.useCurrentLocation() } label: { CurrentLocationLabel().frame(minHeight: 44) }
+                                .disabled(location.isLocating)
+                        }
+                        Button { showHabitats = true } label: {
+                            HStack(spacing: 12) {
+                                Text(HabitatSceneCatalog.scenes.first { $0.id == habitatSceneID }?.name ?? "Automatisch op basis van vogelsoorten")
+                                    .font(FieldGuideTheme.sans(16)).frame(maxWidth: .infinity, alignment: .leading)
+                                FineControlIcon(symbol: "chevron.down", size: 18)
+                            }.padding(14).frame(maxWidth: .infinity, minHeight: 48)
+                                .background(FieldGuideTheme.beige.opacity(0.7), in: RoundedRectangle(cornerRadius: FieldGuideTheme.controlCornerRadius, style: .continuous))
+                                .contentShape(RoundedRectangle(cornerRadius: FieldGuideTheme.controlCornerRadius))
+                        }.buttonStyle(.plain).accessibilityLabel("Leefomgeving")
+                            .accessibilityValue(HabitatSceneCatalog.scenes.first { $0.id == habitatSceneID }?.name ?? "Automatisch")
+                            .offset(y: reviewing == nil ? 0 : -5)
+                    }
                     if !live {
                         Text("\(reviewing == nil ? selected.count : reviewLogs.count) \((reviewing == nil ? selected.count : reviewLogs.count) == 1 ? "waarneming" : "waarnemingen")")
                             .font(FieldGuideTheme.sans(24, relativeTo: .title2))
@@ -287,6 +285,7 @@ struct SessionForm: View {
                 } else { location.useCurrentLocation() }
             }
             .onDisappear { if !showSearch { location.stop() } }
+            .sheet(isPresented: $showHabitats) { SessionHabitatPicker(selection: $habitatSceneID) }
             .fullScreenCover(isPresented: $showSearch) {
                 SessionSpeciesPicker(selected: selectedIDs, latitude: location.latitude, longitude: location.longitude, date: start) { bird in
                     if reviewing != nil {

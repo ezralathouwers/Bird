@@ -1,5 +1,10 @@
 # Veldfeedback — 26 november 2026
 
+Interface-aanvulling 30 november: plaats/adres zoeken boven de fotolocatiekaart,
+compacte gelijke Foto ID-afstanden, sessieformulierafstanden, rechts uitgelijnde
+tijdvelden, gedeelde fijne locatiepijl en leefomgevingskeuze met thumbnails.
+Zie INTERFACE_UPDATE_20261130.md en Birder-Interface-update-20261130.zip.
+
 Foto ID, 30 november: RGB-rasteroriëntatie, minder strenge selectie met expliciet
 onzekere suggesties, aparte niet-ondersteunde vogelcompetitors, één beperkte
 extra uitsnede bij nul resultaten en een knop om de oorspronkelijke foto opnieuw

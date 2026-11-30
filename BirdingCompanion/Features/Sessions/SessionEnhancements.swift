@@ -78,6 +78,39 @@ struct SessionCountryTitle: View {
     }
 }
 
+struct SessionHabitatPicker: View {
+    @Binding var selection: String
+    @Environment(\.dismiss) private var dismiss
+    var body: some View {
+        VStack(spacing: 0) {
+            CenteredPageHeader(title: "Leefomgeving") { dismiss() }
+            CatalogResultsScroll(resetKey: "habitat-choices") {
+                LazyVStack(spacing: 0) {
+                    Button { selection = ""; dismiss() } label: {
+                        HStack(spacing: 12) {
+                            Text("Automatisch op basis van vogelsoorten").frame(maxWidth: .infinity, alignment: .leading)
+                            if selection.isEmpty { Image(systemName: "checkmark").font(.system(size: 18, weight: .ultraLight)).accessibilityHidden(true) }
+                        }.frame(minHeight: 60).contentShape(Rectangle())
+                    }.buttonStyle(.plain).accessibilityAddTraits(selection.isEmpty ? .isSelected : [])
+                    Divider()
+                    ForEach(HabitatSceneCatalog.scenes.sorted { $0.name.localizedStandardCompare($1.name) == .orderedAscending }) { scene in
+                        Button { selection = scene.id; dismiss() } label: {
+                            HStack(spacing: 12) {
+                                SessionHabitatArtwork(scene: scene).frame(width: 72, height: 48)
+                                    .background(FieldGuideTheme.beige.opacity(0.4), in: RoundedRectangle(cornerRadius: 8))
+                                Text(scene.name).frame(maxWidth: .infinity, alignment: .leading)
+                                if selection == scene.id { Image(systemName: "checkmark").font(.system(size: 18, weight: .ultraLight)).accessibilityHidden(true) }
+                            }.padding(.vertical, 8).frame(minHeight: 64).contentShape(Rectangle())
+                        }.buttonStyle(.plain).accessibilityAddTraits(selection == scene.id ? .isSelected : [])
+                        Divider()
+                    }
+                }.padding(.horizontal, 20).padding(.bottom, 24)
+            }
+        }.font(FieldGuideTheme.sans(16)).foregroundStyle(FieldGuideTheme.charcoal)
+            .background(FieldGuideTheme.ivory.ignoresSafeArea()).presentationDetents([.large])
+    }
+}
+
 struct SessionHabitatArtwork: View {
     let scene: HabitatScene
     @State private var image: UIImage?

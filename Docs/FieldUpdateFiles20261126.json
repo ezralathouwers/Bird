@@ -11,7 +11,7 @@
       "requiredExisting": true
     },
     "BirdingCompanion/DesignSystem/FieldGuideTheme.swift": {
-      "sha256": "b55dd5d20c009a61c3b2aeba35b93b6dff263e82d18cc58b607c1776b15f0cad",
+      "sha256": "bc882807c7e6c44f68945cc24d6dddb17a4d2cef82b8eba66e5f9e74f7e76b1f",
       "knownOld": [
         "26da75a6fa7adb14f353c569f95377c4df19f2c99b444f7bf599abf7c6d51926",
         "7595dddf575e1c82cf9deeea168ac2a9fac5365a7f83788284995711b8f0a29c",
@@ -38,7 +38,7 @@
       "requiredExisting": true
     },
     "BirdingCompanion/Features/Discover/DiscoverView.swift": {
-      "sha256": "08503f2695e9f8d739eb3c61263389f5ec37dbf8fbeac1e24f524c7fb89b99f2",
+      "sha256": "fb958773592da7da6d1b863c7492f12ff9215ba1b6e8259a94796b0af3a7bfff",
       "knownOld": [
         "08503f2695e9f8d739eb3c61263389f5ec37dbf8fbeac1e24f524c7fb89b99f2",
         "c13a07d0a7347f0bf8445a934607b68a55d7bfda6380c28373b0702de1e51684",
@@ -59,21 +59,24 @@
       "sha256": "e32612e14d8ff64435126407821295b13ec50ef2bce61081642fa7244fcf362a",
       "knownOld": [
         "8a225128c69519d48f7be7fe88deff288ea0075b13ba667c2b0c39bb6036804e",
-        "cd9ffa90e106f41015fecc179411bc518182dd2f49b05263ec1e5b012d097d6b"
+        "cd9ffa90e106f41015fecc179411bc518182dd2f49b05263ec1e5b012d097d6b",
+        "e32612e14d8ff64435126407821295b13ec50ef2bce61081642fa7244fcf362a"
       ],
       "requiredExisting": true
     },
     "BirdingCompanion/Features/Identification/BioCLIPRuntime.swift": {
       "sha256": "38428a1fc69b50d6d2e31f2fad57e02a3a2f4435eca05bb9a60f8896373f31b9",
       "knownOld": [
+        "38428a1fc69b50d6d2e31f2fad57e02a3a2f4435eca05bb9a60f8896373f31b9",
         "41bb76d8bb84b4ae924e976669c225bc021f4297d1ccfbb2b2792bb0022c8505"
       ],
       "requiredExisting": true
     },
     "BirdingCompanion/Features/Identification/IdentificationViews.swift": {
-      "sha256": "25b7ff73a32372c0ac4c557f1cc6707d33377ad2eb1192333ced732bb9e3c330",
+      "sha256": "8b67c8aa514d858c0007f936aca1864c96fe3084fbbca85230ec98d364fe3408",
       "knownOld": [
         "0e8440bdff22f677cc765efedd3ff9387cb3deaa78e8b8db4f896dbee802a26a",
+        "25b7ff73a32372c0ac4c557f1cc6707d33377ad2eb1192333ced732bb9e3c330",
         "3146ba12a9edb903b43901a3e911e6763a42631251539a96bb7419ac8aad4d06",
         "7382c124b11d3e4a54e0642743b6bc38bfbf651f17af0499efd8d33b9888b7f5",
         "c57bc2eb57786ae3d2ca8ea34db3fec78f1f0b25d183e658b74ae89d4f06f48f"
@@ -146,6 +149,14 @@
       ],
       "requiredExisting": true
     },
+    "BirdingCompanion/Features/Observations/ObservationForm.swift": {
+      "sha256": "80207755cef1958ca73813b3a06d1450ce769de21bdb3701225ef3afa39b2cd9",
+      "knownOld": [
+        "173a315be64c580852eb2c7022194286236446eb130a6af50abf7a1bf721ad47",
+        "f2d38ecb9fef43254a062728c90fe43327c4cb1a793c2ee01c186c803098b128"
+      ],
+      "requiredExisting": true
+    },
     "BirdingCompanion/Features/Observations/ObservationMapView.swift": {
       "sha256": "df401ef77350aa409205bcbe1cfd3f3fe4e71353cbb75ed8900e8c34697e9520",
       "knownOld": [
@@ -185,7 +196,7 @@
       "requiredExisting": true
     },
     "BirdingCompanion/Features/Sessions/SessionEnhancements.swift": {
-      "sha256": "11e6d09dea31ff84747c420b4cff105c4d68c982b80f2dad644ade22b7ec925b",
+      "sha256": "1487a7586b1ae455eee232971e8f4c41c896ef11d312292f447d369a2aeff99d",
       "knownOld": [
         "11e6d09dea31ff84747c420b4cff105c4d68c982b80f2dad644ade22b7ec925b",
         "1bb12f628d86a139ce51e16f76217198aeb914f9bc5bd7e3742be3727244af12",
@@ -203,7 +214,7 @@
       "requiredExisting": true
     },
     "BirdingCompanion/Services/ObservationLocationModel.swift": {
-      "sha256": "4048bd95a61718abe9d26270243a813a07161b0a48c4226cfb546fc3ce8bfef7",
+      "sha256": "a56906f4d6b21206ec372e72309248fd9611863ecb7118eeab2757bc80b022fc",
       "knownOld": [
         "4048bd95a61718abe9d26270243a813a07161b0a48c4226cfb546fc3ce8bfef7",
         "4adb01dc42f9e7c07f558f8bb19355dd9c89d34ba7257e0aa68542836a2b99e8"
@@ -219,7 +230,7 @@
       "requiredExisting": true
     },
     "BirdingCompanion/Features/Sessions/SessionsView.swift": {
-      "sha256": "6f4a2081fe6e44e8820fa6a8a94b7c9360864724e27a23e3512330d1971c927d",
+      "sha256": "3f080b6e6cbe07c5927618e6b053783150c1f9a93121e33bfddd7e10af6f4e42",
       "knownOld": [
         "319cc650eb3cdaf55cff379b27e1d5b000ce7cad50a282a372426c48bf38007a",
         "66af8c68f535348b86fb9fa0b9ff4b807c67aec681ea52f6000091da5d8e986c",
