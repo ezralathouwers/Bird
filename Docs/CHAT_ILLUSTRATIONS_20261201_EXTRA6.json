@@ -1,0 +1,347 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN02054",
+      "birdnetID": "BN02054",
+      "scientificName": "Chordeiles minor",
+      "dutchName": "Amerikaanse nachtzwaluw",
+      "englishName": "Common Nighthawk",
+      "family": "Caprimulgidae",
+      "familyEnglish": "Nightjars and Nighthawks",
+      "order": "Caprimulgiformes",
+      "avibaseID": "avibase-24E39ACD",
+      "ebirdCode": "comnig",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2314,
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Chordeiles%20minor",
+      "description": "The common nighthawk or bullbat (Chordeiles minor) is a medium-sized crepuscular or nocturnal bird of the Americas within the nightjar (Caprimulgidae) family, whose presence and identity are best revealed by its vocalization. Typically dark (gray, black and brown), displaying cryptic colouration and intricate patterns, this bird is difficult to spot with the naked eye during the day. This bird is most conspicuous when in its buoyant and erratic flight. The most remarkable feature of this aerial insectivore is its small beak that belies the massiveness of its mouth. Some claim appearance similarities to owls. With its horizontal stance and short legs, the common nighthawk does not travel frequently on the ground, instead preferring to perch horizontally, parallel to branches, on posts, on the ground or on a roof. The males of this species may roost together but the bird is primarily solitary. The common nighthawk shows variability in territory size. This caprimulgid has a large, flattened head with large eyes; facially it lacks rictal bristles. The common nighthawk has long slender wings that at rest extend beyond a notched tail. There is noticeable barring on the sides and abdomen, also white wing-patches. The common nighthawk measures 22 to 25 cm (8.7 to 9.8 in) long, displays a wing span of 51 to 61 cm (20 to 24 in) weighs 55 to 98 g (1.9 to 3.5 oz), and has a life span of 4 to 5 years."
+    },
+    {
+      "id": "birdnet-v3:BN00105",
+      "birdnetID": "BN00105",
+      "scientificName": "Actitis macularius",
+      "dutchName": "Amerikaanse oeverloper",
+      "englishName": "Spotted Sandpiper",
+      "family": "Scolopacidae",
+      "familyEnglish": "Sandpipers and allies",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-0D88C072",
+      "ebirdCode": "sposan",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 132,
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Actitis%20macularius",
+      "description": "The spotted sandpiper (Actitis macularius) is a small shorebird. Together with its sister species the common sandpiper (A. hypoleucos), it makes up the genus Actitis. They replace each other geographically; stray birds may settle down with breeders of the other species and hybridize."
+    },
+    {
+      "id": "birdnet-v3:BN06660",
+      "birdnetID": "BN06660",
+      "scientificName": "Numenius hudsonicus",
+      "dutchName": "Amerikaanse regenwulp",
+      "englishName": "Hudsonian Whimbrel",
+      "family": "Scolopacidae",
+      "familyEnglish": "Sandpipers and allies",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-4D844D5E",
+      "ebirdCode": "whimbr3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7266,
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Numenius%20hudsonicus",
+      "description": "The Hudsonian whimbrel or Hudsonian curlew (Numenius hudsonicus) is a wader in the large family Scolopacidae. It is one of the most widespread of the curlews, breeding across much of subarctic North America.\n\nThis species and the Eurasian whimbrel were split in 2019 based on genetic and morphological differences and separate breeding ranges. Two subspecies are recognized:\n\nNumenius hudsonicus rufiventris – Vigors, 1829: breeds in Alaska and northwestern Canada Numenius hudsonicus hudsonicus – Latham, 1790: (Hudsonian curlew) breeds in Hudson Bay area to northeastern Canada\n\nThis is a fairly large wader, though mid-sized as a member of the curlew genus. The English name is imitative of the bird's call. The genus name Numenius is from Ancient Greek noumenios, a bird mentioned by Hesychius. It is associated with the curlews because it appears to be derived from neos, \"new\" and mene, \"moon\", referring to the crescent-shaped bill. It is 37–47 cm (15–19 in) in length, 75–90 cm (30–35 in) in wingspan, and 270–493 g (9.5–17.4 oz; 0.595–1.087 lb) in weight. It is mainly greyish brown, with a rump pattern uniform with upperparts, and a long curved bill (longest in the adult female) with a kink rather than a smooth curve. The usual call is a rippling whistle, prolonged into a trill for the song. The only similar common species over most of this bird's range are larger curlews. The whimbrel is smaller, has a shorter, decurved bill and has a central crown stripe and strong supercilia."
+    },
+    {
+      "id": "birdnet-v3:BN05686",
+      "birdnetID": "BN05686",
+      "scientificName": "Megaceryle torquata",
+      "dutchName": "Amerikaanse reuzenijsvogel",
+      "englishName": "Ringed Kingfisher",
+      "family": "Alcedinidae",
+      "familyEnglish": "Kingfishers",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-5EFB075F",
+      "ebirdCode": "rinkin1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6273,
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Megaceryle%20torquata",
+      "description": "The ringed kingfisher (Megaceryle torquata) is a large, conspicuous, and noisy kingfisher bird commonly found along the lower Rio Grande Valley in southeasternmost Texas in the United States through Central America to Tierra del Fuego in South America.\n\nMegaceryle torquata is a Neotropical kingfisher that lives in habitats ranging between the US and Mexico. In 1888, the species was first discovered in the US, while the first ringed kingfisher nest was found in 1970. They are commonly seen along the Rio Grande and in water bodies in southern Texas. Their distribution is increasing and expanding northwards.\n\nThe wings of adult males range between 184.9 and 211.1 mm (7.28 and 8.31 in), with an average of 196.3 mm (7.73 in). Their tails range from 110.0–129.0 mm (4.33–5.08 in), and their bills measure 74.9–94 mm (2.95–3.70 in). Female wings are from 185.0-210.1 mm, and their tails measure 111.5–132.1 mm (4.39–5.20 in) and possess bills measuring 75.9–90.9 mm (2.99–3.58 in). Individuals can weigh between 305 and 341 g (10.8 and 12.0 oz). Such measurements prove that the species do not differ sexually in terms of size."
+    },
+    {
+      "id": "birdnet-v3:BN04429",
+      "birdnetID": "BN04429",
+      "scientificName": "Haemorhous purpureus",
+      "dutchName": "Amerikaanse roodmus",
+      "englishName": "Purple Finch",
+      "family": "Fringillidae",
+      "familyEnglish": "Finches, Euphonias, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B4EE123D",
+      "ebirdCode": "purfin",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4875,
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Haemorhous%20purpureus",
+      "description": "The purple finch (Haemorhous purpureus) is a bird in the finch family, Fringillidae. It breeds in the northern United States, southern Canada, and the west coast of North America.\n\nThe purple finch is 12–16 cm (4.7–6.3 in) in overall length and weighs a mean 23.3 g (0.82 oz), ranging from 19.8 to 28.4 g (0.7 - 1.0 oz). It has a short forked brown tail and brown wings. Adult males are raspberry red on the head, breast, back and rump; their back is streaked. Adult females have light brown upperparts and white underparts with dark brown streaks throughout; they have a white line on the face above the eye. The subspecies H. P. californicus differs from the nominate in having a longer tail and shorter wings. The plumage of both males and females is darker, and the coloration of the females is more greenish. It also has a longer bill.\n\nTheir breeding habitat is coniferous and mixed forest in Canada and the northeastern United States, as well as various wooded areas along the U.S. Pacific coast. Birds from northern Canada migrate to the southern and midwestern United States; other birds are permanent residents. The purple finch population has been displaced from some breeding season habitats in the Eastern United States following the introduction of the house finch, which is native to the western U.S. and Mexico. The two species share a similar niche, with the house finch often outcompeting the purple finch during the summer."
+    }
+  ],
+  "directions": [
+    [
+      "BN02054",
+      "Adult male Common Nighthawk Chordeiles minor: cryptically mottled charcoal-grey, brown and buff upperparts, large flattened head, very large dark eye, tiny black bill, WHITE throat patch, barred grey-buff belly/flanks, very long pointed folded wings projecting beyond slightly notched tail, small white wing patch where naturally visible. NO owl ear tufts, no long bill or whiskers. Natural low horizontal resting posture with very short legs.",
+      "resting lengthwise along a short weathered bare branch."
+    ],
+    [
+      "BN00105",
+      "Adult breeding Spotted Sandpiper Actitis macularius: warm grey-brown back and folded wings, WHITE underparts covered in distinct round dark brown/black SPOTS on breast and belly, white eyebrow, darker eye stripe, orange-pink straight slender bill with black tip, olive-yellow short legs. Small compact wader with short neck, no long curlew bill.",
+      "standing on a small streamside pebble with sparse ripples."
+    ],
+    [
+      "BN06660",
+      "Adult Hudsonian Whimbrel Numenius hudsonicus: grey-brown streaked head/neck/breast, mottled scalloped dark/buff upperparts, pale buff belly with finer markings, bold dark crown stripes either side of pale central crown stripe and pale eyebrow, very long dark bill curved downward strongest near distal half, grey legs. Brown rump same as back, NOT white. Natural robust medium wader proportions.",
+      "standing on a small saltmarsh mud patch beside sparse low grasses."
+    ],
+    [
+      "BN05686",
+      "Adult male Ringed Kingfisher Megaceryle torquata: large shaggy blue-grey crested head/back/folded wings, tiny white wing spots, broad WHITE collar and white throat, rich chestnut-rufous breast AND belly without a blue-grey breast band, small white undertail, long heavy dark charcoal pointed bill, dark eye, small grey legs and feet. No green plumage.",
+      "perched on a short riverbank branch with two sparse leaves, no fish."
+    ],
+    [
+      "BN04429",
+      "Adult male Purple Finch Haemorhous purpureus nominate: raspberry-red head, cheeks, breast, back and rump, brown wings with restrained reddish edging, whitish lower belly, back subtly streaked darker raspberry-brown, short forked brown tail, stout pale horn-grey conical bill, dark eyes, pinkish-brown feet. Red is muted wine/raspberry, not scarlet; no black cap or yellow patches.",
+      "perched on a short conifer twig with a small seed cone."
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN02054",
+      "dutchName": "Amerikaanse nachtzwaluw",
+      "scientificName": "Chordeiles minor",
+      "role": "primary",
+      "file": "birdnet-v3-BN02054-primary.png",
+      "sha256": "379f9571bf8ee72857a47e9d54418a6ec5412ae732b18bf659e3ee35cab5eb61",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        37,
+        402,
+        1201,
+        985
+      ],
+      "rightMarginFraction": 0.0423,
+      "topMarginFraction": 0.3206,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02054",
+      "dutchName": "Amerikaanse nachtzwaluw",
+      "scientificName": "Chordeiles minor",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02054-dynamic.png",
+      "sha256": "33eb72a873de7cc3ed18e5e4b0967a4adfab03ac9480ed0b3240049368272435",
+      "width": 1536,
+      "height": 1024,
+      "alphaBoundsAt8": [
+        50,
+        241,
+        1443,
+        978
+      ],
+      "rightMarginFraction": 0.0605,
+      "topMarginFraction": 0.2354,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00105",
+      "dutchName": "Amerikaanse oeverloper",
+      "scientificName": "Actitis macularius",
+      "role": "primary",
+      "file": "birdnet-v3-BN00105-primary.png",
+      "sha256": "de3af21b74f1d409301c501d363ee2ca5a5e0841640d3cf971d9af66ef1ce756",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        53,
+        227,
+        1189,
+        1106
+      ],
+      "rightMarginFraction": 0.0518,
+      "topMarginFraction": 0.181,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00105",
+      "dutchName": "Amerikaanse oeverloper",
+      "scientificName": "Actitis macularius",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00105-dynamic.png",
+      "sha256": "1cda7448189051934c0caac463f2cfdecb8b6d7a1215ca4c80ed7fcfe62886b9",
+      "width": 1197,
+      "height": 1315,
+      "alphaBoundsAt8": [
+        56,
+        256,
+        1077,
+        1279
+      ],
+      "rightMarginFraction": 0.1003,
+      "topMarginFraction": 0.1947,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06660",
+      "dutchName": "Amerikaanse regenwulp",
+      "scientificName": "Numenius hudsonicus",
+      "role": "primary",
+      "file": "birdnet-v3-BN06660-primary.png",
+      "sha256": "df2df9c2082eb977220f515d0444a80d965244f6b0eee2902eb945870c4f47ee",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        49,
+        195,
+        1172,
+        1190
+      ],
+      "rightMarginFraction": 0.0654,
+      "topMarginFraction": 0.1555,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06660",
+      "dutchName": "Amerikaanse regenwulp",
+      "scientificName": "Numenius hudsonicus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06660-dynamic.png",
+      "sha256": "9b13bb4c99aff07cfaa503913ae10a52b3ac07d8f52b1cbc4575515f2a682b60",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        46,
+        169,
+        1120,
+        1248
+      ],
+      "rightMarginFraction": 0.0659,
+      "topMarginFraction": 0.1288,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05686",
+      "dutchName": "Amerikaanse reuzenijsvogel",
+      "scientificName": "Megaceryle torquata",
+      "role": "primary",
+      "file": "birdnet-v3-BN05686-primary.png",
+      "sha256": "aca2a97dd0273e57bd04845c5097e84e10e3d15ebdd937e6bec6b495231fc850",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        56,
+        92,
+        1178,
+        1172
+      ],
+      "rightMarginFraction": 0.0606,
+      "topMarginFraction": 0.0734,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05686",
+      "dutchName": "Amerikaanse reuzenijsvogel",
+      "scientificName": "Megaceryle torquata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05686-dynamic.png",
+      "sha256": "f009041227cd1c258d79fce6d5c9310682e5e58283c06a5671d416e58f9ab03f",
+      "width": 1189,
+      "height": 1323,
+      "alphaBoundsAt8": [
+        53,
+        100,
+        1106,
+        1288
+      ],
+      "rightMarginFraction": 0.0698,
+      "topMarginFraction": 0.0756,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04429",
+      "dutchName": "Amerikaanse roodmus",
+      "scientificName": "Haemorhous purpureus",
+      "role": "primary",
+      "file": "birdnet-v3-BN04429-primary.png",
+      "sha256": "ce49947d85758060c7c55ef206fa1d925feaac6e1cc8977ff09055c1ca8b100f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        70,
+        176,
+        1121,
+        1114
+      ],
+      "rightMarginFraction": 0.1061,
+      "topMarginFraction": 0.1404,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04429",
+      "dutchName": "Amerikaanse roodmus",
+      "scientificName": "Haemorhous purpureus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04429-dynamic.png",
+      "sha256": "6896a0deadb05cd58a15e6482a3a64da07d4736f9445c4fa6c13c940e240c8eb",
+      "width": 1122,
+      "height": 1402,
+      "alphaBoundsAt8": [
+        50,
+        275,
+        958,
+        1319
+      ],
+      "rightMarginFraction": 0.1462,
+      "topMarginFraction": 0.1961,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
