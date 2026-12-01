@@ -12,6 +12,8 @@ Pak een ZIP uit en open `bekijk.html` om standaard en dynamisch naast elkaar te 
 
 ## Correcties behouden
 
+- Akiapolaau BN04535: beide onderbekken verlengd tot een rechte, beitelvormige onderbek van ongeveer de helft van de gebogen bovenbek. Reeks 3 bijgewerkt; ook apart in `Scripts/Birder-Akiapolaau-correctie.zip`.
+
 - Afrikaanse dwergspecht BN10688: beide beelden opnieuw gemaakt op basis van drie foto’s van de eigenaar, met roze-rode ooghuid en poten, olijfgele vleugels en fijn gestreepte grijze onderzijde. Ook apart beschikbaar als `Scripts/Birder-Afrikaanse-dwergspecht-correctie.zip`.
 - Afrikaanse schaarbek BN08991: beide beelden aangepast na feedback over de te korte bovenste snavelhelft; bovenste verlengd en onderste blijft langer, met bleke snavelpunten. Ook apart beschikbaar als `Scripts/Birder-Afrikaanse-schaarbek-correctie.zip`.
 - Afrikaanse lepelaar BN07815: onjuiste sierkuif verwijderd uit beide beelden.

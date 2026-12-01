@@ -1237,17 +1237,17 @@
       "scientificName": "Hemignathus wilsoni",
       "role": "primary",
       "file": "birdnet-v3-BN04535-primary.png",
-      "sha256": "f5d58fc6adf0556716f4e1f39f477a66d4d7bec51ac499ca67c1f5a92109f836",
+      "sha256": "b666b900d07bef3fdf94bf56c5b9282d716ddb7b85a2e6f3f70df7b4555bb880",
       "width": 1254,
       "height": 1254,
       "alphaBoundsAt8": [
         52,
-        168,
-        1191,
-        1108
+        163,
+        1190,
+        1109
       ],
-      "rightMarginFraction": 0.0502,
-      "topMarginFraction": 0.134,
+      "rightMarginFraction": 0.051,
+      "topMarginFraction": 0.13,
       "generatedWith": "ChatGPT image generation",
       "ownerAccepted": false,
       "installationReady": false,
@@ -1259,17 +1259,17 @@
       "scientificName": "Hemignathus wilsoni",
       "role": "dynamic",
       "file": "birdnet-v3-BN04535-dynamic.png",
-      "sha256": "51cee6d66ec550deaeb49fcecc3114ad5b193db672639f7ffdaf1b0fc7d655e3",
+      "sha256": "df0981658a09b3c68b580691804a3c03d16072b2a0639cec4f0df424925a3023",
       "width": 1122,
       "height": 1402,
       "alphaBoundsAt8": [
         30,
-        137,
+        135,
         1096,
-        1366
+        1367
       ],
       "rightMarginFraction": 0.0232,
-      "topMarginFraction": 0.0977,
+      "topMarginFraction": 0.0963,
       "generatedWith": "ChatGPT image generation",
       "ownerAccepted": false,
       "installationReady": false,
@@ -2024,5 +2024,66 @@
       "anatomyReviewPending": true
     }
   ],
-  "stoppedAfterThisBatch": "Workspace storage reached 98%; no image-generation quota was reported."
+  "stoppedAfterThisBatch": "Workspace storage reached 98%; no image-generation quota was reported.",
+  "corrections": [
+    {
+      "speciesID": "birdnet-v3:BN04535",
+      "roles": [
+        "primary",
+        "dynamic"
+      ],
+      "reason": "Owner feedback: lower mandible too short. Straight lower mandible extended to approximately half the curved upper bill length.",
+      "superseded": [
+        {
+          "speciesID": "birdnet-v3:BN04535",
+          "dutchName": "Akiapolaau",
+          "scientificName": "Hemignathus wilsoni",
+          "role": "primary",
+          "file": "birdnet-v3-BN04535-primary.png",
+          "sha256": "f5d58fc6adf0556716f4e1f39f477a66d4d7bec51ac499ca67c1f5a92109f836",
+          "width": 1254,
+          "height": 1254,
+          "alphaBoundsAt8": [
+            52,
+            168,
+            1191,
+            1108
+          ],
+          "rightMarginFraction": 0.0502,
+          "topMarginFraction": 0.134,
+          "generatedWith": "ChatGPT image generation",
+          "ownerAccepted": false,
+          "installationReady": false,
+          "anatomyReviewPending": true
+        },
+        {
+          "speciesID": "birdnet-v3:BN04535",
+          "dutchName": "Akiapolaau",
+          "scientificName": "Hemignathus wilsoni",
+          "role": "dynamic",
+          "file": "birdnet-v3-BN04535-dynamic.png",
+          "sha256": "51cee6d66ec550deaeb49fcecc3114ad5b193db672639f7ffdaf1b0fc7d655e3",
+          "width": 1122,
+          "height": 1402,
+          "alphaBoundsAt8": [
+            30,
+            137,
+            1096,
+            1366
+          ],
+          "rightMarginFraction": 0.0232,
+          "topMarginFraction": 0.0977,
+          "generatedWith": "ChatGPT image generation",
+          "ownerAccepted": false,
+          "installationReady": false,
+          "anatomyReviewPending": true
+        }
+      ],
+      "ownerAccepted": false,
+      "sources": [
+        "https://www.fws.gov/species/akiapolaau-hemignathus-munroi",
+        "https://www.allaboutbirds.org/guide/Akiapolaau/id"
+      ]
+    }
+  ]
 }
