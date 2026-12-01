@@ -21119,5 +21119,1905 @@
       "reviewer": "Codex visual review, individual full-resolution original, 2026-11-24",
       "notes": "Adult eastern red-rumped swallow concept: blue crown/back, rufous nape/rump, streaked pale underside and forked long tail. Dynamic has two open wings with continuous shoulder roots; open gape is one bill."
     }
+  },
+  {
+    "speciesID": "birdnet-v3:BN01375",
+    "asset": "birdnet-v3-BN01375-primary",
+    "view": "primary",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN01375-primary.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "f29fb6ebe35893f89e3d7da6ee8b914e020d22f6e13d844f8dd2d1321f90e772",
+    "pixelWidth": 1254,
+    "pixelHeight": 1254,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "f29fb6ebe35893f89e3d7da6ee8b914e020d22f6e13d844f8dd2d1321f90e772",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "f29fb6ebe35893f89e3d7da6ee8b914e020d22f6e13d844f8dd2d1321f90e772",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "f29fb6ebe35893f89e3d7da6ee8b914e020d22f6e13d844f8dd2d1321f90e772",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    },
+    "composition": "bird-only"
+  },
+  {
+    "speciesID": "birdnet-v3:BN01375",
+    "asset": "birdnet-v3-BN01375-dynamic",
+    "view": "dynamic",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN01375-dynamic.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "af804e405a0b5205c4a5d9a26faa8fadfdf6085eb131bb978ad59a177c7425d7",
+    "pixelWidth": 1214,
+    "pixelHeight": 1295,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "af804e405a0b5205c4a5d9a26faa8fadfdf6085eb131bb978ad59a177c7425d7",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "af804e405a0b5205c4a5d9a26faa8fadfdf6085eb131bb978ad59a177c7425d7",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "af804e405a0b5205c4a5d9a26faa8fadfdf6085eb131bb978ad59a177c7425d7",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    }
+  },
+  {
+    "speciesID": "birdnet-v3:BN06764",
+    "asset": "birdnet-v3-BN06764-primary",
+    "view": "primary",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN06764-primary.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "66b38c485d5176b31f73a364f17ddf0b2cb29a54364563d95f3690b1dc8fc5ed",
+    "pixelWidth": 1254,
+    "pixelHeight": 1254,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "66b38c485d5176b31f73a364f17ddf0b2cb29a54364563d95f3690b1dc8fc5ed",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "66b38c485d5176b31f73a364f17ddf0b2cb29a54364563d95f3690b1dc8fc5ed",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "66b38c485d5176b31f73a364f17ddf0b2cb29a54364563d95f3690b1dc8fc5ed",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    },
+    "composition": "bird-only"
+  },
+  {
+    "speciesID": "birdnet-v3:BN06764",
+    "asset": "birdnet-v3-BN06764-dynamic",
+    "view": "dynamic",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN06764-dynamic.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "94334805e3748d6663dd0394940fa18d0914cedb05cb22a0c5f2ce7c6ed95161",
+    "pixelWidth": 1141,
+    "pixelHeight": 1379,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "94334805e3748d6663dd0394940fa18d0914cedb05cb22a0c5f2ce7c6ed95161",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "94334805e3748d6663dd0394940fa18d0914cedb05cb22a0c5f2ce7c6ed95161",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "94334805e3748d6663dd0394940fa18d0914cedb05cb22a0c5f2ce7c6ed95161",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    }
+  },
+  {
+    "speciesID": "birdnet-v3:BN07090",
+    "asset": "birdnet-v3-BN07090-primary",
+    "view": "primary",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN07090-primary.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "5e44d9c6287a0402b2d9bc219bae2b1c9ca5350073afb144f8d9454fcd20a918",
+    "pixelWidth": 1254,
+    "pixelHeight": 1254,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "5e44d9c6287a0402b2d9bc219bae2b1c9ca5350073afb144f8d9454fcd20a918",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "5e44d9c6287a0402b2d9bc219bae2b1c9ca5350073afb144f8d9454fcd20a918",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "5e44d9c6287a0402b2d9bc219bae2b1c9ca5350073afb144f8d9454fcd20a918",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    },
+    "composition": "bird-only"
+  },
+  {
+    "speciesID": "birdnet-v3:BN07090",
+    "asset": "birdnet-v3-BN07090-dynamic",
+    "view": "dynamic",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN07090-dynamic.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "4e6a9365c075d3b28eb08f0bc4aa91c0b39e454975e2e3422ea5aa94e1b0d21e",
+    "pixelWidth": 1024,
+    "pixelHeight": 1536,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "4e6a9365c075d3b28eb08f0bc4aa91c0b39e454975e2e3422ea5aa94e1b0d21e",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "4e6a9365c075d3b28eb08f0bc4aa91c0b39e454975e2e3422ea5aa94e1b0d21e",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "4e6a9365c075d3b28eb08f0bc4aa91c0b39e454975e2e3422ea5aa94e1b0d21e",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    }
+  },
+  {
+    "speciesID": "birdnet-v3:BN01714",
+    "asset": "birdnet-v3-BN01714-primary",
+    "view": "primary",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN01714-primary.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "c68968edd52315b8512434b18dcfe8797faeab46464c119419e731a3ec2152da",
+    "pixelWidth": 1254,
+    "pixelHeight": 1254,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "c68968edd52315b8512434b18dcfe8797faeab46464c119419e731a3ec2152da",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "c68968edd52315b8512434b18dcfe8797faeab46464c119419e731a3ec2152da",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "c68968edd52315b8512434b18dcfe8797faeab46464c119419e731a3ec2152da",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    },
+    "composition": "bird-only"
+  },
+  {
+    "speciesID": "birdnet-v3:BN01714",
+    "asset": "birdnet-v3-BN01714-dynamic",
+    "view": "dynamic",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN01714-dynamic.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "cac50f7595cb497ed7fe36dc93e7102428b40eda20120f81536e7442861f93dc",
+    "pixelWidth": 1374,
+    "pixelHeight": 1145,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "cac50f7595cb497ed7fe36dc93e7102428b40eda20120f81536e7442861f93dc",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "cac50f7595cb497ed7fe36dc93e7102428b40eda20120f81536e7442861f93dc",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "cac50f7595cb497ed7fe36dc93e7102428b40eda20120f81536e7442861f93dc",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    }
+  },
+  {
+    "speciesID": "birdnet-v3:BN00872",
+    "asset": "birdnet-v3-BN00872-primary",
+    "view": "primary",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN00872-primary.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "539626edc19115ef2161f2cea7e75c2c3b1ddd910f2120cd8df674ff6e97e629",
+    "pixelWidth": 1254,
+    "pixelHeight": 1254,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "539626edc19115ef2161f2cea7e75c2c3b1ddd910f2120cd8df674ff6e97e629",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "539626edc19115ef2161f2cea7e75c2c3b1ddd910f2120cd8df674ff6e97e629",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "539626edc19115ef2161f2cea7e75c2c3b1ddd910f2120cd8df674ff6e97e629",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    },
+    "composition": "bird-only"
+  },
+  {
+    "speciesID": "birdnet-v3:BN00872",
+    "asset": "birdnet-v3-BN00872-dynamic",
+    "view": "dynamic",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN00872-dynamic.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "4501e0130dfa9cfaadebb1fd072876dd04921b2a21300cc13ceff92c0a8c0569",
+    "pixelWidth": 1312,
+    "pixelHeight": 1199,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "4501e0130dfa9cfaadebb1fd072876dd04921b2a21300cc13ceff92c0a8c0569",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "4501e0130dfa9cfaadebb1fd072876dd04921b2a21300cc13ceff92c0a8c0569",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "4501e0130dfa9cfaadebb1fd072876dd04921b2a21300cc13ceff92c0a8c0569",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    }
+  },
+  {
+    "speciesID": "birdnet-v3:BN07161",
+    "asset": "birdnet-v3-BN07161-primary",
+    "view": "primary",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN07161-primary.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "2a51ce4ec95820e40928f25cc55baa96fb66fa2df77130ae73139a5b3962df22",
+    "pixelWidth": 1254,
+    "pixelHeight": 1254,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "2a51ce4ec95820e40928f25cc55baa96fb66fa2df77130ae73139a5b3962df22",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "2a51ce4ec95820e40928f25cc55baa96fb66fa2df77130ae73139a5b3962df22",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "2a51ce4ec95820e40928f25cc55baa96fb66fa2df77130ae73139a5b3962df22",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    },
+    "composition": "bird-only"
+  },
+  {
+    "speciesID": "birdnet-v3:BN07161",
+    "asset": "birdnet-v3-BN07161-dynamic",
+    "view": "dynamic",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN07161-dynamic.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "d247704a539eaab6d5cd847aa0347cf93df10416f762249939229da3e6eb3b14",
+    "pixelWidth": 1086,
+    "pixelHeight": 1448,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "d247704a539eaab6d5cd847aa0347cf93df10416f762249939229da3e6eb3b14",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "d247704a539eaab6d5cd847aa0347cf93df10416f762249939229da3e6eb3b14",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "d247704a539eaab6d5cd847aa0347cf93df10416f762249939229da3e6eb3b14",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    }
+  },
+  {
+    "speciesID": "birdnet-v3:BN02115",
+    "asset": "birdnet-v3-BN02115-primary",
+    "view": "primary",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN02115-primary.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "1a705b7c745d08b96f9a39a7eb88d80b03af730a99f321839457c64e93c01d40",
+    "pixelWidth": 1254,
+    "pixelHeight": 1254,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "1a705b7c745d08b96f9a39a7eb88d80b03af730a99f321839457c64e93c01d40",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "1a705b7c745d08b96f9a39a7eb88d80b03af730a99f321839457c64e93c01d40",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "1a705b7c745d08b96f9a39a7eb88d80b03af730a99f321839457c64e93c01d40",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    },
+    "composition": "bird-only"
+  },
+  {
+    "speciesID": "birdnet-v3:BN02115",
+    "asset": "birdnet-v3-BN02115-dynamic",
+    "view": "dynamic",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN02115-dynamic.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "71930a0d16d06b5350581ff570df424bc3618720c255a25d503d81ae48696a75",
+    "pixelWidth": 1199,
+    "pixelHeight": 1312,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "71930a0d16d06b5350581ff570df424bc3618720c255a25d503d81ae48696a75",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "71930a0d16d06b5350581ff570df424bc3618720c255a25d503d81ae48696a75",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "71930a0d16d06b5350581ff570df424bc3618720c255a25d503d81ae48696a75",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    }
+  },
+  {
+    "speciesID": "birdnet-v3:BN02262",
+    "asset": "birdnet-v3-BN02262-primary",
+    "view": "primary",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN02262-primary.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "cd404f921187b58b2cde61daadb7aba5c008f22e82938f31ddb6a5a2d6b1c866",
+    "pixelWidth": 1254,
+    "pixelHeight": 1254,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "cd404f921187b58b2cde61daadb7aba5c008f22e82938f31ddb6a5a2d6b1c866",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "cd404f921187b58b2cde61daadb7aba5c008f22e82938f31ddb6a5a2d6b1c866",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "cd404f921187b58b2cde61daadb7aba5c008f22e82938f31ddb6a5a2d6b1c866",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    },
+    "composition": "bird-only"
+  },
+  {
+    "speciesID": "birdnet-v3:BN02262",
+    "asset": "birdnet-v3-BN02262-dynamic",
+    "view": "dynamic",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN02262-dynamic.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "c159bd780565d1ec27c4db822e61487268b7f272ba5f4ac8e1b17bd7a605ef58",
+    "pixelWidth": 1100,
+    "pixelHeight": 1429,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "c159bd780565d1ec27c4db822e61487268b7f272ba5f4ac8e1b17bd7a605ef58",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "c159bd780565d1ec27c4db822e61487268b7f272ba5f4ac8e1b17bd7a605ef58",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "c159bd780565d1ec27c4db822e61487268b7f272ba5f4ac8e1b17bd7a605ef58",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    }
+  },
+  {
+    "speciesID": "birdnet-v3:BN08835",
+    "asset": "birdnet-v3-BN08835-primary",
+    "view": "primary",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN08835-primary.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "8478f187af40f054873e9a92495b4a3c6bc85c146ab2a2cc25275757c482ce94",
+    "pixelWidth": 1254,
+    "pixelHeight": 1254,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "8478f187af40f054873e9a92495b4a3c6bc85c146ab2a2cc25275757c482ce94",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "8478f187af40f054873e9a92495b4a3c6bc85c146ab2a2cc25275757c482ce94",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "8478f187af40f054873e9a92495b4a3c6bc85c146ab2a2cc25275757c482ce94",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    },
+    "composition": "bird-only"
+  },
+  {
+    "speciesID": "birdnet-v3:BN08835",
+    "asset": "birdnet-v3-BN08835-dynamic",
+    "view": "dynamic",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN08835-dynamic.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "9682194b3653158b06af203ca7440d42c076d58fc8f979cb07d0ce9bd4ef4b0f",
+    "pixelWidth": 1024,
+    "pixelHeight": 1536,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "9682194b3653158b06af203ca7440d42c076d58fc8f979cb07d0ce9bd4ef4b0f",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "9682194b3653158b06af203ca7440d42c076d58fc8f979cb07d0ce9bd4ef4b0f",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "9682194b3653158b06af203ca7440d42c076d58fc8f979cb07d0ce9bd4ef4b0f",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    }
+  },
+  {
+    "speciesID": "birdnet-v3:BN10913",
+    "asset": "birdnet-v3-BN10913-primary",
+    "view": "primary",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN10913-primary.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "0af110492c0ccafc16da1c012fe58a0dfee25c82ffdd5885627fd7ff84746219",
+    "pixelWidth": 1254,
+    "pixelHeight": 1254,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "0af110492c0ccafc16da1c012fe58a0dfee25c82ffdd5885627fd7ff84746219",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "0af110492c0ccafc16da1c012fe58a0dfee25c82ffdd5885627fd7ff84746219",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "0af110492c0ccafc16da1c012fe58a0dfee25c82ffdd5885627fd7ff84746219",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    },
+    "composition": "bird-only"
+  },
+  {
+    "speciesID": "birdnet-v3:BN10913",
+    "asset": "birdnet-v3-BN10913-dynamic",
+    "view": "dynamic",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN10913-dynamic.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "7dbba795d29e8ac3f8513ef5ce24af4b5a661a9ff33f0fd4ba058fbfefc4bbfc",
+    "pixelWidth": 1086,
+    "pixelHeight": 1448,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "7dbba795d29e8ac3f8513ef5ce24af4b5a661a9ff33f0fd4ba058fbfefc4bbfc",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "7dbba795d29e8ac3f8513ef5ce24af4b5a661a9ff33f0fd4ba058fbfefc4bbfc",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "7dbba795d29e8ac3f8513ef5ce24af4b5a661a9ff33f0fd4ba058fbfefc4bbfc",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    }
+  },
+  {
+    "speciesID": "birdnet-v3:BN02193",
+    "asset": "birdnet-v3-BN02193-primary",
+    "view": "primary",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN02193-primary.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "a2b1e7a3fed14fcdf6a55de0828b57fa8c3df22d7ef0236be8cbb50eba40597f",
+    "pixelWidth": 1254,
+    "pixelHeight": 1254,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "a2b1e7a3fed14fcdf6a55de0828b57fa8c3df22d7ef0236be8cbb50eba40597f",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "a2b1e7a3fed14fcdf6a55de0828b57fa8c3df22d7ef0236be8cbb50eba40597f",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "a2b1e7a3fed14fcdf6a55de0828b57fa8c3df22d7ef0236be8cbb50eba40597f",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    },
+    "composition": "bird-only"
+  },
+  {
+    "speciesID": "birdnet-v3:BN02193",
+    "asset": "birdnet-v3-BN02193-dynamic",
+    "view": "dynamic",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN02193-dynamic.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "8602758bcea220dcb9d493a96b471037de2e89d3cb860e8b4febe00008471c30",
+    "pixelWidth": 1086,
+    "pixelHeight": 1448,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "8602758bcea220dcb9d493a96b471037de2e89d3cb860e8b4febe00008471c30",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "8602758bcea220dcb9d493a96b471037de2e89d3cb860e8b4febe00008471c30",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "8602758bcea220dcb9d493a96b471037de2e89d3cb860e8b4febe00008471c30",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    }
+  },
+  {
+    "speciesID": "birdnet-v3:BN03136",
+    "asset": "birdnet-v3-BN03136-primary",
+    "view": "primary",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN03136-primary.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "cbd9fb71816d4bfe690b1a52e5dbfb9f34d54333e8ca73861aca923f433cc8ce",
+    "pixelWidth": 1254,
+    "pixelHeight": 1254,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "cbd9fb71816d4bfe690b1a52e5dbfb9f34d54333e8ca73861aca923f433cc8ce",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "cbd9fb71816d4bfe690b1a52e5dbfb9f34d54333e8ca73861aca923f433cc8ce",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "cbd9fb71816d4bfe690b1a52e5dbfb9f34d54333e8ca73861aca923f433cc8ce",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    },
+    "composition": "bird-only"
+  },
+  {
+    "speciesID": "birdnet-v3:BN03136",
+    "asset": "birdnet-v3-BN03136-dynamic",
+    "view": "dynamic",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN03136-dynamic.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "be5b34f8083da3505f301694f5498a29e6bc9d60e11b6546661ebd2d2e3d98d8",
+    "pixelWidth": 1068,
+    "pixelHeight": 1473,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "be5b34f8083da3505f301694f5498a29e6bc9d60e11b6546661ebd2d2e3d98d8",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "be5b34f8083da3505f301694f5498a29e6bc9d60e11b6546661ebd2d2e3d98d8",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "be5b34f8083da3505f301694f5498a29e6bc9d60e11b6546661ebd2d2e3d98d8",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    }
+  },
+  {
+    "speciesID": "birdnet-v3:BN07560",
+    "asset": "birdnet-v3-BN07560-primary",
+    "view": "primary",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN07560-primary.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "90c7b2ed0f99979407d910d1c86203c647a63d978be45e7d8f01e63b76687250",
+    "pixelWidth": 1254,
+    "pixelHeight": 1254,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "90c7b2ed0f99979407d910d1c86203c647a63d978be45e7d8f01e63b76687250",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "90c7b2ed0f99979407d910d1c86203c647a63d978be45e7d8f01e63b76687250",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "90c7b2ed0f99979407d910d1c86203c647a63d978be45e7d8f01e63b76687250",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    },
+    "composition": "bird-only"
+  },
+  {
+    "speciesID": "birdnet-v3:BN07560",
+    "asset": "birdnet-v3-BN07560-dynamic",
+    "view": "dynamic",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN07560-dynamic.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "8fa0797234b0f0474a1e817057df4b989efb2a44dab34a62c41de62f34ed684e",
+    "pixelWidth": 1199,
+    "pixelHeight": 1312,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "8fa0797234b0f0474a1e817057df4b989efb2a44dab34a62c41de62f34ed684e",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "8fa0797234b0f0474a1e817057df4b989efb2a44dab34a62c41de62f34ed684e",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "8fa0797234b0f0474a1e817057df4b989efb2a44dab34a62c41de62f34ed684e",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    }
+  },
+  {
+    "speciesID": "birdnet-v3:BN10851",
+    "asset": "birdnet-v3-BN10851-primary",
+    "view": "primary",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN10851-primary.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "41c150cf272013e3655182773bd540a56b5100a70af89e9780993b2bf99a4c81",
+    "pixelWidth": 1254,
+    "pixelHeight": 1254,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "41c150cf272013e3655182773bd540a56b5100a70af89e9780993b2bf99a4c81",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "41c150cf272013e3655182773bd540a56b5100a70af89e9780993b2bf99a4c81",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "41c150cf272013e3655182773bd540a56b5100a70af89e9780993b2bf99a4c81",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    },
+    "composition": "bird-only"
+  },
+  {
+    "speciesID": "birdnet-v3:BN10851",
+    "asset": "birdnet-v3-BN10851-dynamic",
+    "view": "dynamic",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN10851-dynamic.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "781a4bf440b5504df82741a51270e38a7292eaf4df27d5e569bd98d1eae57dfe",
+    "pixelWidth": 1145,
+    "pixelHeight": 1374,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "781a4bf440b5504df82741a51270e38a7292eaf4df27d5e569bd98d1eae57dfe",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "781a4bf440b5504df82741a51270e38a7292eaf4df27d5e569bd98d1eae57dfe",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "781a4bf440b5504df82741a51270e38a7292eaf4df27d5e569bd98d1eae57dfe",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    }
+  },
+  {
+    "speciesID": "birdnet-v3:BN03958",
+    "asset": "birdnet-v3-BN03958-primary",
+    "view": "primary",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN03958-primary.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "5e836db59a5c172f5c92b86a9cd8db3f80eda62dc859f5ec379f905d8cf04ca9",
+    "pixelWidth": 1254,
+    "pixelHeight": 1254,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "5e836db59a5c172f5c92b86a9cd8db3f80eda62dc859f5ec379f905d8cf04ca9",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "5e836db59a5c172f5c92b86a9cd8db3f80eda62dc859f5ec379f905d8cf04ca9",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "5e836db59a5c172f5c92b86a9cd8db3f80eda62dc859f5ec379f905d8cf04ca9",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    },
+    "composition": "bird-only"
+  },
+  {
+    "speciesID": "birdnet-v3:BN03958",
+    "asset": "birdnet-v3-BN03958-dynamic",
+    "view": "dynamic",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN03958-dynamic.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "abf3e00d7b18a3fb765bf33e2bc3e9ec61d6a6892f0c458cf30cf70e5e67780f",
+    "pixelWidth": 1145,
+    "pixelHeight": 1374,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "abf3e00d7b18a3fb765bf33e2bc3e9ec61d6a6892f0c458cf30cf70e5e67780f",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "abf3e00d7b18a3fb765bf33e2bc3e9ec61d6a6892f0c458cf30cf70e5e67780f",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "abf3e00d7b18a3fb765bf33e2bc3e9ec61d6a6892f0c458cf30cf70e5e67780f",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    }
+  },
+  {
+    "speciesID": "birdnet-v3:BN00547",
+    "asset": "birdnet-v3-BN00547-primary",
+    "view": "primary",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN00547-primary.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "0d2fd38df01b9de8ca6a85f741f7a4b99ed8642a0bebe773db65acd612efe856",
+    "pixelWidth": 1254,
+    "pixelHeight": 1254,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "0d2fd38df01b9de8ca6a85f741f7a4b99ed8642a0bebe773db65acd612efe856",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "0d2fd38df01b9de8ca6a85f741f7a4b99ed8642a0bebe773db65acd612efe856",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "0d2fd38df01b9de8ca6a85f741f7a4b99ed8642a0bebe773db65acd612efe856",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    },
+    "composition": "bird-only"
+  },
+  {
+    "speciesID": "birdnet-v3:BN00547",
+    "asset": "birdnet-v3-BN00547-dynamic",
+    "view": "dynamic",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN00547-dynamic.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "a3dd30815df4a6ff3baff2ecd81e147fa4d771d69e001e8c4e6c5debcd440a85",
+    "pixelWidth": 1145,
+    "pixelHeight": 1374,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "a3dd30815df4a6ff3baff2ecd81e147fa4d771d69e001e8c4e6c5debcd440a85",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "a3dd30815df4a6ff3baff2ecd81e147fa4d771d69e001e8c4e6c5debcd440a85",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "a3dd30815df4a6ff3baff2ecd81e147fa4d771d69e001e8c4e6c5debcd440a85",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    }
+  },
+  {
+    "speciesID": "birdnet-v3:BN10477",
+    "asset": "birdnet-v3-BN10477-primary",
+    "view": "primary",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN10477-primary.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "54db524d132408d14c5f7dac0d100a6187fdfed065d0f2edf8b1a713a9525f81",
+    "pixelWidth": 1254,
+    "pixelHeight": 1254,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "54db524d132408d14c5f7dac0d100a6187fdfed065d0f2edf8b1a713a9525f81",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "54db524d132408d14c5f7dac0d100a6187fdfed065d0f2edf8b1a713a9525f81",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "54db524d132408d14c5f7dac0d100a6187fdfed065d0f2edf8b1a713a9525f81",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    },
+    "composition": "bird-only"
+  },
+  {
+    "speciesID": "birdnet-v3:BN10477",
+    "asset": "birdnet-v3-BN10477-dynamic",
+    "view": "dynamic",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN10477-dynamic.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "67f9ee13ee3202edce68e5c95e9bbe3f2083a272499d49af081bf0574f4bc7d0",
+    "pixelWidth": 1184,
+    "pixelHeight": 1328,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "67f9ee13ee3202edce68e5c95e9bbe3f2083a272499d49af081bf0574f4bc7d0",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "67f9ee13ee3202edce68e5c95e9bbe3f2083a272499d49af081bf0574f4bc7d0",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "67f9ee13ee3202edce68e5c95e9bbe3f2083a272499d49af081bf0574f4bc7d0",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    }
+  },
+  {
+    "speciesID": "birdnet-v3:BN05770",
+    "asset": "birdnet-v3-BN05770-primary",
+    "view": "primary",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN05770-primary.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "575a45db8b36cb34ad7fed52c7de65d2b6d9cf1616768386b7b7d9ecaa7af969",
+    "pixelWidth": 1254,
+    "pixelHeight": 1254,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "575a45db8b36cb34ad7fed52c7de65d2b6d9cf1616768386b7b7d9ecaa7af969",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "575a45db8b36cb34ad7fed52c7de65d2b6d9cf1616768386b7b7d9ecaa7af969",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "575a45db8b36cb34ad7fed52c7de65d2b6d9cf1616768386b7b7d9ecaa7af969",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    },
+    "composition": "bird-only"
+  },
+  {
+    "speciesID": "birdnet-v3:BN05770",
+    "asset": "birdnet-v3-BN05770-dynamic",
+    "view": "dynamic",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN05770-dynamic.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "23124195a91f8a3283662dac9c81ef8c1295ac2ad192668c5b7df1ad4d5c4956",
+    "pixelWidth": 1145,
+    "pixelHeight": 1374,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "23124195a91f8a3283662dac9c81ef8c1295ac2ad192668c5b7df1ad4d5c4956",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "23124195a91f8a3283662dac9c81ef8c1295ac2ad192668c5b7df1ad4d5c4956",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "23124195a91f8a3283662dac9c81ef8c1295ac2ad192668c5b7df1ad4d5c4956",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    }
+  },
+  {
+    "speciesID": "birdnet-v3:BN01143",
+    "asset": "birdnet-v3-BN01143-primary",
+    "view": "primary",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN01143-primary.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "e85cefcba691a0ad521b72e3b9447b14de576aa88f2385851c44dcddef7e6e02",
+    "pixelWidth": 1254,
+    "pixelHeight": 1254,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "e85cefcba691a0ad521b72e3b9447b14de576aa88f2385851c44dcddef7e6e02",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "e85cefcba691a0ad521b72e3b9447b14de576aa88f2385851c44dcddef7e6e02",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "e85cefcba691a0ad521b72e3b9447b14de576aa88f2385851c44dcddef7e6e02",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    },
+    "composition": "bird-only"
+  },
+  {
+    "speciesID": "birdnet-v3:BN01143",
+    "asset": "birdnet-v3-BN01143-dynamic",
+    "view": "dynamic",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN01143-dynamic.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "0db5740db81919a0b0c8495258b967b6f40565aba71fc6ee5dbb1b0112086b64",
+    "pixelWidth": 1199,
+    "pixelHeight": 1312,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "0db5740db81919a0b0c8495258b967b6f40565aba71fc6ee5dbb1b0112086b64",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "0db5740db81919a0b0c8495258b967b6f40565aba71fc6ee5dbb1b0112086b64",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "0db5740db81919a0b0c8495258b967b6f40565aba71fc6ee5dbb1b0112086b64",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    }
+  },
+  {
+    "speciesID": "birdnet-v3:BN10136",
+    "asset": "birdnet-v3-BN10136-primary",
+    "view": "primary",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN10136-primary.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "e09db6c20cf17efa3fdc26b33555c0cf69a94e0bc15437bc0d35b494cee2426a",
+    "pixelWidth": 1254,
+    "pixelHeight": 1254,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "e09db6c20cf17efa3fdc26b33555c0cf69a94e0bc15437bc0d35b494cee2426a",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "e09db6c20cf17efa3fdc26b33555c0cf69a94e0bc15437bc0d35b494cee2426a",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "e09db6c20cf17efa3fdc26b33555c0cf69a94e0bc15437bc0d35b494cee2426a",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    },
+    "composition": "bird-only"
+  },
+  {
+    "speciesID": "birdnet-v3:BN10136",
+    "asset": "birdnet-v3-BN10136-dynamic",
+    "view": "dynamic",
+    "mediaType": "illustration",
+    "version": 1,
+    "sourceFile": "birdnet-v3-BN10136-dynamic.png",
+    "source": "Original OpenAI-generated illustration for this project",
+    "created": "2026-11-30",
+    "reviewStatus": "Owner accepted in bulk; individual visual/anatomy review not performed, corrections may follow",
+    "rights": "Generated output subject to applicable OpenAI terms; no third-party copied media",
+    "sourceFacing": "right",
+    "displayFacing": "right",
+    "displayTransform": "none",
+    "sha256": "667fe4e13c1bf6d9c7ee5350c921196ff4cde2c5f452f5c5f83872aeb6a4dd62",
+    "pixelWidth": 1199,
+    "pixelHeight": 1312,
+    "background": "transparent",
+    "batch": "chat-20261130-owner-accepted-20261201",
+    "representativePlumage": "adult",
+    "referenceURLs": [],
+    "ownerAcceptance": {
+      "method": "bulk-user-accepted-unreviewed",
+      "sha256": "667fe4e13c1bf6d9c7ee5350c921196ff4cde2c5f452f5c5f83872aeb6a4dd62",
+      "acceptedAt": "2026-12-01T06:54:05.675168+00:00",
+      "source": "Owner approved all 40 chat-generated images on 2026-12-01"
+    },
+    "visualReview": {
+      "speciesPlumage": false,
+      "styleMatch": false,
+      "transparency": false,
+      "notes": "Technical file checks only; no individual visual approval claimed"
+    },
+    "generationProvenance": {
+      "outputSHA256": "667fe4e13c1bf6d9c7ee5350c921196ff4cde2c5f452f5c5f83872aeb6a4dd62",
+      "provider": "ChatGPT image generation",
+      "channel": "chat",
+      "apiScriptUsed": false
+    },
+    "anatomyReview": {
+      "sha256": "667fe4e13c1bf6d9c7ee5350c921196ff4cde2c5f452f5c5f83872aeb6a4dd62",
+      "twoWings": false,
+      "singleHeadAndBill": false,
+      "poseAndFraming": false,
+      "noProps": false
+    }
   }
 ]

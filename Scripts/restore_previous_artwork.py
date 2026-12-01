@@ -39,7 +39,14 @@ def update_sessions(project):
 def restore(previous,project,after_swap=None):
     previous=Path(previous).resolve();project=Path(project).resolve()
     if previous==project:raise ValueError('Kies twee verschillende app-projectmappen: oud als bron, nieuw als bestemming.')
-    old_res=local.resources(previous);res=local.resources(project)
+    return restore_resources(local.resources(previous),project,after_swap=after_swap)
+
+
+def restore_resources(previous_resources,project,after_swap=None):
+    """Merge a manifest-backed artwork payload without requiring an old Xcode project."""
+    old_res=Path(previous_resources).resolve();project=Path(project).resolve()
+    res=local.resources(project)
+    if old_res==res:raise ValueError('Bron en bestemming moeten verschillen.')
     (project/'.artwork-api').mkdir(exist_ok=True)
     with (project/'.artwork-api/local-import.lock').open('a') as lock, repairs.project_lock(project) as journal:
         try:fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)

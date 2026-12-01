@@ -290,3 +290,9 @@ cached transparent-paper variant of HabitatArtworkCache. Only edge-connected
 white/ivory paper becomes zero premultiplied RGBA; preserve enclosed whites,
 existing alpha and all source masters/manifest hashes. Other habitat views keep
 their original default ivory-normalized rendering. No generation required.
+
+Owner approval, 1 December 2026: all 40 images in CHAT_ILLUSTRATIONS_20261130.json
+are explicitly accepted. Preserve exact original hashes and false independent
+review flags. The additive offline chat-import bundle reuses the carryover
+transaction and must retain existing destination art, including newer local
+versions. No API image production is involved. See Docs/CHAT_ILLUSTRATIONS_IMPORT_20261201.md.

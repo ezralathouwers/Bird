@@ -4,9 +4,9 @@ sample-dendrocopos-major,Dendrocopos major,Grote bonte specht,temperate-woodland
 sample-parus-major,Parus major,Koolmees,temperate-woodland,Loofbos en gemengd bos,primary;dynamic;front;rear;flight,,complete-assets,pending,centered-ventral-spread,,,complete-active-assets
 sample-cyanistes-caeruleus,Cyanistes caeruleus,Pimpelmees,temperate-woodland,Loofbos en gemengd bos,primary;dynamic;front;rear;flight,,complete-assets,pending,centered-ventral-spread,,,complete-active-assets
 sample-erithacus-rubecula,Erithacus rubecula,Roodborst,temperate-woodland,Loofbos en gemengd bos,primary;dynamic;front;rear;flight,,complete-assets,pending,centered-ventral-spread,,,complete-active-assets
-birdnet-v3:BN01714,Celebesica abbotti,Abbottrupsvogel,forest-general,Bos,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
-birdnet-v3:BN00872,Arizelopsar femoralis,Abbottspreeuw,forest-general,Bos,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
-birdnet-v3:BN01143,Batis soror,Acaciavliegenvanger,forest-general,Bos,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
+birdnet-v3:BN01714,Celebesica abbotti,Abbottrupsvogel,forest-general,Bos,primary;dynamic,front;rear;flight,queued,pending,centered-ventral-spread,,front;rear;flight,complete-active-assets
+birdnet-v3:BN00872,Arizelopsar femoralis,Abbottspreeuw,forest-general,Bos,primary;dynamic,front;rear;flight,queued,pending,centered-ventral-spread,,front;rear;flight,complete-active-assets
+birdnet-v3:BN01143,Batis soror,Acaciavliegenvanger,forest-general,Bos,primary;dynamic,front;rear;flight,queued,pending,centered-ventral-spread,,front;rear;flight,complete-active-assets
 birdnet-v3:BN02924,Cyanocorax sanblasianus,Acapulcogaai,forest-general,Bos,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
 birdnet-v3:BN04551,Hemitriccus cohnhafti,Acre-todietiran,forest-general,Bos,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
 birdnet-v3:BN10058,Thamnophilus divisorius,Acremierklauwier,forest-general,Bos,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
@@ -6285,12 +6285,12 @@ birdnet-v3:BN09099,Schoeniclus sulphuratus,Zwavelgors,forest-general,Bos,,primar
 birdnet-v3:BN04624,Heterospingus rubrifrons,Zwavelstuitkuiftangare,forest-general,Bos,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
 birdnet-v3:BN06249,Myiobius sulphureipygius,Zwavelstuittiran,forest-general,Bos,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
 birdnet-v3:BN10571,Tyrannopsis sulphurea,Zwaveltiran,forest-general,Bos,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
-birdnet-v3:BN10913,Zosterops abyssinicus,Abessijnse brilvogel,woodland-general,Open bos,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
-birdnet-v3:BN03136,Dendropicos abyssinicus,Abessijnse specht,woodland-general,Open bos,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
-birdnet-v3:BN07560,Phyllolais pulchella,Acacia-apalis,woodland-general,Open bos,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
-birdnet-v3:BN03958,Fringillaria flaviventris,Acaciagors,woodland-general,Open bos,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
-birdnet-v3:BN00547,Anthoscopus caroli,Acaciakapokmees,woodland-general,Open bos,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
-birdnet-v3:BN10136,Thryophilus pleurostictus,Acaciawinterkoning,woodland-general,Open bos,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
+birdnet-v3:BN10913,Zosterops abyssinicus,Abessijnse brilvogel,woodland-general,Open bos,primary;dynamic,front;rear;flight,queued,pending,centered-ventral-spread,,front;rear;flight,complete-active-assets
+birdnet-v3:BN03136,Dendropicos abyssinicus,Abessijnse specht,woodland-general,Open bos,primary;dynamic,front;rear;flight,queued,pending,centered-ventral-spread,,front;rear;flight,complete-active-assets
+birdnet-v3:BN07560,Phyllolais pulchella,Acacia-apalis,woodland-general,Open bos,primary;dynamic,front;rear;flight,queued,pending,centered-ventral-spread,,front;rear;flight,complete-active-assets
+birdnet-v3:BN03958,Fringillaria flaviventris,Acaciagors,woodland-general,Open bos,primary;dynamic,front;rear;flight,queued,pending,centered-ventral-spread,,front;rear;flight,complete-active-assets
+birdnet-v3:BN00547,Anthoscopus caroli,Acaciakapokmees,woodland-general,Open bos,primary;dynamic,front;rear;flight,queued,pending,centered-ventral-spread,,front;rear;flight,complete-active-assets
+birdnet-v3:BN10136,Thryophilus pleurostictus,Acaciawinterkoning,woodland-general,Open bos,primary;dynamic,front;rear;flight,queued,pending,centered-ventral-spread,,front;rear;flight,complete-active-assets
 birdnet-v3:BN03814,Falco cuvierii,Afrikaanse boomvalk,woodland-general,Open bos,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
 birdnet-v3:BN09663,Strix woodfordii,Afrikaanse bosuil,woodland-general,Open bos,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
 birdnet-v3:BN06954,Otus senegalensis,Afrikaanse dwergooruil,woodland-general,Open bos,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
@@ -7426,7 +7426,7 @@ birdnet-v3:BN08644,Pygochelidon melanoleuca,Zwartkraagzwaluw,rivers-streams,Beke
 birdnet-v3:BN03531,Enicurus immaculatus,Zwartrugvorkstaart,rivers-streams,Beken en rivieren,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
 birdnet-v3:BN02681,Corythornis vintsioides,Zwartsnavelijsvogel,rivers-streams,Beken en rivieren,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
 birdnet-v3:BN05524,Luscinia svecica,Blauwborst,reedbeds-marsh,Riet en moeras,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
-birdnet-v3:BN07090,Papasula abbotti,Abbottgent,open-ocean,Open zee,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
+birdnet-v3:BN07090,Papasula abbotti,Abbottgent,open-ocean,Open zee,primary;dynamic,front;rear;flight,queued,pending,centered-ventral-spread,,front;rear;flight,complete-active-assets
 birdnet-v3:BN08645,Pygoscelis adeliae,Adéliepinguïn,open-ocean,Open zee,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
 birdnet-v3:BN04697,Hydrobates cheimomnestes,Ainleystormvogeltje,open-ocean,Open zee,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
 birdnet-v3:BN00267,Alca torda,Alk,open-ocean,Open zee,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
@@ -7667,8 +7667,8 @@ birdnet-v3:BN07497,Phoebastria nigripes,Zwartvoetalbatros,open-ocean,Open zee,,p
 birdnet-v3:BN09408,Spheniscus demersus,Zwartvoetpinguïn,open-ocean,Open zee,primary;dynamic,front;rear;flight,queued,pending,centered-ventral-spread,,front;rear;flight,complete-active-assets
 birdnet-v3:BN01274,Buceros bicornis,Dubbelhoornige neushoornvogel,tropical-rainforest,Tropisch regenwoud,primary;dynamic;front;rear;flight,,complete-assets,pending,centered-ventral-spread,,,complete-active-assets
 birdnet-v3:BN10603,Upupa epops,Hop,dry-open-woodland,Droog open bos,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
-birdnet-v3:BN08835,Rhinopomastus minor,Abessijnse boomhop,savanna,Savanne,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
-birdnet-v3:BN05770,Melaniparus cinerascens,Acaciamees,savanna,Savanne,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
+birdnet-v3:BN08835,Rhinopomastus minor,Abessijnse boomhop,savanna,Savanne,primary;dynamic,front;rear;flight,queued,pending,centered-ventral-spread,,front;rear;flight,complete-active-assets
+birdnet-v3:BN05770,Melaniparus cinerascens,Acaciamees,savanna,Savanne,primary;dynamic,front;rear;flight,queued,pending,centered-ventral-spread,,front;rear;flight,complete-active-assets
 birdnet-v3:BN04976,Jynx ruficollis,Afrikaanse draaihals,savanna,Savanne,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
 birdnet-v3:BN05260,Leptoptilos crumenifer,Afrikaanse maraboe,savanna,Savanne,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
 birdnet-v3:BN02614,Corvus brachyrhynchos,Amerikaanse kraai,savanna,Savanne,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
@@ -7905,10 +7905,10 @@ birdnet-v3:BN07898,Ploceus melanocephalus,Zwartkopwever,savanna,Savanne,,primary
 birdnet-v3:BN00904,Artamus cinereus,Zwartteugelspitsvogel,savanna,Savanne,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
 birdnet-v3:BN00784,Aratinga maculata,Zwavelborstparkiet,savanna,Savanne,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
 birdnet-v3:BN02797,Crithagra sulphurata,Zwavelkanarie,savanna,Savanne,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
-birdnet-v3:BN06764,Oenanthe pileata,Aardtapuit,grassland-steppe,Grasland en steppe,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
-birdnet-v3:BN02115,Ciconia abdimii,Abdims ooievaar,grassland-steppe,Grasland en steppe,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
-birdnet-v3:BN02262,Cisticola aberdare,Aberdaregraszanger,grassland-steppe,Grasland en steppe,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
-birdnet-v3:BN10851,Zavattariornis stresemanni,Acaciagaai,grassland-steppe,Grasland en steppe,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
+birdnet-v3:BN06764,Oenanthe pileata,Aardtapuit,grassland-steppe,Grasland en steppe,primary;dynamic,front;rear;flight,queued,pending,centered-ventral-spread,,front;rear;flight,complete-active-assets
+birdnet-v3:BN02115,Ciconia abdimii,Abdims ooievaar,grassland-steppe,Grasland en steppe,primary;dynamic,front;rear;flight,queued,pending,centered-ventral-spread,,front;rear;flight,complete-active-assets
+birdnet-v3:BN02262,Cisticola aberdare,Aberdaregraszanger,grassland-steppe,Grasland en steppe,primary;dynamic,front;rear;flight,queued,pending,centered-ventral-spread,,front;rear;flight,complete-active-assets
+birdnet-v3:BN10851,Zavattariornis stresemanni,Acaciagaai,grassland-steppe,Grasland en steppe,primary;dynamic,front;rear;flight,queued,pending,centered-ventral-spread,,front;rear;flight,complete-active-assets
 birdnet-v3:BN06122,Montifringilla adamsi,Adamssneeuwvink,grassland-steppe,Grasland en steppe,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
 birdnet-v3:BN00138,Aenigmatolimnas marginalis,Afrikaans porseleinhoen,grassland-steppe,Grasland en steppe,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
 birdnet-v3:BN08030,Polihierax semitorquatus,Afrikaanse dwergvalk,grassland-steppe,Grasland en steppe,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
@@ -8674,9 +8674,9 @@ birdnet-v3:BN00926,Ashbyia lovensis,Woestijnschijnpaapje,desert,Woestijn en half
 birdnet-v3:BN10241,Toxostoma lecontei,Woestijnspotlijster,desert,Woestijn en halfwoestijn,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
 birdnet-v3:BN03813,Falco concolor,Woestijnvalk,desert,Woestijn en halfwoestijn,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
 birdnet-v3:BN01264,Bucanetes githagineus,Woestijnvink,desert,Woestijn en halfwoestijn,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
-birdnet-v3:BN07161,Passer hemileucus,Abd-al-kurimus,scrub-general,Struweel,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
-birdnet-v3:BN02193,Cinnyris habessinicus,Abessijnse honingzuiger,scrub-general,Struweel,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
-birdnet-v3:BN10477,Turdus litsitsirupa,Acacialijster,scrub-general,Struweel,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
+birdnet-v3:BN07161,Passer hemileucus,Abd-al-kurimus,scrub-general,Struweel,primary;dynamic,front;rear;flight,queued,pending,centered-ventral-spread,,front;rear;flight,complete-active-assets
+birdnet-v3:BN02193,Cinnyris habessinicus,Abessijnse honingzuiger,scrub-general,Struweel,primary;dynamic,front;rear;flight,queued,pending,centered-ventral-spread,,front;rear;flight,complete-active-assets
+birdnet-v3:BN10477,Turdus litsitsirupa,Acacialijster,scrub-general,Struweel,primary;dynamic,front;rear;flight,queued,pending,centered-ventral-spread,,front;rear;flight,complete-active-assets
 birdnet-v3:BN09066,Saxicola torquatus,Afrikaanse roodborsttapuit,scrub-general,Struweel,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
 birdnet-v3:BN01928,Chelictinia riocourii,Afrikaanse zwaluwstaartwouw,scrub-general,Struweel,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
 birdnet-v3:BN09233,Serinus alario,Alariokanarie,scrub-general,Struweel,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
@@ -10150,7 +10150,7 @@ birdnet-v3:BN06150,Muscicapa aquatica,Moerasvliegenvanger,wetland-general,Wetlan
 birdnet-v3:BN00329,Amaurornis moluccana,Moluks waterhoen,wetland-general,Wetland,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
 birdnet-v3:BN04350,Grus monacha,Monnikskraanvogel,wetland-general,Wetland,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
 birdnet-v3:BN01747,Centropus monachus,Monniksspoorkoekoek,wetland-general,Wetland,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
-birdnet-v3:BN01375,Cairina moschata,Muskuseend,wetland-general,Wetland,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
+birdnet-v3:BN01375,Cairina moschata,Muskuseend,wetland-general,Wetland,primary;dynamic,front;rear;flight,queued,pending,centered-ventral-spread,,front;rear;flight,complete-active-assets
 birdnet-v3:BN03742,Euplectes afer,Napoleonwever,wetland-general,Wetland,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
 birdnet-v3:BN04969,Jacana spinosa,Nestmanjaçana,wetland-general,Wetland,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued
 birdnet-v3:BN08724,Quiscalus nicaraguensis,Nicaraguaanse troepiaal,wetland-general,Wetland,,primary;dynamic;front;rear;flight,queued,pending,centered-ventral-spread,primary;dynamic,front;rear;flight,queued

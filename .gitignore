@@ -22,6 +22,7 @@ BirdingCompanion/Resources/PrivateBirdLifeRanges/*
 
 # Local API artwork candidates, usage checkpoints and secret configuration.
 .artwork-api/
+.illustration-import-venv/
 .env
 .env.*
 
