@@ -1,0 +1,1661 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN02924",
+      "dutchName": "Acapulcogaai",
+      "scientificName": "Cyanocorax sanblasianus",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Cyanocorax%20sanblasianus"
+    },
+    {
+      "id": "birdnet-v3:BN04551",
+      "dutchName": "Acre-todietiran",
+      "scientificName": "Hemitriccus cohnhafti",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Hemitriccus%20cohnhafti"
+    },
+    {
+      "id": "birdnet-v3:BN10058",
+      "dutchName": "Acremierklauwier",
+      "scientificName": "Thamnophilus divisorius",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Thamnophilus%20divisorius"
+    },
+    {
+      "id": "birdnet-v3:BN00047",
+      "dutchName": "Acrobaatje",
+      "scientificName": "Acrobatornis fonsecai",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Acrobatornis%20fonsecai"
+    },
+    {
+      "id": "birdnet-v3:BN09626",
+      "dutchName": "Adamawatortel",
+      "scientificName": "Streptopelia hypopyrrha",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Streptopelia%20hypopyrrha"
+    },
+    {
+      "id": "birdnet-v3:BN06122",
+      "dutchName": "Adamssneeuwvink",
+      "scientificName": "Montifringilla adamsi",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Montifringilla%20adamsi"
+    },
+    {
+      "id": "birdnet-v3:BN09249",
+      "dutchName": "Adelaidezanger",
+      "scientificName": "Setophaga adelaidae",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Setophaga%20adelaidae"
+    },
+    {
+      "id": "birdnet-v3:BN01874",
+      "dutchName": "Adelberthoningzuiger",
+      "scientificName": "Chalcomitra adelberti",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Chalcomitra%20adelberti"
+    },
+    {
+      "id": "birdnet-v3:BN09229",
+      "dutchName": "Adelbertprieelvogel",
+      "scientificName": "Sericulus bakeri",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Sericulus%20bakeri"
+    },
+    {
+      "id": "birdnet-v3:BN08645",
+      "dutchName": "Adéliepinguïn",
+      "scientificName": "Pygoscelis adeliae",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Pygoscelis%20adeliae"
+    },
+    {
+      "id": "birdnet-v3:BN03398",
+      "dutchName": "Admiraliteitsrupsvogel",
+      "scientificName": "Edolisoma admiralitatis",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Edolisoma%20admiralitatis"
+    },
+    {
+      "id": "birdnet-v3:BN00854",
+      "dutchName": "Afghaanse babbelaar",
+      "scientificName": "Argya huttoni",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Argya%20huttoni"
+    },
+    {
+      "id": "birdnet-v3:BN08654",
+      "dutchName": "Afghaanse sneeuwvink",
+      "scientificName": "Pyrgilauda theresae",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Pyrgilauda%20theresae"
+    },
+    {
+      "id": "birdnet-v3:BN00138",
+      "dutchName": "Afrikaans porseleinhoen",
+      "scientificName": "Aenigmatolimnas marginalis",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Aenigmatolimnas%20marginalis"
+    },
+    {
+      "id": "birdnet-v3:BN08113",
+      "dutchName": "Afrikaans purperhoen",
+      "scientificName": "Porphyrio alleni",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Porphyrio%20alleni"
+    },
+    {
+      "id": "birdnet-v3:BN07114",
+      "dutchName": "Afrikaans waterhoen",
+      "scientificName": "Paragallinula angulata",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Paragallinula%20angulata"
+    },
+    {
+      "id": "birdnet-v3:BN10431",
+      "dutchName": "Afrikaanse berglijster",
+      "scientificName": "Turdus abyssinicus",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Turdus%20abyssinicus"
+    },
+    {
+      "id": "birdnet-v3:BN06131",
+      "dutchName": "Afrikaanse bonte kwikstaart",
+      "scientificName": "Motacilla aguimp",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Motacilla%20aguimp"
+    },
+    {
+      "id": "birdnet-v3:BN03814",
+      "dutchName": "Afrikaanse boomvalk",
+      "scientificName": "Falco cuvierii",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Falco%20cuvierii"
+    },
+    {
+      "id": "birdnet-v3:BN09663",
+      "dutchName": "Afrikaanse bosuil",
+      "scientificName": "Strix woodfordii",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Strix%20woodfordii"
+    },
+    {
+      "id": "birdnet-v3:BN02253",
+      "dutchName": "Afrikaanse bruine kiekendief",
+      "scientificName": "Circus ranivorus",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Circus%20ranivorus"
+    },
+    {
+      "id": "birdnet-v3:BN04976",
+      "dutchName": "Afrikaanse draaihals",
+      "scientificName": "Jynx ruficollis",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Jynx%20ruficollis"
+    },
+    {
+      "id": "birdnet-v3:BN05970",
+      "dutchName": "Afrikaanse dwergaalscholver",
+      "scientificName": "Microcarbo africanus",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Microcarbo%20africanus"
+    },
+    {
+      "id": "birdnet-v3:BN06552",
+      "dutchName": "Afrikaanse dwergeend",
+      "scientificName": "Nettapus auritus",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Nettapus%20auritus"
+    },
+    {
+      "id": "birdnet-v3:BN04951",
+      "dutchName": "Afrikaanse dwergijsvogel",
+      "scientificName": "Ispidina picta",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Ispidina%20picta"
+    },
+    {
+      "id": "birdnet-v3:BN06954",
+      "dutchName": "Afrikaanse dwergooruil",
+      "scientificName": "Otus senegalensis",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Otus%20senegalensis"
+    },
+    {
+      "id": "birdnet-v3:BN10688",
+      "dutchName": "Afrikaanse dwergspecht",
+      "scientificName": "Verreauxia africana",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Verreauxia%20africana"
+    },
+    {
+      "id": "birdnet-v3:BN08030",
+      "dutchName": "Afrikaanse dwergvalk",
+      "scientificName": "Polihierax semitorquatus",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Polihierax%20semitorquatus"
+    },
+    {
+      "id": "birdnet-v3:BN00491",
+      "dutchName": "Afrikaanse gaper",
+      "scientificName": "Anastomus lamelligerus",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Anastomus%20lamelligerus"
+    },
+    {
+      "id": "birdnet-v3:BN08999",
+      "dutchName": "Afrikaanse gevlekte boomkruiper",
+      "scientificName": "Salpornis salvadori",
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Salpornis%20salvadori"
+    }
+  ],
+  "directions": [
+    [
+      "BN02924",
+      "Adult San Blas Jay: glossy BLACK head, neck, breast and belly; vivid cobalt-BLUE back, folded wings and long tail; pale YELLOW iris, stout black bill and black feet. No white chest, no crest.",
+      "Perched alert on a short Mexican dry-forest twig with two small leaves, both wings folded."
+    ],
+    [
+      "BN04551",
+      "Adult Acre Tody-Tyrant: tiny big-headed flycatcher with olive-green upperparts, darker fine crown streaks, warm buff lores/face, pale creamy throat with dark olive streaks, creamy-yellow belly, two subtle buff wingbars, pale cream iris, broadish short dark bill and grey feet.",
+      "Upright on a thin humid-forest twig inspecting a tiny insect beneath a small leaf, both wings folded."
+    ],
+    [
+      "BN10058",
+      "Adult MALE Acre Antshrike: almost entirely dark bluish-slate grey, blacker hood/crown/wings/tail, very narrow pale tips to outer tail feathers, stout dark hooked-tip bill, dark eye and grey legs. No huge white wingbars or white belly.",
+      "Perched upright near a sparse scrub twig and a small insect; both wings folded."
+    ],
+    [
+      "BN00047",
+      "Adult Pink-legged Graveteiro: black crown, face and throat, slate-grey underparts, grey mantle with darker back/wing feather centres, dark wings and narrow pointed tail; conspicuous strong bright PINK legs/feet, black slim bill. Adult has NO rufous plumage.",
+      "Clinging diagonally below a short naturally ending cacao branch, head angled to the right, both wings folded; feet visibly gripping bark, one head only."
+    ],
+    [
+      "BN09626",
+      "Adult MALE Adamawa Turtle Dove: grey head/nape; black-and-white striped patch at side of neck, dark brown folded wings with subtle grey-brown edging, rich reddish mauve/pink breast and warm rusty chestnut belly, dark bill, reddish bare orbital ring and pink-red legs. Not a pale collared dove with only a solid neck ring.",
+      "Standing on a small naturally fading dry leaf-litter vignette beside a few seeds, both wings folded."
+    ],
+    [
+      "BN06122",
+      "Adult MALE Black-winged Snowfinch: grey-brown head and crown, plain grey-brown lores (NO black eye-mask), small black chin/throat bib with whitish feather tips, grey-brown upperparts with subdued streaks, pale buff breast, creamy white belly, black folded flight feathers with white wing coverts/wing patch, dark bill and dark feet.",
+      "Upright beside a tiny alpine stone and sparse dry grass, both wings folded."
+    ],
+    [
+      "BN09249",
+      "Adult MALE Adelaide's Warbler: slate-grey crown/back, grey face, broad yellow eyebrow fading white behind eye, thin dark eye line, white lower eye crescent, yellow throat/upper breast, pale white lower belly, grey wings with TWO WHITE WINGBARS. NO olive-green saddle on back.",
+      "Perched on a short Puerto Rican dry-forest twig singing slightly open-billed, both wings folded."
+    ],
+    [
+      "BN01874",
+      "Adult MALE Buff-throated Sunbird: brownish-BLACK back/wings/tail; metallic GREEN crown and moustachial stripe; BLACK chin and upper throat; BUFF lower throat patch bordered beneath by a BLACK collar; rich CHESTNUT underparts below collar. Curved black bill and dark feet. NOT a yellow-bellied/red-breastband Cinnyris sunbird.",
+      "Perched on a short slim twig leaning toward a single small tubular flower, both wings folded, no hover."
+    ],
+    [
+      "BN09229",
+      "Adult MALE Fire-maned Bowerbird: black face/throat, belly, wings and tail; fiery ORANGE crown and elongated orange upperback/nape mane, golden-yellow wing patch, yellow iris, strong dark bill and grey-black feet. No red belly.",
+      "Perched beside two sparse naturally ending bower twigs and a small fig, orange nape plumes relaxed, both wings folded."
+    ],
+    [
+      "BN08645",
+      "Adult Adelie Penguin: black head, back and flippers, snow-white breast and belly, distinct thin WHITE EYE RING, short black bill mostly feathered at base, pink feet. No orange/yellow ear patches and no crest.",
+      "Walking upright on a small naturally ending Antarctic ice chip, both flippers held naturally close to the body, full feet visible."
+    ],
+    [
+      "BN03398",
+      "Adult MALE Admiralty Cicadabird Edolisoma admiralitatis: uniformly dark slaty-blue grey head/body, blackish lores and darker folded wings/tail, stout short black hooked-tip bill, dark reddish-brown iris and black feet. No white belly, no barring; not a female rufous-brown plumage.",
+      "Quietly perched on a short leafy Manus rainforest twig with both wings fully folded."
+    ],
+    [
+      "BN00854",
+      "Adult Afghan Babbler: long graduated brown tail, sandy-grey brown upperparts finely dark-streaked, buff-white underparts with dark streaks on breast and sides, pale iris, stout gently downcurved grey-horn bill, brownish legs. No vivid rufous cap or black bib.",
+      "Foraging beside a tiny desert thorn twig and small stone, both wings folded and long tail complete."
+    ],
+    [
+      "BN08654",
+      "Adult MALE Afghan Snowfinch: sandy grey-brown upperparts/head, dark eye mask and small two-pronged black throat patch, pale buff-white belly, folded brown-black wings with modest white patch, mostly pale tail with dark terminal/subterminal bar, stout horn-grey bill and blackish feet.",
+      "Standing on a small Hindu Kush gravel vignette beside one short dry grass tuft, both wings folded."
+    ],
+    [
+      "BN00138",
+      "Adult FEMALE Striped Crake (reverse sexual dimorphism): rich brown upperparts heavily marked with fine WHITE LONGITUDINAL STREAKS on mantle and wing coverts, slate BLUE-GREY face/breast/belly, barred rear flanks and warm rufous undertail, short greenish bill, dull olive legs with long slender toes. Not an all-rufous male.",
+      "Stepping alert between two very short marsh grass stems on a tiny damp ground vignette, both wings folded."
+    ],
+    [
+      "BN08113",
+      "Adult MALE Allen's Gallinule: small rail with violet-BLUE head/neck/breast/belly, bronze-GREEN mantle and folded wings, short wholly RED bill, turquoise-BLUE frontal shield, red legs and extremely long red toes, white undertail with dark central bar. No red frontal shield, no yellow bill tip.",
+      "Walking on a small water-lily leaf and subtle water ripple, both wings folded and all toes naturally placed."
+    ],
+    [
+      "BN07114",
+      "Adult Lesser Moorhen: slate-grey face/neck/underparts, olive-brown back and folded wings, white undertail, subdued short white flank streaks, bill mostly bright YELLOW with small red base/frontal shield, long olive-green legs/toes. Not Common Moorhen's mostly red bill.",
+      "Stepping between two sparse marsh sedges on a very small naturally fading mud vignette, both wings folded."
+    ],
+    [
+      "BN10431",
+      "Adult Abyssinian Thrush Turdus abyssinicus: olive-brown upperparts/head, grey-brown throat and upper breast with subtle streaking, orange-rufous flanks/lower breast, paler central lower belly, orange-yellow bill and conspicuous yellow-orange eye ring, yellowish brown legs. NOT the black-and-white Groundscraper Thrush.",
+      "Perched on a short mossy highland twig with a small berry at the side, both wings folded."
+    ],
+    [
+      "BN06131",
+      "Adult African Pied Wagtail: BLACK head/upperparts/upper breast, broad white eyebrow and white throat/face accents, white lower breast/belly and large WHITE folded wing patch, long black tail with white outer feathers, fine black bill and black legs. No grey back in this typical mainland adult.",
+      "Standing alert on one small stream stone with sparse shallow ripples, tail complete, both wings folded."
+    ],
+    [
+      "BN03814",
+      "Adult African Hobby: slim small falcon with blackish slate upperparts/crown, dark moustache, rich deep RUFOUS cheek/nape/throat and underparts with restrained fine black flank streaks, yellow cere/eye-ring and feet, dark hooked bill, dark barred tail, long folded pointed wings. Not white-throated Eurasian Hobby.",
+      "Perched upright on a short bare woodland twig, both long wings completely folded, full tail and feet visible."
+    ],
+    [
+      "BN09663",
+      "Adult African Wood Owl: round head with NO ear tufts, rich brown crown/upperparts with fine pale spotting, dark-rimmed brown facial disc, very DARK eyes, pale eyebrow accents, pale buff-white breast/belly with rich brown bars/streaks, yellowish horn bill and feathered legs. No yellow iris.",
+      "Perched quietly on a short naturally ending mossy forest branch, three-quarter RIGHT-facing head and body, both wings folded."
+    ],
+    [
+      "BN02253",
+      "Adult FEMALE African Marsh Harrier: brown overall with pale streaks on head/neck/breast and forewing, rufous thighs and belly, dark-barred brown folded flight feathers and tail, yellow eyes/cere/legs, dark hooked bill. No white rump and no wholly cream head.",
+      "Perched upright on a short low naturally ending marsh snag above a small sedge tuft, both wings completely folded."
+    ],
+    [
+      "BN04976",
+      "Adult Red-throated Wryneck: slim woodpecker relative with fine straight grey bill, mottled cryptic grey-brown upperparts and dark longitudinal crown/back markings, rich RUFOUS throat/upper breast, paler buff belly with fine dark bars, barred elongated tail, grey feet. No red crown and no classic black-white spotted woodpecker pattern.",
+      "Clinging to a short naturally ending piece of bark, looking toward a few tiny ants, both wings folded and neck in normal un-twisted pose."
+    ],
+    [
+      "BN05970",
+      "Adult breeding Reed Cormorant: small slender long-tailed cormorant, glossy black/green body, SILVERY grey scalloped wing coverts, short forehead crest, yellow bill with darkish tip and small yellow/red face skin, dark webbed feet. Entire belly dark in breeding plumage.",
+      "Standing on a short naturally ending wet branch over a tiny water ripple, BOTH wings folded, long tail complete."
+    ],
+    [
+      "BN06552",
+      "Adult MALE African Pygmy Goose: miniature duck with white face, dark green crown and broad green patch behind eye/ear, dark eye, short bright YELLOW goose-like bill, glossy green upperparts/folded wings, chestnut-orange neck/flanks/breast and pale white belly; short dark webbed feet.",
+      "Standing naturally on one small floating lily pad with tiny water ripple, both wings folded and full body above water."
+    ],
+    [
+      "BN04951",
+      "Adult African Pygmy Kingfisher Ispidina picta: tiny kingfisher with bright blue back/wings, orange-rufous crown washed spotted blue, orange face/underparts, lilac-violet ear patch, white throat, bright RED-orange bill/feet. NOT Malachite Kingfisher and NOT Woodland Kingfisher.",
+      "Perched on a short slim woodland twig carrying a tiny grasshopper, both wings folded and bill/head fully clear of margins."
+    ],
+    [
+      "BN06954",
+      "Adult African Scops Owl: tiny slender owl with small EAR TUFTS, grey-brown cryptic bark pattern, pale face rimmed dark, bright YELLOW irises, fine dark beak, pale scapular marks, mottled/barred breast and belly, feathered legs. No orange/red eyes.",
+      "Perched upright on a short dry savanna twig, three-quarter RIGHT-facing head/body, both wings folded and ear tufts wholly inside frame."
+    ],
+    [
+      "BN10688",
+      "Adult MALE African Piculet: minute round-bodied woodpecker with very SHORT tail, olive-green back/wings/crown, SLATE-GREY face and underparts, small CHESTNUT/REDDISH forehead patch, fine short dark chisel bill, orange-yellow orbital skin and orange/pink feet, natural three-toed piculet feet. No black-white barring and no full red crown.",
+      "Clinging diagonally to a short slender dead twig beside a tiny bark crevice, both wings folded and full very short tail visible."
+    ],
+    [
+      "BN08030",
+      "Adult MALE African Pygmy Falcon: tiny stocky raptor with grey crown/back, WHITE forehead/face/underparts, orange-red bare eye ring/cere, black eyes, grey hooked bill, black-and-white spotted folded wings, barred dark tail, orange-yellow feet. No chestnut female back patch.",
+      "Perched upright on a short naturally ending thorn branch looking right, both wings folded, full claws and tail visible."
+    ],
+    [
+      "BN00491",
+      "Adult African Openbill: black stork with green-purple sheen, thick long dark grey-brown bill whose upper and lower mandibles leave a DISTINCT NARROW GAP near the centre even when bill tips meet, long dark legs, dark iris. Not white-bodied Asian Openbill, not a fully open gaping mouth.",
+      "Standing naturally on a small muddy wetland vignette beside a single snail shell and two short grasses, both wings folded, full long bill visible."
+    ],
+    [
+      "BN08999",
+      "Adult African Spotted Creeper: brown upperparts densely WHITE-SPOTTED/barred, pale eyebrow, pale buff-white underparts with dark spots/streaks, long thin downcurved dark bill, short soft non-stiff tail, strong grey feet. Not a Certhia with a long rigid supporting tail.",
+      "Climbing a short naturally ending piece of acacia bark with both wings folded; soft short tail held off trunk, full curved bill unobstructed."
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN02924",
+      "dutchName": "Acapulcogaai",
+      "scientificName": "Cyanocorax sanblasianus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02924-primary.png",
+      "sha256": "71f1cd6704157dee6a58f487fff5d5d3888a46ebb5b38d20952d471042b9a6df",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        84,
+        235,
+        1138,
+        1060
+      ],
+      "rightMarginFraction": 0.0925,
+      "topMarginFraction": 0.1874,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02924",
+      "dutchName": "Acapulcogaai",
+      "scientificName": "Cyanocorax sanblasianus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02924-dynamic.png",
+      "sha256": "69496c8a50d5791971d0190fe828258f071369d0dc159b0603df10b1b5bc01dd",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        48,
+        115,
+        972,
+        1471
+      ],
+      "rightMarginFraction": 0.0508,
+      "topMarginFraction": 0.0749,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04551",
+      "dutchName": "Acre-todietiran",
+      "scientificName": "Hemitriccus cohnhafti",
+      "role": "primary",
+      "file": "birdnet-v3-BN04551-primary.png",
+      "sha256": "0bf9198670b799bbcf629c2dcca245eb7adf80b5a8ee3e7961086791ca03f4bd",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        171,
+        174,
+        1103,
+        1107
+      ],
+      "rightMarginFraction": 0.1204,
+      "topMarginFraction": 0.1388,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04551",
+      "dutchName": "Acre-todietiran",
+      "scientificName": "Hemitriccus cohnhafti",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04551-dynamic.png",
+      "sha256": "8507eaf796499466202f7e6a072e2065f5dbc1831255d1fc409e866e23af8be5",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        82,
+        143,
+        1018,
+        1395
+      ],
+      "rightMarginFraction": 0.0626,
+      "topMarginFraction": 0.0988,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10058",
+      "dutchName": "Acremierklauwier",
+      "scientificName": "Thamnophilus divisorius",
+      "role": "primary",
+      "file": "birdnet-v3-BN10058-primary.png",
+      "sha256": "7a10d34140ca894a0ef59735fc668d36b9896517006bd933442d0442107b8c53",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        115,
+        172,
+        1140,
+        1107
+      ],
+      "rightMarginFraction": 0.0909,
+      "topMarginFraction": 0.1372,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10058",
+      "dutchName": "Acremierklauwier",
+      "scientificName": "Thamnophilus divisorius",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10058-dynamic.png",
+      "sha256": "bcaaa82c45ed0b1ab0f67a2d9770a113b64d103808cf1c51901fb8590e245737",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        71,
+        125,
+        993,
+        1386
+      ],
+      "rightMarginFraction": 0.0856,
+      "topMarginFraction": 0.0863,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00047",
+      "dutchName": "Acrobaatje",
+      "scientificName": "Acrobatornis fonsecai",
+      "role": "primary",
+      "file": "birdnet-v3-BN00047-primary.png",
+      "sha256": "faa1324812ab31f8ec42282cdbd9c50f1969ea67793c4d86f6458588d2dfc240",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        167,
+        180,
+        1132,
+        1111
+      ],
+      "rightMarginFraction": 0.0973,
+      "topMarginFraction": 0.1435,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00047",
+      "dutchName": "Acrobaatje",
+      "scientificName": "Acrobatornis fonsecai",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00047-dynamic.png",
+      "sha256": "352d542d9e7e3af6b94ec3dd219c1d6d2c5ab3d774a2d3eb0ace3b8fa625fb81",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        81,
+        247,
+        1018,
+        1316
+      ],
+      "rightMarginFraction": 0.0626,
+      "topMarginFraction": 0.1706,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09626",
+      "dutchName": "Adamawatortel",
+      "scientificName": "Streptopelia hypopyrrha",
+      "role": "primary",
+      "file": "birdnet-v3-BN09626-primary.png",
+      "sha256": "87855178fe82397d49971bc4461bd8629e2a2c916cd0ff06a3f5e934f68c8a2e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        48,
+        99,
+        1147,
+        1153
+      ],
+      "rightMarginFraction": 0.0853,
+      "topMarginFraction": 0.0789,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09626",
+      "dutchName": "Adamawatortel",
+      "scientificName": "Streptopelia hypopyrrha",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09626-dynamic.png",
+      "sha256": "4de2fded14e0daf2cb669528a7ca3b7875f86468b0d2155c3fb9a2c0351b7cfd",
+      "width": 1122,
+      "height": 1402,
+      "alphaBoundsAt8": [
+        27,
+        280,
+        983,
+        1256
+      ],
+      "rightMarginFraction": 0.1239,
+      "topMarginFraction": 0.1997,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06122",
+      "dutchName": "Adamssneeuwvink",
+      "scientificName": "Montifringilla adamsi",
+      "role": "primary",
+      "file": "birdnet-v3-BN06122-primary.png",
+      "sha256": "f9078210b078f95c7fbc63c2e592ca432810afeca6adebc5658faba4f8f04ebe",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        56,
+        174,
+        1114,
+        1130
+      ],
+      "rightMarginFraction": 0.1116,
+      "topMarginFraction": 0.1388,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06122",
+      "dutchName": "Adamssneeuwvink",
+      "scientificName": "Montifringilla adamsi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06122-dynamic.png",
+      "sha256": "d61faa849ffd4a14c649d4a6169e99c6caa3c8140cb7550bcbeda6b8098e7d8d",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        89,
+        313,
+        961,
+        1378
+      ],
+      "rightMarginFraction": 0.1151,
+      "topMarginFraction": 0.2162,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09249",
+      "dutchName": "Adelaidezanger",
+      "scientificName": "Setophaga adelaidae",
+      "role": "primary",
+      "file": "birdnet-v3-BN09249-primary.png",
+      "sha256": "685d32c79872dfd556ac9b0dee61d973b89481124781fcb8bf2a3cb95968139b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        92,
+        198,
+        1162,
+        1079
+      ],
+      "rightMarginFraction": 0.0734,
+      "topMarginFraction": 0.1579,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09249",
+      "dutchName": "Adelaidezanger",
+      "scientificName": "Setophaga adelaidae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09249-dynamic.png",
+      "sha256": "b0d7ab6571a143f5077dcb0a510d2d25ccadbff735a1dd158304b90653c1ee16",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        46,
+        306,
+        966,
+        1428
+      ],
+      "rightMarginFraction": 0.0566,
+      "topMarginFraction": 0.1992,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01874",
+      "dutchName": "Adelberthoningzuiger",
+      "scientificName": "Chalcomitra adelberti",
+      "role": "primary",
+      "file": "birdnet-v3-BN01874-primary.png",
+      "sha256": "1650b285fa9b7133cd15efe873a8baf27abbb6d76656f1cc83d58023c0fa6231",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        81,
+        166,
+        1195,
+        1101
+      ],
+      "rightMarginFraction": 0.047,
+      "topMarginFraction": 0.1324,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01874",
+      "dutchName": "Adelberthoningzuiger",
+      "scientificName": "Chalcomitra adelberti",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01874-dynamic.png",
+      "sha256": "9ac392d365c7c2f1deab15e610dd7320fefe0495eca028e9a8f2abc072195b27",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        40,
+        237,
+        1090,
+        1291
+      ],
+      "rightMarginFraction": 0.048,
+      "topMarginFraction": 0.1725,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09229",
+      "dutchName": "Adelbertprieelvogel",
+      "scientificName": "Sericulus bakeri",
+      "role": "primary",
+      "file": "birdnet-v3-BN09229-primary.png",
+      "sha256": "af19e0c5c85378a5bb238d88d8df9eb941e6a6a66035be44100aeab400278561",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        80,
+        150,
+        1134,
+        1116
+      ],
+      "rightMarginFraction": 0.0957,
+      "topMarginFraction": 0.1196,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09229",
+      "dutchName": "Adelbertprieelvogel",
+      "scientificName": "Sericulus bakeri",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09229-dynamic.png",
+      "sha256": "0b47247b22f01b03e138fd93acc2ea3ac9f19b0e62fd79d4c8bb3cf54839b5d2",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        23,
+        136,
+        959,
+        1503
+      ],
+      "rightMarginFraction": 0.0635,
+      "topMarginFraction": 0.0885,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08645",
+      "dutchName": "Adéliepinguïn",
+      "scientificName": "Pygoscelis adeliae",
+      "role": "primary",
+      "file": "birdnet-v3-BN08645-primary.png",
+      "sha256": "3c94516f41d10ebfcd58f2c6c1cd9e8a631817da75c7900c44889bbea21ed285",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        272,
+        110,
+        948,
+        1178
+      ],
+      "rightMarginFraction": 0.244,
+      "topMarginFraction": 0.0877,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08645",
+      "dutchName": "Adéliepinguïn",
+      "scientificName": "Pygoscelis adeliae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08645-dynamic.png",
+      "sha256": "f8374c8c75136e8caefc353459fcdeb2bb521043c7b49485c210ed627373a24e",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        51,
+        96,
+        936,
+        1386
+      ],
+      "rightMarginFraction": 0.1381,
+      "topMarginFraction": 0.0663,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03398",
+      "dutchName": "Admiraliteitsrupsvogel",
+      "scientificName": "Edolisoma admiralitatis",
+      "role": "primary",
+      "file": "birdnet-v3-BN03398-primary.png",
+      "sha256": "a43ef3375f9bd97152702e065bd2a1d3d5a96dd8788fcd29d4c7732ea1ccc879",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        86,
+        170,
+        1171,
+        1113
+      ],
+      "rightMarginFraction": 0.0662,
+      "topMarginFraction": 0.1356,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03398",
+      "dutchName": "Admiraliteitsrupsvogel",
+      "scientificName": "Edolisoma admiralitatis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03398-dynamic.png",
+      "sha256": "5935d59e5aab37856d08acb30a505840783628b90613b36a3bdc3645d531e812",
+      "width": 1098,
+      "height": 1433,
+      "alphaBoundsAt8": [
+        66,
+        130,
+        1025,
+        1371
+      ],
+      "rightMarginFraction": 0.0665,
+      "topMarginFraction": 0.0907,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00854",
+      "dutchName": "Afghaanse babbelaar",
+      "scientificName": "Argya huttoni",
+      "role": "primary",
+      "file": "birdnet-v3-BN00854-primary.png",
+      "sha256": "389b1c61c7cf3ba05c6849ecc10dcb2179f10cb7164ed4a931e6788c5c7884a1",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        58,
+        225,
+        1191,
+        1022
+      ],
+      "rightMarginFraction": 0.0502,
+      "topMarginFraction": 0.1794,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00854",
+      "dutchName": "Afghaanse babbelaar",
+      "scientificName": "Argya huttoni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00854-dynamic.png",
+      "sha256": "bb9c7174a16a4e31bddcff6224d706b4bd8928007d5aed75050f3c7acf287b72",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        16,
+        154,
+        1172,
+        1195
+      ],
+      "rightMarginFraction": 0.0225,
+      "topMarginFraction": 0.1174,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08654",
+      "dutchName": "Afghaanse sneeuwvink",
+      "scientificName": "Pyrgilauda theresae",
+      "role": "primary",
+      "file": "birdnet-v3-BN08654-primary.png",
+      "sha256": "68776a2a31d282635373b303f96b196401dbca666ea8f3e2c2bc3a22e4a082a0",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        91,
+        160,
+        1119,
+        1141
+      ],
+      "rightMarginFraction": 0.1077,
+      "topMarginFraction": 0.1276,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08654",
+      "dutchName": "Afghaanse sneeuwvink",
+      "scientificName": "Pyrgilauda theresae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08654-dynamic.png",
+      "sha256": "1b3d2d50d43b701b92fcae8c7e574112b8662420f3862bc58c5a754d3f9e8421",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        61,
+        349,
+        1027,
+        1275
+      ],
+      "rightMarginFraction": 0.0543,
+      "topMarginFraction": 0.241,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00138",
+      "dutchName": "Afrikaans porseleinhoen",
+      "scientificName": "Aenigmatolimnas marginalis",
+      "role": "primary",
+      "file": "birdnet-v3-BN00138-primary.png",
+      "sha256": "6b8e593fd6a154e34aa4bc0424aaeb5aa051f741db10348da0ec828ec44e42c1",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        68,
+        148,
+        1163,
+        1179
+      ],
+      "rightMarginFraction": 0.0726,
+      "topMarginFraction": 0.118,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00138",
+      "dutchName": "Afrikaans porseleinhoen",
+      "scientificName": "Aenigmatolimnas marginalis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00138-dynamic.png",
+      "sha256": "8059edc0b31157cec5a8999008fc73520e15285d6b27570dac3a8fe1f1cbe68b",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        54,
+        196,
+        1127,
+        1177
+      ],
+      "rightMarginFraction": 0.0601,
+      "topMarginFraction": 0.1494,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08113",
+      "dutchName": "Afrikaans purperhoen",
+      "scientificName": "Porphyrio alleni",
+      "role": "primary",
+      "file": "birdnet-v3-BN08113-primary.png",
+      "sha256": "88cd96cd6a75b46c97ad11691c5e3374bc22f2f94364101f4e2a0699f575e5aa",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        158,
+        150,
+        992,
+        1143
+      ],
+      "rightMarginFraction": 0.2089,
+      "topMarginFraction": 0.1196,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08113",
+      "dutchName": "Afrikaans purperhoen",
+      "scientificName": "Porphyrio alleni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08113-dynamic.png",
+      "sha256": "39448be4e88fbb475befb242510a8412b86ac0ae8586c88dab8ae95a644f95dd",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        21,
+        323,
+        1079,
+        1263
+      ],
+      "rightMarginFraction": 0.0576,
+      "topMarginFraction": 0.2351,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07114",
+      "dutchName": "Afrikaans waterhoen",
+      "scientificName": "Paragallinula angulata",
+      "role": "primary",
+      "file": "birdnet-v3-BN07114-primary.png",
+      "sha256": "2a978bb1c8f1bdab0f0927b69af12653ad6cb71f1ed408079490723902f1a6fd",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        117,
+        157,
+        1093,
+        1150
+      ],
+      "rightMarginFraction": 0.1284,
+      "topMarginFraction": 0.1252,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07114",
+      "dutchName": "Afrikaans waterhoen",
+      "scientificName": "Paragallinula angulata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07114-dynamic.png",
+      "sha256": "44d31f9168f64dca28db593c81747847de6822635b9023319feb1b2e09e7f298",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        47,
+        222,
+        1124,
+        1239
+      ],
+      "rightMarginFraction": 0.0626,
+      "topMarginFraction": 0.1692,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10431",
+      "dutchName": "Afrikaanse berglijster",
+      "scientificName": "Turdus abyssinicus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10431-primary.png",
+      "sha256": "bf66ce2b310c9516c7c3d61aba360d6a3c3142b82adf75e118607e69f2f687ff",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        97,
+        148,
+        1093,
+        1103
+      ],
+      "rightMarginFraction": 0.1284,
+      "topMarginFraction": 0.118,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10431",
+      "dutchName": "Afrikaanse berglijster",
+      "scientificName": "Turdus abyssinicus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10431-dynamic.png",
+      "sha256": "42cd5aee0eafd66b38eafe2e2cad46790e5b99253c1f18d684bf8f18d9b7fad1",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        72,
+        248,
+        956,
+        1446
+      ],
+      "rightMarginFraction": 0.0664,
+      "topMarginFraction": 0.1615,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06131",
+      "dutchName": "Afrikaanse bonte kwikstaart",
+      "scientificName": "Motacilla aguimp",
+      "role": "primary",
+      "file": "birdnet-v3-BN06131-primary.png",
+      "sha256": "b436a4ba67b4c4ab4a58baab891cbce43b845e8d2c2640aee61dc1d550c844c4",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        62,
+        213,
+        1189,
+        1043
+      ],
+      "rightMarginFraction": 0.0518,
+      "topMarginFraction": 0.1699,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06131",
+      "dutchName": "Afrikaanse bonte kwikstaart",
+      "scientificName": "Motacilla aguimp",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06131-dynamic.png",
+      "sha256": "2896b6b768a65462ad0485eac123cd3c95915ff461f5501664fa47cbf8fe1b60",
+      "width": 1087,
+      "height": 1447,
+      "alphaBoundsAt8": [
+        40,
+        232,
+        1040,
+        1315
+      ],
+      "rightMarginFraction": 0.0432,
+      "topMarginFraction": 0.1603,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03814",
+      "dutchName": "Afrikaanse boomvalk",
+      "scientificName": "Falco cuvierii",
+      "role": "primary",
+      "file": "birdnet-v3-BN03814-primary.png",
+      "sha256": "23d58f5b384bbf4f9fb4c4ce4c8b671b0696fb76adc3d3ad04e0f4e21740f1eb",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        128,
+        159,
+        1113,
+        1146
+      ],
+      "rightMarginFraction": 0.1124,
+      "topMarginFraction": 0.1268,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03814",
+      "dutchName": "Afrikaanse boomvalk",
+      "scientificName": "Falco cuvierii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03814-dynamic.png",
+      "sha256": "2355319336f2763a5745072f5a394036701715f7b87494db76900898e76c80c7",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        56,
+        112,
+        863,
+        1480
+      ],
+      "rightMarginFraction": 0.1572,
+      "topMarginFraction": 0.0729,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09663",
+      "dutchName": "Afrikaanse bosuil",
+      "scientificName": "Strix woodfordii",
+      "role": "primary",
+      "file": "birdnet-v3-BN09663-primary.png",
+      "sha256": "c6459edadc1309acc0bdcf94e05d540e2b836da0d93896f94c06920eab6706aa",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        263,
+        79,
+        939,
+        1180
+      ],
+      "rightMarginFraction": 0.2512,
+      "topMarginFraction": 0.063,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09663",
+      "dutchName": "Afrikaanse bosuil",
+      "scientificName": "Strix woodfordii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09663-dynamic.png",
+      "sha256": "661a760ec1d5fcc0bcf719d22c4f3f96a7bd0ce97da07125f76f177ee2c44201",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        105,
+        95,
+        944,
+        1408
+      ],
+      "rightMarginFraction": 0.1308,
+      "topMarginFraction": 0.0656,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02253",
+      "dutchName": "Afrikaanse bruine kiekendief",
+      "scientificName": "Circus ranivorus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02253-primary.png",
+      "sha256": "cf6aeec6e8b42615578cd28b1b2a04addc394e2fb031f380c3fc372d63f05369",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        87,
+        144,
+        1077,
+        1154
+      ],
+      "rightMarginFraction": 0.1411,
+      "topMarginFraction": 0.1148,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02253",
+      "dutchName": "Afrikaanse bruine kiekendief",
+      "scientificName": "Circus ranivorus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02253-dynamic.png",
+      "sha256": "0314863d1777152a5de93513a02e12afb0c39299d36f0fd13d386d4e0187b5a5",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        79,
+        127,
+        870,
+        1480
+      ],
+      "rightMarginFraction": 0.1504,
+      "topMarginFraction": 0.0827,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04976",
+      "dutchName": "Afrikaanse draaihals",
+      "scientificName": "Jynx ruficollis",
+      "role": "primary",
+      "file": "birdnet-v3-BN04976-primary.png",
+      "sha256": "34af3e123834eba23aa1dafcf591eda3370db26fa0ed99b2e93a7a5253865a1c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        106,
+        163,
+        1172,
+        1152
+      ],
+      "rightMarginFraction": 0.0654,
+      "topMarginFraction": 0.13,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04976",
+      "dutchName": "Afrikaanse draaihals",
+      "scientificName": "Jynx ruficollis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04976-dynamic.png",
+      "sha256": "697117b6355648c1b3e78d0636f322df343e3b7dd3f4cdd9f797aad270bc3dbb",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        141,
+        191,
+        911,
+        1425
+      ],
+      "rightMarginFraction": 0.1104,
+      "topMarginFraction": 0.1243,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05970",
+      "dutchName": "Afrikaanse dwergaalscholver",
+      "scientificName": "Microcarbo africanus",
+      "role": "primary",
+      "file": "birdnet-v3-BN05970-primary.png",
+      "sha256": "b57b70f3e390b37d6ddf2abc2138e63605fe2d16506b3299988ed92eaba54f60",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        124,
+        120,
+        1076,
+        1166
+      ],
+      "rightMarginFraction": 0.1419,
+      "topMarginFraction": 0.0957,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05970",
+      "dutchName": "Afrikaanse dwergaalscholver",
+      "scientificName": "Microcarbo africanus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05970-dynamic.png",
+      "sha256": "ed3e9c2a023ad9eab3e4af9516aead69c5192f608b61ee0fa1d3600d8642b656",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        54,
+        140,
+        948,
+        1480
+      ],
+      "rightMarginFraction": 0.0742,
+      "topMarginFraction": 0.0911,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06552",
+      "dutchName": "Afrikaanse dwergeend",
+      "scientificName": "Nettapus auritus",
+      "role": "primary",
+      "file": "birdnet-v3-BN06552-primary.png",
+      "sha256": "33ab92d9f132c1602e1c90bf4365f5f4284bf5d54812221bafc6b688235b93d4",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        85,
+        180,
+        1072,
+        1146
+      ],
+      "rightMarginFraction": 0.1451,
+      "topMarginFraction": 0.1435,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06552",
+      "dutchName": "Afrikaanse dwergeend",
+      "scientificName": "Nettapus auritus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06552-dynamic.png",
+      "sha256": "49e5f0e8c89ac3c258b6e9c580aebde1775ee5a0ed85dfb1b78259ae825f9f84",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        44,
+        180,
+        1016,
+        1236
+      ],
+      "rightMarginFraction": 0.1127,
+      "topMarginFraction": 0.131,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04951",
+      "dutchName": "Afrikaanse dwergijsvogel",
+      "scientificName": "Ispidina picta",
+      "role": "primary",
+      "file": "birdnet-v3-BN04951-primary.png",
+      "sha256": "27f22aa4e0ccdbb372596cb6a967db052d727324c1a4d35e3148d4da448aaef2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        173,
+        167,
+        1127,
+        1111
+      ],
+      "rightMarginFraction": 0.1013,
+      "topMarginFraction": 0.1332,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04951",
+      "dutchName": "Afrikaanse dwergijsvogel",
+      "scientificName": "Ispidina picta",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04951-dynamic.png",
+      "sha256": "41b465bb890a14a3c911966580e07960afa81a7985893db95377595244a22bd3",
+      "width": 1122,
+      "height": 1402,
+      "alphaBoundsAt8": [
+        98,
+        225,
+        1044,
+        1343
+      ],
+      "rightMarginFraction": 0.0695,
+      "topMarginFraction": 0.1605,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06954",
+      "dutchName": "Afrikaanse dwergooruil",
+      "scientificName": "Otus senegalensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN06954-primary.png",
+      "sha256": "97111f78abb3c0453f352886b7246e204b0e26383e72912f26c14b2b759125bb",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        274,
+        106,
+        931,
+        1177
+      ],
+      "rightMarginFraction": 0.2576,
+      "topMarginFraction": 0.0845,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06954",
+      "dutchName": "Afrikaanse dwergooruil",
+      "scientificName": "Otus senegalensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06954-dynamic.png",
+      "sha256": "a673195ee66aecd85ade5f3cb4d0a022c72ab3a68ee9a6da724cd31c16b908e2",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        131,
+        122,
+        862,
+        1479
+      ],
+      "rightMarginFraction": 0.1582,
+      "topMarginFraction": 0.0794,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10688",
+      "dutchName": "Afrikaanse dwergspecht",
+      "scientificName": "Verreauxia africana",
+      "role": "primary",
+      "file": "birdnet-v3-BN10688-primary.png",
+      "sha256": "1e2e46970347c619dbd0258f81f62141e31b641d91edc1804224b7b6877a0ccd",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        203,
+        161,
+        1045,
+        1105
+      ],
+      "rightMarginFraction": 0.1667,
+      "topMarginFraction": 0.1284,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10688",
+      "dutchName": "Afrikaanse dwergspecht",
+      "scientificName": "Verreauxia africana",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10688-dynamic.png",
+      "sha256": "70afb4d5bcab6e7a080ee2ded63cbdae68ba700a0b01399981d384fbb1dcf9b6",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        148,
+        253,
+        870,
+        1479
+      ],
+      "rightMarginFraction": 0.1504,
+      "topMarginFraction": 0.1647,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08030",
+      "dutchName": "Afrikaanse dwergvalk",
+      "scientificName": "Polihierax semitorquatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN08030-primary.png",
+      "sha256": "e4f199998917f175e7ce487b6dda065746ad497cd00d23360fd98db628dba8b5",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        144,
+        110,
+        1054,
+        1176
+      ],
+      "rightMarginFraction": 0.1595,
+      "topMarginFraction": 0.0877,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08030",
+      "dutchName": "Afrikaanse dwergvalk",
+      "scientificName": "Polihierax semitorquatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08030-dynamic.png",
+      "sha256": "73a52c688f9558fab4f56c99078447d3b1182e212ee3021e887827bac459cfb7",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        99,
+        153,
+        776,
+        1471
+      ],
+      "rightMarginFraction": 0.2422,
+      "topMarginFraction": 0.0996,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00491",
+      "dutchName": "Afrikaanse gaper",
+      "scientificName": "Anastomus lamelligerus",
+      "role": "primary",
+      "file": "birdnet-v3-BN00491-primary.png",
+      "sha256": "542f19180d12faaeb20609f5b6758a1149b683b7b1a8d04fbbff8cf25b98dd69",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        172,
+        49,
+        1031,
+        1212
+      ],
+      "rightMarginFraction": 0.1778,
+      "topMarginFraction": 0.0391,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00491",
+      "dutchName": "Afrikaanse gaper",
+      "scientificName": "Anastomus lamelligerus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00491-dynamic.png",
+      "sha256": "b832684a78d102a81056bb7f527c535fff22626c6d0a399b2073b49914b60652",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        68,
+        147,
+        896,
+        1450
+      ],
+      "rightMarginFraction": 0.125,
+      "topMarginFraction": 0.0957,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08999",
+      "dutchName": "Afrikaanse gevlekte boomkruiper",
+      "scientificName": "Salpornis salvadori",
+      "role": "primary",
+      "file": "birdnet-v3-BN08999-primary.png",
+      "sha256": "8bd7580143585399d63dff571d2ec00fb8db84c03fa72487047949eb28c19fb3",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        139,
+        177,
+        1180,
+        1132
+      ],
+      "rightMarginFraction": 0.059,
+      "topMarginFraction": 0.1411,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08999",
+      "dutchName": "Afrikaanse gevlekte boomkruiper",
+      "scientificName": "Salpornis salvadori",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08999-dynamic.png",
+      "sha256": "b661e238dfd773e955f4c1ee0fba149ffa6832254039ebac779eaa0d79246ad2",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        134,
+        144,
+        1012,
+        1378
+      ],
+      "rightMarginFraction": 0.0681,
+      "topMarginFraction": 0.0994,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
