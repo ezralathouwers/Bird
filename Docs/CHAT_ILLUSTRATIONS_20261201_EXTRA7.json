@@ -1,0 +1,347 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN09277",
+      "birdnetID": "BN09277",
+      "scientificName": "Setophaga ruticilla",
+      "dutchName": "Amerikaanse roodstaart",
+      "englishName": "American Redstart",
+      "family": "Parulidae",
+      "familyEnglish": "New World Warblers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-BED38F50",
+      "ebirdCode": "amered",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10035,
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Setophaga%20ruticilla",
+      "description": "The American redstart (Setophaga ruticilla) is a New World warbler. It is only distantly related to the Old World (common) redstart, with both belonging to the order Passeriformes. The American redstart was described by Carl Linnaeus in 1758 in the 10th edition of his Systema Naturae under the binomial name Motacilla ruticilla. The genus name Setophaga is from Ancient Greek σής : sēs (genitive σητός : sētós) \"moth\", and φάγος : phágos \"eater\". The specific ruticilla is Neo-Latin for \"redstart\" from Latin rutilus, \"red\", and the diminutive -cilla. In Ancient Greek the name was φοινίκουρος : phoiníkouros (from φοῖνιξ : phoĩnix- \"red\" and οὐρά : ourá \"tail\") \"Redstart\" refers to the male's red tail, \"start\" being an old word for tail."
+    },
+    {
+      "id": "birdnet-v3:BN08998",
+      "birdnetID": "BN08998",
+      "scientificName": "Salpinctes obsoletus",
+      "dutchName": "Amerikaanse rotswinterkoning",
+      "englishName": "Rock Wren",
+      "family": "Troglodytidae",
+      "familyEnglish": "Wrens",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-76DF73A9",
+      "ebirdCode": "rocwre",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9733,
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Salpinctes%20obsoletus",
+      "description": "The rock wren (Salpinctes obsoletus) is a small songbird of the wren family native to the rocky areas of western North America. There are 8 subspecies of the rock wren, one of which is extinct. They are similar in size to other wrens, with a grey-brown coat, a brown rump, and a speckled white throat. They are visually similar to the canyon wren, which they share a habitat with. They are noted for their variable song and song pattern, used for territory defense, as well as their habit of building \"pavements\" with flat rocks around their nest to help nestlings stay dry. Rock wrens are serially monogamous, forming pairs for nesting season. Nestbuilding usually begins in March, usually in crevices, and the first brood are laid late April to June, with a possible second brood later in June. They are largely terrestrial foragers, rarely flying. Their diet consists of insects, mostly weevils, during the spring and summer, shifting to grain during autumn and winter. Though they are a least-concern species, their population size has declined by 13% from 2010 to 2020."
+    },
+    {
+      "id": "birdnet-v3:BN08992",
+      "birdnetID": "BN08992",
+      "scientificName": "Rynchops niger",
+      "dutchName": "Amerikaanse schaarbek",
+      "englishName": "Black Skimmer",
+      "family": "Laridae",
+      "familyEnglish": "Skimmers, Noddies, Terns, and Gulls",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-88AB027C",
+      "ebirdCode": "blkski",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9714,
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Rynchops%20niger",
+      "description": "The black skimmer (Rynchops niger) is a tern-like seabird, one of three similar bird species in the skimmer genus Rynchops in the gull family Laridae. It breeds in North and South America. Northern populations winter in the warmer waters of the Caribbean and the tropical and subtropical Pacific and Atlantic coasts, but South American populations make only shorter movements in response to annual floods which extend their feeding areas in the river shallows."
+    },
+    {
+      "id": "birdnet-v3:BN00502",
+      "birdnetID": "BN00502",
+      "scientificName": "Anhinga anhinga",
+      "dutchName": "Amerikaanse slangenhalsvogel",
+      "englishName": "Anhinga",
+      "family": "Anhingidae",
+      "familyEnglish": "Anhinga and Darters",
+      "order": "Suliformes",
+      "avibaseID": "avibase-FBDAE86A",
+      "ebirdCode": "anhing",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 607,
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Anhinga%20anhinga",
+      "description": "The anhinga (; Anhinga anhinga), sometimes called snakebird, darter, American darter, or water turkey, is a water bird of the warmer parts of the Americas. The word anhinga comes from a'ñinga in the Brazilian Tupi language and means \"devil bird\" or \"snake bird\". The origin of the name is apparent when swimming: only the neck appears above water, so the bird looks like a snake ready to strike. They do not have external nares (nostrils) and breathe solely through their epiglottis. The anhinga is placed in the darter family, Anhingidae, and is closely related to Indian (Anhinga melanogaster), African (Anhinga rufa), and Australian (Anhinga novaehollandiae) darters. Like other darters, the anhinga hunts by spearing fish and other small prey using its sharp, slender beak."
+    },
+    {
+      "id": "birdnet-v3:BN05654",
+      "birdnetID": "BN05654",
+      "scientificName": "Mareca americana",
+      "dutchName": "Amerikaanse smient",
+      "englishName": "American Wigeon",
+      "family": "Anatidae",
+      "familyEnglish": "Ducks, Swans, and Geese",
+      "order": "Anseriformes",
+      "avibaseID": "avibase-D201EB72",
+      "ebirdCode": "amewig",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6240,
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Mareca%20americana",
+      "description": "The American wigeon (Mareca americana), also known as the baldpate, is a species of dabbling duck found in North America. Formerly assigned to Anas, this species is classified with the other wigeons in the dabbling duck genus Mareca. It is the New World counterpart of the Eurasian wigeon."
+    }
+  ],
+  "directions": [
+    [
+      "BN09277",
+      "Adult male American Redstart Setophaga ruticilla: glossy BLACK head, throat, upper breast and back, WHITE belly, vivid orange patches on sides of breast/flanks, broad ORANGE patch across each folded wing and ORANGE basal panels on outer tail feathers with black tips/central tail; tiny black bill, dark eye, black legs. No red crown, no yellow adult male patches. Slender active warbler with tail slightly fanned but wings BOTH folded.",
+      "perched on a short thin leafy woodland twig."
+    ],
+    [
+      "BN08998",
+      "Adult Rock Wren Salpinctes obsoletus: grey-brown finely spotted back and crown, thin pale eyebrow, off-white throat and breast with fine grey stippling, pale buff belly and flanks, warm brown rump, long thin slightly decurved dark bill, moderately long brown tail finely barred, pinkish-brown legs. No bold white throat/rufous-belly pattern of Canyon Wren.",
+      "standing on a small weathered rock with one sparse dry grass stem."
+    ],
+    [
+      "BN08992",
+      "Adult Black Skimmer Rynchops niger: BLACK cap, nape, upperparts and folded wings; WHITE face below cap, neck front, breast and belly; long orange-red bill with BLACK distal half, LOWER mandible distinctly longer than upper, yet UPPER still a normal long bill roughly three quarters lower length, not a stub. Dark eyes, short orange-red legs, black-and-white forked tail. Both wings folded, one natural two-part bill only.",
+      "standing on a small sandy coastal patch beside a shell."
+    ],
+    [
+      "BN00502",
+      "Adult male Anhinga Anhinga anhinga: glossy black head, extremely long slender S-shaped BLACK neck, black body and long stiff dark tail, striking SILVERY-WHITE streaks/patches on folded wing coverts and back, long sharp straight yellow bill, dark feet with all four toes naturally webbed (totipalmate), dark eye. Not a cormorant hooked bill. Exactly two folded wings, no spread drying-wing pose.",
+      "perched naturally on a short weathered wetland log with sparse reeds below."
+    ],
+    [
+      "BN05654",
+      "Adult male American Wigeon breeding plumage: pale cream forehead/crown, iridescent GREEN band from eye to nape on finely grey-brown speckled head and neck, warm pinkish-brown breast/flanks, WHITE belly, black undertail, grey-brown folded wings with small white shoulder patch, pale blue-grey short bill with black tip, dark eyes and grey webbed feet. No red Eurasian-wigeon head.",
+      "standing on a small grassy pond-margin patch with a few ripples."
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN09277",
+      "dutchName": "Amerikaanse roodstaart",
+      "scientificName": "Setophaga ruticilla",
+      "role": "primary",
+      "file": "birdnet-v3-BN09277-primary.png",
+      "sha256": "740271b1c9f3be9f80ca456ee19f046ba706bba101ecdf540c911628a3833385",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        64,
+        302,
+        1133,
+        1031
+      ],
+      "rightMarginFraction": 0.0965,
+      "topMarginFraction": 0.2408,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09277",
+      "dutchName": "Amerikaanse roodstaart",
+      "scientificName": "Setophaga ruticilla",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09277-dynamic.png",
+      "sha256": "9f1d27e46f72c9ba1e15cbeb336039a718959d486fc083824871bbd9073c2a68",
+      "width": 1187,
+      "height": 1325,
+      "alphaBoundsAt8": [
+        80,
+        262,
+        1095,
+        1262
+      ],
+      "rightMarginFraction": 0.0775,
+      "topMarginFraction": 0.1977,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08998",
+      "dutchName": "Amerikaanse rotswinterkoning",
+      "scientificName": "Salpinctes obsoletus",
+      "role": "primary",
+      "file": "birdnet-v3-BN08998-primary.png",
+      "sha256": "47583e53cf89a64b7a9bc0851b4eb2909212f5de13490722df2414e9e30724c0",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        75,
+        219,
+        1152,
+        1092
+      ],
+      "rightMarginFraction": 0.0813,
+      "topMarginFraction": 0.1746,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08998",
+      "dutchName": "Amerikaanse rotswinterkoning",
+      "scientificName": "Salpinctes obsoletus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08998-dynamic.png",
+      "sha256": "12ddd90235e030f49f4dfc5f92a4de16fff954e12a6e85b69e01053d2da84d0d",
+      "width": 1158,
+      "height": 1359,
+      "alphaBoundsAt8": [
+        124,
+        325,
+        1019,
+        1325
+      ],
+      "rightMarginFraction": 0.12,
+      "topMarginFraction": 0.2391,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08992",
+      "dutchName": "Amerikaanse schaarbek",
+      "scientificName": "Rynchops niger",
+      "role": "primary",
+      "file": "birdnet-v3-BN08992-primary.png",
+      "sha256": "843f338bbf929e6d51381ea35d117198e7d7cd3e4a6ff0395755a07a1febc535",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        49,
+        369,
+        1204,
+        972
+      ],
+      "rightMarginFraction": 0.0399,
+      "topMarginFraction": 0.2943,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08992",
+      "dutchName": "Amerikaanse schaarbek",
+      "scientificName": "Rynchops niger",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08992-dynamic.png",
+      "sha256": "bf9ff678491437d994dad0e19efdb04069b89663102957b0c6830bef47e43e58",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        49,
+        385,
+        1163,
+        1182
+      ],
+      "rightMarginFraction": 0.03,
+      "topMarginFraction": 0.2934,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00502",
+      "dutchName": "Amerikaanse slangenhalsvogel",
+      "scientificName": "Anhinga anhinga",
+      "role": "primary",
+      "file": "birdnet-v3-BN00502-primary.png",
+      "sha256": "c079e0a5595e62a44a5955f10a8a2acbc082b572dff2139fa085a8b5f557b368",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        39,
+        166,
+        1202,
+        1205
+      ],
+      "rightMarginFraction": 0.0415,
+      "topMarginFraction": 0.1324,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00502",
+      "dutchName": "Amerikaanse slangenhalsvogel",
+      "scientificName": "Anhinga anhinga",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00502-dynamic.png",
+      "sha256": "30b55cf54e3f03183a796e8688bbccaa65b3c0a582a92c1b7e50c782b0118d29",
+      "width": 1089,
+      "height": 1444,
+      "alphaBoundsAt8": [
+        39,
+        148,
+        1035,
+        1386
+      ],
+      "rightMarginFraction": 0.0496,
+      "topMarginFraction": 0.1025,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05654",
+      "dutchName": "Amerikaanse smient",
+      "scientificName": "Mareca americana",
+      "role": "primary",
+      "file": "birdnet-v3-BN05654-primary.png",
+      "sha256": "1149f1fd29097e50f09981ce61a7b0a5c724abc88ee22199a4ce33eb170fad3b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        32,
+        235,
+        1174,
+        1120
+      ],
+      "rightMarginFraction": 0.0638,
+      "topMarginFraction": 0.1874,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05654",
+      "dutchName": "Amerikaanse smient",
+      "scientificName": "Mareca americana",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05654-dynamic.png",
+      "sha256": "13f9888c6960ed5936b3b2aab8769680bf535a5d8bf439de4a42a0abc527de81",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        12,
+        291,
+        1167,
+        1284
+      ],
+      "rightMarginFraction": 0.0267,
+      "topMarginFraction": 0.2218,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}

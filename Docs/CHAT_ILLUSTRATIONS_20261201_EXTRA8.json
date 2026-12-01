@@ -1,0 +1,354 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN00032",
+      "birdnetID": "BN00032",
+      "scientificName": "Accipiter striatus",
+      "dutchName": "Amerikaanse sperwer",
+      "englishName": "Sharp-shinned Hawk",
+      "family": "Accipitridae",
+      "familyEnglish": "Kites, Old World Vultures, Eagles, and Hawks",
+      "order": "Accipitriformes",
+      "avibaseID": "avibase-3B024163",
+      "ebirdCode": "shshaw",
+      "aliases": [
+        "Accipiter chionogaster|Accipiter erythronemius|Accipiter ventralis"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 54,
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Accipiter%20striatus",
+      "description": "The sharp-shinned hawk (Accipiter striatus) or northern sharp-shinned hawk, colloquially often nicknamed sharpie, is a small hawk, with males being the smallest hawks in the United States and Canada, but with the species averaging larger than some Neotropical species, such as the tiny hawk. The taxonomy is far from resolved, with some authorities considering the southern taxa to represent three separate species, white-breasted hawk (A. chionogaster), plain-breasted hawk (A. ventralis), and rufous-thighed hawk (A. erythronemius). The American Ornithological Society and some other checklists keep all four species conspecific. A recent genetic study additionally recommended splitting the three Caribbean island populations as three additional separate species, though this has not yet been adopted by any of the ornithological authorities."
+    },
+    {
+      "id": "birdnet-v3:BN04647",
+      "birdnetID": "BN04647",
+      "scientificName": "Himantopus mexicanus",
+      "dutchName": "Amerikaanse steltkluut",
+      "englishName": "Black-necked Stilt",
+      "family": "Recurvirostridae",
+      "familyEnglish": "Stilts and Avocets",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-D543132B",
+      "ebirdCode": "bknsti",
+      "aliases": [
+        "Himantopus melanurus"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5098,
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Himantopus%20mexicanus",
+      "description": "The black-necked stilt (Himantopus mexicanus) is a locally abundant shorebird of North and South American wetlands and coastlines. It is found from the coastal areas of California through much of the interior western United States and along the Gulf of Mexico as far east as Florida, then south through Central America and the Caribbean to Brazil, Peru and the Galápagos Islands, with an isolated population, the Hawaiian stilt, in Hawaii. The northernmost populations, particularly those from inland, are migratory, wintering from the extreme south of the United States to southern Mexico, rarely as far south as Costa Rica; on the Baja California peninsula it is only found regularly in winter. Some authorities, including the IUCN, treat it as a synonym of Himantopus himantopus."
+    },
+    {
+      "id": "birdnet-v3:BN05152",
+      "birdnetID": "BN05152",
+      "scientificName": "Larus brachyrhynchus",
+      "dutchName": "Amerikaanse stormmeeuw",
+      "englishName": "Short-billed Gull",
+      "family": "Laridae",
+      "familyEnglish": "Skimmers, Noddies, Terns, and Gulls",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-342F6965",
+      "ebirdCode": "mewgul2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5683,
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Larus%20brachyrhynchus",
+      "description": "The short-billed gull (Larus brachyrhynchus) is a species of gull that breeds in northwestern North America. In North America, it was previously known as the mew gull, when it was considered conspecific with the palearctic common gull (Larus canus). Most authorities, including the American Ornithological Society in 2021, have split the two populations as distinct species."
+    },
+    {
+      "id": "birdnet-v3:BN00451",
+      "birdnetID": "BN00451",
+      "scientificName": "Anarhynchus nivosus",
+      "dutchName": "Amerikaanse strandplevier",
+      "englishName": "Snowy Plover",
+      "family": "Charadriidae",
+      "familyEnglish": "Plovers and Lapwings",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-F012ED4B",
+      "ebirdCode": "snoplo5",
+      "aliases": [
+        "Charadrius nivosus"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 523,
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Anarhynchus%20nivosus",
+      "description": "The snowy plover (Anarhynchus nivosus) is a small shorebird found in the Americas. It is a member of the bird family Charadriidae, which includes the plovers, dotterels, and lapwings. The snowy plover was originally described by John Cassin in 1858, but was classified as a subspecies of the Kentish plover in 1922. Since 2011, the snowy plover has been recognized as a distinct species based on genetic and anatomical differences from the Kentish plover. Two or three subspecies are recognized, distributed along the Pacific coast of North America, Ecuador, Peru, and Chile, in several inland areas of the US and Mexico, along the Gulf Coast, and on Caribbean islands. The coastal populations consist of both residential and migratory birds, whereas the inland populations are mostly migratory. It is one of the best studied endemic shorebirds of the Americas, and one of the rarest. Snowy plovers are pale brown above and white below, with a white band on the hind neck. During the breeding season, males have black patches behind the eye and on the side of the neck; the neck patches are separated from each other and do not form a continuous breast band as in many other plovers. Snowy plovers can also be distinguished from other plovers in having an all-black and slender bill, and gray to black legs. The typical call is a repeated \"tu-wheet\". This plover inhabits open areas in which vegetation is absent or sparse, in particular coastal sand beaches and shores of salt or soda lakes, where it feeds on invertebrates such as crustaceans, worms, beetles, and flies. At the beginning of the breeding season, males excavate multiple nest scrapes that are advertised to females; one of these scrapes is later selected for breeding. Some females will desert their brood soon after the chicks hatch to re-mate with another male, while their first mate will continue to rear the chicks. Such polygamy is uncommon in birds, and is possibly a strategy to maximize breeding success. There are more males than females – 1.4 times as many in California – and the more pronounced this sex ratio imbalance is, the more females engage in polyandrous behavior. The snowy plover is listed as near threatened by the International Union for Conservation of Nature. The main threats are habitat destruction due to invasive beach grasses, urban development, as well as frequent disturbance due to recreational uses of beaches. Conservation measures on the US Pacific coast include roping-off beach areas that are used for breeding, the removal of invasive beach grasses, and protection against egg predators. While such measures have been successful locally, the global population is thought to be in decline."
+    },
+    {
+      "id": "birdnet-v3:BN01071",
+      "birdnetID": "BN01071",
+      "scientificName": "Aythya americana",
+      "dutchName": "Amerikaanse tafeleend",
+      "englishName": "Redhead",
+      "family": "Anatidae",
+      "familyEnglish": "Ducks, Swans, and Geese",
+      "order": "Anseriformes",
+      "avibaseID": "avibase-3072CC16",
+      "ebirdCode": "redhea",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1218,
+      "sourceURL": "https://birdnet.cornell.edu/taxonomy/api/species/Aythya%20americana",
+      "description": "The redhead (Aythya americana) is a medium-sized diving duck. The scientific name is derived from Greek aithuia, an unidentified seabird mentioned by authors including Hesychius and Aristotle, and Latin americana, of America. The redhead is 40–56 cm (16–22 in) long with an 74–84 cm (29–33 in) wingspan; the weight ranges from 1,030–1,080 g (36–38 oz), with males weighing an average of 1,080 g (38 oz) and females an average of 1,030 g (36 oz). It belongs to the genus Aythya, together with 11 other described species. The redhead and the common pochard form a sister group which together is sister to the canvasback. This waterfowl is easily distinguished from most other ducks by the male's copper colored head and pale blue bill during the breeding season; from its close relative canvasback it is distinguished by the more rounded head, shorter bill, and (in the males) yellow, not red, eye. The Eurasian common pochard is even more similar, but very rarely overlaps in range; it also differs in having a red eye, and a more acute, less rounded head shape. Other names that have been used for the redhead include red-headed duck and the red-headed pochard."
+    }
+  ],
+  "directions": [
+    [
+      "BN00032",
+      "Adult male Northern Sharp-shinned Hawk Accipiter striatus: slate-blue-grey crown/back/folded wings, pale underparts with fine rusty-orange horizontal barring across breast/flanks, white lower belly/undertail, long grey fairly square-ended tail with dark transverse bands and narrow white tip, orange-red iris, small black hooked bill/yellow cere, extremely slender yellow legs and natural talons. Small rounded head, no bold white eyebrow.",
+      "perched on a short slender woodland branch with one small leaf."
+    ],
+    [
+      "BN04647",
+      "Adult male Black-necked Stilt Himantopus mexicanus: jet BLACK crown, hind-neck, back and folded wings, bright WHITE forehead patch above eye, white face below eye, front of neck/breast/belly and rump, red iris, very long thin straight BLACK bill, exceptionally long slender pink-red legs and natural narrow toes. No dark breast band.",
+      "standing in a small shallow-water saltmarsh vignette with a few reeds."
+    ],
+    [
+      "BN05152",
+      "Adult breeding Short-billed Gull Larus brachyrhynchus: white head, neck and underparts, medium PALE GREY mantle/folded wings, black primary tips with clear white mirrors/spots, short slender yellow-green bill with no red gonys spot, yellow-green legs/webbed feet, dark eye with subtle red orbital ring. Rounded gentle head, compact gull proportions, no black hood and no orange bill.",
+      "standing on a small coastal pebble with sparse seaweed."
+    ],
+    [
+      "BN00451",
+      "Adult male breeding Snowy Plover Anarhynchus nivosus: very pale sandy-brown upperparts/crown, white forehead, narrow black forecrown bar, black patch behind eye, separate small black patches on neck/breast SIDES with white center (NO complete breast band), white throat/belly/hindneck collar, short thin ALL BLACK bill, dark grey-black legs, dark eye. Tiny compact pale plover.",
+      "standing on a small pale sand patch beside a tiny shell, no nest or chicks."
+    ],
+    [
+      "BN01071",
+      "Adult breeding male Redhead Aythya americana: rounded COPPER-CHESTNUT head and upper neck, bright YELLOW iris, short pale BLUE-GREY duck bill with BLACK tip and narrow pale band before tip, black breast, finely vermiculated pale grey back/flanks and folded wings, whitish belly, black rump/undertail, grey webbed feet. Rounded head, no crest; NOT red-eyed Common Pochard, not long wedge-headed Canvasback.",
+      "standing on a small grassy pond margin beside a few subtle water ripples."
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN00032",
+      "dutchName": "Amerikaanse sperwer",
+      "scientificName": "Accipiter striatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN00032-primary.png",
+      "sha256": "2f36672a84229d283a527a3312f4d7d8e25d56de3564dfe92572c02673ad5a34",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        93,
+        138,
+        1011,
+        1193
+      ],
+      "rightMarginFraction": 0.1938,
+      "topMarginFraction": 0.11,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00032",
+      "dutchName": "Amerikaanse sperwer",
+      "scientificName": "Accipiter striatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00032-dynamic.png",
+      "sha256": "c9539b1c022bb5e3d4888bea22860457ae5a1e630d657c58bc1131a892e24072",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        132,
+        203,
+        926,
+        1317
+      ],
+      "rightMarginFraction": 0.1913,
+      "topMarginFraction": 0.1477,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04647",
+      "dutchName": "Amerikaanse steltkluut",
+      "scientificName": "Himantopus mexicanus",
+      "role": "primary",
+      "file": "birdnet-v3-BN04647-primary.png",
+      "sha256": "790d4a5e716b4e2395c43c5a8500b682acf44f7defcc2cb788800b976bdc94c5",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        82,
+        100,
+        1074,
+        1190
+      ],
+      "rightMarginFraction": 0.1435,
+      "topMarginFraction": 0.0797,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04647",
+      "dutchName": "Amerikaanse steltkluut",
+      "scientificName": "Himantopus mexicanus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04647-dynamic.png",
+      "sha256": "a47a1bf5487a02bb3c032c70c62994e71cf87b1e514329c55e787057fd5e18f5",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        19,
+        176,
+        955,
+        1484
+      ],
+      "rightMarginFraction": 0.0674,
+      "topMarginFraction": 0.1146,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05152",
+      "dutchName": "Amerikaanse stormmeeuw",
+      "scientificName": "Larus brachyrhynchus",
+      "role": "primary",
+      "file": "birdnet-v3-BN05152-primary.png",
+      "sha256": "993856796aa7a539e409d285afa4e6a7b45e73c94132f9f08cca6ae4b19de205",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        47,
+        261,
+        1145,
+        1134
+      ],
+      "rightMarginFraction": 0.0869,
+      "topMarginFraction": 0.2081,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05152",
+      "dutchName": "Amerikaanse stormmeeuw",
+      "scientificName": "Larus brachyrhynchus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05152-dynamic.png",
+      "sha256": "dca0788086145b6c6d2d40a70f702fe26097e7b8eff4c2410eed67e8eeafe89b",
+      "width": 1195,
+      "height": 1316,
+      "alphaBoundsAt8": [
+        50,
+        222,
+        1136,
+        1241
+      ],
+      "rightMarginFraction": 0.0494,
+      "topMarginFraction": 0.1687,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00451",
+      "dutchName": "Amerikaanse strandplevier",
+      "scientificName": "Anarhynchus nivosus",
+      "role": "primary",
+      "file": "birdnet-v3-BN00451-primary.png",
+      "sha256": "8bb9be46673f2c268be2c52fb64447cde5e18c00526bc9d0f9f1a148b5126470",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        81,
+        226,
+        1101,
+        1136
+      ],
+      "rightMarginFraction": 0.122,
+      "topMarginFraction": 0.1802,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00451",
+      "dutchName": "Amerikaanse strandplevier",
+      "scientificName": "Anarhynchus nivosus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00451-dynamic.png",
+      "sha256": "6b81e18de601f237cec27cdb0e61029a0dd6b1fc36502b6f5cc460827e8624b0",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        72,
+        323,
+        1004,
+        1219
+      ],
+      "rightMarginFraction": 0.1626,
+      "topMarginFraction": 0.2462,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01071",
+      "dutchName": "Amerikaanse tafeleend",
+      "scientificName": "Aythya americana",
+      "role": "primary",
+      "file": "birdnet-v3-BN01071-primary.png",
+      "sha256": "57e1d6d91cbe2745d6f6d17f115400bf5da8e4467c8b432a90369997fa675052",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        50,
+        206,
+        1124,
+        1107
+      ],
+      "rightMarginFraction": 0.1037,
+      "topMarginFraction": 0.1643,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01071",
+      "dutchName": "Amerikaanse tafeleend",
+      "scientificName": "Aythya americana",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01071-dynamic.png",
+      "sha256": "977a4de09fd450464976a75d8993593f3b70f9930bda9c047a87f8b1a28b94ec",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        25,
+        249,
+        1106,
+        1245
+      ],
+      "rightMarginFraction": 0.0776,
+      "topMarginFraction": 0.1898,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ],
+  "stopReason": "Workspace storage nearly full; preserve originals and download packages. Next alphabetical species is Amerikaanse torenvalk (BN03835)."
+}
