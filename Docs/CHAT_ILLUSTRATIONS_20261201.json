@@ -1487,17 +1487,17 @@
       "scientificName": "Verreauxia africana",
       "role": "primary",
       "file": "birdnet-v3-BN10688-primary.png",
-      "sha256": "1e2e46970347c619dbd0258f81f62141e31b641d91edc1804224b7b6877a0ccd",
+      "sha256": "ca6d9ee04e1d95f8a362fce4640c554f53b577a94746c0778d0d2802d4f3a2ef",
       "width": 1254,
       "height": 1254,
       "alphaBoundsAt8": [
-        203,
-        161,
-        1045,
-        1105
+        265,
+        150,
+        1022,
+        1126
       ],
-      "rightMarginFraction": 0.1667,
-      "topMarginFraction": 0.1284,
+      "rightMarginFraction": 0.185,
+      "topMarginFraction": 0.1196,
       "generatedWith": "ChatGPT image generation",
       "ownerAccepted": false,
       "installationReady": false,
@@ -1509,17 +1509,17 @@
       "scientificName": "Verreauxia africana",
       "role": "dynamic",
       "file": "birdnet-v3-BN10688-dynamic.png",
-      "sha256": "70afb4d5bcab6e7a080ee2ded63cbdae68ba700a0b01399981d384fbb1dcf9b6",
+      "sha256": "bf084ab4faf0092ed10028d042288cbeb6c757e68d18930f36c002947c05d833",
       "width": 1024,
       "height": 1536,
       "alphaBoundsAt8": [
-        148,
-        253,
-        870,
-        1479
+        231,
+        215,
+        825,
+        1303
       ],
-      "rightMarginFraction": 0.1504,
-      "topMarginFraction": 0.1647,
+      "rightMarginFraction": 0.1943,
+      "topMarginFraction": 0.14,
       "generatedWith": "ChatGPT image generation",
       "ownerAccepted": false,
       "installationReady": false,
@@ -1656,6 +1656,17 @@
       "ownerAccepted": false,
       "installationReady": false,
       "anatomyReviewPending": true
+    }
+  ],
+  "corrections": [
+    {
+      "speciesID": "birdnet-v3:BN10688",
+      "roles": [
+        "primary",
+        "dynamic"
+      ],
+      "reason": "Corrected using three owner-supplied reference photos: magenta orbital skin, pink-red feet, mustard-olive wings and finely streaked grey underparts.",
+      "ownerAccepted": false
     }
   ]
 }
