@@ -17,3 +17,11 @@ Verificatie: 70 unieke soort/rol-combinaties; ZIP-CRC, exacte SHA-256, RGBA met 
 De bestaande productie-inventaris is opnieuw opgebouwd; die telt alleen reeds aanwezige appassets en installeert deze kandidaten niet. Appcode, gebruikersgegevens en de bestaande 360-beeldenimporter blijven ongewijzigd.
 
 Opslag: circa 306 MB aan tijdelijke, opnieuw te installeren hulpmiddelen en een tegen het bewaarde bron-ZIP geverifieerde uitgepakte modelkopie vrijgemaakt. Geen appbestanden, illustraties, bronarchieven of downloadpakketten verwijderd. Na bewaren van de nieuwe pakketten en Git-objecten blijft de werkruimte bijna vol; daarom deze productie hier afgerond. Geen beeldgeneratorquotumfout ontvangen. Volgende ontbrekende alfabetische kandidaat: Andamanenpapegaaiduif, BN10265 (Treron chloropterus). Na afronding draait geen achtergrondproductie.
+
+## Aanvulling: Alagoaspauwies
+
+De eigenaar wees op de overgeslagen Alagoaspauwies (BN06062, Mitu mitu). Beide ontbrekende rollen zijn alsnog rechtstreeks met de ChatGPT-beeldgenerator gemaakt. Deze soort blijft opgenomen ondanks catalogusstatus `Extinct in the Wild`; dat is geen volledige uitsterving. De catalogus en soort-ID blijven ongewijzigd.
+
+[Alagoaspauwies: standaard + dynamisch](../Scripts/Birder-Alagoaspauwies-aanvulling-20261202.zip). Open `bekijk.html` na uitpakken. Dit brengt de productie van 2 december op 72 kandidaatbeelden / 36 soorten. De eerdere reeksen 10–12 blijven ongewijzigd.
+
+Gecontroleerd: twee RGBA-bestanden met echte transparantie, vrije boven- en rechterrand bij alpha>8, ZIP-CRC en exacte SHA-256. Beide volledige originelen visueel bekeken: gevouwen vleugels, één kop/snavel, twee benen, primaire versie zonder props. De dynamische rechterrand is vrij maar minder dan 6% breed. Geen onafhankelijke anatomiekeuring of gebruikersgoedkeuring geclaimd; kandidaten nog niet geïnstalleerd. Metadata en bronnen: CHAT_ILLUSTRATIONS_20261202_ALAGOAS.json.

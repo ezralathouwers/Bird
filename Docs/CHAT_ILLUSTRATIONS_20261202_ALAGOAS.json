@@ -1,0 +1,82 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN06062",
+      "birdnetID": "BN06062",
+      "scientificName": "Mitu mitu",
+      "dutchName": "Alagoaspauwies",
+      "englishName": "Alagoas Curassow",
+      "family": "Cracidae",
+      "familyEnglish": "Guans, Curassows, and Chachalacas",
+      "order": "Galliformes",
+      "avibaseID": "avibase-333D3213",
+      "ebirdCode": "alacur1",
+      "aliases": [],
+      "extinction": "Extinct in the Wild",
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "additionalReferenceURLs": [
+        "https://en.wikipedia.org/wiki/Alagoas_curassow",
+        "https://revistapesquisa.fapesp.br/en/the-birdcage-that-saves/",
+        "https://revistas.usp.br/paz/article/download/84048/86886/117267"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN06062",
+      "Adult Alagoas Curassow Mitu mitu (Pauxi mitu), NOT the Amazonian Razor-billed Curassow. Large long-tailed forest galliform with glossy blue-black / violet-black head, neck, breast, back and folded wings. Small smooth backward-directed black crown crest, not a curled Crax crest. Chestnut-brown lower belly and undertail, long black graduated tail with narrow pale cinnamon-brown tips to outer feathers. Distinct small grey crescent of bare skin over the ear behind the eye, brown iris. Moderately deep laterally compressed curved bill: red/pink base and culmen merging into ivory-pink whitish distal half/tip; NO huge raised casque/knob and NO wattle. Strong pink-red legs/feet.",
+      "Walking on sparse Atlantic forest leaf litter with low ferns."
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN06062",
+      "dutchName": "Alagoaspauwies",
+      "scientificName": "Mitu mitu",
+      "role": "primary",
+      "file": "birdnet-v3-BN06062-primary.png",
+      "sha256": "6a44c0d70dbd79d9fdf801d7990b5581a4e3f26d3196bfa1f39f0d03e24627fa",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        82,
+        108,
+        1156,
+        1165
+      ],
+      "rightMarginFraction": 0.0781,
+      "topMarginFraction": 0.0861,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06062",
+      "dutchName": "Alagoaspauwies",
+      "scientificName": "Mitu mitu",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06062-dynamic.png",
+      "sha256": "64b66fd4bfc24bde7dd4e1b6a7037f43e475a1ed0017b41d29839aa84166b7ad",
+      "width": 1243,
+      "height": 1265,
+      "alphaBoundsAt8": [
+        42,
+        164,
+        1201,
+        1198
+      ],
+      "rightMarginFraction": 0.0338,
+      "topMarginFraction": 0.1296,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
