@@ -25,3 +25,13 @@ De eigenaar wees op de overgeslagen Alagoaspauwies (BN06062, Mitu mitu). Beide o
 [Alagoaspauwies: standaard + dynamisch](../Scripts/Birder-Alagoaspauwies-aanvulling-20261202.zip). Open `bekijk.html` na uitpakken. Dit brengt de productie van 2 december op 72 kandidaatbeelden / 36 soorten. De eerdere reeksen 10–12 blijven ongewijzigd.
 
 Gecontroleerd: twee RGBA-bestanden met echte transparantie, vrije boven- en rechterrand bij alpha>8, ZIP-CRC en exacte SHA-256. Beide volledige originelen visueel bekeken: gevouwen vleugels, één kop/snavel, twee benen, primaire versie zonder props. De dynamische rechterrand is vrij maar minder dan 6% breed. Geen onafhankelijke anatomiekeuring of gebruikersgoedkeuring geclaimd; kandidaten nog niet geïnstalleerd. Metadata en bronnen: CHAT_ILLUSTRATIONS_20261202_ALAGOAS.json.
+
+### Snavelcorrectie op referenties van de eigenaar
+
+De aanvankelijke Alagoaspauwies-snavels zijn afgewezen: te lang en te laag. Nieuwe primaire en dynamische originelen op basis van de drie door de eigenaar aangeleverde referenties hebben een korte, hoge, bolle roze-rode snavel met steil aflopende voorzijde en lichte punt. Nieuwe kandidaten: [snavelcorrectie ZIP](../Scripts/Birder-Alagoaspauwies-snavelcorrectie-20261202.zip), metadata `CHAT_ILLUSTRATIONS_20261202_ALAGOAS_CORRECTED.json`. Gebruik dit pakket in plaats van de eerdere aanvulling. Oude originelen/pakketten blijven behouden; nog geen goedkeuring of installatie. Beide volledige beelden bekeken; technische transparantie- en randcontrole geslaagd.
+
+## Reeks 13
+
+Op verzoek verdergegaan met drie volgende ontbrekende soorten: Andamanenpapegaaiduif BN10265, Andamanenral BN08733 en Andamanenrupsvogel BN02574. Elk standaard en dynamisch; zes nieuwe kandidaatbeelden, [ZIP met bekijk.html](../Scripts/Birder-reeks-13-20261202.zip). Bronnen en diagnostiek in CHAT_ILLUSTRATIONS_20261202_EXTRA3.json. Alleen de drie nieuwe soorten; de gecorrigeerde Alagoaspauwies is een afzonderlijk pakket.
+
+Alle zes originelen direct bewaard, technische RGBA/transparantie/boven-rechterrandcontrole geslaagd, ZIP-CRC en hashes geverifieerd; contactbladen bekeken. Geen individuele expertkeuring, eigenaaracceptatie of installatie. Bestaande pakketten en appbestanden behouden. Productie-inventaris opnieuw opgebouwd. Door de bijna volle werkruimte deze ronde beperkt tot zes nieuwe beelden plus twee Alagoaspauwies-correcties. Volgende alfabetische ontbrekende soort: Andamanenshama BN02543. Geen achtergrondproductie na afronding.

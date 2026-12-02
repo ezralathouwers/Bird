@@ -1,0 +1,79 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN06062",
+      "birdnetID": "BN06062",
+      "scientificName": "Mitu mitu",
+      "dutchName": "Alagoaspauwies",
+      "englishName": "Alagoas Curassow",
+      "family": "Cracidae",
+      "familyEnglish": "Guans, Curassows, and Chachalacas",
+      "order": "Galliformes",
+      "avibaseID": "avibase-333D3213",
+      "ebirdCode": "alacur1",
+      "aliases": [],
+      "extinction": "Extinct in the Wild",
+      "checklistSpecies": true,
+      "soundIndex": null
+    }
+  ],
+  "directions": [
+    [
+      "BN06062",
+      "Bill corrected from the three owner-supplied reference images: short, very deep and high laterally compressed pink-red bill, rounded upright convex upper ridge and steep descending front, pale ivory-pink front/tip. Prior elongated low bill rejected.",
+      "Primary bird-only; dynamic sparse leaf-litter vignette; both wings folded."
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN06062",
+      "dutchName": "Alagoaspauwies",
+      "scientificName": "Mitu mitu",
+      "role": "primary",
+      "file": "birdnet-v3-BN06062-primary.png",
+      "sha256": "c430f0d2a687cf2880c1356844395119a5b1f14771d84bea070d90a550ac9430",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        79,
+        104,
+        1146,
+        1167
+      ],
+      "rightMarginFraction": 0.0861,
+      "topMarginFraction": 0.0829,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06062",
+      "dutchName": "Alagoaspauwies",
+      "scientificName": "Mitu mitu",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06062-dynamic.png",
+      "sha256": "38fbe971b0e537d29cc007e97f67dd12ddc0ecc42b6e25e5deb0d4ac880acebb",
+      "width": 1312,
+      "height": 1199,
+      "alphaBoundsAt8": [
+        57,
+        121,
+        1284,
+        1154
+      ],
+      "rightMarginFraction": 0.0213,
+      "topMarginFraction": 0.1009,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ],
+  "supersedes": "CHAT_ILLUSTRATIONS_20261202_ALAGOAS.json",
+  "reference": "Three owner-supplied photographs/plate in chat, 2 December 2026; correct short high rounded bill."
+}

@@ -1,0 +1,219 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN10265",
+      "birdnetID": "BN10265",
+      "scientificName": "Treron chloropterus",
+      "dutchName": "Andamanenpapegaaiduif",
+      "englishName": "Andaman Green Pigeon",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-34FED63C",
+      "ebirdCode": "pomgrp4",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10985,
+      "referenceURLs": [
+        "https://indianbirds.thedynamicnature.com/2018/02/andaman-green-pigeon-treron-chloropterus.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08733",
+      "birdnetID": "BN08733",
+      "scientificName": "Rallina canningi",
+      "dutchName": "Andamanenral",
+      "englishName": "Andaman Crake",
+      "family": "Rallidae",
+      "familyEnglish": "Rails, Gallinules, and Coots",
+      "order": "Gruiformes",
+      "avibaseID": "avibase-83C41CA8",
+      "ebirdCode": "andcra1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9455,
+      "referenceURLs": [
+        "https://indianbirds.thedynamicnature.com/2016/04/andaman-crake-rallina-canningi.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02574",
+      "birdnetID": "BN02574",
+      "scientificName": "Coracina dobsoni",
+      "dutchName": "Andamanenrupsvogel",
+      "englishName": "Andaman Cuckooshrike",
+      "family": "Campephagidae",
+      "familyEnglish": "Cuckooshrikes",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-DF546828",
+      "ebirdCode": "andcus1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://indianbirds.thedynamicnature.com/2017/09/andaman-cuckooshrike-coracina-dobsoni.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN10265",
+      "Adult male Andaman Green Pigeon Treron chloropterus: green body/underparts and wings, whitish forehead and pale blue-grey crown, small maroon-chestnut mantle patch limited to back, yellow-edged dark flight feathers and narrow yellow covert bar, bright yellow-green rump, whitish undertail, graduated grey-green tail. Stout pale blue-grey bill, grey-blue iris, red feet. Not orange-breasted green pigeon; no orange breast patch.",
+      "On a thick gently arching fig twig with a few round green leaves and figs.",
+      "https://indianbirds.thedynamicnature.com/2018/02/andaman-green-pigeon-treron-chloropterus.html"
+    ],
+    [
+      "BN08733",
+      "Adult Andaman Crake Rallina canningi: rich glossy chestnut head/neck/breast and upperparts, broad sharply defined black-and-white transverse bars on belly/flanks, unbarred chestnut undertail. Medium pointed apple-green bill and apple-green legs with elongated natural rail toes. Red iris, longish fluffy short-upheld tail. No red legs, no grey head, no white face.",
+      "Walking on small damp leaf litter patch with a few low tropical grass leaves, near a shallow muddy puddle.",
+      "https://indianbirds.thedynamicnature.com/2016/04/andaman-crake-rallina-canningi.html"
+    ],
+    [
+      "BN02574",
+      "Adult male Andaman Cuckooshrike Coracina dobsoni: slate-grey head, nape, back, rump, throat and upper breast; blackish wings, long dark-grey tail with NO white tail tips; white lower belly and vent crossed by strong fine black bars. Red iris, sturdy dark-grey slightly hooked bill, dark-grey feet. Not Andaman Shama, no rufous patch, no solid white belly.",
+      "Perched on sparse mossy forest branch with a few small leaves, whole branch ending naturally inside the frame.",
+      "https://indianbirds.thedynamicnature.com/2017/09/andaman-cuckooshrike-coracina-dobsoni.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN10265",
+      "dutchName": "Andamanenpapegaaiduif",
+      "scientificName": "Treron chloropterus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10265-primary.png",
+      "sha256": "d98174c8c9d1779272116717aad07485462d8116bbe8cea852c7e9584ea5f130",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        67,
+        150,
+        1162,
+        1115
+      ],
+      "rightMarginFraction": 0.0734,
+      "topMarginFraction": 0.1196,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10265",
+      "dutchName": "Andamanenpapegaaiduif",
+      "scientificName": "Treron chloropterus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10265-dynamic.png",
+      "sha256": "6c420bb8c0e3e63f2dfe412edfe26a76dea191a29f008a59e4bf34af6e7cd6ae",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        39,
+        254,
+        977,
+        1376
+      ],
+      "rightMarginFraction": 0.0459,
+      "topMarginFraction": 0.1654,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08733",
+      "dutchName": "Andamanenral",
+      "scientificName": "Rallina canningi",
+      "role": "primary",
+      "file": "birdnet-v3-BN08733-primary.png",
+      "sha256": "a4468cca2480a0bc95fa1fe925ec590dde27ee23daea7e4977143ed9c807c5b7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        78,
+        180,
+        1138,
+        1107
+      ],
+      "rightMarginFraction": 0.0925,
+      "topMarginFraction": 0.1435,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08733",
+      "dutchName": "Andamanenral",
+      "scientificName": "Rallina canningi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08733-dynamic.png",
+      "sha256": "ff308176c203730fb6d552f3e31c8d9c24113d429dafc8681d6e2d11d6161e17",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        44,
+        247,
+        1114,
+        1222
+      ],
+      "rightMarginFraction": 0.0709,
+      "topMarginFraction": 0.1883,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02574",
+      "dutchName": "Andamanenrupsvogel",
+      "scientificName": "Coracina dobsoni",
+      "role": "primary",
+      "file": "birdnet-v3-BN02574-primary.png",
+      "sha256": "852938f6ccc0383dfcefb421b9284d3be322a38cd983a3b53e1be44215f8cc7f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        89,
+        193,
+        1134,
+        1166
+      ],
+      "rightMarginFraction": 0.0957,
+      "topMarginFraction": 0.1539,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02574",
+      "dutchName": "Andamanenrupsvogel",
+      "scientificName": "Coracina dobsoni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02574-dynamic.png",
+      "sha256": "7adc32b4234bb4d9931b534365a829e0331905db7781155ade96ec4f64c1206e",
+      "width": 1064,
+      "height": 1478,
+      "alphaBoundsAt8": [
+        18,
+        181,
+        1018,
+        1392
+      ],
+      "rightMarginFraction": 0.0432,
+      "topMarginFraction": 0.1225,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
