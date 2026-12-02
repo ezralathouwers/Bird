@@ -296,3 +296,10 @@ are explicitly accepted. Preserve exact original hashes and false independent
 review flags. The additive offline chat-import bundle reuses the carryover
 transaction and must retain existing destination art, including newer local
 versions. No API image production is involved. See Docs/CHAT_ILLUSTRATIONS_IMPORT_20261201.md.
+
+Owner instruction, 2 December 2026: provide one importer for all nine new chat
+series (360 images / 180 species). This authorizes bulk installation of these
+exact hash-bound candidates only; preserve independent review flags as false
+and existing destination images. The small offline bundle reads existing ZIPs
+or extracted series and reuses the staged carryover transaction. No new image
+generation, app-code changes or user-data changes. See Docs/CHAT_SERIES_IMPORT_20261202.md.
