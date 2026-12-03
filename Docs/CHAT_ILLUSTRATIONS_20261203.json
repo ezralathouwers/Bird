@@ -1,0 +1,144 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN02543",
+      "birdnetID": "BN02543",
+      "scientificName": "Copsychus albiventris",
+      "dutchName": "Andamanenshama",
+      "englishName": "Andaman Shama",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-D5038426",
+      "ebirdCode": "andsha1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2813
+    },
+    {
+      "id": "birdnet-v3:BN09425",
+      "birdnetID": "BN09425",
+      "scientificName": "Spilornis elgini",
+      "dutchName": "Andamanenslangenarend",
+      "englishName": "Andaman Serpent Eagle",
+      "family": "Accipitridae",
+      "familyEnglish": "Kites, Old World Vultures, Eagles, and Hawks",
+      "order": "Accipitriformes",
+      "avibaseID": "avibase-FEADBB9B",
+      "ebirdCode": "anseag1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10183
+    }
+  ],
+  "directions": [
+    [
+      "BN02543",
+      "Adult MALE Andaman Shama Copsychus albiventris, NOT White-rumped Shama or magpie robin. Slender long-tailed songbird. Glossy blue-black head, neck, upper breast, back and folded wings. Contrasting pure WHITE lower breast and middle belly; only side flanks and lower belly/vent warm rusty chestnut. White rump, long black central tail feathers and white outer tail feathers visible subtly below. Fine straight black bill, dark brown eyes, slender lead-grey to flesh-grey legs. No huge white wing panel.",
+      "Perched with very long tail hanging down on a thin naturally ending forest twig with just a few small green leaves.",
+      "https://pahar.in/pahar/Books%20and%20Articles/Indian%20Subcontinent/2012%20Birds%20of%20the%20Indian%20Subcontinent--Field%20Guide%20by%20Manakadan%20s.pdf"
+    ],
+    [
+      "BN09425",
+      "Adult Andaman Serpent Eagle Spilornis elgini, NOT pale Crested Serpent Eagle Spilornis cheela davisoni. Stocky medium forest eagle, VERY DARK chocolate-brown upper and underparts, short brown crest, chin/throat almost blackish, belly/flanks marked small WHITE ocellated spots without adjacent black bars. Dark brown tail with TWO narrow pale transverse bands and narrow pale tip. Dark hooked bill, prominent yellow bare facial skin/cere, yellow eyes and yellow unfeathered lower legs/toes. Keep wings folded, no broad white tail band.",
+      "Perched on a short thick forest branch with a few small leaves, whole branch ending inside frame.",
+      "https://faunaofindia.nic.in/PDFVolumes/fbi/009/index.pdf"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN02543",
+      "dutchName": "Andamanenshama",
+      "scientificName": "Copsychus albiventris",
+      "role": "primary",
+      "file": "birdnet-v3-BN02543-primary.png",
+      "sha256": "8d74a88782bd64609d6b8edddc53f57d94df402423b042b7d826397f8bfa5b89",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        68,
+        148,
+        1176,
+        1167
+      ],
+      "rightMarginFraction": 0.0622,
+      "topMarginFraction": 0.118,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02543",
+      "dutchName": "Andamanenshama",
+      "scientificName": "Copsychus albiventris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02543-dynamic.png",
+      "sha256": "81cec81a3a80cf58299803a13cece86153ea639f4c7b9b86ac4e40b7f6ad4035",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        60,
+        112,
+        955,
+        1480
+      ],
+      "rightMarginFraction": 0.0674,
+      "topMarginFraction": 0.0729,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09425",
+      "dutchName": "Andamanenslangenarend",
+      "scientificName": "Spilornis elgini",
+      "role": "primary",
+      "file": "birdnet-v3-BN09425-primary.png",
+      "sha256": "9f988cb584844cd55c474596c4fa1b97fe12b942f096843739244cfa0adf27e2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        145,
+        42,
+        1081,
+        1220
+      ],
+      "rightMarginFraction": 0.138,
+      "topMarginFraction": 0.0335,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09425",
+      "dutchName": "Andamanenslangenarend",
+      "scientificName": "Spilornis elgini",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09425-dynamic.png",
+      "sha256": "b8b9ad09107ec0f21c00e03fb23aba9e4545f5d2138aefea91e84d56b19b3c6d",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        80,
+        118,
+        952,
+        1475
+      ],
+      "rightMarginFraction": 0.0703,
+      "topMarginFraction": 0.0768,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
