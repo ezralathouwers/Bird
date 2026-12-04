@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN09455",
+      "birdnetID": "BN09455",
+      "scientificName": "Spizaetus isidori",
+      "dutchName": "Andeskuifarend",
+      "englishName": "Black-and-chestnut Eagle",
+      "family": "Accipitridae",
+      "familyEnglish": "Kites, Old World Vultures, Eagles, and Hawks",
+      "order": "Accipitriformes",
+      "avibaseID": "avibase-D31EE719",
+      "ebirdCode": "baceag2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10209,
+      "referenceURLs": [
+        "https://www.worldlandtrust.org/species/black-and-chestnut-eagle/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01030",
+      "birdnetID": "BN01030",
+      "scientificName": "Attagis gayi",
+      "dutchName": "Andeskwartelsnip",
+      "englishName": "Rufous-bellied Seedsnipe",
+      "family": "Thinocoridae",
+      "familyEnglish": "Seedsnipes",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-7C72CD00",
+      "ebirdCode": "rubsee2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1169,
+      "referenceURLs": [
+        "https://www.peruaves.org/family-thinocoridae/rufous-bellied-seedsnipe-attagis-gayi/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02013",
+      "birdnetID": "BN02013",
+      "scientificName": "Chloropipo unicolor",
+      "dutchName": "Andesmanakin",
+      "englishName": "Jet Manakin",
+      "family": "Pipridae",
+      "familyEnglish": "Manakins",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-3E3BA0AA",
+      "ebirdCode": "jetman2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2276,
+      "referenceURLs": [
+        "https://bioweb.bio/aves/taxa/card?lang=en&name=Chloropipo+unicolor&rank=species"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05237",
+      "birdnetID": "BN05237",
+      "scientificName": "Leptasthenura andicola",
+      "dutchName": "Andesmeesstekelstaart",
+      "englishName": "Andean Tit-Spinetail",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-3367E902",
+      "ebirdCode": "antspi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5774,
+      "referenceURLs": [
+        "https://www.peruaves.org/furnariidae/andean-tit-spinetail-leptasthenura-andicola/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02067",
+      "birdnetID": "BN02067",
+      "scientificName": "Chroicocephalus serranus",
+      "dutchName": "Andesmeeuw",
+      "englishName": "Andean Gull",
+      "family": "Laridae",
+      "familyEnglish": "Skimmers, Noddies, Terns, and Gulls",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-A971CBD4",
+      "ebirdCode": "andgul1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2347,
+      "referenceURLs": [
+        "https://birdsofbolivia.org/species-fact-sheets-2/gulls-terns/chroicocephalus-serranus/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05279",
+      "birdnetID": "BN05279",
+      "scientificName": "Lessonia oreas",
+      "dutchName": "Andesnegrito",
+      "englishName": "Andean Negrito",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-1DF12516",
+      "ebirdCode": "andneg1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5854,
+      "referenceURLs": [
+        "https://birdsofbolivia.org/species-fact-sheets-2/flycatchers/lessonia-oreas/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01261",
+      "birdnetID": "BN01261",
+      "scientificName": "Bubo nigrescens",
+      "dutchName": "Andesoehoe",
+      "englishName": "Paramo Horned Owl",
+      "family": "Strigidae",
+      "familyEnglish": "Owls",
+      "order": "Strigiformes",
+      "avibaseID": "avibase-B2F5D6C7",
+      "ebirdCode": "grhowl13",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.vorstman.com/vogelgids_andw/en/species/great-horned-owl.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04453",
+      "birdnetID": "BN04453",
+      "scientificName": "Hapalopsittaca amazonina",
+      "dutchName": "Andespapegaai",
+      "englishName": "Rusty-faced Parrot",
+      "family": "Psittacidae",
+      "familyEnglish": "African and New World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-6967FA94",
+      "ebirdCode": "rufpar2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4908,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Rusty-faced_parrot"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01176",
+      "birdnetID": "BN01176",
+      "scientificName": "Bolborhynchus orbygnesius",
+      "dutchName": "Andesparkiet",
+      "englishName": "Andean Parakeet",
+      "family": "Psittacidae",
+      "familyEnglish": "African and New World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-145BB516",
+      "ebirdCode": "andpar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1378,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Andean_parakeet"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06805",
+      "birdnetID": "BN06805",
+      "scientificName": "Oreopholus ruficollis",
+      "dutchName": "Andesplevier",
+      "englishName": "Tawny-throated Dotterel",
+      "family": "Charadriidae",
+      "familyEnglish": "Plovers and Lapwings",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-C9754B38",
+      "ebirdCode": "tatdot1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7489,
+      "referenceURLs": [
+        "https://birdsofbolivia.org/species-fact-sheets-2/lapwings-plovers/oreopholus-ruficollis/"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN09455",
+      "Adult Black-and-chestnut Eagle: strong broad-bodied eagle, BLACK head throat upper breast mantle wings, long pointed black crest, rich CHESTNUT belly and feathered thighs with fine black streaks; grey long tail crossed by broad black bands, yellow iris and cere, black hooked bill, yellow toes with heavy black talons. Not a white-bellied hawk-eagle.",
+      "standing alert on a short thick mossy cloud-forest branch with two small epiphytic leaves",
+      "https://www.worldlandtrust.org/species/black-and-chestnut-eagle/"
+    ],
+    [
+      "BN01030",
+      "Adult nominate Rufous-bellied Seedsnipe: plump ptarmigan-like body, small rounded head, extremely short dark slightly decurved bill, SHORT dull pinkish grey legs, dark eyes. Crown neck upperparts and breast intricately scalloped/vermiculated cinnamon buff black and whitish, lower breast and belly plain warm cinnamon-rufous; short finely patterned tail, folded patterned wings. No long snipe bill.",
+      "walking across a tiny isolated patch of high alpine gravel, two cushion plants",
+      "https://www.peruaves.org/family-thinocoridae/rufous-bellied-seedsnipe-attagis-gayi/"
+    ],
+    [
+      "BN02013",
+      "Adult MALE Jet Manakin Chloropipo unicolor: small compact manakin with short tail, rounded head and little black bill. Almost uniformly bluish-glossy BLACK, slightly duller charcoal underside, dark brown eyes and dark legs. White underwing coverts are HIDDEN by fully folded wings; do not paint a white throat or broad white wing bar.",
+      "perched on a thin naturally tapering humid montane-forest twig with two small leaves",
+      "https://bioweb.bio/aves/taxa/card?lang=en&name=Chloropipo+unicolor&rank=species"
+    ],
+    [
+      "BN05237",
+      "Adult nominate Andean Tit-Spinetail: tiny slender bird with exceptionally long deeply graduated narrow spiny dark tail, brown short shaggy crest/crown streaked black and buff, strong broad white eyebrow, dark eyeline, white throat; dark brown back finely pale streaked; whitish breast belly densely fine blackish longitudinal streaks, grey-brown flanks; folded brown wings show only a small rusty panel; fine short straight black bill, brown eyes, grey legs. Not a plain red crown.",
+      "clinging sideways to a short high-Andean shrub twig with small grey green leaves, tail unobstructed",
+      "https://www.peruaves.org/furnariidae/andean-tit-spinetail-leptasthenura-andicola/"
+    ],
+    [
+      "BN02067",
+      "Adult BREEDING Andean Gull Chroicocephalus serranus: bulky gull, complete glossy black hood, dark iris framed narrow white upper/lower eye crescents, white body tail and neck, pale grey mantle/wingcoverts, black primary ends with large white subterminal panel rather than many white terminal dots; dark blackish burgundy bill and legs/webbed feet. Both wings folded neatly.",
+      "standing by a tiny Andean lake shoreline vignette with a few pebbles and shallow ripples",
+      "https://birdsofbolivia.org/species-fact-sheets-2/gulls-terns/chroicocephalus-serranus/"
+    ],
+    [
+      "BN05279",
+      "Adult MALE Andean Negrito Lessonia oreas: small compact terrestrial flycatcher with black head throat breast belly and tail, broad pale cinnamon-rufous saddle on upper back, dark brown eyes, tiny straight black bill, slender black legs. Folded wings mainly black; silvery white INNER webs of flight feathers mostly concealed at rest, only a restrained sliver may show. No chestnut belly or red crown.",
+      "pausing mid-step on tiny isolated patch of wet puna mud and low cushion grass",
+      "https://birdsofbolivia.org/species-fact-sheets-2/flycatchers/lessonia-oreas/"
+    ],
+    [
+      "BN01261",
+      "Adult Paramo Horned Owl Bubo nigrescens: stout owl with large broad head and two widely spaced prominent ear tufts, yellow iris, charcoal hooked bill, dark sooty brown facial discs and overall body, intricate blackish/dull buff mottling above and dense fine transverse dark barring below, only a small restrained whitish throat patch; fully feathered legs and toes with black claws. Much darker and less white than North American Great Horned Owl. No orange eyes.",
+      "resting on a short low weathered high-Andean rock with a tiny tussock of grass",
+      "https://www.vorstman.com/vogelgids_andw/en/species/great-horned-owl.html"
+    ],
+    [
+      "BN04453",
+      "Adult NOMINATE Rusty-faced Parrot Hapalopsittaca amazonina: compact green short-tailed parrot, dull rusty orange-red forehead crown and chin, yellow lores, brownish-red earcoverts finely streaked yellow; green mantle, buffy olive upper breast grading grass-green belly, scarlet shoulder, blue secondary coverts and darker blue primaries; short dark red tail with blue-violet tips. Pale horn-grey hooked bill, pale eye ring with dark iris, grey zygodactyl feet. No long macaw tail.",
+      "perched on a short mossy cloudforest branch with three small berries and leaves, mouth closed",
+      "https://en.wikipedia.org/wiki/Rusty-faced_parrot"
+    ],
+    [
+      "BN01176",
+      "Adult Andean Parakeet Bolborhynchus orbygnesius: PLUMP small entirely green parakeet, rounded head, short broad graduated green tail, subtle yellowish green face throat upperbreast, darker green back, teal-blue outer primary webs, pale greyish stout hooked bill, dark brown eyes, dull pinkish grey zygodactyl feet. No red forehead, no black throat, no long thin tail.",
+      "feeding beside two small native grass seedheads on a short Polylepis twig, bill unobstructed",
+      "https://en.wikipedia.org/wiki/Andean_parakeet"
+    ],
+    [
+      "BN06805",
+      "Adult nominate Tawny-throated Dotterel Oreopholus ruficollis: slender upright long-legged plover, slender rather long straight BLACK bill, dark eye, broad pale buff eyebrow and dark eye stripe; crown back and wingcoverts sandy brown boldly streaked/edged blackish, distinctive tawny ORANGE throat and front of upper neck, buff grey finely streaked breast, pale buff belly with separate bold BLACK central lower-belly patch. Long pinkish legs and three-toed feet; short brown tail. No black breast ring.",
+      "walking on a small dry high-Andean steppe vignette of sand and two grass tufts",
+      "https://birdsofbolivia.org/species-fact-sheets-2/lapwings-plovers/oreopholus-ruficollis/"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN09455",
+      "dutchName": "Andeskuifarend",
+      "scientificName": "Spizaetus isidori",
+      "role": "primary",
+      "file": "birdnet-v3-BN09455-primary.png",
+      "sha256": "16a997671790c73fb4974f741c58601bddece7a155880ff072fd2c94a2891a13",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        188,
+        153,
+        931,
+        1181
+      ],
+      "rightMarginFraction": 0.2576,
+      "topMarginFraction": 0.122,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09455",
+      "dutchName": "Andeskuifarend",
+      "scientificName": "Spizaetus isidori",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09455-dynamic.png",
+      "sha256": "ce28edc8b193e71b2839f3690b5c4bd6c9c47e25b67c2c6b325aebca76de35f9",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        65,
+        172,
+        848,
+        1478
+      ],
+      "rightMarginFraction": 0.1719,
+      "topMarginFraction": 0.112,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01030",
+      "dutchName": "Andeskwartelsnip",
+      "scientificName": "Attagis gayi",
+      "role": "primary",
+      "file": "birdnet-v3-BN01030-primary.png",
+      "sha256": "5ac5a8e1d16b8947631d215df5cf36c58246f5251d332c461d7b3c6a68abcf36",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        90,
+        242,
+        968,
+        1141
+      ],
+      "rightMarginFraction": 0.2281,
+      "topMarginFraction": 0.193,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01030",
+      "dutchName": "Andeskwartelsnip",
+      "scientificName": "Attagis gayi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01030-dynamic.png",
+      "sha256": "f2f2bfc05c36541179449c0547fdb14e29cd47b79d5af4b2125282ff2956499f",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        75,
+        446,
+        998,
+        1314
+      ],
+      "rightMarginFraction": 0.081,
+      "topMarginFraction": 0.308,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02013",
+      "dutchName": "Andesmanakin",
+      "scientificName": "Chloropipo unicolor",
+      "role": "primary",
+      "file": "birdnet-v3-BN02013-primary.png",
+      "sha256": "bef61ef5bb9a05013f3075ba0d8caf48fa9f14120e4f3c60c31a81ac048aafea",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        106,
+        265,
+        967,
+        1099
+      ],
+      "rightMarginFraction": 0.2289,
+      "topMarginFraction": 0.2113,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02013",
+      "dutchName": "Andesmanakin",
+      "scientificName": "Chloropipo unicolor",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02013-dynamic.png",
+      "sha256": "c782a50dadc88d6a3085f09bc94ab01d4d191d0b31b20efc145a0eebd53db19e",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        91,
+        336,
+        899,
+        1279
+      ],
+      "rightMarginFraction": 0.1722,
+      "topMarginFraction": 0.232,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05237",
+      "dutchName": "Andesmeesstekelstaart",
+      "scientificName": "Leptasthenura andicola",
+      "role": "primary",
+      "file": "birdnet-v3-BN05237-primary.png",
+      "sha256": "65b8ce22d632927556e62eb2f11a7a3cb8094999e9c16997a32431137d814157",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        53,
+        366,
+        1116,
+        1151
+      ],
+      "rightMarginFraction": 0.11,
+      "topMarginFraction": 0.2919,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05237",
+      "dutchName": "Andesmeesstekelstaart",
+      "scientificName": "Leptasthenura andicola",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05237-dynamic.png",
+      "sha256": "0b0f772408dd68ecef8be6ae4b4dd0759dbf2ceb5875f575af83b2668328896d",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        118,
+        158,
+        844,
+        1330
+      ],
+      "rightMarginFraction": 0.1758,
+      "topMarginFraction": 0.1029,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02067",
+      "dutchName": "Andesmeeuw",
+      "scientificName": "Chroicocephalus serranus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02067-primary.png",
+      "sha256": "6232ea00b019b4337c29aa25efb28789714b9e3ac6e775c67f0b86222422ea71",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        52,
+        276,
+        1052,
+        1166
+      ],
+      "rightMarginFraction": 0.1611,
+      "topMarginFraction": 0.2201,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02067",
+      "dutchName": "Andesmeeuw",
+      "scientificName": "Chroicocephalus serranus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02067-dynamic.png",
+      "sha256": "b6ac25ba0ccb3655280fabdd73b7510919f53c7980ca8a7f92fb92674ffa5f26",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        82,
+        318,
+        1031,
+        1257
+      ],
+      "rightMarginFraction": 0.0996,
+      "topMarginFraction": 0.2314,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05279",
+      "dutchName": "Andesnegrito",
+      "scientificName": "Lessonia oreas",
+      "role": "primary",
+      "file": "birdnet-v3-BN05279-primary.png",
+      "sha256": "a74d98a1f3c5f486ff23b023e6ddab682b9d55f4b4783a1673592d2bcf68e1af",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        148,
+        268,
+        910,
+        1109
+      ],
+      "rightMarginFraction": 0.2743,
+      "topMarginFraction": 0.2137,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05279",
+      "dutchName": "Andesnegrito",
+      "scientificName": "Lessonia oreas",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05279-dynamic.png",
+      "sha256": "205422c5d4d84d80c6c756bc58269173b04e4490374942d3916cfb5c5bbdcaed",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        50,
+        386,
+        888,
+        1312
+      ],
+      "rightMarginFraction": 0.1823,
+      "topMarginFraction": 0.2666,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01261",
+      "dutchName": "Andesoehoe",
+      "scientificName": "Bubo nigrescens",
+      "role": "primary",
+      "file": "birdnet-v3-BN01261-primary.png",
+      "sha256": "be3c4ca255ddcb82556233d2628650620a57286b887306fdf553e9df6d2e0d52",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        190,
+        103,
+        843,
+        1173
+      ],
+      "rightMarginFraction": 0.3278,
+      "topMarginFraction": 0.0821,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01261",
+      "dutchName": "Andesoehoe",
+      "scientificName": "Bubo nigrescens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01261-dynamic.png",
+      "sha256": "c1498567f3512cf91c44f740b3e25424aecbf61b7eb9798df22c8007cb8c7cb3",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        95,
+        241,
+        776,
+        1408
+      ],
+      "rightMarginFraction": 0.2422,
+      "topMarginFraction": 0.1569,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04453",
+      "dutchName": "Andespapegaai",
+      "scientificName": "Hapalopsittaca amazonina",
+      "role": "primary",
+      "file": "birdnet-v3-BN04453-primary.png",
+      "sha256": "4e8e2a543fa6dfe4850a00a1e2ea2b82a4fa777fe620a013dc1c48a752981024",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        143,
+        201,
+        945,
+        1115
+      ],
+      "rightMarginFraction": 0.2464,
+      "topMarginFraction": 0.1603,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04453",
+      "dutchName": "Andespapegaai",
+      "scientificName": "Hapalopsittaca amazonina",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04453-dynamic.png",
+      "sha256": "57161ef03ce144d12f8aafd5f517b54f16777b410d27c2fa345d1dc12c8e8cee",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        69,
+        366,
+        864,
+        1483
+      ],
+      "rightMarginFraction": 0.1562,
+      "topMarginFraction": 0.2383,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01176",
+      "dutchName": "Andesparkiet",
+      "scientificName": "Bolborhynchus orbygnesius",
+      "role": "primary",
+      "file": "birdnet-v3-BN01176-primary.png",
+      "sha256": "a0da14f795f9e9b8bd878cc77b44523bedd8755fa6f99e5918e61034f91ad40a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        124,
+        266,
+        942,
+        1059
+      ],
+      "rightMarginFraction": 0.2488,
+      "topMarginFraction": 0.2121,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01176",
+      "dutchName": "Andesparkiet",
+      "scientificName": "Bolborhynchus orbygnesius",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01176-dynamic.png",
+      "sha256": "0b17f68b04262aa05cd148b78e12d953d13b12d4a6125f52466a49903b59885d",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        58,
+        427,
+        969,
+        1413
+      ],
+      "rightMarginFraction": 0.1077,
+      "topMarginFraction": 0.2949,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06805",
+      "dutchName": "Andesplevier",
+      "scientificName": "Oreopholus ruficollis",
+      "role": "primary",
+      "file": "birdnet-v3-BN06805-primary.png",
+      "sha256": "71206fecf5dbd8d4e383255d30f76bbe2301cf68a492d6624b8dd0fea64c77c1",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        114,
+        196,
+        883,
+        1187
+      ],
+      "rightMarginFraction": 0.2959,
+      "topMarginFraction": 0.1563,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06805",
+      "dutchName": "Andesplevier",
+      "scientificName": "Oreopholus ruficollis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06805-dynamic.png",
+      "sha256": "f41a8926653482fe9e3786da4ef2ddf5b1a18d3a596f2507a0f86d30ad1957dc",
+      "width": 1123,
+      "height": 1401,
+      "alphaBoundsAt8": [
+        67,
+        236,
+        885,
+        1312
+      ],
+      "rightMarginFraction": 0.2119,
+      "topMarginFraction": 0.1685,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}

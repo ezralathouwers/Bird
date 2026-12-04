@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN08269",
+      "birdnetID": "BN08269",
+      "scientificName": "Pseudocolaptes boissonneautii",
+      "dutchName": "Andespluimoor",
+      "englishName": "Streaked Tuftedcheek",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-0898B91B",
+      "ebirdCode": "strtuf1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9045,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Streaked_tuftedcheek"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06672",
+      "birdnetID": "BN06672",
+      "scientificName": "Nyctibius maculosus",
+      "dutchName": "Andesreuzennachtzwaluw",
+      "englishName": "Andean Potoo",
+      "family": "Nyctibiidae",
+      "familyEnglish": "Potoos",
+      "order": "Nyctibiiformes",
+      "avibaseID": "avibase-29C4EF9C",
+      "ebirdCode": "andpot1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7281,
+      "referenceURLs": [
+        "https://birdsofbolivia.org/species-fact-sheets-2/potoos-guajojos/nyctibius-maculosus/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05717",
+      "birdnetID": "BN05717",
+      "scientificName": "Megascops ingens",
+      "dutchName": "Andesschreeuwuil",
+      "englishName": "Rufescent Screech Owl",
+      "family": "Strigidae",
+      "familyEnglish": "Owls",
+      "order": "Strigiformes",
+      "avibaseID": "avibase-CA408A36",
+      "ebirdCode": "rufsco1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6306,
+      "referenceURLs": [
+        "https://www.peruaves.org/strigidae/rufescent-screech-owl-megascops-ingens/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09447",
+      "birdnetID": "BN09447",
+      "scientificName": "Spinus spinescens",
+      "dutchName": "Andessijs",
+      "englishName": "Andean Siskin",
+      "family": "Fringillidae",
+      "familyEnglish": "Finches, Euphonias, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-56FF55E5",
+      "ebirdCode": "andsis1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10202,
+      "referenceURLs": [
+        "https://www.vorstman.com/vogelgids_andw/en/species/andean-siskin.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07256",
+      "birdnetID": "BN07256",
+      "scientificName": "Penelope montagnii",
+      "dutchName": "Andessjakohoen",
+      "englishName": "Andean Guan",
+      "family": "Cracidae",
+      "familyEnglish": "Guans, Curassows, and Chachalacas",
+      "order": "Galliformes",
+      "avibaseID": "avibase-6CF279AC",
+      "ebirdCode": "andgua1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7936,
+      "referenceURLs": [
+        "https://www.vorstman.com/vogelgids_andw/en/species/andean-guan.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04026",
+      "birdnetID": "BN04026",
+      "scientificName": "Gallinago jamesoni",
+      "dutchName": "Andessnip",
+      "englishName": "Jameson's Snipe",
+      "family": "Scolopacidae",
+      "familyEnglish": "Sandpipers and allies",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-4A691A33",
+      "ebirdCode": "andsni1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4424,
+      "referenceURLs": [
+        "https://dspace.ups.edu.ec/bitstream/123456789/19041/1/Fauna%20Aguarongo.pdf"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06193",
+      "birdnetID": "BN06193",
+      "scientificName": "Myadestes ralloides",
+      "dutchName": "Andessolitaire",
+      "englishName": "Andean Solitaire",
+      "family": "Turdidae",
+      "familyEnglish": "Thrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8FE62CA5",
+      "ebirdCode": "andsol1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6786,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Andean_solitaire"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00463",
+      "birdnetID": "BN00463",
+      "scientificName": "Anas andium",
+      "dutchName": "Andestaling",
+      "englishName": "Andean Teal",
+      "family": "Anatidae",
+      "familyEnglish": "Ducks, Swans, and Geese",
+      "order": "Anseriformes",
+      "avibaseID": "avibase-0642F0F9",
+      "ebirdCode": "spetea3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 531,
+      "referenceURLs": [
+        "https://www.vorstman.com/vogelgids_andw/en/species/andean-teal.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06644",
+      "birdnetID": "BN06644",
+      "scientificName": "Nothoprocta pentlandii",
+      "dutchName": "Andestinamoe",
+      "englishName": "Andean Tinamou",
+      "family": "Tinamidae",
+      "familyEnglish": "Tinamous",
+      "order": "Tinamiformes",
+      "avibaseID": "avibase-7A66539A",
+      "ebirdCode": "andtin1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7247,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Andean_tinamou"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06806",
+      "birdnetID": "BN06806",
+      "scientificName": "Oreopsar bolivianus",
+      "dutchName": "Andestroepiaal",
+      "englishName": "Bolivian Blackbird",
+      "family": "Icteridae",
+      "familyEnglish": "New World Blackbirds, Troupials, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-DA3AD600",
+      "ebirdCode": "bolbla1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 230,
+      "referenceURLs": [
+        "https://www.oiseaux-birds.com/card-bolivian-blackbird.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN08269",
+      "Adult nominate Streaked Tuftedcheek Pseudocolaptes boissonneautii: large robust ovenbird, blackish brown crown streaked fine buff, broad whitish buff eyebrow, dark lores and earcoverts, striking pure WHITE flared cheek/side-neck tufts, white throat; buff breast dark-edged scaled, plain rich rufous belly and bright chestnut rump and long rufous tail. Brown folded wings with rufous-edged coverts. Fairly long straight bill black above and silver-grey below, dark brown eyes, slate feet.",
+      "clambering along a short mossy branch with one small bromeliad, white cheek tufts unobstructed",
+      "https://en.wikipedia.org/wiki/Streaked_tuftedcheek"
+    ],
+    [
+      "BN06672",
+      "Adult Andean Potoo Nyctibius maculosus: big rounded broad head, enormous yellow eyes, tiny short dark bill but broad CLOSED mouth with gape extending near eye, NO owl ear tufts. Long-bodied upright bird, very dark grey brown/blackish intricately mottled grey buff black bark-pattern plumage, row of large black breast spots, contrasting pale whitish patch on wing lesser coverts; short legs and small grey feet, long barred tail. Both wings fully folded, not an owl beak or raptor feet.",
+      "upright resting camouflage posture on the naturally jagged top of a short dead branch; entire branch fragment ends naturally inside canvas",
+      "https://birdsofbolivia.org/species-fact-sheets-2/potoos-guajojos/nyctibius-maculosus/"
+    ],
+    [
+      "BN05717",
+      "Adult nominate Rufescent Screech Owl Megascops ingens, warm rufescent morph: medium compact owl with SMALL ear tufts and dark BROWN iris, sandy rusty brown face with no bold black rim, fine darker vermiculations on head and upperparts, pale buffish spots around nape and scapulars, buff underparts boldly longitudinal dark streaked with finer cross-markings, cinnamon-dark barred tail and flight feathers, horn-grey hooked bill, tarsi feathered to base of grey toes. No bright yellow iris.",
+      "alert on a short mossy montane-forest twig with two small fern fronds",
+      "https://www.peruaves.org/strigidae/rufescent-screech-owl-megascops-ingens/"
+    ],
+    [
+      "BN09447",
+      "Adult MALE Andean Siskin Spinus spinescens: tiny finch with small short pointed grey conical bill and forked short tail; BLACK crown/forehead only, olive-green cheeks nape back, yellowish green breast and belly with whitish undertail coverts, yellow-olive rump. Black folded wings with broad yellow panel at bases of flight feathers; black tail with yellow bases. Dark brown eyes grey legs. NOT a black hood/throat or black back.",
+      "perched naturally on a short alder twig with a couple small seed cones, mouth empty",
+      "https://www.vorstman.com/vogelgids_andw/en/species/andean-siskin.html"
+    ],
+    [
+      "BN07256",
+      "Adult Andean Guan Penelope montagnii: slender guan with long broad dark tail and small swept crest, brown olive-glossed body, frosted grey head and neck, narrow white feather margins/streaking down foreneck and breast, plain rufous brown rump belly undertail, small red throat dewlap, dark grey-blue bare eye skin, reddish brown iris, dark grey hooked bill, REDDISH legs and feet. No red whole face or enormous turkey wattle, no white tailtip band.",
+      "standing along a short thick cloudforest branch with a few small leaves and berries",
+      "https://www.vorstman.com/vogelgids_andw/en/species/andean-guan.html"
+    ],
+    [
+      "BN04026",
+      "Adult Jameson's Snipe Gallinago jamesoni: stocky large dark snipe, head and neck brown-black streaked buff, buff central crown line and strong buff supercilium, dark eye stripe; richly dark chestnut-brown back finely buff-marked with narrow warmer buff dorsal stripes, buff throat and breast densely brown spotted, buff-white lower belly strongly dark-barred rather than a clean broad white belly. Very LONG straight dark bill with dull paler base, short tail, olive-grey legs. Whole bill inside canvas with generous right margin.",
+      "quietly probing a tiny mossy high-Andean bog patch, head slightly lowered but long bill fully visible and not buried",
+      "https://dspace.ups.edu.ec/bitstream/123456789/19041/1/Fauna%20Aguarongo.pdf"
+    ],
+    [
+      "BN06193",
+      "Adult NOMINATE Andean Solitaire Myadestes ralloides: graceful thrush-like songbird, dull grey olive crown, medium grey face with small black lores, dull medium GREY throat breast belly, reddish brown back rump folded wings and tail, dark tips on primary coverts, white inner webs on outer tailfeathers only glimpsed; dusky small slim bill, dark eye, pale brown legs. No blue body or yellow bill.",
+      "perched on a short thin mossy twig with two small cloudforest berries, bill closed",
+      "https://en.wikipedia.org/wiki/Andean_solitaire"
+    ],
+    [
+      "BN00463",
+      "Adult Andean Teal Anas andium: small stocky greyish brown dabbling duck with rounded densely dark-speckled grey head and neck, NO bold crown or eye stripe; dark spotted breast and flanks, finely patterned brown folded wings, blackish green-gloss speculum with buff borders barely showing, short pointed tail, dark slate BLUE-GREY bill with NO yellow, brown eyes and dusky grey webbed feet. Not Yellow-billed Teal.",
+      "standing at tiny shallow pool edge with two small sedges, entire feet and tail visible",
+      "https://www.vorstman.com/vogelgids_andw/en/species/andean-teal.html"
+    ],
+    [
+      "BN06644",
+      "Adult nominate Andean Tinamou Nothoprocta pentlandii: compact pear-shaped small ground bird with small head, short gently downcurved dark horn-grey bill, tiny nearly concealed tail. Grey-olive brown upperparts intricately black and whitish barred/scalloped, dark crown with small fine pale streaks, mottled grey face and throat, grey breast with buff-white spots and buff whitish belly, YELLOW legs with natural long toes. Dark brown eye, no large crest or quail topknot.",
+      "walking across a small dry Andean shrubland ground vignette of sand stones and two low grass tufts",
+      "https://en.wikipedia.org/wiki/Andean_tinamou"
+    ],
+    [
+      "BN06806",
+      "Adult Bolivian Blackbird Oreopsar bolivianus: fairly large long-tailed icterid; entire head body and tail BLACK with subdued dull blue gloss, folded primary/secondary flight feathers BROWNER than rest of wing, velvety black forehead/chin, strong pointed slightly DOWNCURVED dark grey bill, DARK BROWN eyes, dark grey legs/feet. No yellow iris, no red wing badge, no chestnut body.",
+      "perched alert on a small naturally edged dry-valley rock with two native grass seedstems",
+      "https://www.oiseaux-birds.com/card-bolivian-blackbird.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN08269",
+      "dutchName": "Andespluimoor",
+      "scientificName": "Pseudocolaptes boissonneautii",
+      "role": "primary",
+      "file": "birdnet-v3-BN08269-primary.png",
+      "sha256": "8408496fddf95423cc10ea9ba874d58b45fba073403ff7925d63acdc29a73dd3",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        82,
+        138,
+        1164,
+        1140
+      ],
+      "rightMarginFraction": 0.0718,
+      "topMarginFraction": 0.11,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08269",
+      "dutchName": "Andespluimoor",
+      "scientificName": "Pseudocolaptes boissonneautii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08269-dynamic.png",
+      "sha256": "cc8fe297bf53e77fdc6d1a1a163ee3075db17d8896720a1a6a1ec4f17456575f",
+      "width": 1069,
+      "height": 1472,
+      "alphaBoundsAt8": [
+        104,
+        177,
+        958,
+        1386
+      ],
+      "rightMarginFraction": 0.1038,
+      "topMarginFraction": 0.1202,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06672",
+      "dutchName": "Andesreuzennachtzwaluw",
+      "scientificName": "Nyctibius maculosus",
+      "role": "primary",
+      "file": "birdnet-v3-BN06672-primary.png",
+      "sha256": "9e28ef6b814c6a45cac96b473a6a54efcb30b6cbd514b852ae9d488fca5c30db",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        262,
+        110,
+        995,
+        1206
+      ],
+      "rightMarginFraction": 0.2065,
+      "topMarginFraction": 0.0877,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06672",
+      "dutchName": "Andesreuzennachtzwaluw",
+      "scientificName": "Nyctibius maculosus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06672-dynamic.png",
+      "sha256": "51163a96dc26345340c2d1227b5a2d873edccb7de1c04b24451d445fc0313cdd",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        239,
+        84,
+        757,
+        1497
+      ],
+      "rightMarginFraction": 0.2607,
+      "topMarginFraction": 0.0547,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05717",
+      "dutchName": "Andesschreeuwuil",
+      "scientificName": "Megascops ingens",
+      "role": "primary",
+      "file": "birdnet-v3-BN05717-primary.png",
+      "sha256": "b44872136ce6537e985ada1070c149e6aa7e9bbf20eb341fbbf1d17363128dfa",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        266,
+        110,
+        964,
+        1162
+      ],
+      "rightMarginFraction": 0.2313,
+      "topMarginFraction": 0.0877,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05717",
+      "dutchName": "Andesschreeuwuil",
+      "scientificName": "Megascops ingens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05717-dynamic.png",
+      "sha256": "25445a0049e3da0fc18ffc25b9defbd4bfc524a2f3d9e3060d37b2bf4c87c3dd",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        45,
+        147,
+        911,
+        1432
+      ],
+      "rightMarginFraction": 0.1104,
+      "topMarginFraction": 0.0957,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09447",
+      "dutchName": "Andessijs",
+      "scientificName": "Spinus spinescens",
+      "role": "primary",
+      "file": "birdnet-v3-BN09447-primary.png",
+      "sha256": "bbf749efb84f906de3939aaf1c88c4e6a49802f6f445a2fde1ac15ec4193bbf0",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        112,
+        212,
+        1129,
+        1084
+      ],
+      "rightMarginFraction": 0.0997,
+      "topMarginFraction": 0.1691,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09447",
+      "dutchName": "Andessijs",
+      "scientificName": "Spinus spinescens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09447-dynamic.png",
+      "sha256": "5b26037e33243245c1b1545b41b93f442d8600c8fccc805f27794d1a8cb52e62",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        96,
+        316,
+        915,
+        1287
+      ],
+      "rightMarginFraction": 0.1064,
+      "topMarginFraction": 0.2057,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07256",
+      "dutchName": "Andessjakohoen",
+      "scientificName": "Penelope montagnii",
+      "role": "primary",
+      "file": "birdnet-v3-BN07256-primary.png",
+      "sha256": "9c6c665c4847bbdd0174a04d10dde3993a2b8933d0ba8dbed39e477399c4239a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        95,
+        141,
+        1138,
+        1098
+      ],
+      "rightMarginFraction": 0.0925,
+      "topMarginFraction": 0.1124,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07256",
+      "dutchName": "Andessjakohoen",
+      "scientificName": "Penelope montagnii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07256-dynamic.png",
+      "sha256": "606c48bf58daa08d44935780389a6632ef0fe23a1b5d3ef994124f8e20a6ef0a",
+      "width": 1102,
+      "height": 1428,
+      "alphaBoundsAt8": [
+        35,
+        263,
+        953,
+        1315
+      ],
+      "rightMarginFraction": 0.1352,
+      "topMarginFraction": 0.1842,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04026",
+      "dutchName": "Andessnip",
+      "scientificName": "Gallinago jamesoni",
+      "role": "primary",
+      "file": "birdnet-v3-BN04026-primary.png",
+      "sha256": "ceed6406132deb9482c90ed5e4b2a1ace99dda6474a847d84464be001def3ace",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        53,
+        244,
+        1111,
+        1072
+      ],
+      "rightMarginFraction": 0.114,
+      "topMarginFraction": 0.1946,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04026",
+      "dutchName": "Andessnip",
+      "scientificName": "Gallinago jamesoni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04026-dynamic.png",
+      "sha256": "e0fbbea4a0b37cb0112a6b70318006cd71edc52c4f493d2c99ff42e4b31c035b",
+      "width": 1207,
+      "height": 1303,
+      "alphaBoundsAt8": [
+        18,
+        398,
+        1045,
+        1147
+      ],
+      "rightMarginFraction": 0.1342,
+      "topMarginFraction": 0.3054,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06193",
+      "dutchName": "Andessolitaire",
+      "scientificName": "Myadestes ralloides",
+      "role": "primary",
+      "file": "birdnet-v3-BN06193-primary.png",
+      "sha256": "90720fa43aae6814db98dd0036689ee0bc2b22242732ff29a62f0ee31a19571d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        128,
+        165,
+        1057,
+        1085
+      ],
+      "rightMarginFraction": 0.1571,
+      "topMarginFraction": 0.1316,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06193",
+      "dutchName": "Andessolitaire",
+      "scientificName": "Myadestes ralloides",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06193-dynamic.png",
+      "sha256": "679c3708c25c39dabdcaa87cdfff5bfea0d0442932973dd200b1211e6bcb4b99",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        104,
+        212,
+        991,
+        1357
+      ],
+      "rightMarginFraction": 0.0875,
+      "topMarginFraction": 0.1464,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00463",
+      "dutchName": "Andestaling",
+      "scientificName": "Anas andium",
+      "role": "primary",
+      "file": "birdnet-v3-BN00463-primary.png",
+      "sha256": "aa2cc384164e1d9d4430ff47787bcc171fa804fb42fab1b5521844e436bbc523",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        69,
+        228,
+        1136,
+        1069
+      ],
+      "rightMarginFraction": 0.0941,
+      "topMarginFraction": 0.1818,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00463",
+      "dutchName": "Andestaling",
+      "scientificName": "Anas andium",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00463-dynamic.png",
+      "sha256": "005f8c01a46201631f7f8b344b7754becfd8b14f736ca559983dbe5af3b16bd6",
+      "width": 1230,
+      "height": 1278,
+      "alphaBoundsAt8": [
+        78,
+        290,
+        1069,
+        1205
+      ],
+      "rightMarginFraction": 0.1309,
+      "topMarginFraction": 0.2269,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06644",
+      "dutchName": "Andestinamoe",
+      "scientificName": "Nothoprocta pentlandii",
+      "role": "primary",
+      "file": "birdnet-v3-BN06644-primary.png",
+      "sha256": "440941274101307334b192217c0d9f907acf259d5bd6de2fb91732a8fabbe883",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        175,
+        144,
+        1049,
+        1135
+      ],
+      "rightMarginFraction": 0.1635,
+      "topMarginFraction": 0.1148,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06644",
+      "dutchName": "Andestinamoe",
+      "scientificName": "Nothoprocta pentlandii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06644-dynamic.png",
+      "sha256": "c7e07932456274885d3cbf76553f277627f1812ea76b7a9e26dde941e7256d77",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        68,
+        198,
+        1024,
+        1219
+      ],
+      "rightMarginFraction": 0.146,
+      "topMarginFraction": 0.1509,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06806",
+      "dutchName": "Andestroepiaal",
+      "scientificName": "Oreopsar bolivianus",
+      "role": "primary",
+      "file": "birdnet-v3-BN06806-primary.png",
+      "sha256": "45fe430faca051a49829675a37176c81019b86c5d073ab2799dce6f284abf181",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        108,
+        252,
+        1203,
+        1107
+      ],
+      "rightMarginFraction": 0.0407,
+      "topMarginFraction": 0.201,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06806",
+      "dutchName": "Andestroepiaal",
+      "scientificName": "Oreopsar bolivianus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06806-dynamic.png",
+      "sha256": "e6c21156c1a01025bb57b15311338e36b16bf8a24f19f6756f6d19c7557e731f",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        67,
+        308,
+        927,
+        1373
+      ],
+      "rightMarginFraction": 0.0947,
+      "topMarginFraction": 0.2005,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}

@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN07450",
+      "birdnetID": "BN07450",
+      "scientificName": "Pheugopedius mystacalis",
+      "dutchName": "Andeswinterkoning",
+      "englishName": "Whiskered Wren",
+      "family": "Troglodytidae",
+      "familyEnglish": "Wrens",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-A5AADBF7",
+      "ebirdCode": "whiwre1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8120,
+      "referenceURLs": [
+        "https://www.uniamazonia.edu.co/documentos/docs/Vicerectoria%20de%20Investigaciones%20y%20Posgrados/Publicaciones/Libros/Oporapa%20Biodiversa%20y%20la%20Educacion%20Ecocientifica%20DECA.pdf"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06864",
+      "birdnetID": "BN06864",
+      "scientificName": "Orochelidon andecola",
+      "dutchName": "Andeszwaluw",
+      "englishName": "Andean Swallow",
+      "family": "Hirundinidae",
+      "familyEnglish": "Swallows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-0760A6D2",
+      "ebirdCode": "andswa2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4918,
+      "referenceURLs": [
+        "https://www.museoameghino.gob.ar/_files/ugd/305a4f_c5fdc1aac0b24f65a444d467734cc475.pdf"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10892",
+      "birdnetID": "BN10892",
+      "scientificName": "Zoothera andromedae",
+      "dutchName": "Andromedalijster",
+      "englishName": "Sunda Thrush",
+      "family": "Turdidae",
+      "familyEnglish": "Thrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B0B3DA78",
+      "ebirdCode": "sunthr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://baliwildlife.com/encyclopedia/animals/birds/sunda-thrush/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06911",
+      "birdnetID": "BN06911",
+      "scientificName": "Otus angelinae",
+      "dutchName": "Angelinadwergooruil",
+      "englishName": "Javan Scops Owl",
+      "family": "Strigidae",
+      "familyEnglish": "Owls",
+      "order": "Strigiformes",
+      "avibaseID": "avibase-3351369D",
+      "ebirdCode": "jasowl2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7608,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Javan_Scops_Owl"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10605",
+      "birdnetID": "BN10605",
+      "scientificName": "Uraeginthus angolensis",
+      "dutchName": "Angolees blauwfazantje",
+      "englishName": "Blue Waxbill",
+      "family": "Estrildidae",
+      "familyEnglish": "Munias, Parrotfinches, Waxbills, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B40A6BCD",
+      "ebirdCode": "bubcor1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11271,
+      "referenceURLs": [
+        "https://www.sa-venues.com/wildlife/birds_blue_waxbill.php"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02364",
+      "birdnetID": "BN02364",
+      "scientificName": "Coccopygia bocagei",
+      "dutchName": "Angolese astrild",
+      "englishName": "Angola Waxbill",
+      "family": "Estrildidae",
+      "familyEnglish": "Munias, Parrotfinches, Waxbills, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-95DC125B",
+      "ebirdCode": "swewax1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Angola_waxbill"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10954",
+      "birdnetID": "BN10954",
+      "scientificName": "Zosterops kasaicus",
+      "dutchName": "Angolese brilvogel",
+      "englishName": "Angola White-eye",
+      "family": "Zosteropidae",
+      "familyEnglish": "White-eyes, Yuhinas, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-BA056A20",
+      "ebirdCode": "noywhe2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/zosterops.d.angola.1.html?ctx=famille"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05738",
+      "birdnetID": "BN05738",
+      "scientificName": "Melaenornis brunneus",
+      "dutchName": "Angolese drongovliegenvanger",
+      "englishName": "Angola Slaty Flycatcher",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-167C67BA",
+      "ebirdCode": "angslf1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://birdforum.net/opus/Angola_Slaty_Flycatcher"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05090",
+      "birdnetID": "BN05090",
+      "scientificName": "Laniarius brauni",
+      "dutchName": "Angolese fiskaal",
+      "englishName": "Braun's Bushshrike",
+      "family": "Malaconotidae",
+      "familyEnglish": "Bushshrikes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-EDE3A983",
+      "ebirdCode": "brabus1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5624,
+      "referenceURLs": [
+        "https://vorstman.com/vogelgids_zafr/en/species/brauns-bushshrike.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02274",
+      "birdnetID": "BN02274",
+      "scientificName": "Cisticola bulliens",
+      "dutchName": "Angolese graszanger",
+      "englishName": "Bubbling Cisticola",
+      "family": "Cisticolidae",
+      "familyEnglish": "Cisticolas and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-F550D7D6",
+      "ebirdCode": "bubcis1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2545,
+      "referenceURLs": [
+        "https://vorstman.com/vogelgids_zafr/en/species/bubbling-cisticola.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN07450",
+      "Adult nominate Whiskered Wren Pheugopedius mystacalis: robust wren, grey brown crown and upper nape, warm rufous brown back folded wings and tail crossed narrow black bars. Bold WHITE eyebrow, dark eyeline and dark malar stripe, white cheek streaks on dark earcoverts, WHITE throat, greyish olive breast/belly darker toward vent; long thin slightly downcurved grey bill dark tip, reddish brown eyes grey legs. Tail naturally cocked, no giant crest.",
+      "standing alert on a short mossy undergrowth twig, a few small leaves; both wings folded",
+      "https://www.uniamazonia.edu.co/documentos/docs/Vicerectoria%20de%20Investigaciones%20y%20Posgrados/Publicaciones/Libros/Oporapa%20Biodiversa%20y%20la%20Educacion%20Ecocientifica%20DECA.pdf"
+    ],
+    [
+      "BN06864",
+      "Adult Andean Swallow Orochelidon andecola: small compact swallow, glossy blue-black head mantle wings and tail with greenish sheen, distinctly tawny cinnamon rump, grey-brown throat and upper breast grading WHITISH belly, short shallow-forked tail without streamers. Tiny broad-based black bill, dark eye, short dark legs. Both long pointed wings neatly FOLDED at SIDES, never attached above or below torso.",
+      "resting on a short narrow high-Andean rock ledge fragment with tiny grass tuft, wings fully folded",
+      "https://www.museoameghino.gob.ar/_files/ugd/305a4f_c5fdc1aac0b24f65a444d467734cc475.pdf"
+    ],
+    [
+      "BN10892",
+      "Adult Sunda Thrush Zoothera andromedae: plump terrestrial thrush with short tail. Dark slate grey upperparts heavily black scalloped, grey face and pale throat black spotted, light bluish GREY breast, WHITE belly with bold lacy black scallops mostly on sides/flanks, dark short tail and dark folded wings with restrained pale tips to coverts. Brown iris, grey bill with dark tip, brownish black legs. Not orange/ochre-scaled Eurasian Scaly Thrush.",
+      "walking across a small isolated forest-floor vignette of two dry leaves and moss",
+      "https://baliwildlife.com/encyclopedia/animals/birds/sunda-thrush/"
+    ],
+    [
+      "BN06911",
+      "Adult Javan Scops Owl Otus angelinae: tiny owl, prominent WHITE eyebrows extend into two short ear-tufts, golden YELLOW eyes, light rusty brown facial disc, brown/rufous brown upperparts finely mottled, rusty buff hindneck collar, whitish scapular stripe, whitish pale buff breast/belly longitudinal BLACK streaks over faint rufous cross-vermiculations, barred folded flight feathers, feathered tarsi and small grey toes, horn-grey hooked bill. No dark brown eyes.",
+      "upright on a short mossy Java montane-forest twig with two small fern leaves",
+      "https://www.birdforum.net/opus/Javan_Scops_Owl"
+    ],
+    [
+      "BN10605",
+      "Adult MALE Blue Waxbill Uraeginthus angolensis: tiny slender finch with long graduated tail, warm grey brown crown nape mantle and folded wings, powder SKY BLUE face throat breast flanks rump and tail, soft pale buff central belly/undertail. Short conical pale pink-red bill, dark brown eyes, grey pink legs. No scarlet cheek patch, no blue crown. Keep natural subtle blue, not saturated cyan.",
+      "standing next to two delicate savanna grass seedheads on a small naturally ended twig",
+      "https://www.sa-venues.com/wildlife/birds_blue_waxbill.php"
+    ],
+    [
+      "BN02364",
+      "Adult MALE Angola Waxbill Coccopygia bocagei: tiny finch, grey crown and nape, BLACK chin and throat, pale GREY breast grading yellow belly and yellow undertailcoverts. Olive green mantle/folded wings, bright scarlet rump/uppertailcoverts, BLACK tail, brown iris, dark grey legs, small conical bill BLACK upper mandible and RED lower mandible. No red eyemask or blue plumage.",
+      "perched on a short grass stem with two seed clusters at an Angolan forest edge, wings folded",
+      "https://en.wikipedia.org/wiki/Angola_waxbill"
+    ],
+    [
+      "BN10954",
+      "Adult Angola White-eye Zosterops kasaicus, adult as photographed in Kwanza Sul: tiny short-tailed songbird, olive yellow-green crown mantle and folded wings, yellow forehead lores throat and whole underparts, plain yellow olive flanks with NO contrasting white belly; crisp narrow WHITE eye-ring around dark brown eye, small dusky lores, thin pointed slightly downcurved BLACK bill, slate grey legs, dark olive wing/tail feathers edged yellow green. Not a grey-bellied Cape White-eye.",
+      "perched on a short thin woodland twig beside two small native leaves, ring and bill clear",
+      "https://www.oiseaux.net/photos/raphael.jordan/zosterops.d.angola.1.html?ctx=famille"
+    ],
+    [
+      "BN05738",
+      "Adult nominate Angola Slaty Flycatcher Melaenornis brunneus: upright flycatcher with moderately long dark brown tail. Grey forehead lores and narrow eyering, brown eye, warm DARK BROWN crown nape mantle wings, fine pale edges on remiges and coverts, grey chin and warm dark brown throat/breast sharply grading buff-white upper belly and WHITE lower belly/flanks/undertail; brown thighs/vent. Small black bill and blackish legs. No all-slate blue-grey body or red eye.",
+      "sitting on a short low forest edge twig with two small leaves, both wings folded",
+      "https://birdforum.net/opus/Angola_Slaty_Flycatcher"
+    ],
+    [
+      "BN05090",
+      "Adult Braun's Bushshrike Laniarius brauni: sturdy bushshrike with chestnut crown and nape, BLACK mantle folded wings tail and face, narrow clean WHITE wing stripe. Vivid ORANGE throat and breast ending at WHITE belly and undertail, dark brown eyes, heavy black slightly hooked bill, dark grey legs. Not the green-backed Orange-breasted Bushshrike Chlorophoneus; no red belly or yellow iris.",
+      "standing on a short leafy understorey twig, side profile shows orange breast and white belly clearly",
+      "https://vorstman.com/vogelgids_zafr/en/species/brauns-bushshrike.html"
+    ],
+    [
+      "BN02274",
+      "Adult nominate Bubbling Cisticola Cisticola bulliens: medium small cisticola with moderately long graduated tail, rufous crown lightly dark-streaked, grey brown back/mantle with strong dark streaks, brown folded flight feathers edged rufous, narrow pale buff eyebrow, brown iris, fine dark pointed bill with dull paler lower base. Whitish throat/breast and pale buff belly with ochre flanks; tail dark subterminal band/pale tips. Grey-pink legs, no red whole face or solid unstreaked mantle.",
+      "perched alert atop a short thin dry savanna twig with one small grass seedhead, mouth closed",
+      "https://vorstman.com/vogelgids_zafr/en/species/bubbling-cisticola.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN07450",
+      "dutchName": "Andeswinterkoning",
+      "scientificName": "Pheugopedius mystacalis",
+      "role": "primary",
+      "file": "birdnet-v3-BN07450-primary.png",
+      "sha256": "6fbaf37fe1dd6172ec578a10b6a58394532fad79630cf3b49c1161c5bca6395c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        74,
+        197,
+        1158,
+        1104
+      ],
+      "rightMarginFraction": 0.0766,
+      "topMarginFraction": 0.1571,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07450",
+      "dutchName": "Andeswinterkoning",
+      "scientificName": "Pheugopedius mystacalis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07450-dynamic.png",
+      "sha256": "ae2a91bc43b269630d7331ca8ffc65b9d1f2ea2195b8d0283456422253bb89c9",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        124,
+        210,
+        1044,
+        1257
+      ],
+      "rightMarginFraction": 0.1293,
+      "topMarginFraction": 0.1601,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06864",
+      "dutchName": "Andeszwaluw",
+      "scientificName": "Orochelidon andecola",
+      "role": "primary",
+      "file": "birdnet-v3-BN06864-primary.png",
+      "sha256": "3c3d5bdc3d4431bc4a30bbc5cf58e03bd1a640e7034df9a46f4c35767785a59b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        104,
+        219,
+        1058,
+        1060
+      ],
+      "rightMarginFraction": 0.1563,
+      "topMarginFraction": 0.1746,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06864",
+      "dutchName": "Andeszwaluw",
+      "scientificName": "Orochelidon andecola",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06864-dynamic.png",
+      "sha256": "b3d58e40f946286909d5adf333279409b4726966b59015311f828ae7f33492ab",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        130,
+        258,
+        1022,
+        1251
+      ],
+      "rightMarginFraction": 0.1074,
+      "topMarginFraction": 0.1878,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10892",
+      "dutchName": "Andromedalijster",
+      "scientificName": "Zoothera andromedae",
+      "role": "primary",
+      "file": "birdnet-v3-BN10892-primary.png",
+      "sha256": "81ab069dca54f3d47acc6d0cc05f2b25940aaed2acc7607e2915cd241da19877",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        111,
+        130,
+        1082,
+        1157
+      ],
+      "rightMarginFraction": 0.1372,
+      "topMarginFraction": 0.1037,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10892",
+      "dutchName": "Andromedalijster",
+      "scientificName": "Zoothera andromedae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10892-dynamic.png",
+      "sha256": "0a18df00c698d0b67525521f2a4ade6b6b2f4d431fc15dbde6cdb56c173a0b17",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        68,
+        298,
+        921,
+        1283
+      ],
+      "rightMarginFraction": 0.1006,
+      "topMarginFraction": 0.194,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06911",
+      "dutchName": "Angelinadwergooruil",
+      "scientificName": "Otus angelinae",
+      "role": "primary",
+      "file": "birdnet-v3-BN06911-primary.png",
+      "sha256": "c7a2858fcffb84c41de0d5c3d4616d3e1d6ed74d4a47e92f61668c9ab3289ce4",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        257,
+        94,
+        961,
+        1177
+      ],
+      "rightMarginFraction": 0.2337,
+      "topMarginFraction": 0.075,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06911",
+      "dutchName": "Angelinadwergooruil",
+      "scientificName": "Otus angelinae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06911-dynamic.png",
+      "sha256": "54eaeb232b8077a57a4dfce613f3dfed90fff03630d15d951f0248235d9a7462",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        90,
+        136,
+        945,
+        1442
+      ],
+      "rightMarginFraction": 0.0771,
+      "topMarginFraction": 0.0885,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10605",
+      "dutchName": "Angolees blauwfazantje",
+      "scientificName": "Uraeginthus angolensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN10605-primary.png",
+      "sha256": "7846babcbfa556cc9926329dd8b28a9191e68fcf6337c39916e80c21bb033b11",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        124,
+        249,
+        1117,
+        1037
+      ],
+      "rightMarginFraction": 0.1093,
+      "topMarginFraction": 0.1986,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10605",
+      "dutchName": "Angolees blauwfazantje",
+      "scientificName": "Uraeginthus angolensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10605-dynamic.png",
+      "sha256": "eee655deadc5fd681497a610b4daa0a99b085ff484bbc6dd7b503e6888050760",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        74,
+        179,
+        900,
+        1332
+      ],
+      "rightMarginFraction": 0.1211,
+      "topMarginFraction": 0.1165,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02364",
+      "dutchName": "Angolese astrild",
+      "scientificName": "Coccopygia bocagei",
+      "role": "primary",
+      "file": "birdnet-v3-BN02364-primary.png",
+      "sha256": "f5d81a141597b4384dde7fe57be9d609481d4f005b9a82c95e42f02b499e34da",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        118,
+        190,
+        1043,
+        1043
+      ],
+      "rightMarginFraction": 0.1683,
+      "topMarginFraction": 0.1515,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02364",
+      "dutchName": "Angolese astrild",
+      "scientificName": "Coccopygia bocagei",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02364-dynamic.png",
+      "sha256": "a01b1091c0d5801313daeb4a7db9c59937d2858c1eacede3fdaf87e5f9f7e589",
+      "width": 1122,
+      "height": 1402,
+      "alphaBoundsAt8": [
+        130,
+        204,
+        1020,
+        1276
+      ],
+      "rightMarginFraction": 0.0909,
+      "topMarginFraction": 0.1455,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10954",
+      "dutchName": "Angolese brilvogel",
+      "scientificName": "Zosterops kasaicus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10954-primary.png",
+      "sha256": "970c39952acb5ac7fa36d977b63af2de74a61d947e8a93a0b1a44ef353d9baa1",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        127,
+        213,
+        1100,
+        1048
+      ],
+      "rightMarginFraction": 0.1228,
+      "topMarginFraction": 0.1699,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10954",
+      "dutchName": "Angolese brilvogel",
+      "scientificName": "Zosterops kasaicus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10954-dynamic.png",
+      "sha256": "10357d06635f09a26a124a905e5bb3b6c84ff9392b99c2d646751e582a2fd48a",
+      "width": 1092,
+      "height": 1440,
+      "alphaBoundsAt8": [
+        97,
+        266,
+        982,
+        1226
+      ],
+      "rightMarginFraction": 0.1007,
+      "topMarginFraction": 0.1847,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05738",
+      "dutchName": "Angolese drongovliegenvanger",
+      "scientificName": "Melaenornis brunneus",
+      "role": "primary",
+      "file": "birdnet-v3-BN05738-primary.png",
+      "sha256": "cc6e41a181fd4bc997f4128d528a087e22c74a8e1394d9518f9f940d846c7100",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        121,
+        129,
+        1073,
+        1093
+      ],
+      "rightMarginFraction": 0.1443,
+      "topMarginFraction": 0.1029,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05738",
+      "dutchName": "Angolese drongovliegenvanger",
+      "scientificName": "Melaenornis brunneus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05738-dynamic.png",
+      "sha256": "00ec9d580b42d62aafa48bc900b203774fe6ad3f0a6c91bb648de5dab16cff17",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        92,
+        195,
+        961,
+        1336
+      ],
+      "rightMarginFraction": 0.0615,
+      "topMarginFraction": 0.127,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05090",
+      "dutchName": "Angolese fiskaal",
+      "scientificName": "Laniarius brauni",
+      "role": "primary",
+      "file": "birdnet-v3-BN05090-primary.png",
+      "sha256": "ba5ed32b39175e492deea14c86ecd717fdf2e1840b052bf11ab39b3e048f3f62",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        79,
+        133,
+        1174,
+        1123
+      ],
+      "rightMarginFraction": 0.0638,
+      "topMarginFraction": 0.1061,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05090",
+      "dutchName": "Angolese fiskaal",
+      "scientificName": "Laniarius brauni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05090-dynamic.png",
+      "sha256": "b757f59616cf4f7dc7337a133a1d393720abe881cab963745fd3a8c152fac970",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        98,
+        175,
+        1122,
+        1210
+      ],
+      "rightMarginFraction": 0.0642,
+      "topMarginFraction": 0.1334,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02274",
+      "dutchName": "Angolese graszanger",
+      "scientificName": "Cisticola bulliens",
+      "role": "primary",
+      "file": "birdnet-v3-BN02274-primary.png",
+      "sha256": "7830be8cb1aea42b3737b11321b5c5b99f5ad55794bad6658717279e78a53f8b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        92,
+        171,
+        1116,
+        1075
+      ],
+      "rightMarginFraction": 0.11,
+      "topMarginFraction": 0.1364,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02274",
+      "dutchName": "Angolese graszanger",
+      "scientificName": "Cisticola bulliens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02274-dynamic.png",
+      "sha256": "3599dee28deead1dd7cf9d019268c945d2bd699243b843741408755c3c9de1e5",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        52,
+        199,
+        877,
+        1456
+      ],
+      "rightMarginFraction": 0.1436,
+      "topMarginFraction": 0.1296,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
