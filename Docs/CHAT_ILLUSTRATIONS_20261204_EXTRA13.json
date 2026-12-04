@@ -1,0 +1,150 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN05149",
+      "birdnetID": "BN05149",
+      "scientificName": "Larus armenicus",
+      "dutchName": "Armeense meeuw",
+      "englishName": "Armenian Gull",
+      "family": "Laridae",
+      "familyEnglish": "Skimmers, Noddies, Terns, and Gulls",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-F6951FF7",
+      "ebirdCode": "armgul1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5680,
+      "referenceURLs": [
+        "https://www.acopiancenter.am/boa.asp?id=173"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08415",
+      "birdnetID": "BN08415",
+      "scientificName": "Pterodroma arminjoniana",
+      "dutchName": "Arminjons stormvogel",
+      "englishName": "Trindade Petrel",
+      "family": "Procellariidae",
+      "familyEnglish": "Petrels, Shearwaters, and Diving Petrels",
+      "order": "Procellariiformes",
+      "avibaseID": "avibase-8116523B",
+      "ebirdCode": "tripet1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9186,
+      "referenceURLs": [
+        "https://birdfinding.info/trindade-petrel/"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN05149",
+      "Adult breeding Larus armenicus, Armenian Gull. Compact medium-large gull with clean WHITE head neck and underparts, medium-dark GREY mantle and folded wings, black primary tips with small white spots. Short stout YELLOW bill has prominent BLACK subterminal band, red gonys spot and ivory extreme tip. DARK BROWN iris, reddish orbital ring, bright YELLOW legs webbed feet. White tail. No pale yellow iris, no red legs.",
+      "standing on tiny gravelly mountain-lake shore fragment with two pebbles",
+      "https://www.acopiancenter.am/boa.asp?id=173"
+    ],
+    [
+      "BN08415",
+      "Adult PALE MORPH Pterodroma arminjoniana, Trindade/Arminjon petrel. Dark brown-grey head hood down to upper chest, dark brown-grey back and long pointed folded wings, WHITE lower breast belly and vent. Medium black strongly hooked tubular seabird bill with raised nostril tubes, dark brown eyes, short legs, pink feet with dark tips and webs. Dark tapering pointed tail. Both wings fully FOLDED at sides, no spread underwing. No yellow bill, no long albatross neck.",
+      "resting naturally on tiny rocky nesting ledge, fully inside canvas",
+      "https://birdfinding.info/trindade-petrel/"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN05149",
+      "dutchName": "Armeense meeuw",
+      "scientificName": "Larus armenicus",
+      "role": "primary",
+      "file": "birdnet-v3-BN05149-primary.png",
+      "sha256": "5373b30a2e0b6e3b89fa9496a067bc68c09f37cd20c5440f7fffc037d8aae161",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        36,
+        207,
+        1134,
+        1141
+      ],
+      "rightMarginFraction": 0.0957,
+      "topMarginFraction": 0.1651,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05149",
+      "dutchName": "Armeense meeuw",
+      "scientificName": "Larus armenicus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05149-dynamic.png",
+      "sha256": "5470dac1bdef26fb1f0a10ae9af9e3fe10b7b3f16215c26b40f820c214239eac",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        25,
+        104,
+        1102,
+        1237
+      ],
+      "rightMarginFraction": 0.0809,
+      "topMarginFraction": 0.0793,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08415",
+      "dutchName": "Arminjons stormvogel",
+      "scientificName": "Pterodroma arminjoniana",
+      "role": "primary",
+      "file": "birdnet-v3-BN08415-primary.png",
+      "sha256": "63f36e9bbf60efd459eba686af59b783ceaa518bb34ed52010b8e4b395dc689e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        31,
+        255,
+        1184,
+        1148
+      ],
+      "rightMarginFraction": 0.0558,
+      "topMarginFraction": 0.2033,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08415",
+      "dutchName": "Arminjons stormvogel",
+      "scientificName": "Pterodroma arminjoniana",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08415-dynamic.png",
+      "sha256": "1493e208634b448d0d76ce10a7c7a4067a4a2495cd019b1203e4556e997b433c",
+      "width": 1173,
+      "height": 1341,
+      "alphaBoundsAt8": [
+        41,
+        161,
+        1067,
+        1307
+      ],
+      "rightMarginFraction": 0.0904,
+      "topMarginFraction": 0.1201,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
