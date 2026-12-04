@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN01883",
+      "birdnetID": "BN01883",
+      "scientificName": "Chalcophaps longirostris",
+      "dutchName": "Australische smaragdduif",
+      "englishName": "Pacific Emerald Dove",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-826A9742",
+      "ebirdCode": "emedov3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2144,
+      "referenceURLs": [
+        "https://www.climatewatch.org.au/species/birds/sot-leg-pacific-emerald-dove"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06970",
+      "birdnetID": "BN06970",
+      "scientificName": "Oxyura australis",
+      "dutchName": "Australische stekelstaart",
+      "englishName": "Blue-billed Duck",
+      "family": "Anatidae",
+      "familyEnglish": "Ducks, Swans, and Geese",
+      "order": "Anseriformes",
+      "avibaseID": "avibase-672BA2DA",
+      "ebirdCode": "blbduc1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://australian.museum/learn/animals/birds/blue-billed-duck/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04646",
+      "birdnetID": "BN04646",
+      "scientificName": "Himantopus leucocephalus",
+      "dutchName": "Australische steltkluut",
+      "englishName": "Pied Stilt",
+      "family": "Recurvirostridae",
+      "familyEnglish": "Stilts and Avocets",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-C2830C86",
+      "ebirdCode": "piesti1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5097,
+      "referenceURLs": [
+        "https://www.nzbirdsonline.org.nz/species/pied-stilt"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06886",
+      "birdnetID": "BN06886",
+      "scientificName": "Orthonyx temminckii",
+      "dutchName": "Australische stronkloper",
+      "englishName": "Australian Logrunner",
+      "family": "Orthonychidae",
+      "familyEnglish": "Logrunners and Chowchilla",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C6BB3E17",
+      "ebirdCode": "soulog1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7569,
+      "referenceURLs": [
+        "https://birdlife.org.au/bird-profiles/australian-logrunner/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00478",
+      "birdnetID": "BN00478",
+      "scientificName": "Anas gracilis",
+      "dutchName": "Australische taling",
+      "englishName": "Grey Teal",
+      "family": "Anatidae",
+      "familyEnglish": "Ducks, Swans, and Geese",
+      "order": "Anseriformes",
+      "avibaseID": "avibase-9CBAFD8F",
+      "ebirdCode": "gretea1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 548,
+      "referenceURLs": [
+        "https://www.nzbirdsonline.org.nz/species/grey-teal"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03809",
+      "birdnetID": "BN03809",
+      "scientificName": "Falco cenchroides",
+      "dutchName": "Australische torenvalk",
+      "englishName": "Nankeen Kestrel",
+      "family": "Falconidae",
+      "familyEnglish": "Falcons and Caracaras",
+      "order": "Falconiformes",
+      "avibaseID": "avibase-A575254C",
+      "ebirdCode": "auskes1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4216,
+      "referenceURLs": [
+        "https://australian.museum/learn/animals/birds/nankeen-kestrel-falco-cenchroides/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00840",
+      "birdnetID": "BN00840",
+      "scientificName": "Ardeotis australis",
+      "dutchName": "Australische trap",
+      "englishName": "Australian Bustard",
+      "family": "Otididae",
+      "familyEnglish": "Bustards",
+      "order": "Otidiformes",
+      "avibaseID": "avibase-5D1DFB96",
+      "ebirdCode": "ausbus1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://australian.museum/learn/animals/birds/australian-bustard/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09933",
+      "birdnetID": "BN09933",
+      "scientificName": "Tanysiptera sylvia",
+      "dutchName": "Australische vlagstaartijsvogel",
+      "englishName": "Buff-breasted Paradise Kingfisher",
+      "family": "Alcedinidae",
+      "familyEnglish": "Kingfishers",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-44A15B3E",
+      "ebirdCode": "bubpak1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10631,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Buff-breasted_Paradise_Kingfisher"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01072",
+      "birdnetID": "BN01072",
+      "scientificName": "Aythya australis",
+      "dutchName": "Australische witoogeend",
+      "englishName": "Hardhead",
+      "family": "Anatidae",
+      "familyEnglish": "Ducks, Swans, and Geese",
+      "order": "Anseriformes",
+      "avibaseID": "avibase-ABEF107C",
+      "ebirdCode": "wheduc1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1219,
+      "referenceURLs": [
+        "https://birdlife.org.au/bird-profiles/hardhead/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10120",
+      "birdnetID": "BN10120",
+      "scientificName": "Threskiornis molucca",
+      "dutchName": "Australische witte ibis",
+      "englishName": "Australian White Ibis",
+      "family": "Threskiornithidae",
+      "familyEnglish": "Ibises and Spoonbills",
+      "order": "Pelecaniformes",
+      "avibaseID": "avibase-8C461E3F",
+      "ebirdCode": "ausibi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10830,
+      "referenceURLs": [
+        "https://australian.museum/learn/animals/birds/australian-white-ibis/"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN01883",
+      "Adult male Chalcophaps longirostris Pacific Emerald Dove. Stocky pigeon, warm wine-PINK head neck and underparts, GREY crown, small WHITE patch at bend of wing, brilliant metallic EMERALD GREEN back and folded wings, brown tail with darker bands. Bright red-orange bill, dark brown eyes, reddish feet. No black cap, no all green belly.",
+      "walking on a small damp rainforest leaf-litter patch with one tiny fern tip",
+      "https://www.climatewatch.org.au/species/birds/sot-leg-pacific-emerald-dove"
+    ],
+    [
+      "BN06970",
+      "Adult breeding male Oxyura australis Blue-billed Duck. Compact stiff-tailed duck, glossy BLACK head/neck, rich CHESTNUT body, dark folded wings and stiff pointed black tail. Broad scooped bright LIGHT BLUE bill, dark brown eyes, dark grey webbed feet set far back. No white cheek patch, no leathery throat lobe.",
+      "floating very low in a small isolated water vignette, stiff tail partly cocked, ripples fade wholly to transparent margins",
+      "https://australian.museum/learn/animals/birds/blue-billed-duck/"
+    ],
+    [
+      "BN04646",
+      "Adult male Himantopus leucocephalus Pied Stilt. Mainly WHITE head front of neck breast belly, BLACK back folded wings and back of HEAD/NECK. Very long slender PINK legs, long fine straight BLACK bill, red iris. Tiny body on exceptionally long legs, no black throat collar or orange bill.",
+      "standing naturally in a tiny shallow wetland puddle with two short sedges, all long legs and toes visible",
+      "https://www.nzbirdsonline.org.nz/species/pied-stilt"
+    ],
+    [
+      "BN06886",
+      "Adult male Orthonyx temminckii Australian Logrunner. Compact forest ground bird, grey sides of face, pure WHITE chin throat and breast, olive-RUFous brown upperparts cryptically barred grey and black, grey bars across folded wings, brown tail with exposed stiff shaft tips for bracing. Dark brown eye, short dark bill, powerful grey-brown feet. No orange female throat.",
+      "scratching gently through a tiny patch of rainforest leaf litter beside a small naturally isolated fallen log fragment",
+      "https://birdlife.org.au/bird-profiles/australian-logrunner/"
+    ],
+    [
+      "BN00478",
+      "Adult Anas gracilis Grey Teal. Small slender duck, pale GREY-BROWN scaled plumage overall, especially pale whitish face and throat contrasting dark brown crown, vivid CRIMSON RED iris, dark grey bill, grey-black webbed feet. Folded wings brown with subtle white-edged dark speculum. No green male head or bright chestnut flanks.",
+      "standing on tiny muddy freshwater wetland bank with one short grass tuft",
+      "https://www.nzbirdsonline.org.nz/species/grey-teal"
+    ],
+    [
+      "BN03809",
+      "Adult male nominate Falco cenchroides Nankeen Kestrel. Slender small falcon with GREYISH crown and tail, RUFous back and folded wings finely dark-spotted, black wingtips. Pale BUFF underparts with fine BLACK streaks, fine dark moustachial stripe. Grey tail with fine bars and broad black near-tip band. Dark brown eyes, yellow orbital ring cere and feet, blue-grey bill black tip. No black hobby hood.",
+      "perched on a short bare woodland branch with one small eucalyptus leaf, both wings folded",
+      "https://australian.museum/learn/animals/birds/nankeen-kestrel-falco-cenchroides/"
+    ],
+    [
+      "BN00840",
+      "Adult male Ardeotis australis Australian Bustard. Very large tall walking bird, grey-BROWN back folded wings finely dark-speckled, bold BLACK and WHITE carpal wing markings. Pale grey long neck and face, BLACK crown with slight crest and white eyebrow, subtle black lower-breast band and white belly. Dark brown eye, straight grey horn bill, long pale grey-yellow legs. No huge inflated throat display.",
+      "walking sedately head held high across tiny isolated dry grassland patch with a few small stones",
+      "https://australian.museum/learn/animals/birds/australian-bustard/"
+    ],
+    [
+      "BN09933",
+      "Adult nominate Tanysiptera sylvia Buff-breasted Paradise Kingfisher. BLUE crown and upperparts, black ear mask, warm orange-BUFF throat breast belly, WHITE patch down centre back/rump. Large RED bill, dark brown eye, reddish feet. Two extremely long WHITE central tail streamers, blue outer tail. Both wings folded. No all-white underparts, full long streamers entirely inside frame.",
+      "perched on short tropical rainforest twig with one small leaf, white streamers hang naturally fully visible",
+      "https://www.birdforum.net/opus/Buff-breasted_Paradise_Kingfisher"
+    ],
+    [
+      "BN01072",
+      "Adult male Aythya australis Hardhead White-eyed Duck. Dark chocolate BROWN head neck body and folded wings, pale off-white belly and white undertail. Prominent WHITE iris, dark slate/black bill with pale blue-grey band just before black tip, grey-black webbed feet. No blue head or white cheek patch, no crest.",
+      "resting naturally on a small freshwater shore hummock with two short sedges, both wings folded",
+      "https://birdlife.org.au/bird-profiles/hardhead/"
+    ],
+    [
+      "BN10120",
+      "Adult nonbreeding Threskiornis molucca Australian White Ibis. Mostly WHITE body folded wings, BLACK bare unfeathered head and upper neck, long BLACK slender bill curving DOWN. Black ornamental rear plumes, dark brown eye, dark grey-black legs and feet. No red bill or red face, no black shoulder cape.",
+      "walking naturally across a small damp Australian wetland grass patch with one short rush",
+      "https://australian.museum/learn/animals/birds/australian-white-ibis/"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN01883",
+      "dutchName": "Australische smaragdduif",
+      "scientificName": "Chalcophaps longirostris",
+      "role": "primary",
+      "file": "birdnet-v3-BN01883-primary.png",
+      "sha256": "cce7f103199764c5efeda80f73ddc667352466e936c7491e266bc086e7541e27",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        76,
+        218,
+        1119,
+        1105
+      ],
+      "rightMarginFraction": 0.1077,
+      "topMarginFraction": 0.1738,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01883",
+      "dutchName": "Australische smaragdduif",
+      "scientificName": "Chalcophaps longirostris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01883-dynamic.png",
+      "sha256": "48cf45071009b9c3f2e850b3995460681e75cefcd930e8e64bc093b86d56c898",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        38,
+        403,
+        935,
+        1296
+      ],
+      "rightMarginFraction": 0.0869,
+      "topMarginFraction": 0.2624,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06970",
+      "dutchName": "Australische stekelstaart",
+      "scientificName": "Oxyura australis",
+      "role": "primary",
+      "file": "birdnet-v3-BN06970-primary.png",
+      "sha256": "de94b98ebf6367c5d4ba84915fb2d25431462195c3d8b83f8eaaaca61f86dc5a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        59,
+        169,
+        1134,
+        1134
+      ],
+      "rightMarginFraction": 0.0957,
+      "topMarginFraction": 0.1348,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06970",
+      "dutchName": "Australische stekelstaart",
+      "scientificName": "Oxyura australis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06970-dynamic.png",
+      "sha256": "dde9f3ab482b8ac62da2fd0e6d4cdbf5e6c1f449e9f4d6adb1d1153c68af801c",
+      "width": 1122,
+      "height": 1402,
+      "alphaBoundsAt8": [
+        20,
+        322,
+        1086,
+        1234
+      ],
+      "rightMarginFraction": 0.0321,
+      "topMarginFraction": 0.2297,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04646",
+      "dutchName": "Australische steltkluut",
+      "scientificName": "Himantopus leucocephalus",
+      "role": "primary",
+      "file": "birdnet-v3-BN04646-primary.png",
+      "sha256": "7e1bc360fd1a9228bc7f206e64c33057e0d891cf858e575e0ad95140783c9a2b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        170,
+        126,
+        1017,
+        1159
+      ],
+      "rightMarginFraction": 0.189,
+      "topMarginFraction": 0.1005,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04646",
+      "dutchName": "Australische steltkluut",
+      "scientificName": "Himantopus leucocephalus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04646-dynamic.png",
+      "sha256": "110ed19de5b1ed7428445d1afa094be95f6691202da01927f7a68b3f1851feff",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        85,
+        206,
+        858,
+        1412
+      ],
+      "rightMarginFraction": 0.1621,
+      "topMarginFraction": 0.1341,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06886",
+      "dutchName": "Australische stronkloper",
+      "scientificName": "Orthonyx temminckii",
+      "role": "primary",
+      "file": "birdnet-v3-BN06886-primary.png",
+      "sha256": "fcd4c3ab2bf450dbe9c8a36ea1ba849b00f7a66e5c6ff3b09de857ca5b1d0e7b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        72,
+        212,
+        1110,
+        1089
+      ],
+      "rightMarginFraction": 0.1148,
+      "topMarginFraction": 0.1691,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06886",
+      "dutchName": "Australische stronkloper",
+      "scientificName": "Orthonyx temminckii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06886-dynamic.png",
+      "sha256": "8637eea4fdf38ced356e58216d4a6dd113d10290960c197091d12ed156255936",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        41,
+        388,
+        1063,
+        1215
+      ],
+      "rightMarginFraction": 0.0716,
+      "topMarginFraction": 0.2824,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00478",
+      "dutchName": "Australische taling",
+      "scientificName": "Anas gracilis",
+      "role": "primary",
+      "file": "birdnet-v3-BN00478-primary.png",
+      "sha256": "908096ae0307f49148ca46dff3e92acc8087b358beee70f907a5aa75abe75b4f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        50,
+        204,
+        1123,
+        1106
+      ],
+      "rightMarginFraction": 0.1045,
+      "topMarginFraction": 0.1627,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00478",
+      "dutchName": "Australische taling",
+      "scientificName": "Anas gracilis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00478-dynamic.png",
+      "sha256": "b6573aa0be96aeb2a601fab1fdc43d1548233e115a207bc3cf636383a183c376",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        53,
+        159,
+        1047,
+        1284
+      ],
+      "rightMarginFraction": 0.0856,
+      "topMarginFraction": 0.1157,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03809",
+      "dutchName": "Australische torenvalk",
+      "scientificName": "Falco cenchroides",
+      "role": "primary",
+      "file": "birdnet-v3-BN03809-primary.png",
+      "sha256": "99ffbb7b3e808fc64fd95679cdbd4f05ad26311ece9f9985f01dda0423c2ad28",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        117,
+        162,
+        1009,
+        1148
+      ],
+      "rightMarginFraction": 0.1954,
+      "topMarginFraction": 0.1292,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03809",
+      "dutchName": "Australische torenvalk",
+      "scientificName": "Falco cenchroides",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03809-dynamic.png",
+      "sha256": "5ab240f5b8a13d40cb46b7c923fb3b27fc8b90cd87b9371ae1001f94e512e1f0",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        83,
+        186,
+        828,
+        1446
+      ],
+      "rightMarginFraction": 0.1914,
+      "topMarginFraction": 0.1211,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00840",
+      "dutchName": "Australische trap",
+      "scientificName": "Ardeotis australis",
+      "role": "primary",
+      "file": "birdnet-v3-BN00840-primary.png",
+      "sha256": "9e943ad1a90b4bb824abceca4d604755b55077f171faef29662389fc7d23f814",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        107,
+        82,
+        1004,
+        1174
+      ],
+      "rightMarginFraction": 0.1994,
+      "topMarginFraction": 0.0654,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00840",
+      "dutchName": "Australische trap",
+      "scientificName": "Ardeotis australis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00840-dynamic.png",
+      "sha256": "1f8f3f9c4e4c7a6e00fbc4cf0043039ea664294e596ab00b4a436d0b9f167524",
+      "width": 1104,
+      "height": 1425,
+      "alphaBoundsAt8": [
+        80,
+        140,
+        954,
+        1346
+      ],
+      "rightMarginFraction": 0.1359,
+      "topMarginFraction": 0.0982,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09933",
+      "dutchName": "Australische vlagstaartijsvogel",
+      "scientificName": "Tanysiptera sylvia",
+      "role": "primary",
+      "file": "birdnet-v3-BN09933-primary.png",
+      "sha256": "39c6abcf2096c83a3e597fe952675c572f067602e7f8365115b1e6f81e4f43f2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        165,
+        127,
+        1025,
+        1200
+      ],
+      "rightMarginFraction": 0.1826,
+      "topMarginFraction": 0.1013,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09933",
+      "dutchName": "Australische vlagstaartijsvogel",
+      "scientificName": "Tanysiptera sylvia",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09933-dynamic.png",
+      "sha256": "9c1405e6ab5a6bb9ce5ba7d3f7e757dbd55f6f3cb77d69ef17c7ff9860b7ae4f",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        103,
+        129,
+        775,
+        1485
+      ],
+      "rightMarginFraction": 0.2432,
+      "topMarginFraction": 0.084,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01072",
+      "dutchName": "Australische witoogeend",
+      "scientificName": "Aythya australis",
+      "role": "primary",
+      "file": "birdnet-v3-BN01072-primary.png",
+      "sha256": "20b01432a49a6b2192c734611e58e454fbd33a3ffd421c33bf3065e1c53fcc2b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        43,
+        200,
+        1098,
+        1135
+      ],
+      "rightMarginFraction": 0.1244,
+      "topMarginFraction": 0.1595,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01072",
+      "dutchName": "Australische witoogeend",
+      "scientificName": "Aythya australis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01072-dynamic.png",
+      "sha256": "72ee204f0ccb8f5772b90b6febc613f1a59680ce7bc3e4818c5483debfd7c9d9",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        26,
+        181,
+        1055,
+        1248
+      ],
+      "rightMarginFraction": 0.0786,
+      "topMarginFraction": 0.1317,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10120",
+      "dutchName": "Australische witte ibis",
+      "scientificName": "Threskiornis molucca",
+      "role": "primary",
+      "file": "birdnet-v3-BN10120-primary.png",
+      "sha256": "f42574dbf6f8a6d7736f6ff6f56e4efee1cd906d4f1266f13800eda34db1cd08",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        115,
+        206,
+        1072,
+        1160
+      ],
+      "rightMarginFraction": 0.1451,
+      "topMarginFraction": 0.1643,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10120",
+      "dutchName": "Australische witte ibis",
+      "scientificName": "Threskiornis molucca",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10120-dynamic.png",
+      "sha256": "255abb42abd65aa697dad712f6b7bd13f25e5d355d11ff65c3c11ecb76fa386a",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        49,
+        302,
+        919,
+        1320
+      ],
+      "rightMarginFraction": 0.1025,
+      "topMarginFraction": 0.1966,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
