@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN06107",
+      "birdnetID": "BN06107",
+      "scientificName": "Montecincla meridionalis",
+      "dutchName": "Ashambulijstergaai",
+      "englishName": "Ashambu Laughingthrush",
+      "family": "Leiothrichidae",
+      "familyEnglish": "Laughingthrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-9D9DBBDC",
+      "ebirdCode": "kerlau3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6705,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Ashambu_Laughingthrush"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07670",
+      "birdnetID": "BN07670",
+      "scientificName": "Pica asirensis",
+      "dutchName": "Asirekster",
+      "englishName": "Asir Magpie",
+      "family": "Corvidae",
+      "familyEnglish": "Crows, Jays, and Magpies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-381534F5",
+      "ebirdCode": "eurmag5",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8378,
+      "referenceURLs": [
+        "https://osme.org/wp-content/uploads/2023/07/Update-on-the-status-and-occurrence-of-Arabian-Magpie-Pica-pica-asirensis-in-Saudi-Arabia.pdf"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05600",
+      "birdnetID": "BN05600",
+      "scientificName": "Malaconotus lagdeni",
+      "dutchName": "Asjantiklauwier",
+      "englishName": "Lagden's Bushshrike",
+      "family": "Malaconotidae",
+      "familyEnglish": "Bushshrikes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-ADFACA26",
+      "ebirdCode": "lagbus1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6191,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Lagden%27s_Bushshrike"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06456",
+      "birdnetID": "BN06456",
+      "scientificName": "Napothera malacoptila",
+      "dutchName": "Assamdwergkruiplijster",
+      "englishName": "Long-billed Wren-Babbler",
+      "family": "Pellorneidae",
+      "familyEnglish": "Ground Babblers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-9293E8A9",
+      "ebirdCode": "lbwbab1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7022,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Long-billed_Wren-Babbler"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10337",
+      "birdnetID": "BN10337",
+      "scientificName": "Trochalopteron chrysopterum",
+      "dutchName": "Assamlijstergaai",
+      "englishName": "Assam Laughingthrush",
+      "family": "Leiothrichidae",
+      "familyEnglish": "Laughingthrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-3467E0CF",
+      "ebirdCode": "asslau1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11043,
+      "referenceURLs": [
+        "https://en.wikisource.org/wiki/The_Fauna_of_British_India%2C_including_Ceylon_and_Burma/Birds/Order_Passeres/Family_Timaliid%C3%A6/Subfamily_Timaliin%C3%A6/Genus_Trochalopterum"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08907",
+      "birdnetID": "BN08907",
+      "scientificName": "Rhodopis vesper",
+      "dutchName": "Atacamakolibrie",
+      "englishName": "Oasis Hummingbird",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-D3AA7BB0",
+      "ebirdCode": "oashum1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9641,
+      "referenceURLs": [
+        "https://www.peruaves.org/trochilidae/oasis-hummingbird-rhodopis-vesper/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00016",
+      "birdnetID": "BN00016",
+      "scientificName": "Acanthiza katherina",
+      "dutchName": "Athertondoornsnavel",
+      "englishName": "Mountain Thornbill",
+      "family": "Acanthizidae",
+      "familyEnglish": "Gerygones, Thornbills, Scrubwrens, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-E60E9E28",
+      "ebirdCode": "moutho1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 15,
+      "referenceURLs": [
+        "https://manins.net.au/birds/mountain_thornbill/index.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09222",
+      "birdnetID": "BN09222",
+      "scientificName": "Sericornis keri",
+      "dutchName": "Athertonstruiksluiper",
+      "englishName": "Atherton Scrubwren",
+      "family": "Acanthizidae",
+      "familyEnglish": "Gerygones, Thornbills, Scrubwrens, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C3631CAD",
+      "ebirdCode": "athscr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9984,
+      "referenceURLs": [
+        "https://www.mdahlem.net/birds/17/athscrwr.php"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00158",
+      "birdnetID": "BN00158",
+      "scientificName": "Aerodramus sawtelli",
+      "dutchName": "Atiusalangaan",
+      "englishName": "Atiu Swiftlet",
+      "family": "Apodidae",
+      "familyEnglish": "Swifts",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-C6C43CDC",
+      "ebirdCode": "atiswi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 175,
+      "referenceURLs": [
+        "https://www.naturalheritage.gov.ck/species/8265-aerodramus-sawtelli"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08632",
+      "birdnetID": "BN08632",
+      "scientificName": "Pycnonotus snouckaerti",
+      "dutchName": "Atjehbuulbuul",
+      "englishName": "Aceh Bulbul",
+      "family": "Pycnonotidae",
+      "familyEnglish": "Bulbuls",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B4BD2218",
+      "ebirdCode": "orsbul2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.orientalbirdclub.org/s/Orange-spotted-Bulbul.pdf"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN06107",
+      "Adult Montecincla meridionalis Ashambu Laughingthrush. Dull olive-brown upperparts, grey-brown crown, short WHITE eyebrow above narrow brown eyestripe, grey cheeks. White throat and breast finely streaked GREY, white belly, rusty CHESTNUT flanks and vent. Dark bill and brown eyes, grey-pink legs. No huge white brow or solid grey bib.",
+      "standing on a short mossy shola-forest branch with one small leaf",
+      "https://www.birdforum.net/opus/Ashambu_Laughingthrush"
+    ],
+    [
+      "BN07670",
+      "Adult Pica asirensis Asir Magpie. BLACK head neck breast back and RUMP, WHITE belly and flanks and some white scapulars/shoulder. Blue-purple-bronze subdued iridescence on black wings and tail. Tail noticeably SHORTER than Eurasian magpie but still long. Large stout black bill, dark eye, strong black feet. No white rump.",
+      "perched on a short Arabian juniper branch with tiny foliage",
+      "https://osme.org/wp-content/uploads/2023/07/Update-on-the-status-and-occurrence-of-Arabian-Magpie-Pica-pica-asirensis-in-Saudi-Arabia.pdf"
+    ],
+    [
+      "BN05600",
+      "Adult nominate Malaconotus lagdeni Lagden's Bushshrike, West African form. Stocky olive GREEN upperparts, all dark GREY head, pale creamy iris, heavy hooked BLACK bill. Yellow underparts with warm ORANGE wash on throat and breast, blackish folded wing coverts edged yellow; olive tail with yellowish tip. Blue-grey feet.",
+      "short leafy highland forest branch in a natural alert stance",
+      "https://www.birdforum.net/opus/Lagden%27s_Bushshrike"
+    ],
+    [
+      "BN06456",
+      "Adult Napothera malacoptila Long-billed Wren-Babbler. Tiny almost TAILLESS plump streaky BROWN bird, very long slightly downward curved dark bill. Brown head with tiny buff shaft streaks and fine black scaling. Brown back with long buff shaft streaks, plain fluffy brown rump. Chestnut-brown folded wings and tiny tail. Buff throat, dark brown moustachial and malar markings; brown breast belly with buff-white narrow shaft streaks. Brown eye, dusky grey-pink legs. Not a cupwing with short bill.",
+      "walking on a small patch of Himalayan damp leaf litter and one fern tip",
+      "https://www.birdforum.net/opus/Long-billed_Wren-Babbler"
+    ],
+    [
+      "BN10337",
+      "Adult nominate Trochalopteron chrysopterum Assam Laughingthrush. Dark rufous-brown crown and back, black lores and face sides, white cheeks and conspicuous WHITE rear-ear patch, black chin. Rufous-brown neck throat breast and belly with pale grey edges on upper breast/back. Folded wings golden YELLOW over slate blue with dark flights; yellow-washed slate-blue tail. Blackish bill, brown eye, dusky legs. No white crown or blue head.",
+      "perched on a short mossy bamboo-forest branch with a few small leaves",
+      "https://en.wikisource.org/wiki/The_Fauna_of_British_India%2C_including_Ceylon_and_Burma/Birds/Order_Passeres/Family_Timaliid%C3%A6/Subfamily_Timaliin%C3%A6/Genus_Trochalopterum"
+    ],
+    [
+      "BN08907",
+      "Adult male nominate Rhodopis vesper Oasis Hummingbird. Olive bright GREEN upperparts, CINNAMON RUFous lower back and rump, WHITE belly. Iridescent violet PURPLE throat gorget with light BLUE border. Long deeply forked dark tail. Very long slender BLACK bill about head-and-body length, slightly downcurved. Dark eyes, tiny black feet. No red throat. BOTH wings FOLDED, not flying.",
+      "perched on a short desert-flowering twig with two tiny flowers; long forked tail fully visible",
+      "https://www.peruaves.org/trochilidae/oasis-hummingbird-rhodopis-vesper/"
+    ],
+    [
+      "BN00016",
+      "Adult Acanthiza katherina Mountain Thornbill. Tiny brown bird, olive-brown upperparts, fine CREAM scalloping on forehead, pale grey-buff underparts with faint fine breast streaks. YELLOWISH WHITE iris, short fine dark bill, grey legs. Not red-eyed brown thornbill, no bright yellow rump.",
+      "short wet-tropical mountain-forest twig with one small leaf",
+      "https://manins.net.au/birds/mountain_thornbill/index.html"
+    ],
+    [
+      "BN09222",
+      "Adult Sericornis keri Atherton Scrubwren. Brown cap, grey-brown back, dark grey folded wing coverts and brown flight feathers, front yellow-grey to BUFF. ORANGE iris, relatively long straight BLACK bill, grey-pink legs feet. Subtle facial contrast, no bold white eyebrow.",
+      "standing on a tiny mossy root among two rainforest fallen leaves",
+      "https://www.mdahlem.net/birds/17/athscrwr.php"
+    ],
+    [
+      "BN00158",
+      "Adult Aerodramus sawtelli Atiu Swiftlet. Sooty BROWN blackish upperparts, paler brown-grey below, distinct PALE GREY RUMP band. Long pointed wings naturally folded along sides, short tail, tiny dark bill, dark eyes and tiny black clinging feet. No white belly or red throat. Natural vertical clinging posture rather than perching horizontally.",
+      "clinging vertically to a small isolated cave limestone fragment, both folded wings and short tail fully inside canvas",
+      "https://www.naturalheritage.gov.ck/species/8265-aerodramus-sawtelli"
+    ],
+    [
+      "BN08632",
+      "Adult Pycnonotus snouckaerti Aceh Bulbul. Uniform SLATE-GREY plumage with fine frosty feather edges, grey-brown lower breast and belly; conspicuous bright ORANGE-RED supraloral tuft above base of bill, on each side before eyes. Slight dark crown crest, long dark grey-brown tail, smallish black bill, dark brown eye and blackish feet. No huge yellow belly or white cheek patch.",
+      "short Sumatran montane forest twig with one small leaf",
+      "https://www.orientalbirdclub.org/s/Orange-spotted-Bulbul.pdf"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN06107",
+      "dutchName": "Ashambulijstergaai",
+      "scientificName": "Montecincla meridionalis",
+      "role": "primary",
+      "file": "birdnet-v3-BN06107-primary.png",
+      "sha256": "05fc5e80fdf7b454edf1bc33f04ca7e444e22d94b0bffa6db7960496ac918164",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        104,
+        279,
+        1097,
+        1118
+      ],
+      "rightMarginFraction": 0.1252,
+      "topMarginFraction": 0.2225,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06107",
+      "dutchName": "Ashambulijstergaai",
+      "scientificName": "Montecincla meridionalis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06107-dynamic.png",
+      "sha256": "f67b23093298e0bb6a4fc4cc21a3a9df1cbfe6b00e52fd148ff30bfce22e3100",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        63,
+        267,
+        991,
+        1304
+      ],
+      "rightMarginFraction": 0.1345,
+      "topMarginFraction": 0.1943,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07670",
+      "dutchName": "Asirekster",
+      "scientificName": "Pica asirensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN07670-primary.png",
+      "sha256": "15ede041cba0dc815df75f8fc2f74accc09b4da9494fb1f3daec5cd49b0ec4d1",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        135,
+        211,
+        1132,
+        1078
+      ],
+      "rightMarginFraction": 0.0973,
+      "topMarginFraction": 0.1683,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07670",
+      "dutchName": "Asirekster",
+      "scientificName": "Pica asirensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07670-dynamic.png",
+      "sha256": "0de8fc8a6c1c800fa34f4afe9b07fdafcfbb80c25f2339c3311883d636a25b15",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        67,
+        219,
+        901,
+        1362
+      ],
+      "rightMarginFraction": 0.1201,
+      "topMarginFraction": 0.1426,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05600",
+      "dutchName": "Asjantiklauwier",
+      "scientificName": "Malaconotus lagdeni",
+      "role": "primary",
+      "file": "birdnet-v3-BN05600-primary.png",
+      "sha256": "babca585a5bc43fe39e1d681589ff21230c059cd8503e05cb35325b4e8d6221d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        102,
+        216,
+        1155,
+        1123
+      ],
+      "rightMarginFraction": 0.0789,
+      "topMarginFraction": 0.1722,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05600",
+      "dutchName": "Asjantiklauwier",
+      "scientificName": "Malaconotus lagdeni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05600-dynamic.png",
+      "sha256": "b1ec5dd4e4ada956e2b501dba673494bd8f0ae3092e78c3b7c4e34aac58975a7",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        44,
+        238,
+        918,
+        1378
+      ],
+      "rightMarginFraction": 0.1035,
+      "topMarginFraction": 0.1549,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06456",
+      "dutchName": "Assamdwergkruiplijster",
+      "scientificName": "Napothera malacoptila",
+      "role": "primary",
+      "file": "birdnet-v3-BN06456-primary.png",
+      "sha256": "c50acb62ffb08c5adea3587646814779a4ddc6ec53629688528223d30a2c0ecd",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        103,
+        162,
+        1169,
+        1139
+      ],
+      "rightMarginFraction": 0.0678,
+      "topMarginFraction": 0.1292,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06456",
+      "dutchName": "Assamdwergkruiplijster",
+      "scientificName": "Napothera malacoptila",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06456-dynamic.png",
+      "sha256": "e7f91d07f3c74fbb28b470a8cefb456e4ad56ac08d1b8aaa91b731581cc13684",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        51,
+        353,
+        961,
+        1328
+      ],
+      "rightMarginFraction": 0.0615,
+      "topMarginFraction": 0.2298,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10337",
+      "dutchName": "Assamlijstergaai",
+      "scientificName": "Trochalopteron chrysopterum",
+      "role": "primary",
+      "file": "birdnet-v3-BN10337-primary.png",
+      "sha256": "53d11c193dc827254509770f44d03699eb2766c6805f32159c5b95f5cd717d3c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        116,
+        263,
+        1145,
+        1118
+      ],
+      "rightMarginFraction": 0.0869,
+      "topMarginFraction": 0.2097,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10337",
+      "dutchName": "Assamlijstergaai",
+      "scientificName": "Trochalopteron chrysopterum",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10337-dynamic.png",
+      "sha256": "71c1b442784b379b9dd73e703a7a2369f70746997b1d2a0c209eff763eb51750",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        60,
+        252,
+        992,
+        1314
+      ],
+      "rightMarginFraction": 0.0866,
+      "topMarginFraction": 0.174,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08907",
+      "dutchName": "Atacamakolibrie",
+      "scientificName": "Rhodopis vesper",
+      "role": "primary",
+      "file": "birdnet-v3-BN08907-primary.png",
+      "sha256": "964c82990119c274247290f658cb4058508e904ee4e709969528ffb0035afc2c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        97,
+        253,
+        1190,
+        1158
+      ],
+      "rightMarginFraction": 0.051,
+      "topMarginFraction": 0.2018,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08907",
+      "dutchName": "Atacamakolibrie",
+      "scientificName": "Rhodopis vesper",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08907-dynamic.png",
+      "sha256": "68bd525d807955d732f3534add06acbd620ff4d4c6afb148976e444c0d3a349c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        66,
+        189,
+        971,
+        1358
+      ],
+      "rightMarginFraction": 0.0518,
+      "topMarginFraction": 0.123,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00016",
+      "dutchName": "Athertondoornsnavel",
+      "scientificName": "Acanthiza katherina",
+      "role": "primary",
+      "file": "birdnet-v3-BN00016-primary.png",
+      "sha256": "898e556b9c80db1bfa9ea0b79c27e9821045687e5a457e521f485db21384056c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        107,
+        227,
+        1075,
+        1057
+      ],
+      "rightMarginFraction": 0.1427,
+      "topMarginFraction": 0.181,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00016",
+      "dutchName": "Athertondoornsnavel",
+      "scientificName": "Acanthiza katherina",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00016-dynamic.png",
+      "sha256": "32c7a4db80e7bd093764604ab091fdb7b8b47aa5184eb4ae60cd53698ebb9ef1",
+      "width": 1102,
+      "height": 1428,
+      "alphaBoundsAt8": [
+        68,
+        343,
+        958,
+        1224
+      ],
+      "rightMarginFraction": 0.1307,
+      "topMarginFraction": 0.2402,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09222",
+      "dutchName": "Athertonstruiksluiper",
+      "scientificName": "Sericornis keri",
+      "role": "primary",
+      "file": "birdnet-v3-BN09222-primary.png",
+      "sha256": "1b23b27e32621c13f4fe759145139ba5aa31e8f513873931ee916efbf3e053e6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        107,
+        244,
+        1121,
+        1106
+      ],
+      "rightMarginFraction": 0.1061,
+      "topMarginFraction": 0.1946,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09222",
+      "dutchName": "Athertonstruiksluiper",
+      "scientificName": "Sericornis keri",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09222-dynamic.png",
+      "sha256": "a34cc07ee9b4a61ef239356d91c924f4ba45b3f0dc9b8537d877bcfbad54575f",
+      "width": 1064,
+      "height": 1478,
+      "alphaBoundsAt8": [
+        49,
+        262,
+        999,
+        1395
+      ],
+      "rightMarginFraction": 0.0611,
+      "topMarginFraction": 0.1773,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00158",
+      "dutchName": "Atiusalangaan",
+      "scientificName": "Aerodramus sawtelli",
+      "role": "primary",
+      "file": "birdnet-v3-BN00158-primary.png",
+      "sha256": "04656cc959e0e8d9d7e7cfc67b32a25168b314b01ec569102ab044bfcfd57416",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        382,
+        108,
+        874,
+        1179
+      ],
+      "rightMarginFraction": 0.303,
+      "topMarginFraction": 0.0861,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00158",
+      "dutchName": "Atiusalangaan",
+      "scientificName": "Aerodramus sawtelli",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00158-dynamic.png",
+      "sha256": "e0fb0611e3d8cf9bf3087ca216b758819afdfd5d7717b932d60a02058ad874bd",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        218,
+        157,
+        752,
+        1391
+      ],
+      "rightMarginFraction": 0.2656,
+      "topMarginFraction": 0.1022,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08632",
+      "dutchName": "Atjehbuulbuul",
+      "scientificName": "Pycnonotus snouckaerti",
+      "role": "primary",
+      "file": "birdnet-v3-BN08632-primary.png",
+      "sha256": "029dc9609a26caf6b44038ac815786d1314c4f46ec55211b659e3f49dd3c7b24",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        113,
+        191,
+        1112,
+        1126
+      ],
+      "rightMarginFraction": 0.1132,
+      "topMarginFraction": 0.1523,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08632",
+      "dutchName": "Atjehbuulbuul",
+      "scientificName": "Pycnonotus snouckaerti",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08632-dynamic.png",
+      "sha256": "268083cc71cb11dea093a36a59043286aeb2fdccea7383df0189a068f997ce88",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        62,
+        174,
+        934,
+        1439
+      ],
+      "rightMarginFraction": 0.0879,
+      "topMarginFraction": 0.1133,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
