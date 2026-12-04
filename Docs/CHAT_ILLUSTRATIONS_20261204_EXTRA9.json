@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN05918",
+      "birdnetID": "BN05918",
+      "scientificName": "Merops cyanophrys",
+      "dutchName": "Arabische kleine groene bijeneter",
+      "englishName": "Arabian Green Bee-eater",
+      "family": "Meropidae",
+      "familyEnglish": "Bee-eaters",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-681DC913",
+      "ebirdCode": "grnbee2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6493,
+      "referenceURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/f/f3/A_monograph_of_the_Meropidae%2C_or_family_of_the_bee-eaters_%28IA_monographmeropi00dres%29.pdf"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03570",
+      "birdnetID": "BN03570",
+      "scientificName": "Eremalauda eremodites",
+      "dutchName": "Arabische leeuwerik",
+      "englishName": "Arabian Lark",
+      "family": "Alaudidae",
+      "familyEnglish": "Larks",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-3C6A0512",
+      "ebirdCode": "dunlar4",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3971,
+      "referenceURLs": [
+        "https://www.vorstman.com/vogelgids_namo/en/species/arabian-lark.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02867",
+      "birdnetID": "BN02867",
+      "scientificName": "Curruca buryi",
+      "dutchName": "Arabische meeszanger",
+      "englishName": "Yemen Warbler",
+      "family": "Sylviidae",
+      "familyEnglish": "Sylviid Warblers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-40A82395",
+      "ebirdCode": "yemwar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3167,
+      "referenceURLs": [
+        "https://www.vorstman.com/vogelgids_namo/en/species/yemen-warbler.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01259",
+      "birdnetID": "BN01259",
+      "scientificName": "Bubo milesi",
+      "dutchName": "Arabische oehoe",
+      "englishName": "Arabian Eagle-Owl",
+      "family": "Strigidae",
+      "familyEnglish": "Owls",
+      "order": "Strigiformes",
+      "avibaseID": "avibase-A2234987",
+      "ebirdCode": "speowl2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1467,
+      "referenceURLs": [
+        "https://birdforum.net/opus/Arabian_Eagle-Owl"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03123",
+      "birdnetID": "BN03123",
+      "scientificName": "Dendrocoptes dorae",
+      "dutchName": "Arabische specht",
+      "englishName": "Arabian Woodpecker",
+      "family": "Picidae",
+      "familyEnglish": "Woodpeckers",
+      "order": "Piciformes",
+      "avibaseID": "avibase-0093A624",
+      "ebirdCode": "arawoo1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3441,
+      "referenceURLs": [
+        "https://www.vorstman.com/vogelgids_namo/en/species/arabian-woodpecker.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00292",
+      "birdnetID": "BN00292",
+      "scientificName": "Alectoris melanocephala",
+      "dutchName": "Arabische steenpatrijs",
+      "englishName": "Arabian Partridge",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-083811EB",
+      "ebirdCode": "arapar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 311,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Arabian_partridge"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09568",
+      "birdnetID": "BN09568",
+      "scientificName": "Sterna repressa",
+      "dutchName": "Arabische stern",
+      "englishName": "White-cheeked Tern",
+      "family": "Laridae",
+      "familyEnglish": "Skimmers, Noddies, Terns, and Gulls",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-CF5C013D",
+      "ebirdCode": "whcter1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10326,
+      "referenceURLs": [
+        "https://www.vorstman.com/vogelgids_namo/en/species/white-cheeked-tern.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06755",
+      "birdnetID": "BN06755",
+      "scientificName": "Oenanthe lugentoides",
+      "dutchName": "Arabische tapuit",
+      "englishName": "Arabian Wheatear",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-3CA06BE3",
+      "ebirdCode": "mouwhe5",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7405,
+      "referenceURLs": [
+        "https://www.vorstman.com/vogelgids_namo/en/species/arabian-wheatear.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00839",
+      "birdnetID": "BN00839",
+      "scientificName": "Ardeotis arabs",
+      "dutchName": "Arabische trap",
+      "englishName": "Arabian Bustard",
+      "family": "Otididae",
+      "familyEnglish": "Bustards",
+      "order": "Otidiformes",
+      "avibaseID": "avibase-6A394479",
+      "ebirdCode": "arabus1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.vorstman.com/vogelgids_namo/en/species/arabian-bustard.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00393",
+      "birdnetID": "BN00393",
+      "scientificName": "Ammoperdix heyi",
+      "dutchName": "Arabische woestijnpatrijs",
+      "englishName": "Sand Partridge",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-CD83E49E",
+      "ebirdCode": "sanpar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 455,
+      "referenceURLs": [
+        "https://bris.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?cat=TAB_DESCRIPTION&id=112284"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN05918",
+      "Adult nominate Merops cyanophrys. Small grass-green bee-eater with coppery sheen on folded wings and tail, blue frontal band and broad BLUE eyebrow, black mask through eye, rich BLUE cheeks chin throat bordered below by narrow black gorget. Green underside, short central tail streamers about 2–3cm, fine long gently downcurved black bill, red-brown iris, small grey-brown feet. No rufous crown or yellow throat.",
+      "Perched on a short dry wadi twig with a tiny acacia leaf.",
+      "https://upload.wikimedia.org/wikipedia/commons/f/f3/A_monograph_of_the_Meropidae%2C_or_family_of_the_bee-eaters_%28IA_monographmeropi00dres%29.pdf"
+    ],
+    [
+      "BN03570",
+      "Adult Eremalauda eremodites. Stocky sandy lark, large rounded head without crest, heavy pale pinkish-horn conical bill. Sandy grey-brown upperparts, crown and nape densely dark-streaked, whitish eye-ring, dark postocular line and small dark tear-drop below eye. Whitish buff-washed underside with fine breast-side streaks. Fairly short dark tail, brown eye, pale flesh-brown legs.",
+      "Walking on a very small isolated desert gravel fragment beside two grass shoots.",
+      "https://www.vorstman.com/vogelgids_namo/en/species/arabian-lark.html"
+    ],
+    [
+      "BN02867",
+      "Adult Curruca buryi. Large long-tailed warbler, dark grey-brown back, slightly darker grey-brown head WITHOUT black hood. Off-white underside with grey-brown flanks and warm ochre-brown undertail coverts. Long dark tail with white outer edges and tips, short rounded folded wings. Pale yellowish iris, long slightly downcurved grey-black bill with paler lower base, grey feet.",
+      "Clambering naturally on a short Arabian juniper twig, both wings folded.",
+      "https://www.vorstman.com/vogelgids_namo/en/species/yemen-warbler.html"
+    ],
+    [
+      "BN01259",
+      "Adult Bubo milesi. Medium eagle-owl, prominent ear tufts, bright YELLOW eyes. Dusky grey-brown upperparts finely mottled buff and white; off-white buff underparts densely barred brown. Pale facial discs with thin dark bars and black rim. Dark horn hooked bill, feathered legs, strong pale grey toes. Smaller darker toned than Pharaoh Eagle-Owl, no orange eyes.",
+      "Resting on a naturally edged small Arabian rocky ledge fragment.",
+      "https://birdforum.net/opus/Arabian_Eagle-Owl"
+    ],
+    [
+      "BN03123",
+      "Adult male Dendrocoptes dorae. Small olive-brown woodpecker with grey-brown head and back, subtle pale streaks, dark wings and stiff tail narrowly barred and spotted white. Small RED NAPE patch, no extensive red cap. Pale buff-grey underside with small orange-red central belly patch, pale face faint dark eye/malar lines. Fairly short straight grey bill, brown eye, grey zygodactyl feet.",
+      "Climbing a short diagonal deadwood fragment that ends naturally above and below inside canvas.",
+      "https://www.vorstman.com/vogelgids_namo/en/species/arabian-woodpecker.html"
+    ],
+    [
+      "BN00292",
+      "Adult male Alectoris melanocephala. Large rounded partridge. BLACK crown and nape, broad WHITE eyebrow, white chin and upper throat bounded by narrow black line from bill below eye down to V-shaped neck collar. Pale brown neck sides, blue-grey body wings tail, strong black/chestnut/buff flank barring. Pink-red bill and feet, brown eye, modest tarsal knob.",
+      "Walking on a tiny isolated rocky Arabian grass-slope fragment.",
+      "https://en.wikipedia.org/wiki/Arabian_partridge"
+    ],
+    [
+      "BN09568",
+      "Adult breeding Sterna repressa. Slender tern, BLACK cap, sharply defined WHITE cheek stripe, uniformly dark slate-grey throat breast belly mantle rump and forked tail. No white rump or white belly. Long fine dark RED bill with blackish tip, red short legs and webbed feet, black eye, long narrow folded wings.",
+      "Resting on a tiny isolated coral-sand fragment beside a small shell.",
+      "https://www.vorstman.com/vogelgids_namo/en/species/white-cheeked-tern.html"
+    ],
+    [
+      "BN06755",
+      "Adult male nominate Oenanthe lugentoides. Black face throat upper breast mantle wings, dark grey-brown crown lightly pale-streaked NEVER white crown. White belly and rump, orange-buff undertail. Tail white with black central feathers and black terminal band, inverted T pattern. Fine black bill, dark eye, black legs.",
+      "Standing on a small naturally edged Arabian mountain rock fragment.",
+      "https://www.vorstman.com/vogelgids_namo/en/species/arabian-wheatear.html"
+    ],
+    [
+      "BN00839",
+      "Adult male nominate Ardeotis arabs. Tall elegant bustard with long slender pale grey finely vermiculated neck, sandy-brown intricately mottled back wings tail, WHITE belly. Small pale head with dark crown and dark eye-line, pale brow, no long black neck-side stripe. Long pale yellowish-grey legs with THREE forward toes, no hind toe. Long pale horn bill, yellowish eye. Natural walking posture.",
+      "Walking on a very small isolated sandy grassland fragment with two dry grasses.",
+      "https://www.vorstman.com/vogelgids_namo/en/species/arabian-bustard.html"
+    ],
+    [
+      "BN00393",
+      "Adult male Ammoperdix heyi. Small round sand partridge. Pinkish sandy-buff body, grey head with small white supraloral spot and larger WHITE EAR patch behind eye. Grey-brown throat neck sides, finely brown-mottled back, flanks striped chestnut buff black. Short tail with reddish outer feathers. Orange-pink bill and feet, brown eye. No black forehead band.",
+      "Walking on a tiny naturally edged desert scree fragment, both wings folded.",
+      "https://bris.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?cat=TAB_DESCRIPTION&id=112284"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN05918",
+      "dutchName": "Arabische kleine groene bijeneter",
+      "scientificName": "Merops cyanophrys",
+      "role": "primary",
+      "file": "birdnet-v3-BN05918-primary.png",
+      "sha256": "ad5d240a43683754ad8a5c1f148ed2cc3593ed2a24b8713d95dff24e67690b21",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        56,
+        159,
+        1202,
+        1179
+      ],
+      "rightMarginFraction": 0.0415,
+      "topMarginFraction": 0.1268,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05918",
+      "dutchName": "Arabische kleine groene bijeneter",
+      "scientificName": "Merops cyanophrys",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05918-dynamic.png",
+      "sha256": "3862d75f2ff38802b8c4a682612fa00cf086df16f17c1bc9f9b46854ee5d2627",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        48,
+        169,
+        942,
+        1454
+      ],
+      "rightMarginFraction": 0.0801,
+      "topMarginFraction": 0.11,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03570",
+      "dutchName": "Arabische leeuwerik",
+      "scientificName": "Eremalauda eremodites",
+      "role": "primary",
+      "file": "birdnet-v3-BN03570-primary.png",
+      "sha256": "51c46f8519f8553aed6829615eb531bb304eaace32e94ec7dcb11aeee348a8c2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        49,
+        133,
+        1074,
+        1170
+      ],
+      "rightMarginFraction": 0.1435,
+      "topMarginFraction": 0.1061,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03570",
+      "dutchName": "Arabische leeuwerik",
+      "scientificName": "Eremalauda eremodites",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03570-dynamic.png",
+      "sha256": "bc29c8ca2abcd5bf4d6c84a9368632552cbe401eb4c02aeeaef734607ff34130",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        34,
+        275,
+        1032,
+        1304
+      ],
+      "rightMarginFraction": 0.0987,
+      "topMarginFraction": 0.2001,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02867",
+      "dutchName": "Arabische meeszanger",
+      "scientificName": "Curruca buryi",
+      "role": "primary",
+      "file": "birdnet-v3-BN02867-primary.png",
+      "sha256": "b815217ad7450e2957c0838be300e843934e9850a46d14e45ae3cecdd3c51c5d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        32,
+        264,
+        1222,
+        1064
+      ],
+      "rightMarginFraction": 0.0255,
+      "topMarginFraction": 0.2105,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02867",
+      "dutchName": "Arabische meeszanger",
+      "scientificName": "Curruca buryi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02867-dynamic.png",
+      "sha256": "e5d7513ce67a456439f3c30e71c5c15a7837256f571fed03ff33d2cbea085fae",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        47,
+        93,
+        1119,
+        1260
+      ],
+      "rightMarginFraction": 0.0667,
+      "topMarginFraction": 0.0709,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01259",
+      "dutchName": "Arabische oehoe",
+      "scientificName": "Bubo milesi",
+      "role": "primary",
+      "file": "birdnet-v3-BN01259-primary.png",
+      "sha256": "0c372334ea524e5320e298bed41cfba555ed8a0df4acc5d9b67492e716e87d98",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        160,
+        56,
+        903,
+        1213
+      ],
+      "rightMarginFraction": 0.2799,
+      "topMarginFraction": 0.0447,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01259",
+      "dutchName": "Arabische oehoe",
+      "scientificName": "Bubo milesi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01259-dynamic.png",
+      "sha256": "81d774c1bc328ce419a6b4f493d409ce964ee1b1004ee7fb85657c1d0bab4865",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        38,
+        32,
+        771,
+        1505
+      ],
+      "rightMarginFraction": 0.2471,
+      "topMarginFraction": 0.0208,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03123",
+      "dutchName": "Arabische specht",
+      "scientificName": "Dendrocoptes dorae",
+      "role": "primary",
+      "file": "birdnet-v3-BN03123-primary.png",
+      "sha256": "79420a5f3ec692934a1b3f8263bbd436795eb37ce562a0af36e07485c2bdd445",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        167,
+        134,
+        1012,
+        1209
+      ],
+      "rightMarginFraction": 0.193,
+      "topMarginFraction": 0.1069,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03123",
+      "dutchName": "Arabische specht",
+      "scientificName": "Dendrocoptes dorae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03123-dynamic.png",
+      "sha256": "0b4ddb0261d86273dbd4695f2cdb97a2b72dd19d51897405ba34196a4c990a8c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        109,
+        171,
+        848,
+        1487
+      ],
+      "rightMarginFraction": 0.1719,
+      "topMarginFraction": 0.1113,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00292",
+      "dutchName": "Arabische steenpatrijs",
+      "scientificName": "Alectoris melanocephala",
+      "role": "primary",
+      "file": "birdnet-v3-BN00292-primary.png",
+      "sha256": "5367b79628a4f5d0f0b53f1b5e28bed8028d7470b608f22ffb5106f1d5c848cc",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        45,
+        82,
+        941,
+        1202
+      ],
+      "rightMarginFraction": 0.2496,
+      "topMarginFraction": 0.0654,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00292",
+      "dutchName": "Arabische steenpatrijs",
+      "scientificName": "Alectoris melanocephala",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00292-dynamic.png",
+      "sha256": "c6bbf5be71ace630b96286219f043af5a5fad306b12645947716579b68e7f0ba",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        35,
+        63,
+        1101,
+        1282
+      ],
+      "rightMarginFraction": 0.0817,
+      "topMarginFraction": 0.048,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09568",
+      "dutchName": "Arabische stern",
+      "scientificName": "Sterna repressa",
+      "role": "primary",
+      "file": "birdnet-v3-BN09568-primary.png",
+      "sha256": "cd1308b6b49ac3624d837eb56c903ce4fafdfdadfdde062e21170446d5fd9251",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        30,
+        359,
+        1219,
+        1069
+      ],
+      "rightMarginFraction": 0.0279,
+      "topMarginFraction": 0.2863,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09568",
+      "dutchName": "Arabische stern",
+      "scientificName": "Sterna repressa",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09568-dynamic.png",
+      "sha256": "ad6b71dead536db2a13d71edaec802ac8828c2e803ff550538483973c6db310c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        27,
+        496,
+        994,
+        1233
+      ],
+      "rightMarginFraction": 0.0293,
+      "topMarginFraction": 0.3229,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06755",
+      "dutchName": "Arabische tapuit",
+      "scientificName": "Oenanthe lugentoides",
+      "role": "primary",
+      "file": "birdnet-v3-BN06755-primary.png",
+      "sha256": "bbe2171db6665c447f49f32093f39ba74a768a1f1094755d77ee92c9098fd958",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        60,
+        166,
+        1096,
+        1178
+      ],
+      "rightMarginFraction": 0.126,
+      "topMarginFraction": 0.1324,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06755",
+      "dutchName": "Arabische tapuit",
+      "scientificName": "Oenanthe lugentoides",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06755-dynamic.png",
+      "sha256": "9bdf647204d6c3489d3559f752c2ead53e9acc8ade1f6dab13087f3ccd0765d5",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        79,
+        151,
+        973,
+        1328
+      ],
+      "rightMarginFraction": 0.1502,
+      "topMarginFraction": 0.1099,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00839",
+      "dutchName": "Arabische trap",
+      "scientificName": "Ardeotis arabs",
+      "role": "primary",
+      "file": "birdnet-v3-BN00839-primary.png",
+      "sha256": "a98d330bbf5f9cdc0c2f3106b4f242a3336fd065f54c35247f367327fadf0d3c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        76,
+        91,
+        1084,
+        1202
+      ],
+      "rightMarginFraction": 0.1356,
+      "topMarginFraction": 0.0726,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00839",
+      "dutchName": "Arabische trap",
+      "scientificName": "Ardeotis arabs",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00839-dynamic.png",
+      "sha256": "f0ad2d9d16bc54fff1327ba9a667f121fe55bf568139a6cc733a781931bb0bbb",
+      "width": 1081,
+      "height": 1455,
+      "alphaBoundsAt8": [
+        27,
+        99,
+        1001,
+        1406
+      ],
+      "rightMarginFraction": 0.074,
+      "topMarginFraction": 0.068,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00393",
+      "dutchName": "Arabische woestijnpatrijs",
+      "scientificName": "Ammoperdix heyi",
+      "role": "primary",
+      "file": "birdnet-v3-BN00393-primary.png",
+      "sha256": "1c320572267e74ab1df76ebbb21078b8842090c180b5e57370579bc6ef8fa314",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        68,
+        115,
+        1053,
+        1178
+      ],
+      "rightMarginFraction": 0.1603,
+      "topMarginFraction": 0.0917,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00393",
+      "dutchName": "Arabische woestijnpatrijs",
+      "scientificName": "Ammoperdix heyi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00393-dynamic.png",
+      "sha256": "1faebeeadf24b99a0b1c824c041ec3eea3f98df9099a89d007a65c2bc2210b93",
+      "width": 1169,
+      "height": 1345,
+      "alphaBoundsAt8": [
+        22,
+        187,
+        1037,
+        1303
+      ],
+      "rightMarginFraction": 0.1129,
+      "topMarginFraction": 0.139,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}

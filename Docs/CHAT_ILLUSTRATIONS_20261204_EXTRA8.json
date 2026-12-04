@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN09766",
+      "birdnetID": "BN09766",
+      "scientificName": "Synallaxis courseni",
+      "dutchName": "Apurimacstekelstaart",
+      "englishName": "Apurimac Spinetail",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-9B2C56D1",
+      "ebirdCode": "apuspi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10494,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Apurimac_spinetail"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01002",
+      "birdnetID": "BN01002",
+      "scientificName": "Atlapetes forbesi",
+      "dutchName": "Apurímacstruikgors",
+      "englishName": "Apurimac Brushfinch",
+      "family": "Passerellidae",
+      "familyEnglish": "New World Sparrows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-13357BFE",
+      "ebirdCode": "apubrf1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1136,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Apurimac_brushfinch"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07410",
+      "birdnetID": "BN07410",
+      "scientificName": "Phalacrocorax nigrogularis",
+      "dutchName": "Arabische aalscholver",
+      "englishName": "Socotra Cormorant",
+      "family": "Phalacrocoracidae",
+      "familyEnglish": "Cormorants and Shags",
+      "order": "Suliformes",
+      "avibaseID": "avibase-7947E603",
+      "ebirdCode": "soccor1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.enature.qa/specie/cormorant-socotra/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00859",
+      "birdnetID": "BN00859",
+      "scientificName": "Argya squamiceps",
+      "dutchName": "Arabische babbelaar",
+      "englishName": "Arabian Babbler",
+      "family": "Leiothrichidae",
+      "familyEnglish": "Laughingthrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-E99FE2FE",
+      "ebirdCode": "arabab1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 979,
+      "referenceURLs": [
+        "https://www.vorstman.com/vogelgids/en/species/arabian-babbler.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08636",
+      "birdnetID": "BN08636",
+      "scientificName": "Pycnonotus xanthopygos",
+      "dutchName": "Arabische buulbuul",
+      "englishName": "White-spectacled Bulbul",
+      "family": "Pycnonotidae",
+      "familyEnglish": "Bulbuls",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-24B66475",
+      "ebirdCode": "whsbul1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9378,
+      "referenceURLs": [
+        "https://www.vorstman.com/vogelgids_namo/en/species/white-spectacled-bulbul.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06945",
+      "birdnetID": "BN06945",
+      "scientificName": "Otus pamelae",
+      "dutchName": "Arabische dwergooruil",
+      "englishName": "Arabian Scops Owl",
+      "family": "Strigidae",
+      "familyEnglish": "Owls",
+      "order": "Strigiformes",
+      "avibaseID": "avibase-FB19E285",
+      "ebirdCode": "arasco1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7640,
+      "referenceURLs": [
+        "https://www.vorstman.com/vogelgids_namo/en/species/arabian-scops-owl.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07157",
+      "birdnetID": "BN07157",
+      "scientificName": "Passer euchlorus",
+      "dutchName": "Arabische goudmus",
+      "englishName": "Arabian Golden Sparrow",
+      "family": "Passeridae",
+      "familyEnglish": "Snowfinches and Old World Sparrows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-24E0C8A6",
+      "ebirdCode": "argspa2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7830,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Arabian_Golden_Sparrow"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08932",
+      "birdnetID": "BN08932",
+      "scientificName": "Rhynchostruthus percivali",
+      "dutchName": "Arabische goudvleugelvink",
+      "englishName": "Arabian Golden-winged Grosbeak",
+      "family": "Fringillidae",
+      "familyEnglish": "Finches, Euphonias, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-078921E8",
+      "ebirdCode": "gowgro2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9664,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Arabian_golden-winged_grosbeak"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02194",
+      "birdnetID": "BN02194",
+      "scientificName": "Cinnyris hellmayri",
+      "dutchName": "Arabische honingzuiger",
+      "englishName": "Arabian Sunbird",
+      "family": "Nectariniidae",
+      "familyEnglish": "Spiderhunters and Sunbirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-36D2C0CD",
+      "ebirdCode": "shisun4",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2481,
+      "referenceURLs": [
+        "https://datazone.birdlife.org/species/factsheet/arabian-sunbird-cinnyris-hellmayri"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02792",
+      "birdnetID": "BN02792",
+      "scientificName": "Crithagra rothschildi",
+      "dutchName": "Arabische kanarie",
+      "englishName": "Arabian Serin",
+      "family": "Fringillidae",
+      "familyEnglish": "Finches, Euphonias, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C121E620",
+      "ebirdCode": "olrser1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3074,
+      "referenceURLs": [
+        "https://www.vorstman.com/vogelgids_namo/en/species/arabian-serin.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN09766",
+      "Adult Synallaxis courseni. Long graduated pointed sooty-brown tail with hint of rufous, dark grey forecrown and face, pale grey eyebrow, dark rufous hindcrown and nape. Dark grey faintly olive back, rufous wings with dark flight-feather tips. Sooty-black throat with grey feather edges; dark grey underside. Dark chestnut eye, grey-black bill bluish lower base, dark grey feet.",
+      "Perched low on a short mossy twig with two small Chusquea bamboo leaves.",
+      "https://en.wikipedia.org/wiki/Apurimac_spinetail"
+    ],
+    [
+      "BN01002",
+      "Adult Atlapetes forbesi. Mostly rufous head and nape, black forehead lores and around eye. Small white supraloral patch and white lower cheek with thin dark line below. Grey back and underside, slightly blacker wings tail, small white patch at bend of folded wing. White throat and whitish belly centre. Brown eye, long blackish conical bill, dark grey feet. No yellow.",
+      "Perched on a short Polylepis scrub twig with two tiny compound leaves.",
+      "https://en.wikipedia.org/wiki/Apurimac_brushfinch"
+    ],
+    [
+      "BN07410",
+      "Adult nonbreeding Phalacrocorax nigrogularis. Slender long-necked Socotra cormorant, entirely sooty black with restrained bronze-green gloss on back folded wings. Dark grey facial skin, NO yellow gular patch and NO white chin. Slender dark grey hooked bill, greenish eye, black webbed feet, long dark tail.",
+      "Standing on a tiny naturally edged Arabian coastal rock fragment, both wings folded.",
+      "https://www.enature.qa/specie/cormorant-socotra/"
+    ],
+    [
+      "BN00859",
+      "Adult Argya squamiceps. Large slim sandy-grey brown babbler with very long graduated brown tail, short rounded folded wings, fine grey-brown crown streaks, paler buff-grey throat belly, subtly scaly chest. Long slightly decurved BLACK bill, pale creamy-yellow iris, strong grey-brown legs. No bold facial stripe.",
+      "Walking on a tiny isolated wadi sand-and-pebble fragment beside one acacia leaf.",
+      "https://www.vorstman.com/vogelgids/en/species/arabian-babbler.html"
+    ],
+    [
+      "BN08636",
+      "Adult Pycnonotus xanthopygos. Entire head and throat jet BLACK with a distinct narrow WHITE bare eye-ring around dark brown eye. Ashy-brown back, darker brown wings long tail, pale ashy-grey breast belly, bright YELLOW undertail coverts. Black slender bill and feet. Slight rounded crown, no large pointed crest, no white ear patch.",
+      "Perched on a short fruiting Arabian garden twig with two small leaves.",
+      "https://www.vorstman.com/vogelgids_namo/en/species/white-spectacled-bulbul.html"
+    ],
+    [
+      "BN06945",
+      "Adult Otus pamelae pale sandy-grey morph. Tiny scops owl with SHORT ear tufts, short folded wings. Pale grey-brown sand-coloured plumage with very fine vermiculation, narrow dark shaft streaks below, pale scapular spots, pale face thin dark rim. Bright YELLOW iris, horn-grey hooked bill, grey toes. Not boldly black-streaked Pallid Scops Owl.",
+      "Perched on a short dry acacia twig with a couple tiny leaves.",
+      "https://www.vorstman.com/vogelgids_namo/en/species/arabian-scops-owl.html"
+    ],
+    [
+      "BN07157",
+      "Adult breeding male Passer euchlorus. Small sparrow, head back breast and belly GOLDEN YELLOW. Pale yellow wing coverts with grey inner webs, black flight feathers edged whitish, black tail feathers broadly edged pale. Dark brown eye, thick conical BLACK breeding bill, flesh-brown feet. No chestnut back and no black bib.",
+      "Perched on a short naturally ending dry grass seed stem.",
+      "https://www.birdforum.net/opus/Arabian_Golden_Sparrow"
+    ],
+    [
+      "BN08932",
+      "Adult male Rhynchostruthus percivali. Stocky grey-brown grosbeak with massive conical BLACK bill. Brown head with dark grey mask and distinct WHITE cheeks. Grey-brown breast belly back, large bright yellow panels on folded wings and yellow outer tail patches contrasting dark flights and tail. Brown eyes, flesh-brown legs.",
+      "Perched on a short juniper twig with two berry cones.",
+      "https://en.wikipedia.org/wiki/Arabian_golden-winged_grosbeak"
+    ],
+    [
+      "BN02194",
+      "Adult male Cinnyris hellmayri. Metallic green head throat back, deep violet-blue rump. Narrow reduced dull crimson breastband with thin violet-blue upper border; black belly, black wings and moderately long black tail. Small pale yellow pectoral feather tufts. Long fine curved BLACK bill, brown eyes, black feet. No red cap, not broad red-banded African relative.",
+      "Perched on a short Arabian flowering aloe stem, one small flower cluster.",
+      "https://datazone.birdlife.org/species/factsheet/arabian-sunbird-cinnyris-hellmayri"
+    ],
+    [
+      "BN02792",
+      "Adult Crithagra rothschildi. Small plain seed-eating finch. Grey-brown upperparts with faint back streaks, paler grey-buff underparts with pale chin and soft faint breast/flank streaks. Subdued olive-yellow rump, dark wings and notched tail with pale edges. Small pale horn conical bill, dark brown eyes, grey-brown feet. No vivid yellow head or belly.",
+      "Perched on a short highland Arabian juniper twig with a small grass seedhead.",
+      "https://www.vorstman.com/vogelgids_namo/en/species/arabian-serin.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN09766",
+      "dutchName": "Apurimacstekelstaart",
+      "scientificName": "Synallaxis courseni",
+      "role": "primary",
+      "file": "birdnet-v3-BN09766-primary.png",
+      "sha256": "577fd2f3a63d28fd1238f6cda3947dc327f2fc188a49acdc190019b58ae35f45",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        36,
+        258,
+        1214,
+        1156
+      ],
+      "rightMarginFraction": 0.0319,
+      "topMarginFraction": 0.2057,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09766",
+      "dutchName": "Apurimacstekelstaart",
+      "scientificName": "Synallaxis courseni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09766-dynamic.png",
+      "sha256": "b9ac07e5a6f532ef2f742e5d610c41991ec18955c7089a8af7da2847bb247370",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        27,
+        187,
+        958,
+        1495
+      ],
+      "rightMarginFraction": 0.0645,
+      "topMarginFraction": 0.1217,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01002",
+      "dutchName": "Apurímacstruikgors",
+      "scientificName": "Atlapetes forbesi",
+      "role": "primary",
+      "file": "birdnet-v3-BN01002-primary.png",
+      "sha256": "8b94bde7085b72af1c295202e7b8bfc9e378ac2d1071d1d585567286965dd14e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        58,
+        219,
+        1186,
+        1131
+      ],
+      "rightMarginFraction": 0.0542,
+      "topMarginFraction": 0.1746,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01002",
+      "dutchName": "Apurímacstruikgors",
+      "scientificName": "Atlapetes forbesi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01002-dynamic.png",
+      "sha256": "49e42ae31e65ae954504a43355d7e71a7b79bdc909a25de3d183c6bbd4d78bef",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        40,
+        163,
+        927,
+        1482
+      ],
+      "rightMarginFraction": 0.0947,
+      "topMarginFraction": 0.1061,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07410",
+      "dutchName": "Arabische aalscholver",
+      "scientificName": "Phalacrocorax nigrogularis",
+      "role": "primary",
+      "file": "birdnet-v3-BN07410-primary.png",
+      "sha256": "78a25d77107548c54950670b390519c02bf8b67af939569dde4c5765fd51e229",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        76,
+        87,
+        1018,
+        1204
+      ],
+      "rightMarginFraction": 0.1882,
+      "topMarginFraction": 0.0694,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07410",
+      "dutchName": "Arabische aalscholver",
+      "scientificName": "Phalacrocorax nigrogularis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07410-dynamic.png",
+      "sha256": "e3069ea4b0a5f8ba1154fb5daf657c4c10c11a095af4b5086c804604fcbfdf26",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        51,
+        70,
+        925,
+        1497
+      ],
+      "rightMarginFraction": 0.0967,
+      "topMarginFraction": 0.0456,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00859",
+      "dutchName": "Arabische babbelaar",
+      "scientificName": "Argya squamiceps",
+      "role": "primary",
+      "file": "birdnet-v3-BN00859-primary.png",
+      "sha256": "fb2eaa49a09cb83b55dfd09a70a07d55fa3586fed61cfdcf16577339859dee33",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        40,
+        205,
+        1217,
+        1187
+      ],
+      "rightMarginFraction": 0.0295,
+      "topMarginFraction": 0.1635,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00859",
+      "dutchName": "Arabische babbelaar",
+      "scientificName": "Argya squamiceps",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00859-dynamic.png",
+      "sha256": "7807d664f4b844f8fac24b4100937af7a20e41cba256bf9939c7ddb465529fc4",
+      "width": 1128,
+      "height": 1394,
+      "alphaBoundsAt8": [
+        33,
+        131,
+        1083,
+        1308
+      ],
+      "rightMarginFraction": 0.0399,
+      "topMarginFraction": 0.094,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08636",
+      "dutchName": "Arabische buulbuul",
+      "scientificName": "Pycnonotus xanthopygos",
+      "role": "primary",
+      "file": "birdnet-v3-BN08636-primary.png",
+      "sha256": "6c8ec39ae457e97facc0a5b9720bd85363e54ae8d1904cd1210693f8bfbf6e8d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        57,
+        205,
+        1113,
+        1149
+      ],
+      "rightMarginFraction": 0.1124,
+      "topMarginFraction": 0.1635,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08636",
+      "dutchName": "Arabische buulbuul",
+      "scientificName": "Pycnonotus xanthopygos",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08636-dynamic.png",
+      "sha256": "57616784263375fd4b5df1b5079739bc99994cdf24107fab89e5f5aa5338f90d",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        43,
+        245,
+        886,
+        1443
+      ],
+      "rightMarginFraction": 0.1348,
+      "topMarginFraction": 0.1595,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06945",
+      "dutchName": "Arabische dwergooruil",
+      "scientificName": "Otus pamelae",
+      "role": "primary",
+      "file": "birdnet-v3-BN06945-primary.png",
+      "sha256": "5163758bbc93cbb92e0f2dbedf5d9bb3df99c83802b3cba5f6e520cd55e1bcf6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        168,
+        107,
+        871,
+        1186
+      ],
+      "rightMarginFraction": 0.3054,
+      "topMarginFraction": 0.0853,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06945",
+      "dutchName": "Arabische dwergooruil",
+      "scientificName": "Otus pamelae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06945-dynamic.png",
+      "sha256": "ad0bdb7c6a31494ed4cacd875ef7210363d7c735c3d61584906e953d5dfe2c64",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        71,
+        128,
+        878,
+        1464
+      ],
+      "rightMarginFraction": 0.1426,
+      "topMarginFraction": 0.0833,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07157",
+      "dutchName": "Arabische goudmus",
+      "scientificName": "Passer euchlorus",
+      "role": "primary",
+      "file": "birdnet-v3-BN07157-primary.png",
+      "sha256": "3363d4f93db86eb94e3fdd425b5e3d0e7e2217ad18f2c4437937a0b8268dcaab",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        74,
+        177,
+        1050,
+        1122
+      ],
+      "rightMarginFraction": 0.1627,
+      "topMarginFraction": 0.1411,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07157",
+      "dutchName": "Arabische goudmus",
+      "scientificName": "Passer euchlorus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07157-dynamic.png",
+      "sha256": "cf1ca40d65ce5d3347fe16485e2c77ad02867a512c065f290070ad9ee3e988fe",
+      "width": 1174,
+      "height": 1339,
+      "alphaBoundsAt8": [
+        37,
+        91,
+        1067,
+        1299
+      ],
+      "rightMarginFraction": 0.0911,
+      "topMarginFraction": 0.068,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08932",
+      "dutchName": "Arabische goudvleugelvink",
+      "scientificName": "Rhynchostruthus percivali",
+      "role": "primary",
+      "file": "birdnet-v3-BN08932-primary.png",
+      "sha256": "b3d728b7a583c518254c7889a995a4af72bff03dc9ac9bb8c3c347c17d3169ad",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        79,
+        121,
+        1117,
+        1159
+      ],
+      "rightMarginFraction": 0.1093,
+      "topMarginFraction": 0.0965,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08932",
+      "dutchName": "Arabische goudvleugelvink",
+      "scientificName": "Rhynchostruthus percivali",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08932-dynamic.png",
+      "sha256": "82f1aad0de8b61dde86764d973ccc78de1fc45d0b926df6dfc1d415b65b0de00",
+      "width": 1098,
+      "height": 1433,
+      "alphaBoundsAt8": [
+        41,
+        108,
+        1039,
+        1353
+      ],
+      "rightMarginFraction": 0.0537,
+      "topMarginFraction": 0.0754,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02194",
+      "dutchName": "Arabische honingzuiger",
+      "scientificName": "Cinnyris hellmayri",
+      "role": "primary",
+      "file": "birdnet-v3-BN02194-primary.png",
+      "sha256": "03045acc16d7c80b773ec348646b97cff9218cc3d1ce65e4254e8059652daea7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        54,
+        211,
+        1198,
+        1148
+      ],
+      "rightMarginFraction": 0.0447,
+      "topMarginFraction": 0.1683,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02194",
+      "dutchName": "Arabische honingzuiger",
+      "scientificName": "Cinnyris hellmayri",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02194-dynamic.png",
+      "sha256": "205b2f794a7a4b1afd4d176e71ca8ef581086092e4bfde0d5ccf2f96b7e59789",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        66,
+        137,
+        945,
+        1378
+      ],
+      "rightMarginFraction": 0.1298,
+      "topMarginFraction": 0.0946,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02792",
+      "dutchName": "Arabische kanarie",
+      "scientificName": "Crithagra rothschildi",
+      "role": "primary",
+      "file": "birdnet-v3-BN02792-primary.png",
+      "sha256": "1afe0e2e3d9acf6480b982534aecc937e74c8150dd131710351e3246fb9c71b2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        90,
+        179,
+        1123,
+        1125
+      ],
+      "rightMarginFraction": 0.1045,
+      "topMarginFraction": 0.1427,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02792",
+      "dutchName": "Arabische kanarie",
+      "scientificName": "Crithagra rothschildi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02792-dynamic.png",
+      "sha256": "89500c659dffb8a342af931855399e8b0f07b6446883a4f19d002929d695d904",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        22,
+        233,
+        923,
+        1450
+      ],
+      "rightMarginFraction": 0.0986,
+      "topMarginFraction": 0.1517,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}

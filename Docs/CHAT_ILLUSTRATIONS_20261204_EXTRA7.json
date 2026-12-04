@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN00997",
+      "birdnetID": "BN00997",
+      "scientificName": "Atlapetes blancae",
+      "dutchName": "Antioquiastruikgors",
+      "englishName": "Antioquia Brushfinch",
+      "family": "Passerellidae",
+      "familyEnglish": "New World Sparrows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-EFE3658B",
+      "ebirdCode": "antbrf1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1131,
+      "referenceURLs": [
+        "https://www.worldlandtrust.org/species/antioquia-brushfinch/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10138",
+      "birdnetID": "BN10138",
+      "scientificName": "Thryophilus sernai",
+      "dutchName": "Antioquiawinterkoning",
+      "englishName": "Antioquia Wren",
+      "family": "Troglodytidae",
+      "familyEnglish": "Wrens",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B0D4848C",
+      "ebirdCode": "antwre2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10847,
+      "referenceURLs": [
+        "https://academic.oup.com/auk/article/129/3/537/5148769"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03259",
+      "birdnetID": "BN03259",
+      "scientificName": "Diomedea antipodensis",
+      "dutchName": "Antipodenalbatros",
+      "englishName": "Antipodean Albatross",
+      "family": "Diomedeidae",
+      "familyEnglish": "Albatrosses",
+      "order": "Procellariiformes",
+      "avibaseID": "avibase-89706CA9",
+      "ebirdCode": "antalb1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3595,
+      "referenceURLs": [
+        "https://www.doc.govt.nz/globalassets/documents/conservation/marine-and-coastal/fishing/fishers-guide-to-nz-seabirds/fishers-guide-to-new-zealand-seabirds.pdf"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04650",
+      "birdnetID": "BN04650",
+      "scientificName": "Himatione sanguinea",
+      "dutchName": "Apapane",
+      "englishName": "Apapane",
+      "family": "Fringillidae",
+      "familyEnglish": "Finches, Euphonias, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-374CF449",
+      "ebirdCode": "apapan",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5101,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/%CA%BBApapane"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07784",
+      "birdnetID": "BN07784",
+      "scientificName": "Pithecophaga jefferyi",
+      "dutchName": "Apenarend",
+      "englishName": "Philippine Eagle",
+      "family": "Accipitridae",
+      "familyEnglish": "Kites, Old World Vultures, Eagles, and Hawks",
+      "order": "Accipitriformes",
+      "avibaseID": "avibase-B3B046EC",
+      "ebirdCode": "grpeag1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8500,
+      "referenceURLs": [
+        "https://animaldiversity.org/accounts/Pithecophaga_jefferyi/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03819",
+      "birdnetID": "BN03819",
+      "scientificName": "Falco femoralis",
+      "dutchName": "Aplomadovalk",
+      "englishName": "Aplomado Falcon",
+      "family": "Falconidae",
+      "familyEnglish": "Falcons and Caracaras",
+      "order": "Falconiformes",
+      "avibaseID": "avibase-5EC5BE3F",
+      "ebirdCode": "aplfal",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4224,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Aplomado_falcon"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00181",
+      "birdnetID": "BN00181",
+      "scientificName": "Aethopyga boltoni",
+      "dutchName": "Apohoningzuiger",
+      "englishName": "Apo Sunbird",
+      "family": "Nectariniidae",
+      "familyEnglish": "Spiderhunters and Sunbirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-14CD28B5",
+      "ebirdCode": "moasun1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 192,
+      "referenceURLs": [
+        "https://www.biodiversity.ph/wp-content/uploads/2020/08/PRLC-Book-vertebrates.pdf"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02315",
+      "birdnetID": "BN02315",
+      "scientificName": "Cistothorus apolinari",
+      "dutchName": "Apolinarwinterkoning",
+      "englishName": "Apolinar's Wren",
+      "family": "Troglodytidae",
+      "familyEnglish": "Wrens",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-E3052D44",
+      "ebirdCode": "apowre1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2583,
+      "referenceURLs": [
+        "https://bogota.gov.co/sites/default/files/inline-files/guia-de-aviturismo-bogota.pdf"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09664",
+      "birdnetID": "BN09664",
+      "scientificName": "Struthidea cinerea",
+      "dutchName": "Apostelvogel",
+      "englishName": "Apostlebird",
+      "family": "Corcoracidae",
+      "familyEnglish": "White-winged Chough and Apostlebird",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-5811EC08",
+      "ebirdCode": "apostl1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10411,
+      "referenceURLs": [
+        "https://australian.museum/learn/animals/birds/apostlebird/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10765",
+      "birdnetID": "BN10765",
+      "scientificName": "Xanthomixis apperti",
+      "dutchName": "Apperttetraka",
+      "englishName": "Appert's Tetraka",
+      "family": "Bernieridae",
+      "familyEnglish": "Malagasy Warblers and Tetrakas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-2CF15271",
+      "ebirdCode": "apptet1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11410,
+      "referenceURLs": [
+        "https://www.oiseaux-birds.com/card-appert-s-tetraka.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN00997",
+      "Adult Atlapetes blancae. Compact brushfinch with broad pale rufous crown reaching nape, pale slate-grey back wings and tail, a small white wing speculum. Pale grey supraloral marks, weak dark malar stripe, whitish throat and breast merging to very pale grey belly and flanks. NO yellow. Dark conical bill, dark brown eyes, grey legs.",
+      "Perched on a short Colombian highland scrub twig with two small leaves.",
+      "https://www.worldlandtrust.org/species/antioquia-brushfinch/"
+    ],
+    [
+      "BN10138",
+      "Adult Thryophilus sernai. Small wren with dull cinnamon-brown crown, slightly paler nape and warmer brown back, brighter cinnamon rump. Narrow pale whitish eyebrow, dusky eye stripe, subtly grey-brown streaked cheeks. Whitish underside with light brown wash on breast and flanks, finely dark-barred wings tail and undertail. Fine slightly downcurved dark bill with paler lower base, brown eyes, grey feet. Tail naturally cocked.",
+      "Resting on a short dry Cauca woodland twig beside a small dry leaf.",
+      "https://academic.oup.com/auk/article/129/3/537/5148769"
+    ],
+    [
+      "BN03259",
+      "Adult male nominate Diomedea antipodensis. Huge great albatross with predominantly white head and body retaining mottled brown on crown nape back and flanks. Very long folded wings mostly dark brown-black, never all-white upperwings. Long heavy pale PINK hooked bill, dark eye, pale pinkish-grey large webbed feet. Horizontal balanced resting posture.",
+      "Resting low on a tiny isolated subantarctic tussock-and-rock fragment.",
+      "https://www.doc.govt.nz/globalassets/documents/conservation/marine-and-coastal/fishing/fishers-guide-to-nz-seabirds/fishers-guide-to-new-zealand-seabirds.pdf"
+    ],
+    [
+      "BN04650",
+      "Adult Himatione sanguinea. Small Hawaiian honeycreeper, rich bright crimson head back breast and belly, distinct white lower abdomen and undertail coverts, black flight feathers and black tail. Fine moderately decurved BLACK bill, dark eyes and blackish feet. Not Iiwi: no long orange bill.",
+      "Perched on a short naturally ending ohia twig beside one crimson brush-like blossom.",
+      "https://en.wikipedia.org/wiki/%CA%BBApapane"
+    ],
+    [
+      "BN07784",
+      "Adult Pithecophaga jefferyi. Massive Philippine eagle. Rich brown back wings and long tail, creamy-white chest and belly. Long shaggy brown-and-cream head and nape feathers form distinctive swept crest, pale face, bluish-grey eye and extremely deep high-arched bluish-grey hooked bill. Sturdy yellow legs with huge black talons. Natural powerful eagle proportions, no harpy-eagle grey mask.",
+      "Perched firmly on a short thick mossy forest bough with one small fern, complete crest and tail clear.",
+      "https://animaldiversity.org/accounts/Pithecophaga_jefferyi/"
+    ],
+    [
+      "BN03819",
+      "Adult Falco femoralis. Slender long-tailed falcon. Blue-grey upperparts and cap; broad pale white eyebrow and white throat, black eye stripe and moustache. White upper breast, joined black lower-breast patches forming band, pale cinnamon belly thighs. Dark tail with narrow pale bars and pale tip. Yellow cere eye-ring and feet, dark brown iris, dark hooked bill.",
+      "Perched on a short naturally ending savanna branch beside two grasses.",
+      "https://en.wikipedia.org/wiki/Aplomado_falcon"
+    ],
+    [
+      "BN00181",
+      "Adult male nominate Aethopyga boltoni. Small slender sunbird with DARK GREY head and upper back, olive-green back and wings, yellow chest and belly with small yellow-orange central breast tuft. Narrow yellow MEDIAN THROAT STRIPE on grey throat. Bluish dark tail with elongated central feathers. Fine decurved black bill, dark brown eyes, black feet. No red cap, no metallic green head.",
+      "Perched on a short Mindanao montane forest twig with two small flowers.",
+      "https://www.biodiversity.ph/wp-content/uploads/2020/08/PRLC-Book-vertebrates.pdf"
+    ],
+    [
+      "BN02315",
+      "Adult nominate Cistothorus apolinari. Wren with plain chestnut-olive brown crown and nape, greyish eyebrow and face. Blackish brown mantle boldly streaked whitish buff. Reddish brown rump, brown wings and cocked tail finely barred black. Grey-buff throat and breast, pale belly, cinnamon flanks. Long fine greyish bill dark above, brown eye, grey feet.",
+      "Clinging naturally to a short ending reed stalk with a small bulrush fragment.",
+      "https://bogota.gov.co/sites/default/files/inline-files/guia-de-aviturismo-bogota.pdf"
+    ],
+    [
+      "BN09664",
+      "Adult Struthidea cinerea. Medium-sized stocky apostlebird. Soft dark grey body with fine paler streaks on head throat and chest and scalloped back feathers; brown folded wings, long blackish tail. Short stout BLACK bill, PEARLY WHITE iris, black legs and feet. No white wing patch.",
+      "Walking on a tiny isolated Australian dry woodland ground fragment with a small eucalyptus leaf.",
+      "https://australian.museum/learn/animals/birds/apostlebird/"
+    ],
+    [
+      "BN10765",
+      "Adult Xanthomixis apperti. Small long-tailed terrestrial Malagasy warbler. Greenish olive-grey back and tail, darker wings finely yellow-edged. Blue-grey crown neck ear coverts; pale creamy-grey eyebrow broadest before eye and narrow behind, subdued grey eye stripe. White chin throat malar area, yellow underparts brighter at flanks with whitish belly centre. Dark upper bill, pinkish lower mandible with dark tip, dark brown eyes, pale flesh-horn feet.",
+      "Walking on a very small isolated Madagascar dry-forest leaf-litter fragment.",
+      "https://www.oiseaux-birds.com/card-appert-s-tetraka.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN00997",
+      "dutchName": "Antioquiastruikgors",
+      "scientificName": "Atlapetes blancae",
+      "role": "primary",
+      "file": "birdnet-v3-BN00997-primary.png",
+      "sha256": "5ef9d4cf6ec4150e78a63cc9b98aeb4be09ab1525391976a1706632a06028a02",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        46,
+        187,
+        1157,
+        1098
+      ],
+      "rightMarginFraction": 0.0774,
+      "topMarginFraction": 0.1491,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00997",
+      "dutchName": "Antioquiastruikgors",
+      "scientificName": "Atlapetes blancae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00997-dynamic.png",
+      "sha256": "dcd5f97dbe2ef82fd2071a9d21238cb0d46ab456db397b6d5759d5aefc6c6cb4",
+      "width": 1089,
+      "height": 1444,
+      "alphaBoundsAt8": [
+        54,
+        206,
+        956,
+        1360
+      ],
+      "rightMarginFraction": 0.1221,
+      "topMarginFraction": 0.1427,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10138",
+      "dutchName": "Antioquiawinterkoning",
+      "scientificName": "Thryophilus sernai",
+      "role": "primary",
+      "file": "birdnet-v3-BN10138-primary.png",
+      "sha256": "89d9c1f9e0703c88ec4b1b1ca93b456a3862d6d2e322027a7235cf8aeac9550c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        22,
+        206,
+        1131,
+        1141
+      ],
+      "rightMarginFraction": 0.0981,
+      "topMarginFraction": 0.1643,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10138",
+      "dutchName": "Antioquiawinterkoning",
+      "scientificName": "Thryophilus sernai",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10138-dynamic.png",
+      "sha256": "bbc44554a255eb2836a75268bfa14debcdeec55e79981f440e10917a3996ab6d",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        44,
+        154,
+        1003,
+        1353
+      ],
+      "rightMarginFraction": 0.0764,
+      "topMarginFraction": 0.1064,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03259",
+      "dutchName": "Antipodenalbatros",
+      "scientificName": "Diomedea antipodensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN03259-primary.png",
+      "sha256": "5f7ff45a7ab5d75bf8f264c9f8dea496f26d9bbb00244d4bb507125c0a430fb7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        35,
+        194,
+        1151,
+        1124
+      ],
+      "rightMarginFraction": 0.0821,
+      "topMarginFraction": 0.1547,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03259",
+      "dutchName": "Antipodenalbatros",
+      "scientificName": "Diomedea antipodensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03259-dynamic.png",
+      "sha256": "4084c87dae00399fffd427b7fd7a43cc9234bf3e30cb4a2be263e74c04faa7b0",
+      "width": 1174,
+      "height": 1339,
+      "alphaBoundsAt8": [
+        12,
+        261,
+        1115,
+        1195
+      ],
+      "rightMarginFraction": 0.0503,
+      "topMarginFraction": 0.1949,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04650",
+      "dutchName": "Apapane",
+      "scientificName": "Himatione sanguinea",
+      "role": "primary",
+      "file": "birdnet-v3-BN04650-primary.png",
+      "sha256": "df6a24e485d1178811cf8c0d858c6239ecb63d22e973d5dee5c5e7d6672fd489",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        42,
+        256,
+        1124,
+        1149
+      ],
+      "rightMarginFraction": 0.1037,
+      "topMarginFraction": 0.2041,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04650",
+      "dutchName": "Apapane",
+      "scientificName": "Himatione sanguinea",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04650-dynamic.png",
+      "sha256": "d81228422325819639d8898d3e835ec4577267b618af57743df7d76134579e03",
+      "width": 1143,
+      "height": 1376,
+      "alphaBoundsAt8": [
+        19,
+        163,
+        1085,
+        1331
+      ],
+      "rightMarginFraction": 0.0507,
+      "topMarginFraction": 0.1185,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07784",
+      "dutchName": "Apenarend",
+      "scientificName": "Pithecophaga jefferyi",
+      "role": "primary",
+      "file": "birdnet-v3-BN07784-primary.png",
+      "sha256": "6074d582c8bc8b892b6af0158559b69195ea7272dfff1c8a76672f6a836c73df",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        56,
+        40,
+        908,
+        1219
+      ],
+      "rightMarginFraction": 0.2759,
+      "topMarginFraction": 0.0319,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07784",
+      "dutchName": "Apenarend",
+      "scientificName": "Pithecophaga jefferyi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07784-dynamic.png",
+      "sha256": "eb7f0a51070d0ea2a923c56c36cff27603cc33629160b9dc53f5ee6db7e909d1",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        59,
+        12,
+        897,
+        1523
+      ],
+      "rightMarginFraction": 0.124,
+      "topMarginFraction": 0.0078,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03819",
+      "dutchName": "Aplomadovalk",
+      "scientificName": "Falco femoralis",
+      "role": "primary",
+      "file": "birdnet-v3-BN03819-primary.png",
+      "sha256": "5a0d782d52c47ec9390df40fb1e7b37849f46966b16ba2b35b8a368580cf055f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        62,
+        136,
+        1016,
+        1190
+      ],
+      "rightMarginFraction": 0.1898,
+      "topMarginFraction": 0.1085,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03819",
+      "dutchName": "Aplomadovalk",
+      "scientificName": "Falco femoralis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03819-dynamic.png",
+      "sha256": "ac1d2f42444d821a006e3d79d1a3d790dcda01b1e9821f9ff67e760dc1e415e2",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        72,
+        79,
+        864,
+        1480
+      ],
+      "rightMarginFraction": 0.1562,
+      "topMarginFraction": 0.0514,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00181",
+      "dutchName": "Apohoningzuiger",
+      "scientificName": "Aethopyga boltoni",
+      "role": "primary",
+      "file": "birdnet-v3-BN00181-primary.png",
+      "sha256": "8c54e72ee5c9e41a90a8645838d4193542d618e04ff0e089c2268b1613d928c9",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        70,
+        229,
+        1139,
+        1157
+      ],
+      "rightMarginFraction": 0.0917,
+      "topMarginFraction": 0.1826,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00181",
+      "dutchName": "Apohoningzuiger",
+      "scientificName": "Aethopyga boltoni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00181-dynamic.png",
+      "sha256": "81bfb4eb553a6c6849aa679c2c206c57994d416c889dd3a838465bf9e548cf7a",
+      "width": 1103,
+      "height": 1426,
+      "alphaBoundsAt8": [
+        51,
+        220,
+        976,
+        1347
+      ],
+      "rightMarginFraction": 0.1151,
+      "topMarginFraction": 0.1543,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02315",
+      "dutchName": "Apolinarwinterkoning",
+      "scientificName": "Cistothorus apolinari",
+      "role": "primary",
+      "file": "birdnet-v3-BN02315-primary.png",
+      "sha256": "8e9b7c2b761ce397c7973cf657c3cccd4bf19eede5f383ecd557cbcba83d39b0",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        70,
+        128,
+        1177,
+        1156
+      ],
+      "rightMarginFraction": 0.0614,
+      "topMarginFraction": 0.1021,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02315",
+      "dutchName": "Apolinarwinterkoning",
+      "scientificName": "Cistothorus apolinari",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02315-dynamic.png",
+      "sha256": "4911b901df9f3fcd6cd4641c275e455009b9fd3c79a982fe1d77917628787db4",
+      "width": 1122,
+      "height": 1402,
+      "alphaBoundsAt8": [
+        59,
+        129,
+        1007,
+        1356
+      ],
+      "rightMarginFraction": 0.1025,
+      "topMarginFraction": 0.092,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09664",
+      "dutchName": "Apostelvogel",
+      "scientificName": "Struthidea cinerea",
+      "role": "primary",
+      "file": "birdnet-v3-BN09664-primary.png",
+      "sha256": "190563de0f0fac2ea798ddd24f1370d80109fd81aad1c9ea2e6590b6f6c7b524",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        57,
+        203,
+        1086,
+        1128
+      ],
+      "rightMarginFraction": 0.134,
+      "topMarginFraction": 0.1619,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09664",
+      "dutchName": "Apostelvogel",
+      "scientificName": "Struthidea cinerea",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09664-dynamic.png",
+      "sha256": "1958d49e08ccde2a97d309877f417ccd8e3b5998162f81f89ffe0b96fbe75221",
+      "width": 1159,
+      "height": 1358,
+      "alphaBoundsAt8": [
+        34,
+        203,
+        1083,
+        1264
+      ],
+      "rightMarginFraction": 0.0656,
+      "topMarginFraction": 0.1495,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10765",
+      "dutchName": "Apperttetraka",
+      "scientificName": "Xanthomixis apperti",
+      "role": "primary",
+      "file": "birdnet-v3-BN10765-primary.png",
+      "sha256": "02b4acac81bcf1bd0550b1be6f5755a6b03dbb7a4eaa1cb7a3742c24e8e754b9",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        49,
+        226,
+        1201,
+        1151
+      ],
+      "rightMarginFraction": 0.0423,
+      "topMarginFraction": 0.1802,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10765",
+      "dutchName": "Apperttetraka",
+      "scientificName": "Xanthomixis apperti",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10765-dynamic.png",
+      "sha256": "967c29b812945e1354987024ca6ec4c2fad36a69852d0ab01be46188b9c9a324",
+      "width": 1122,
+      "height": 1402,
+      "alphaBoundsAt8": [
+        19,
+        421,
+        1071,
+        1274
+      ],
+      "rightMarginFraction": 0.0455,
+      "topMarginFraction": 0.3003,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
