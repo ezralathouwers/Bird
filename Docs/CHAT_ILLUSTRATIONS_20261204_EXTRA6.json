@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN04590",
+      "birdnetID": "BN04590",
+      "scientificName": "Herpsilochmus gentryi",
+      "dutchName": "Antieke miersluiper",
+      "englishName": "Ancient Antwren",
+      "family": "Thamnophilidae",
+      "familyEnglish": "Antbirds, Antshrikes, Antwrens, and Antvireos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-881FE108",
+      "ebirdCode": "ancant1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5050,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Ancient_antwren"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05512",
+      "birdnetID": "BN05512",
+      "scientificName": "Loxigilla noctis",
+      "dutchName": "Antillendikbekje",
+      "englishName": "Lesser Antillean Bullfinch",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B371AC33",
+      "ebirdCode": "leabul1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6066,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Loxigilla_noctis"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10475",
+      "birdnetID": "BN10475",
+      "scientificName": "Turdus lherminieri",
+      "dutchName": "Antillenlijster",
+      "englishName": "Forest Thrush",
+      "family": "Turdidae",
+      "familyEnglish": "Thrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-D2B2A4AF",
+      "ebirdCode": "forthr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11165,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Forest_thrush"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03448",
+      "birdnetID": "BN03448",
+      "scientificName": "Elaenia fallax",
+      "dutchName": "Antilliaanse elenia",
+      "englishName": "Blue Mountain Elaenia",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-329042B8",
+      "ebirdCode": "graela3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3781,
+      "referenceURLs": [
+        "https://www.vorstman.com/vogelgids_cari/soorten/blue-mountain-elenia.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06888",
+      "birdnetID": "BN06888",
+      "scientificName": "Orthorhyncus cristatus",
+      "dutchName": "Antilliaanse kuifkolibrie",
+      "englishName": "Antillean Crested Hummingbird",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-47928606",
+      "ebirdCode": "anchum1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7571,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Antillean_crested_hummingbird"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02053",
+      "birdnetID": "BN02053",
+      "scientificName": "Chordeiles gundlachii",
+      "dutchName": "Antilliaanse nachtzwaluw",
+      "englishName": "Antillean Nighthawk",
+      "family": "Caprimulgidae",
+      "familyEnglish": "Nightjars and Nighthawks",
+      "order": "Caprimulgiformes",
+      "avibaseID": "avibase-E025D440",
+      "ebirdCode": "antnig",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2313,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Antillean_nighthawk"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09001",
+      "birdnetID": "BN09001",
+      "scientificName": "Saltator albicollis",
+      "dutchName": "Antilliaanse saltator",
+      "englishName": "Lesser Antillean Saltator",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-D09BB873",
+      "ebirdCode": "leasal1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9736,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Lesser_Antillean_saltator"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10856",
+      "birdnetID": "BN10856",
+      "scientificName": "Zenaida aurita",
+      "dutchName": "Antilliaanse treurduif",
+      "englishName": "Zenaida Dove",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-85BD24D1",
+      "ebirdCode": "zendov",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11515,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Zenaida_Dove"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08725",
+      "birdnetID": "BN08725",
+      "scientificName": "Quiscalus niger",
+      "dutchName": "Antilliaanse troepiaal",
+      "englishName": "Greater Antillean Grackle",
+      "family": "Icteridae",
+      "familyEnglish": "New World Blackbirds, Troupials, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-E941AD9F",
+      "ebirdCode": "gragra1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9450,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Greater_Antillean_grackle"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08012",
+      "birdnetID": "BN08012",
+      "scientificName": "Pogonotriccus lanyoni",
+      "dutchName": "Antioquialooftiran",
+      "englishName": "Antioquia Bristle Tyrant",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-565C6A2F",
+      "ebirdCode": "anbtyr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8270,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Antioquia_bristle_tyrant"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN04590",
+      "Adult male Herpsilochmus gentryi. Tiny short-tailed antwren. Solid black crown, bold pale yellow eyebrow, black eyestripe, dark grey back and rump, pale yellow throat and underside. Black scapulars and wing coverts tipped white. Short graduated black tail with white feather outlines. Dark eye, fine dark bill, grey feet.",
+      "Perched on a short Amazonian white-sand forest twig with two small leaves.",
+      "https://en.wikipedia.org/wiki/Ancient_antwren"
+    ],
+    [
+      "BN05512",
+      "Adult male Loxigilla noctis, nominate Martinique form. Compact finch with thick short conical black bill. Black to charcoal plumage, rufous-chestnut chin throat and small supraloral spot above the bill in front of eye. Undertail black in this nominate island form. Dark eyes and dark legs.",
+      "Perched on a short Caribbean scrub twig beside a small ripe berry.",
+      "https://www.birdforum.net/opus/Loxigilla_noctis"
+    ],
+    [
+      "BN10475",
+      "Adult nominate Turdus lherminieri. Warm brown head back wings tail. Fine whitish lines on cheeks and ear coverts. Broad bare yellow eye-ring, yellow iris bill legs and feet. Whitish underside patterned with dark brown scallops with buff feather edges. Stocky thrush proportions, no wing bar.",
+      "Standing on a tiny isolated Caribbean forest-floor fragment with leaf litter.",
+      "https://en.wikipedia.org/wiki/Forest_thrush"
+    ],
+    [
+      "BN03448",
+      "Adult nominate Elaenia fallax of Jamaica. Small olive-grey tyrant flycatcher with modest slightly raised crown, concealed white crown patch, faint dark eye-line and subtle pale eye-ring. Dark wings with TWO distinct pale whitish wingbars. Grey-white throat and breast faintly grey-streaked, pale yellow belly. Small dark bill with pinkish lower base, brown eyes, dark feet.",
+      "Perched on a short Blue Mountains forest twig with one small leaf.",
+      "https://www.vorstman.com/vogelgids_cari/soorten/blue-mountain-elenia.html"
+    ],
+    [
+      "BN06888",
+      "Adult male Orthorhyncus cristatus. Tiny hummingbird with conspicuous narrow POINTED upright iridescent green crest tipped blue-green. Dull metallic bronze-green back, SOOTY BLACK underside, black rounded tail. Short straight fine black bill. Dark eyes and tiny black feet. No red throat.",
+      "Resting on a short Caribbean flowering twig, both wings folded.",
+      "https://en.wikipedia.org/wiki/Antillean_crested_hummingbird"
+    ],
+    [
+      "BN02053",
+      "Adult male Chordeiles gundlachii grey morph. Low horizontal resting nighthawk, short tiny dark bill, large dark eyes, very short legs, long folded pointed wings. Intricate brown grey white cryptic upperpart and breast pattern. White throat patch; whitish belly with narrow black bars. Conspicuously pale tertials near rear of folded wings. Dark tail with white barring. No owl ear tufts.",
+      "Resting low lengthwise on a short naturally ending rough branch, all parts visible.",
+      "https://en.wikipedia.org/wiki/Antillean_nighthawk"
+    ],
+    [
+      "BN09001",
+      "Adult nominate Saltator albicollis. Large stocky songbird with thick dark conical bill. Deep olive-green crown nape back wingcoverts, greyer rump, grey-brown tail. Thin greenish-white eyebrow, mottled grey face. Pale greenish-white throat bordered by darker malar lines; dull olive breast belly with fuzzy darker streaks, grey flanks, buff vent. Dark brown eye, grey feet.",
+      "Perched on a short Caribbean woodland twig with two small leaves.",
+      "https://en.wikipedia.org/wiki/Lesser_Antillean_saltator"
+    ],
+    [
+      "BN10856",
+      "Adult Zenaida aurita. Compact warm reddish-brown dove, pinkish-brown breast, cinnamon-brown wings with several black covert spots and a NARROW white trailing edge to secondaries. Two small dark facial streaks, subtle violet-pink iridescent neck patch. Dark eye with fine inconspicuous pale bluish ring, slender dark bill, reddish-pink feet. Short rounded tail, not long pointed mourning-dove tail.",
+      "Walking on a tiny naturally edged sandy Caribbean ground fragment with two dry leaves.",
+      "https://www.birdforum.net/opus/Zenaida_Dove"
+    ],
+    [
+      "BN08725",
+      "Adult male nominate Quiscalus niger. Sleek black grackle with purple gloss on head and upperparts, greenish gloss on folded flight feathers and tail. Pale yellow iris, pointed substantial black bill, long black legs. Long graduated tail held in a modest shallow V keel, entirely black, no white or brown patches.",
+      "Perched on a short Caribbean palm-wood fragment with a small naturally ending palm leaflet.",
+      "https://en.wikipedia.org/wiki/Greater_Antillean_grackle"
+    ],
+    [
+      "BN08012",
+      "Adult Pogonotriccus lanyoni. Tiny bristle tyrant. Grey crown with greenish cast, grizzled grey-white lores and indistinct grey eye-ring. Yellow ear coverts lightly grey-tipped. Bright olive back and rump, dark grey-brown tail and wings edged olive. TWO yellow wingbars. Bright yellow throat breast belly, palest on chin. Brown iris; blackish upper bill, pale lower mandible with dusky tip, dark brown feet.",
+      "Perched alert on a short Colombian humid-forest twig with two small leaves.",
+      "https://en.wikipedia.org/wiki/Antioquia_bristle_tyrant"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN04590",
+      "dutchName": "Antieke miersluiper",
+      "scientificName": "Herpsilochmus gentryi",
+      "role": "primary",
+      "file": "birdnet-v3-BN04590-primary.png",
+      "sha256": "a09fc78cff6bc1968282adf681d9ff124c29b86ef010c1dbdb46120794a87b90",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        41,
+        189,
+        1142,
+        1162
+      ],
+      "rightMarginFraction": 0.0893,
+      "topMarginFraction": 0.1507,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04590",
+      "dutchName": "Antieke miersluiper",
+      "scientificName": "Herpsilochmus gentryi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04590-dynamic.png",
+      "sha256": "577599234e01bf97f95d2ba4ec10bde517b4827a793d6bea7ae95670483218c1",
+      "width": 1122,
+      "height": 1402,
+      "alphaBoundsAt8": [
+        65,
+        239,
+        1087,
+        1362
+      ],
+      "rightMarginFraction": 0.0312,
+      "topMarginFraction": 0.1705,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05512",
+      "dutchName": "Antillendikbekje",
+      "scientificName": "Loxigilla noctis",
+      "role": "primary",
+      "file": "birdnet-v3-BN05512-primary.png",
+      "sha256": "ebef6e78e37da52e020a395189564415f62e01ab38d263543855bca7ee7166ec",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        54,
+        231,
+        1029,
+        1154
+      ],
+      "rightMarginFraction": 0.1794,
+      "topMarginFraction": 0.1842,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05512",
+      "dutchName": "Antillendikbekje",
+      "scientificName": "Loxigilla noctis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05512-dynamic.png",
+      "sha256": "b05daa5a145e6ae67fe3ca2d280829df4c1993fdd4cf0306e7d9a544d2c7179b",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        42,
+        222,
+        1058,
+        1344
+      ],
+      "rightMarginFraction": 0.076,
+      "topMarginFraction": 0.1616,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10475",
+      "dutchName": "Antillenlijster",
+      "scientificName": "Turdus lherminieri",
+      "role": "primary",
+      "file": "birdnet-v3-BN10475-primary.png",
+      "sha256": "e4969968a5ea178f4eb860fded8bd8307c428a91c40031de902d559009fbcf64",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        50,
+        231,
+        1154,
+        1155
+      ],
+      "rightMarginFraction": 0.0797,
+      "topMarginFraction": 0.1842,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10475",
+      "dutchName": "Antillenlijster",
+      "scientificName": "Turdus lherminieri",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10475-dynamic.png",
+      "sha256": "e417ea1dd330bea2d46b2a7508a06bfcc83da2421d3c3f6d0caf4f39fe263188",
+      "width": 1106,
+      "height": 1422,
+      "alphaBoundsAt8": [
+        36,
+        129,
+        971,
+        1350
+      ],
+      "rightMarginFraction": 0.1221,
+      "topMarginFraction": 0.0907,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03448",
+      "dutchName": "Antilliaanse elenia",
+      "scientificName": "Elaenia fallax",
+      "role": "primary",
+      "file": "birdnet-v3-BN03448-primary.png",
+      "sha256": "7f9c398d39d2d14c161092fda9c4191b8a0a558c40a5172c77dc636470904613",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        39,
+        164,
+        927,
+        1173
+      ],
+      "rightMarginFraction": 0.2608,
+      "topMarginFraction": 0.1308,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03448",
+      "dutchName": "Antilliaanse elenia",
+      "scientificName": "Elaenia fallax",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03448-dynamic.png",
+      "sha256": "2ee714d1028c4e8feae1b118855238d626138823e9a0aefb6044aedecf81a705",
+      "width": 1122,
+      "height": 1402,
+      "alphaBoundsAt8": [
+        74,
+        138,
+        1002,
+        1315
+      ],
+      "rightMarginFraction": 0.107,
+      "topMarginFraction": 0.0984,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06888",
+      "dutchName": "Antilliaanse kuifkolibrie",
+      "scientificName": "Orthorhyncus cristatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN06888-primary.png",
+      "sha256": "ec4a783fe4277ac1fc998c36323e075dbb4580a22eefd16ac9f34fb085826081",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        106,
+        58,
+        1086,
+        1200
+      ],
+      "rightMarginFraction": 0.134,
+      "topMarginFraction": 0.0463,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06888",
+      "dutchName": "Antilliaanse kuifkolibrie",
+      "scientificName": "Orthorhyncus cristatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06888-dynamic.png",
+      "sha256": "eb4ed475c0d325ec1e0cf9b68c97ef82d3b19a396cc8c7a603dc0b292f0e9d63",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        61,
+        119,
+        917,
+        1404
+      ],
+      "rightMarginFraction": 0.1045,
+      "topMarginFraction": 0.0775,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02053",
+      "dutchName": "Antilliaanse nachtzwaluw",
+      "scientificName": "Chordeiles gundlachii",
+      "role": "primary",
+      "file": "birdnet-v3-BN02053-primary.png",
+      "sha256": "580b1597a5e6c4dc66b7f1f8cdbb5361f41a7303c79f0d057d8ec0e55b17c90d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        35,
+        362,
+        1170,
+        999
+      ],
+      "rightMarginFraction": 0.067,
+      "topMarginFraction": 0.2887,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02053",
+      "dutchName": "Antilliaanse nachtzwaluw",
+      "scientificName": "Chordeiles gundlachii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02053-dynamic.png",
+      "sha256": "b87479b844842d825b9498eee9cb70d5ab816e5c58acf09f6a6237900be61195",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        23,
+        455,
+        1154,
+        1187
+      ],
+      "rightMarginFraction": 0.0375,
+      "topMarginFraction": 0.3468,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09001",
+      "dutchName": "Antilliaanse saltator",
+      "scientificName": "Saltator albicollis",
+      "role": "primary",
+      "file": "birdnet-v3-BN09001-primary.png",
+      "sha256": "121b35c54fb6356cf7b282e78eb70f4f016b78a82b3fa7e4599b012cf519c20d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        51,
+        175,
+        1140,
+        1203
+      ],
+      "rightMarginFraction": 0.0909,
+      "topMarginFraction": 0.1396,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09001",
+      "dutchName": "Antilliaanse saltator",
+      "scientificName": "Saltator albicollis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09001-dynamic.png",
+      "sha256": "5333c264273c4bc51ac6ed628d5f85dcded2397e3684d0245f8d7d47e6d3377b",
+      "width": 1071,
+      "height": 1469,
+      "alphaBoundsAt8": [
+        40,
+        99,
+        957,
+        1408
+      ],
+      "rightMarginFraction": 0.1064,
+      "topMarginFraction": 0.0674,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10856",
+      "dutchName": "Antilliaanse treurduif",
+      "scientificName": "Zenaida aurita",
+      "role": "primary",
+      "file": "birdnet-v3-BN10856-primary.png",
+      "sha256": "acd650091f35168a5e0519e9702687a55927e0bce7f8a84c11a5ce5e35bd518b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        80,
+        202,
+        1038,
+        1133
+      ],
+      "rightMarginFraction": 0.1722,
+      "topMarginFraction": 0.1611,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10856",
+      "dutchName": "Antilliaanse treurduif",
+      "scientificName": "Zenaida aurita",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10856-dynamic.png",
+      "sha256": "e48dbad8c451e0609bb04d4a65d7cbf04043853cc2c311e4aa64e3755bd04c46",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        35,
+        254,
+        1042,
+        1293
+      ],
+      "rightMarginFraction": 0.09,
+      "topMarginFraction": 0.1849,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08725",
+      "dutchName": "Antilliaanse troepiaal",
+      "scientificName": "Quiscalus niger",
+      "role": "primary",
+      "file": "birdnet-v3-BN08725-primary.png",
+      "sha256": "8a93c46780e0b4852b016cc3ccdb935b9142afec2b69ca57cf3d3f0b27655af8",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        49,
+        220,
+        1173,
+        1060
+      ],
+      "rightMarginFraction": 0.0646,
+      "topMarginFraction": 0.1754,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08725",
+      "dutchName": "Antilliaanse troepiaal",
+      "scientificName": "Quiscalus niger",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08725-dynamic.png",
+      "sha256": "3ef6b630dd2e0679858814bf309c987b4fbde244131ef15b192a6f12abab968b",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        41,
+        231,
+        952,
+        1449
+      ],
+      "rightMarginFraction": 0.0703,
+      "topMarginFraction": 0.1504,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08012",
+      "dutchName": "Antioquialooftiran",
+      "scientificName": "Pogonotriccus lanyoni",
+      "role": "primary",
+      "file": "birdnet-v3-BN08012-primary.png",
+      "sha256": "00b89e4387ec0fcf845c4d7d1621228f372e04b1d0cdc38be1da506182ee5a3c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        51,
+        136,
+        1055,
+        1150
+      ],
+      "rightMarginFraction": 0.1587,
+      "topMarginFraction": 0.1085,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08012",
+      "dutchName": "Antioquialooftiran",
+      "scientificName": "Pogonotriccus lanyoni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08012-dynamic.png",
+      "sha256": "8ee815513855436839d718c24f2c1ea50a8a4a9eeeee0e03e374f3f79325f921",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        66,
+        186,
+        1031,
+        1316
+      ],
+      "rightMarginFraction": 0.0996,
+      "topMarginFraction": 0.1354,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}

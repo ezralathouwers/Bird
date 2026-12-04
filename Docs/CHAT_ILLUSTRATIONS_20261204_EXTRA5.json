@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN06918",
+      "birdnetID": "BN06918",
+      "scientificName": "Otus capnodes",
+      "dutchName": "Anjouandwergooruil",
+      "englishName": "Anjouan Scops Owl",
+      "family": "Strigidae",
+      "familyEnglish": "Owls",
+      "order": "Strigiformes",
+      "avibaseID": "avibase-427BC65A",
+      "ebirdCode": "ansowl2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B8C7D60DE49B8A430605FCC1444438E2/S0959270900000782a.pdf/rediscovery_taxonomy_and_conservation_of_the_anjouan_scops_owl_otus_capnodes_gurney_1889.pdf"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02183",
+      "birdnetID": "BN02183",
+      "scientificName": "Cinnyris comorensis",
+      "dutchName": "Anjouanhoningzuiger",
+      "englishName": "Anjouan Sunbird",
+      "family": "Nectariniidae",
+      "familyEnglish": "Spiderhunters and Sunbirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-0D9CEEA0",
+      "ebirdCode": "anjsun2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Anjouan_Sunbird"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02767",
+      "birdnetID": "BN02767",
+      "scientificName": "Crithagra ankoberensis",
+      "dutchName": "Ankoberkanarie",
+      "englishName": "Ankober Serin",
+      "family": "Fringillidae",
+      "familyEnglish": "Finches, Euphonias, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-F422B222",
+      "ebirdCode": "ankser2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3053,
+      "referenceURLs": [
+        "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22720246A130904034.en"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01459",
+      "birdnetID": "BN01459",
+      "scientificName": "Calypte anna",
+      "dutchName": "Annakolibrie",
+      "englishName": "Anna's Hummingbird",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-42393721",
+      "ebirdCode": "annhum",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1722,
+      "referenceURLs": [
+        "https://animaldiversity.org/accounts/Calypte_anna/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06454",
+      "birdnetID": "BN06454",
+      "scientificName": "Napothera danjoui",
+      "dutchName": "Annamkruiplijster",
+      "englishName": "Short-tailed Scimitar Babbler",
+      "family": "Pellorneidae",
+      "familyEnglish": "Ground Babblers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-D6493AE5",
+      "ebirdCode": "stsbab1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5502,
+      "referenceURLs": [
+        "https://birdforum.net/opus/Short-tailed_Scimitar_Babbler"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08149",
+      "birdnetID": "BN08149",
+      "scientificName": "Prinia rocki",
+      "dutchName": "Annamprinia",
+      "englishName": "Annam Prinia",
+      "family": "Cisticolidae",
+      "familyEnglish": "Cisticolas and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-52F282F8",
+      "ebirdCode": "brnpri3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8907,
+      "referenceURLs": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/ibi.12759"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10947",
+      "birdnetID": "BN10947",
+      "scientificName": "Zosterops griseovirescens",
+      "dutchName": "Annobonbrilvogel",
+      "englishName": "Annobon White-eye",
+      "family": "Zosteropidae",
+      "familyEnglish": "White-eyes, Yuhinas, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-19ABB1C4",
+      "ebirdCode": "anweye1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://doi.org/10.2305/IUCN.UK.2022-1.RLTS.T22713989A209532761.en"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03769",
+      "birdnetID": "BN03769",
+      "scientificName": "Eurillas ansorgei",
+      "dutchName": "Ansorgebuulbuul",
+      "englishName": "Ansorge's Greenbul",
+      "family": "Pycnonotidae",
+      "familyEnglish": "Bulbuls",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-0EA5F2E1",
+      "ebirdCode": "ansgre1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4179,
+      "referenceURLs": [
+        "https://pdfcoffee.com/birds-of-east-africa-1980-pdf-free.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07040",
+      "birdnetID": "BN07040",
+      "scientificName": "Pachyptila desolata",
+      "dutchName": "Antarctische prion",
+      "englishName": "Antarctic Prion",
+      "family": "Procellariidae",
+      "familyEnglish": "Petrels, Shearwaters, and Diving Petrels",
+      "order": "Procellariiformes",
+      "avibaseID": "avibase-105C306C",
+      "ebirdCode": "dovpri1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7717,
+      "referenceURLs": [
+        "https://www.nzbirdsonline.org.nz/species/antarctic-prion"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10036",
+      "birdnetID": "BN10036",
+      "scientificName": "Thalassoica antarctica",
+      "dutchName": "Antarctische stormvogel",
+      "englishName": "Antarctic Petrel",
+      "family": "Procellariidae",
+      "familyEnglish": "Petrels, Shearwaters, and Diving Petrels",
+      "order": "Procellariiformes",
+      "avibaseID": "avibase-53518617",
+      "ebirdCode": "antpet1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10748,
+      "referenceURLs": [
+        "https://www.nzbirdsonline.org.nz/species/antarctic-petrel"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN06918",
+      "Adult Otus capnodes, dark chocolate morph. Rounded head with very short vestigial ear tufts, dark earth-brown plumage finely vermiculated with subdued buff streaks, no bold white braces. Pale greenish-yellow irides, horn-grey bill, feathered upper tarsi and grey-brown toes.",
+      "Resting on a short mossy Anjouan forest twig with two small leaves.",
+      "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B8C7D60DE49B8A430605FCC1444438E2/S0959270900000782a.pdf/rediscovery_taxonomy_and_conservation_of_the_anjouan_scops_owl_otus_capnodes_gurney_1889.pdf"
+    ],
+    [
+      "BN02183",
+      "Adult male Cinnyris comorensis. Glossy blue-green crown, nape, mantle, chin, throat and upper breast; narrow maroon breast band, sooty-black belly, black rump wings and tail. Tiny orange-vermilion pectoral feather tufts, not extra wings. Slender curved black bill, dark brown eyes, black feet, moderate short tail.",
+      "Perched naturally on a short island forest twig with two small flowers.",
+      "https://www.birdforum.net/opus/Anjouan_Sunbird"
+    ],
+    [
+      "BN02767",
+      "Adult Crithagra ankoberensis. Small slender greyish-brown canary, heavily dark-streaked upperparts. Off-white underside with heavy dark brown streaks from throat to vent. Fine pointed pale conical bill, brown eyes, grey-brown feet, short notched tail. Absolutely no yellow plumage.",
+      "Resting on a small naturally edged Ethiopian alpine rock fragment with two dry grasses.",
+      "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22720246A130904034.en"
+    ],
+    [
+      "BN01459",
+      "Adult male Calypte anna. Metallic rose-magenta crown and gorget, bronzy emerald-green back, grey underside with green-mottled flanks and cleaner pale upper chest. Dark tail, short straight black bill, dark eye, tiny black feet. No long violet gorget whiskers.",
+      "Perched on a short California chaparral twig beside one small red fuchsia flower.",
+      "https://animaldiversity.org/accounts/Calypte_anna/"
+    ],
+    [
+      "BN06454",
+      "Adult nominate Napothera danjoui. Stocky short-tailed scimitar babbler, VERY short tail, warm brown upperparts, greyish-brown ear coverts. Long slender downcurved black scimitar bill, dark malar stripes, white throat, buff breast and flanks, paler central belly. Brown eyes, long strong grey-pink legs and toes.",
+      "Walking on a very small isolated Vietnamese forest-floor leaf-litter fragment with a small fern.",
+      "https://birdforum.net/opus/Short-tailed_Scimitar_Babbler"
+    ],
+    [
+      "BN08149",
+      "Adult Prinia rocki in fresh nonbreeding plumage. Warm dull brown head and mantle with light weak broad streaks, narrow buff eyebrow, grey-brown face, long graduated brown tail, rufous wing panel and tertial edges. Buff-white throat and belly centre, warm rufous flanks thighs undertail. Pointed bill dark above pale basal lower mandible; pinkish-grey legs, brown eyes.",
+      "Clinging to a short naturally ending grass stem, long tail naturally cocked, both wings folded.",
+      "https://onlinelibrary.wiley.com/doi/10.1111/ibi.12759"
+    ],
+    [
+      "BN10947",
+      "Adult Zosterops griseovirescens. Uniform dull olive-green upperparts, darker wings and short tail. Narrow white eye ring. Pale buffy-yellow underparts, white vent, darker olive-brown flanks. Fine dark bill, dark brown iris, grey feet. Not brilliant yellow overall and not grey overall.",
+      "Perched on a short Annobon forest twig with two small tropical leaves.",
+      "https://doi.org/10.2305/IUCN.UK.2022-1.RLTS.T22713989A209532761.en"
+    ],
+    [
+      "BN03769",
+      "Adult Eurillas ansorgei. Small plain short-tailed greenbul. Olive-brown upperparts wings and tail, greyish-brown head, pale grey throat and breast, paler underside with muted yellow belly. Slender dark bill, dark brown eye, grey-brown feet. Subtle natural tones, no vivid yellow whiskers or bold white eye ring.",
+      "Perched on a short rainforest twig with a couple small leaves, closed bill.",
+      "https://pdfcoffee.com/birds-of-east-africa-1980-pdf-free.html"
+    ],
+    [
+      "BN07040",
+      "Adult Pachyptila desolata. Small compact prion with blue-grey upperparts, grey cap and nape, white eyebrow, dark patch behind and below eye, subtle grey neck-side collar. White underside, darker folded wing edges, black tail tip. Broad blue-grey tubenosed bill with dark nail, no visible lamellae on closed bill. Blue-grey webbed feet, low horizontal resting posture.",
+      "Resting low on an isolated small subantarctic rock fragment with a little tussock, wings folded.",
+      "https://www.nzbirdsonline.org.nz/species/antarctic-prion"
+    ],
+    [
+      "BN10036",
+      "Adult Thalassoica antarctica in fresh plumage. Chocolate-brown head neck throat back rump and anterior half of wings. Broad white trailing half of wings, visible as folded white secondaries. Mostly white tail with brown tip. White breast and belly. Small black hooked tubenosed bill, brown iris, pale grey-pink webbed feet. Not checkered and not an all-white petrel.",
+      "Resting naturally on a small isolated ice-and-rock fragment, both wings fully folded.",
+      "https://www.nzbirdsonline.org.nz/species/antarctic-petrel"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN06918",
+      "dutchName": "Anjouandwergooruil",
+      "scientificName": "Otus capnodes",
+      "role": "primary",
+      "file": "birdnet-v3-BN06918-primary.png",
+      "sha256": "f65d0c8396e7819d166471d248c07a803da406f66814dd3eeced919bc6829a45",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        100,
+        95,
+        798,
+        1158
+      ],
+      "rightMarginFraction": 0.3636,
+      "topMarginFraction": 0.0758,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06918",
+      "dutchName": "Anjouandwergooruil",
+      "scientificName": "Otus capnodes",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06918-dynamic.png",
+      "sha256": "96b663bec2a1598d3551b53c00f23b24cfa44153cc8a939d8edaf7ae7182aba4",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        72,
+        198,
+        874,
+        1486
+      ],
+      "rightMarginFraction": 0.1465,
+      "topMarginFraction": 0.1289,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02183",
+      "dutchName": "Anjouanhoningzuiger",
+      "scientificName": "Cinnyris comorensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN02183-primary.png",
+      "sha256": "a176d6856fc633c8560448a62f0bb2ccf520d741b3f2b0f9bc12d3589fc5e280",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        53,
+        227,
+        1100,
+        1151
+      ],
+      "rightMarginFraction": 0.1228,
+      "topMarginFraction": 0.181,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02183",
+      "dutchName": "Anjouanhoningzuiger",
+      "scientificName": "Cinnyris comorensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02183-dynamic.png",
+      "sha256": "5f37fd7c55e67b7e6738bbb97143aa2e977219fc37480522b285fd6a89e05006",
+      "width": 1145,
+      "height": 1373,
+      "alphaBoundsAt8": [
+        63,
+        232,
+        972,
+        1333
+      ],
+      "rightMarginFraction": 0.1511,
+      "topMarginFraction": 0.169,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02767",
+      "dutchName": "Ankoberkanarie",
+      "scientificName": "Crithagra ankoberensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN02767-primary.png",
+      "sha256": "6101320c57f3eb2d1ad6a601f14a45c98748abfa286bb6c4159cd4149fd64dff",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        70,
+        217,
+        959,
+        1165
+      ],
+      "rightMarginFraction": 0.2352,
+      "topMarginFraction": 0.173,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02767",
+      "dutchName": "Ankoberkanarie",
+      "scientificName": "Crithagra ankoberensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02767-dynamic.png",
+      "sha256": "08b8fb23ddb87b06679a784449563687638075536f570d44ebfa9cfea758e0a1",
+      "width": 1147,
+      "height": 1371,
+      "alphaBoundsAt8": [
+        74,
+        168,
+        924,
+        1336
+      ],
+      "rightMarginFraction": 0.1944,
+      "topMarginFraction": 0.1225,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01459",
+      "dutchName": "Annakolibrie",
+      "scientificName": "Calypte anna",
+      "role": "primary",
+      "file": "birdnet-v3-BN01459-primary.png",
+      "sha256": "95e347476f96eb4df9085958c36af4cd7203160a1cc17a79f84e5843c68f5fb6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        59,
+        237,
+        984,
+        1165
+      ],
+      "rightMarginFraction": 0.2153,
+      "topMarginFraction": 0.189,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01459",
+      "dutchName": "Annakolibrie",
+      "scientificName": "Calypte anna",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01459-dynamic.png",
+      "sha256": "95c88f834f91028179b703e8e224f90e3a597cbb0414e605adc17463d786c616",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        87,
+        206,
+        888,
+        1322
+      ],
+      "rightMarginFraction": 0.1823,
+      "topMarginFraction": 0.1423,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06454",
+      "dutchName": "Annamkruiplijster",
+      "scientificName": "Napothera danjoui",
+      "role": "primary",
+      "file": "birdnet-v3-BN06454-primary.png",
+      "sha256": "2645092440114627c682ceba0f14b333036962c60663aa4ac28061beda3430be",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        57,
+        210,
+        1199,
+        1196
+      ],
+      "rightMarginFraction": 0.0439,
+      "topMarginFraction": 0.1675,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06454",
+      "dutchName": "Annamkruiplijster",
+      "scientificName": "Napothera danjoui",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06454-dynamic.png",
+      "sha256": "7f1830359d6f34534a12e1d0906e93494a6d5bf90f3fffe885fe731828ec80c2",
+      "width": 1111,
+      "height": 1416,
+      "alphaBoundsAt8": [
+        34,
+        375,
+        1046,
+        1361
+      ],
+      "rightMarginFraction": 0.0585,
+      "topMarginFraction": 0.2648,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08149",
+      "dutchName": "Annamprinia",
+      "scientificName": "Prinia rocki",
+      "role": "primary",
+      "file": "birdnet-v3-BN08149-primary.png",
+      "sha256": "6fa50db9b2cb4e63c45e6b2556419645cc919037e93fc57bf637b382cc3dd9b9",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        33,
+        306,
+        991,
+        1030
+      ],
+      "rightMarginFraction": 0.2097,
+      "topMarginFraction": 0.244,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08149",
+      "dutchName": "Annamprinia",
+      "scientificName": "Prinia rocki",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08149-dynamic.png",
+      "sha256": "2698e8772c1321f92881e74652714429d7d94a636ec59fa1db2d61701ce4de2d",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        40,
+        135,
+        946,
+        1401
+      ],
+      "rightMarginFraction": 0.1289,
+      "topMarginFraction": 0.0932,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10947",
+      "dutchName": "Annobonbrilvogel",
+      "scientificName": "Zosterops griseovirescens",
+      "role": "primary",
+      "file": "birdnet-v3-BN10947-primary.png",
+      "sha256": "05415f53a2287c1cfab07c4fd6146a3f6331f86a87cfdeb236c57703d90929fd",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        45,
+        262,
+        1105,
+        1108
+      ],
+      "rightMarginFraction": 0.1188,
+      "topMarginFraction": 0.2089,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10947",
+      "dutchName": "Annobonbrilvogel",
+      "scientificName": "Zosterops griseovirescens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10947-dynamic.png",
+      "sha256": "b8474828063eef9ffcc5985e87f4420edec2ebfd43e1cef71107ba9aa3f271e8",
+      "width": 1095,
+      "height": 1436,
+      "alphaBoundsAt8": [
+        47,
+        289,
+        1028,
+        1340
+      ],
+      "rightMarginFraction": 0.0612,
+      "topMarginFraction": 0.2013,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03769",
+      "dutchName": "Ansorgebuulbuul",
+      "scientificName": "Eurillas ansorgei",
+      "role": "primary",
+      "file": "birdnet-v3-BN03769-primary.png",
+      "sha256": "d5c71ab26601a9dba447da9f7a43b0f626a47fc61a035691e6acedc0818e03a6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        51,
+        306,
+        1018,
+        1133
+      ],
+      "rightMarginFraction": 0.1882,
+      "topMarginFraction": 0.244,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03769",
+      "dutchName": "Ansorgebuulbuul",
+      "scientificName": "Eurillas ansorgei",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03769-dynamic.png",
+      "sha256": "aa4993209a45ec36ceae1e9d0e0f1a3a6be2e5cefb554d31738e3594056049c1",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        68,
+        426,
+        937,
+        1398
+      ],
+      "rightMarginFraction": 0.085,
+      "topMarginFraction": 0.2773,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07040",
+      "dutchName": "Antarctische prion",
+      "scientificName": "Pachyptila desolata",
+      "role": "primary",
+      "file": "birdnet-v3-BN07040-primary.png",
+      "sha256": "68348bfab8dc4353e7dc9d884f89b68b0b6e7dc54d41246312612e4c0b8980a6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        37,
+        409,
+        1140,
+        1110
+      ],
+      "rightMarginFraction": 0.0909,
+      "topMarginFraction": 0.3262,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07040",
+      "dutchName": "Antarctische prion",
+      "scientificName": "Pachyptila desolata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07040-dynamic.png",
+      "sha256": "7f89809b2e1c4529ac0c80e0df5c85bdceca5e63a3cc56d554532f97f1a842ce",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        22,
+        570,
+        1128,
+        1276
+      ],
+      "rightMarginFraction": 0.0592,
+      "topMarginFraction": 0.4345,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10036",
+      "dutchName": "Antarctische stormvogel",
+      "scientificName": "Thalassoica antarctica",
+      "role": "primary",
+      "file": "birdnet-v3-BN10036-primary.png",
+      "sha256": "06c5a45a9a2daea5d3bd64ccfd8ccd2e8eeaa5c840155f8af32a0f4d1d349903",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        47,
+        271,
+        1094,
+        1147
+      ],
+      "rightMarginFraction": 0.1276,
+      "topMarginFraction": 0.2161,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10036",
+      "dutchName": "Antarctische stormvogel",
+      "scientificName": "Thalassoica antarctica",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10036-dynamic.png",
+      "sha256": "209f5c54a5a74e1f4a23034eec46c8c92ccbe085e78516cd85bd7f542e1ac6eb",
+      "width": 1127,
+      "height": 1396,
+      "alphaBoundsAt8": [
+        35,
+        260,
+        971,
+        1329
+      ],
+      "rightMarginFraction": 0.1384,
+      "topMarginFraction": 0.1862,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
