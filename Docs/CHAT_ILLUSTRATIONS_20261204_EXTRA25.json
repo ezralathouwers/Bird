@@ -1,0 +1,712 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN08681",
+      "birdnetID": "BN08681",
+      "scientificName": "Pyrrhula murina",
+      "dutchName": "Azorengoudvink",
+      "englishName": "Azores Bullfinch",
+      "family": "Fringillidae",
+      "familyEnglish": "Finches, Euphonias, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-0788A895",
+      "ebirdCode": "eurbul1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9411,
+      "referenceURLs": [
+        "https://www.oiseaux.net/en/oiseaux/azores.bullfinch.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04709",
+      "birdnetID": "BN04709",
+      "scientificName": "Hydrobates monteiroi",
+      "dutchName": "Azorenstormvogeltje",
+      "englishName": "Monteiro's Storm Petrel",
+      "family": "Hydrobatidae",
+      "familyEnglish": "Northern Storm Petrels",
+      "order": "Procellariiformes",
+      "avibaseID": "avibase-3E579E5B",
+      "ebirdCode": "monstp1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Monteiro%27s_Storm_Petrel"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03951",
+      "birdnetID": "BN03951",
+      "scientificName": "Fringilla moreletti",
+      "dutchName": "Azorenvink",
+      "englishName": "Azores Chaffinch",
+      "family": "Fringillidae",
+      "familyEnglish": "Finches, Euphonias, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-D77B121C",
+      "ebirdCode": "comcha16",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4354,
+      "referenceURLs": [
+        "https://www.vorstman.com/vogelgids/en/species/azores-chaffinch.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02489",
+      "birdnetID": "BN02489",
+      "scientificName": "Columbina inca",
+      "dutchName": "Aztekenduif",
+      "englishName": "Inca Dove",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-BFE74235",
+      "ebirdCode": "incdov",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2739,
+      "referenceURLs": [
+        "https://animaldiversity.org/accounts/Columbina_inca/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08950",
+      "birdnetID": "BN08950",
+      "scientificName": "Ridgwayia pinicola",
+      "dutchName": "Aztekenlijster",
+      "englishName": "Aztec Thrush",
+      "family": "Turdidae",
+      "familyEnglish": "Thrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-2C57FFF5",
+      "ebirdCode": "aztthr",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9679,
+      "referenceURLs": [
+        "https://www.sdakotabirds.com/species/aztec_thrush_info.htm"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02908",
+      "birdnetID": "BN02908",
+      "scientificName": "Cyanocompsa parellina",
+      "dutchName": "Azuurbisschop",
+      "englishName": "Blue Bunting",
+      "family": "Cardinalidae",
+      "familyEnglish": "Cardinals and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C65A1784",
+      "ebirdCode": "blubun",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3208,
+      "referenceURLs": [
+        "https://vorstman.com/vogelgids-nam/en/species/blue-bunting.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02913",
+      "birdnetID": "BN02913",
+      "scientificName": "Cyanocorax coeruleus",
+      "dutchName": "Azuurblauwe gaai",
+      "englishName": "Azure Jay",
+      "family": "Corvidae",
+      "familyEnglish": "Crows, Jays, and Magpies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-D435058A",
+      "ebirdCode": "azujay1",
+      "aliases": [
+        "Cyanocorax caeruleus"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3211,
+      "referenceURLs": [
+        "https://avise-birds.bio.uci.edu/passeriformes/corvidae/cyanocorax_caeruleus/index.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02693",
+      "birdnetID": "BN02693",
+      "scientificName": "Cotinga amabilis",
+      "dutchName": "Azuurcotinga",
+      "englishName": "Lovely Cotinga",
+      "family": "Cotingidae",
+      "familyEnglish": "Cotingas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-6D5FE7C8",
+      "ebirdCode": "lovcot1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2972,
+      "referenceURLs": [
+        "https://www.vorstman.com/vogelgids_meso/en/species/lovely-cotinga.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01824",
+      "birdnetID": "BN01824",
+      "scientificName": "Ceyx azureus",
+      "dutchName": "Azuurijsvogel",
+      "englishName": "Azure Kingfisher",
+      "family": "Alcedinidae",
+      "familyEnglish": "Kingfishers",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-AC4118FA",
+      "ebirdCode": "azukin1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2101,
+      "referenceURLs": [
+        "https://www.australiangeographic.com.au/fact-file/azure-kingfisher-ceyx-azureus/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02945",
+      "birdnetID": "BN02945",
+      "scientificName": "Cyanolyca cucullata",
+      "dutchName": "Azuurkapgaai",
+      "englishName": "Azure-hooded Jay",
+      "family": "Corvidae",
+      "familyEnglish": "Crows, Jays, and Magpies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-F87415DC",
+      "ebirdCode": "azhjay1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3240,
+      "referenceURLs": [
+        "https://animaldiversity.org/accounts/Cyanolyca_cucullata/"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN08681",
+      "Adult Pyrrhula murina Azores Bullfinch. Heavy finch with thick short BLACK bill, black cap extending below eye and black chin. Mouse GREY-BROWN cheeks back and underparts, grey-BUFF rump and grey-buff wing bar, black folded wings and tail. Dark eyes and dark brown legs. NOT white rump and NOT red breast; both sexes subdued.",
+      "perched on short Azorean laurel twig with two buds",
+      "https://www.oiseaux.net/en/oiseaux/azores.bullfinch.html"
+    ],
+    [
+      "BN04709",
+      "Adult Hydrobates monteiroi Monteiro Storm Petrel. Small stocky storm petrel, sooty BROWN-BLACK head body and folded wings, clean WHITE narrow rump band, subtle paler brown wing covert panel, short shallow-forked tail. Black short tubular-nostriled bill, dark eyes and black webbed feet. No long fork or white belly.",
+      "resting naturally on small isolated dark lava rock at colony, two wings fully folded",
+      "https://www.birdforum.net/opus/Monteiro%27s_Storm_Petrel"
+    ],
+    [
+      "BN03951",
+      "Adult male Fringilla moreletti Azores Chaffinch. Dark blue-GREY crown and nape, black forehead and dark patch behind eye. OLIVE-GREEN mantle and greenish rump, muted pinkish-buff face breast, paler belly. Black folded wings with broad WHITE shoulder patch and second white bar, yellow-green flight feather edges, white outer tail feathers. Blue-grey conical bill, dark eyes, pink-brown feet.",
+      "perched on small laurel woodland twig with one leaf",
+      "https://www.vorstman.com/vogelgids/en/species/azores-chaffinch.html"
+    ],
+    [
+      "BN02489",
+      "Adult Columbina inca Inca Dove. Slender small long-tailed dove, sandy grey-brown overall with dense DARK feather edges forming scalloped SCALES across head neck breast back belly. Long grey central tail and blackish outer feathers broadly WHITE edged and tipped. Reddish iris, short grey-black bill, pinkish grey feet. No black spots on wing.",
+      "standing on tiny dry ground patch with two scattered seeds",
+      "https://animaldiversity.org/accounts/Columbina_inca/"
+    ],
+    [
+      "BN08950",
+      "Adult male Ridgwayia pinicola Aztec Thrush. Dark blackish-BROWN head breast mantle with fine pale head and mantle streaks; sharply WHITE belly and undertail, boldly patterned black-brown and WHITE folded wings, dark tail with white terminal band. Dark brown eyes, dark bill and dark brown feet. Not orange-breasted.",
+      "perched on short Mexican pine woodland branch with tiny pine tip",
+      "https://www.sdakotabirds.com/species/aztec_thrush_info.htm"
+    ],
+    [
+      "BN02908",
+      "Adult male Cyanocompsa parellina Blue Bunting. Small sturdy finch entirely deep dark BLUE with brighter lighter blue forehead cheek shoulder rump, darker navy folded flight feathers tail. Thick blackish conical bill, dark brown eyes, dark grey legs. No rufous wing bars or white belly.",
+      "perched on short Central American scrub twig with one tiny leaf",
+      "https://vorstman.com/vogelgids-nam/en/species/blue-bunting.html"
+    ],
+    [
+      "BN02913",
+      "Adult Cyanocorax coeruleus also spelled caeruleus Azure Jay. Deep velvety BLACK head throat upper breast and front neck, short bristly black forehead crest. Rest of body wings and long tail bright azure-COBALT BLUE, lower underparts slightly paler blue. Black bill and feet, dark brown iris. No white belly, no white tail tip, no yellow iris.",
+      "perched on short Brazilian araucaria branch with small seed, full tail visible",
+      "https://avise-birds.bio.uci.edu/passeriformes/corvidae/cyanocorax_caeruleus/index.html"
+    ],
+    [
+      "BN02693",
+      "Adult male Cotinga amabilis Lovely Cotinga. Brilliant TURQUOISE BLUE crown back sides flanks undertail. Rich deep PURPLE chin throat and centre belly separated by BLUE band across breast. Black folded flight feathers blue-edged and blackish blue-edged tail. Small dark bill, dark eyes and grey feet. No purple entire chest, no giant beak.",
+      "perched on short tropical fruiting twig with two small fruits",
+      "https://www.vorstman.com/vogelgids_meso/en/species/lovely-cotinga.html"
+    ],
+    [
+      "BN01824",
+      "Adult nominate Ceyx azureus Azure Kingfisher. Tiny kingfisher, deep azure BLUE-violet head back and folded wings, bright orange-RUFOUS breast belly, creamy-BUFF white patch on side neck and subtle tiny white loral spot. Long straight BLACK spear bill, dark brown eyes and RED feet. Short blue tail, no white belly or red bill.",
+      "perched on small naturally isolated creekside branch with one small leaf",
+      "https://www.australiangeographic.com.au/fact-file/azure-kingfisher-ceyx-azureus/"
+    ],
+    [
+      "BN02945",
+      "Adult Cyanolyca cucullata Azure-hooded Jay. Crestless medium jay, pale sky-AZURE hood across rear crown nape edged whitish toward front, BLACK forehead face throat upper breast and upper mantle fading into dark purplish BLUE body. Blue folded wings and long blue tail. Black bill and feet, dark brown eyes. No white belly or high crest.",
+      "perched on short mossy Central American cloudforest branch with one leaf",
+      "https://animaldiversity.org/accounts/Cyanolyca_cucullata/"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN08681",
+      "dutchName": "Azorengoudvink",
+      "scientificName": "Pyrrhula murina",
+      "role": "primary",
+      "file": "birdnet-v3-BN08681-primary.png",
+      "sha256": "daf54770dee93c2427871d381e45d4e33ffc10b2c0b9b17cbf0ba8b2a8d52ba9",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        70,
+        218,
+        1050,
+        1093
+      ],
+      "rightMarginFraction": 0.1627,
+      "topMarginFraction": 0.1738,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08681",
+      "dutchName": "Azorengoudvink",
+      "scientificName": "Pyrrhula murina",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08681-dynamic.png",
+      "sha256": "a37cf0acda1229e52df7e623d9b7566f95f1d07d2e5644e3582a0d74dca97fbc",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        49,
+        265,
+        959,
+        1372
+      ],
+      "rightMarginFraction": 0.0635,
+      "topMarginFraction": 0.1725,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04709",
+      "dutchName": "Azorenstormvogeltje",
+      "scientificName": "Hydrobates monteiroi",
+      "role": "primary",
+      "file": "birdnet-v3-BN04709-primary.png",
+      "sha256": "932c84ce30d32baafbfa9ecd46fd0d770f5de7d7c5124d0149dd6b1daba2479a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        89,
+        289,
+        1081,
+        1085
+      ],
+      "rightMarginFraction": 0.138,
+      "topMarginFraction": 0.2305,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04709",
+      "dutchName": "Azorenstormvogeltje",
+      "scientificName": "Hydrobates monteiroi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04709-dynamic.png",
+      "sha256": "9c42ddde0fcea28cfdcaca5b7161031adc647eb3a3784d9f1a99118129f33878",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        55,
+        354,
+        917,
+        1394
+      ],
+      "rightMarginFraction": 0.1045,
+      "topMarginFraction": 0.2305,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03951",
+      "dutchName": "Azorenvink",
+      "scientificName": "Fringilla moreletti",
+      "role": "primary",
+      "file": "birdnet-v3-BN03951-primary.png",
+      "sha256": "1fc64974b5b9daa6f05b0a3afb832440425af9395b9db49506e8b3235ede9e6a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        69,
+        245,
+        1093,
+        1097
+      ],
+      "rightMarginFraction": 0.1284,
+      "topMarginFraction": 0.1954,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03951",
+      "dutchName": "Azorenvink",
+      "scientificName": "Fringilla moreletti",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03951-dynamic.png",
+      "sha256": "2d68d4ba46f4666f586c599de4dd6ad90ec774e4a42605109037957f5002a592",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        62,
+        264,
+        923,
+        1283
+      ],
+      "rightMarginFraction": 0.1501,
+      "topMarginFraction": 0.1823,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02489",
+      "dutchName": "Aztekenduif",
+      "scientificName": "Columbina inca",
+      "role": "primary",
+      "file": "birdnet-v3-BN02489-primary.png",
+      "sha256": "be2fc824e6fb73fc4ba14707d17f9fdbaaf5a9817fedd8da1b6f147eb2d2b435",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        66,
+        202,
+        1089,
+        1060
+      ],
+      "rightMarginFraction": 0.1316,
+      "topMarginFraction": 0.1611,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02489",
+      "dutchName": "Aztekenduif",
+      "scientificName": "Columbina inca",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02489-dynamic.png",
+      "sha256": "4711ff9b0ed79248d5ac7cc3d8e443ba936d7924df46c4a2da9b78e3417480d5",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        63,
+        327,
+        958,
+        1204
+      ],
+      "rightMarginFraction": 0.0645,
+      "topMarginFraction": 0.2129,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08950",
+      "dutchName": "Aztekenlijster",
+      "scientificName": "Ridgwayia pinicola",
+      "role": "primary",
+      "file": "birdnet-v3-BN08950-primary.png",
+      "sha256": "692eefa20b491c46194931efa1f6b1850e27b86f51d1a4d227075845918d0c2a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        97,
+        181,
+        1156,
+        1132
+      ],
+      "rightMarginFraction": 0.0781,
+      "topMarginFraction": 0.1443,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08950",
+      "dutchName": "Aztekenlijster",
+      "scientificName": "Ridgwayia pinicola",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08950-dynamic.png",
+      "sha256": "779cf5f647f1e6d0ded5f40e86af8904d9e27a850e29bcc24bdce55f70d6fdc8",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        83,
+        271,
+        887,
+        1346
+      ],
+      "rightMarginFraction": 0.1338,
+      "topMarginFraction": 0.1764,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02908",
+      "dutchName": "Azuurbisschop",
+      "scientificName": "Cyanocompsa parellina",
+      "role": "primary",
+      "file": "birdnet-v3-BN02908-primary.png",
+      "sha256": "c81804991ee2d177bb02214dd61aa2e8331beb18a66c2155ba63c9a1861c7dd5",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        76,
+        221,
+        1109,
+        1083
+      ],
+      "rightMarginFraction": 0.1156,
+      "topMarginFraction": 0.1762,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02908",
+      "dutchName": "Azuurbisschop",
+      "scientificName": "Cyanocompsa parellina",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02908-dynamic.png",
+      "sha256": "4b738e16e8cd98fbe2950af0b81e8d7aa606405c96d544dc75eaafd64b73806a",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        62,
+        289,
+        879,
+        1275
+      ],
+      "rightMarginFraction": 0.1416,
+      "topMarginFraction": 0.1882,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02913",
+      "dutchName": "Azuurblauwe gaai",
+      "scientificName": "Cyanocorax coeruleus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02913-primary.png",
+      "sha256": "285726794b075d07f5c3494f5e79451dda3b619373b4cc931e37adbd18e927df",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        123,
+        233,
+        1093,
+        1130
+      ],
+      "rightMarginFraction": 0.1284,
+      "topMarginFraction": 0.1858,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02913",
+      "dutchName": "Azuurblauwe gaai",
+      "scientificName": "Cyanocorax coeruleus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02913-dynamic.png",
+      "sha256": "b894f4a541c5786e37e43b066fa97b9b61d4722219e6f727e206c62dbabf41e2",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        64,
+        164,
+        900,
+        1426
+      ],
+      "rightMarginFraction": 0.1211,
+      "topMarginFraction": 0.1068,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02693",
+      "dutchName": "Azuurcotinga",
+      "scientificName": "Cotinga amabilis",
+      "role": "primary",
+      "file": "birdnet-v3-BN02693-primary.png",
+      "sha256": "b24f1815535937796a33fd382bb793229658fceabb91e3c7d5c4f74b95241194",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        109,
+        166,
+        1012,
+        1098
+      ],
+      "rightMarginFraction": 0.193,
+      "topMarginFraction": 0.1324,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02693",
+      "dutchName": "Azuurcotinga",
+      "scientificName": "Cotinga amabilis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02693-dynamic.png",
+      "sha256": "eee1c365fb64f38a3706acd6aff85e5b5994eb2e99b9bf95add63e2be35f16fa",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        78,
+        132,
+        919,
+        1403
+      ],
+      "rightMarginFraction": 0.1025,
+      "topMarginFraction": 0.0859,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01824",
+      "dutchName": "Azuurijsvogel",
+      "scientificName": "Ceyx azureus",
+      "role": "primary",
+      "file": "birdnet-v3-BN01824-primary.png",
+      "sha256": "7dd570ec643cc4e442ff906fe8e27a4fd74801436d4ce9a19fb6feba53d0258d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        135,
+        186,
+        1097,
+        1108
+      ],
+      "rightMarginFraction": 0.1252,
+      "topMarginFraction": 0.1483,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01824",
+      "dutchName": "Azuurijsvogel",
+      "scientificName": "Ceyx azureus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01824-dynamic.png",
+      "sha256": "3bc7f469ec08f35b5cd790534ee134f9c3c0626a8f3968aff5a0f52b5d81e618",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        110,
+        212,
+        984,
+        1337
+      ],
+      "rightMarginFraction": 0.0939,
+      "topMarginFraction": 0.1464,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02945",
+      "dutchName": "Azuurkapgaai",
+      "scientificName": "Cyanolyca cucullata",
+      "role": "primary",
+      "file": "birdnet-v3-BN02945-primary.png",
+      "sha256": "6a074465b4daab0ee04bb5fc89dbe2577129af437a35d7bc747082bc389ae28c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        79,
+        225,
+        1095,
+        1148
+      ],
+      "rightMarginFraction": 0.1268,
+      "topMarginFraction": 0.1794,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02945",
+      "dutchName": "Azuurkapgaai",
+      "scientificName": "Cyanolyca cucullata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02945-dynamic.png",
+      "sha256": "08ef9d23f17972f3052c91812b6652fd51dbf51319758edb81354264507fc6e3",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        66,
+        256,
+        895,
+        1414
+      ],
+      "rightMarginFraction": 0.126,
+      "topMarginFraction": 0.1667,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ],
+  "selectionNotes": {
+    "excluded": [
+      {
+        "id": "birdnet-v3:BN04813",
+        "reason": "User previously requested corrections of existing black bulbul illustration; avoid duplicate despite missing primary/dynamic repository manifest records."
+      }
+    ]
+  }
+}
