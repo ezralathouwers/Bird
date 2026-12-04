@@ -1,0 +1,706 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN02878",
+      "birdnetID": "BN02878",
+      "scientificName": "Curruca leucomelaena",
+      "dutchName": "Arabische zwartkop",
+      "englishName": "Arabian Warbler",
+      "family": "Sylviidae",
+      "familyEnglish": "Sylviid Warblers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-51DD2ADA",
+      "ebirdCode": "reswar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3178,
+      "referenceURLs": [
+        "https://www.vorstman.com/vogelgids_namo/en/species/arabian-warbler.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08855",
+      "birdnetID": "BN08855",
+      "scientificName": "Rhipidura dryas",
+      "dutchName": "Arafurawaaierstaart",
+      "englishName": "Arafura Fantail",
+      "family": "Rhipiduridae",
+      "familyEnglish": "Fantails and Silktails",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-11A12252",
+      "ebirdCode": "arafan1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9603,
+      "referenceURLs": [
+        "https://www.mdahlem.net/birds/21/arafant.php"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09782",
+      "birdnetID": "BN09782",
+      "scientificName": "Synallaxis simoni",
+      "dutchName": "Araguaiastekelstaart",
+      "englishName": "Araguaia Spinetail",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C264B15A",
+      "ebirdCode": "whlspi3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10508,
+      "referenceURLs": [
+        "https://vorstman.com/vogelgids_amaz/soorten/araguaiastekelstaart.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01942",
+      "birdnetID": "BN01942",
+      "scientificName": "Chiroxiphia bokermanni",
+      "dutchName": "Araripemanakin",
+      "englishName": "Araripe Manakin",
+      "family": "Pipridae",
+      "familyEnglish": "Manakins",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-2AC6282B",
+      "ebirdCode": "araman1",
+      "aliases": [
+        "Antilophia bokermanni"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 739,
+      "referenceURLs": [
+        "https://en.wikiaves.com.br/wiki/en%3Aararipe_manakin"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05241",
+      "birdnetID": "BN05241",
+      "scientificName": "Leptasthenura setaria",
+      "dutchName": "Araucariameesstekelstaart",
+      "englishName": "Araucaria Tit-Spinetail",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8223568E",
+      "ebirdCode": "artspi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5778,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Araucaria_tit-spinetail"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03776",
+      "birdnetID": "BN03776",
+      "scientificName": "Eurostopodus archboldi",
+      "dutchName": "Archboldnachtzwaluw",
+      "englishName": "Archbold's Nightjar",
+      "family": "Caprimulgidae",
+      "familyEnglish": "Nightjars and Nighthawks",
+      "order": "Caprimulgiformes",
+      "avibaseID": "avibase-DC4C9385",
+      "ebirdCode": "arcnig1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Archbold%27s_nightjar"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06556",
+      "birdnetID": "BN06556",
+      "scientificName": "Newtonia archboldi",
+      "dutchName": "Archboldnewtonia",
+      "englishName": "Archbold's Newtonia",
+      "family": "Vangidae",
+      "familyEnglish": "Vangas, Helmetshrikes, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-E4B78086",
+      "ebirdCode": "arcnew1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7164,
+      "referenceURLs": [
+        "https://www.oiseaux-birds.com/card-archbold-s-newtonia.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00807",
+      "birdnetID": "BN00807",
+      "scientificName": "Archboldia papuensis",
+      "dutchName": "Archboldprieelvogel",
+      "englishName": "Archbold's Bowerbird",
+      "family": "Ptilonorhynchidae",
+      "familyEnglish": "Bowerbirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C190903B",
+      "ebirdCode": "arcbow1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 929,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Archbold%27s_Bowerbird"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09121",
+      "birdnetID": "BN09121",
+      "scientificName": "Scleroptila gutturalis",
+      "dutchName": "Archerfrankolijn",
+      "englishName": "Orange River Francolin",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-8E833C63",
+      "ebirdCode": "orrfra2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9877,
+      "referenceURLs": [
+        "https://thebdi.org/2026/04/30/orange-river-francolin-scleroptila-gutturalis/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03155",
+      "birdnetID": "BN03155",
+      "scientificName": "Dessonornis archeri",
+      "dutchName": "Archerjanfrederik",
+      "englishName": "Archer's Ground Robin",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-96D9A285",
+      "ebirdCode": "arrcha1",
+      "aliases": [
+        "Cossypha archeri"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2959,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Archer%27s_Robin-Chat"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN02878",
+      "Adult male nominate Curruca leucomelaena. Heavy dark bill, short rounded wings, long black white-sided tail. Dull black hood fades into grey-brown mantle, thin WHITE eyering around DARK iris, white throat, off-white pale grey underparts, buff flanks; dark white-edged undertail. No red eyering or pale iris.",
+      "perched on a short acacia twig with two small leaves",
+      "https://www.vorstman.com/vogelgids_namo/en/species/arabian-warbler.html"
+    ],
+    [
+      "BN08855",
+      "Adult nominate Australian Rhipidura dryas. Orange-rufous forehead and eyebrows, rufous-grey crown and mantle, white throat, black upper chest fading to black/light-grey scalloping, pale grey belly. Rufous rump and basal quarter of tail; remaining tail dark grey with broad WHITE outer feather tips. Dark brown wings, black bill, dark irises, grey feet. Tail gently fanned, BOTH wings folded.",
+      "a tiny mangrove twig with one leaf, naturally alert with tail fanned",
+      "https://www.mdahlem.net/birds/21/arafant.php"
+    ],
+    [
+      "BN09782",
+      "Adult Synallaxis simoni. Grey-brown crown and brown-grey face with dull whitish lores, BRIGHT RUFOUS back and folded wings with brown flight-feather tips. WHITE throat, tawny-buff chest and flanks, paler belly, long graduated dark rufous tail ending in pointed spiny shafts. Slender dark bill, brown eyes, grey legs. No rufous crown or black throat patch.",
+      "perched on a short riverbank shrub twig with a small green leaf",
+      "https://vorstman.com/vogelgids_amaz/soorten/araguaiastekelstaart.html"
+    ],
+    [
+      "BN01942",
+      "Adult male Araripe manakin Chiroxiphia bokermanni. White body, white face throat belly and back, black flight feathers and black tail, brilliant CRIMSON helmet-like crown with projecting forward tuft above bill continuing down nape and centre upper mantle. Small dark bill, dark eyes, grey-black feet. No red face mask or red breast.",
+      "short forest twig beside two tiny berries, erect crest",
+      "https://en.wikiaves.com.br/wiki/en%3Aararipe_manakin"
+    ],
+    [
+      "BN05241",
+      "Adult Leptasthenura setaria, small body and very long deeply forked reddish-brown tail with pointed bare feather shafts. Black-and-white striped face, thin white eyebrow, short blackish pale-streaked crest. Reddish brown upperparts faintly pale streaked, rufous wings with blackish flight tips. Whitish throat upper breast dark streaked, tawny-buff belly richer on flanks. Longish slightly decurved dark bill, brown eyes, grey feet.",
+      "short Araucaria angustifolia twig with a few small stiff triangular leaves, entirely inside canvas",
+      "https://en.wikipedia.org/wiki/Araucaria_tit-spinetail"
+    ],
+    [
+      "BN03776",
+      "Adult male Archbold nightjar Eurostopodus archboldi. Broad flat dark-brown head, black tiny hooked bill, dark brown eyes, tiny grey-brown feet. Dark black-brown plumage densely flecked buff-rufous and grey, white patch on each side lower throat. Breast dark brown short buff streaks, belly buff-white spots. Long dark tail pale grey-white barring and broad buff edges. Natural low resting posture, no tall legs, no exaggerated ear tufts.",
+      "resting lengthways on a small mossy fallen log fragment",
+      "https://en.wikipedia.org/wiki/Archbold%27s_nightjar"
+    ],
+    [
+      "BN06556",
+      "Adult Newtonia archboldi. Grey-brown head back and tail, dark rufous-brown forehead and eye area, mottled grey cheeks. Buffy-white throat belly undertail, CINNAMON-BUFF breast flanks, buff-edged grey-brown wings. Small BLACK bill, WHITISH pale-yellow iris, grey feet. Small plain warbler-like bird, no strong mask or wing bars.",
+      "short dry spiny-forest twig with one tiny leaf",
+      "https://www.oiseaux-birds.com/card-archbold-s-newtonia.html"
+    ],
+    [
+      "BN00807",
+      "Adult male nominate Archboldia papuensis. Stocky medium bowerbird, uniformly sooty black to dark grey, extensive golden orange-YELLOW crown crest streaked BLACK from forehead over crown to nape, lying mostly flat. Dark BROWN eye, black stout bill, grey legs, longish slightly forked dark tail. No blue satin sheen, no yellow back or yellow wings.",
+      "short mossy highland forest branch with tiny orchid leaves",
+      "https://www.birdforum.net/opus/Archbold%27s_Bowerbird"
+    ],
+    [
+      "BN09121",
+      "Adult male Scleroptila gutturalis, southern Orange River population. Stocky cryptic grey-brown upperparts with pale shafts stripes and transverse bars. White throat enclosed by narrow black moustachial necklace; separate narrow black-white line behind eye down neck sides stops short of joining. Buff breast and flanks with large red-brown blotches, buff belly subtly barred. Strong grey bill yellow lower base, brown eyes, YELLOW legs feet with small tarsal spur. No bare red neck.",
+      "standing on tiny gravelly dry grassland patch with sparse stems",
+      "https://thebdi.org/2026/04/30/orange-river-francolin-scleroptila-gutturalis/"
+    ],
+    [
+      "BN03155",
+      "Adult Dessonornis archeri, Archer's Ground Robin. Deep slate-grey olive-brown upperparts and crown, dark blackish face, prominent LONG WHITE supercilium extending behind eye. Rich orange-rufous throat breast belly and tail sides, darker central tail. Black slender bill, dark brown eyes, dark grey legs. Compact long-legged robin-chat, not pale-bellied.",
+      "on a small mossy montane forest-floor root with two fallen leaves",
+      "https://www.birdforum.net/opus/Archer%27s_Robin-Chat"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN02878",
+      "dutchName": "Arabische zwartkop",
+      "scientificName": "Curruca leucomelaena",
+      "role": "primary",
+      "file": "birdnet-v3-BN02878-primary.png",
+      "sha256": "1a1256d30a1d222a2afa5bffb4a38dfc97d8fa1cf2fc849628c968b4d698d568",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        36,
+        187,
+        1194,
+        1075
+      ],
+      "rightMarginFraction": 0.0478,
+      "topMarginFraction": 0.1491,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02878",
+      "dutchName": "Arabische zwartkop",
+      "scientificName": "Curruca leucomelaena",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02878-dynamic.png",
+      "sha256": "ac2a6ad21a75bc2dd21f4f0ffe0f79e8a5b84fc14bc62babaaa52e369d4d3223",
+      "width": 1122,
+      "height": 1402,
+      "alphaBoundsAt8": [
+        57,
+        179,
+        1043,
+        1318
+      ],
+      "rightMarginFraction": 0.0704,
+      "topMarginFraction": 0.1277,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08855",
+      "dutchName": "Arafurawaaierstaart",
+      "scientificName": "Rhipidura dryas",
+      "role": "primary",
+      "file": "birdnet-v3-BN08855-primary.png",
+      "sha256": "62f427f8e9c1e85a9746f5a2e25e469ced9448e16037b03cd16a658394709361",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        32,
+        275,
+        1131,
+        1066
+      ],
+      "rightMarginFraction": 0.0981,
+      "topMarginFraction": 0.2193,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08855",
+      "dutchName": "Arafurawaaierstaart",
+      "scientificName": "Rhipidura dryas",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08855-dynamic.png",
+      "sha256": "ea91cddc14cfa1eb7fc239a41eaf0c7f35049df952650a2a513185d9f17c2a7a",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        10,
+        338,
+        1077,
+        1333
+      ],
+      "rightMarginFraction": 0.0594,
+      "topMarginFraction": 0.246,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09782",
+      "dutchName": "Araguaiastekelstaart",
+      "scientificName": "Synallaxis simoni",
+      "role": "primary",
+      "file": "birdnet-v3-BN09782-primary.png",
+      "sha256": "10113dbf2e325714d66325cf14b582bbbbfe9d4a8b9813d9977e0f96ba85d561",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        36,
+        233,
+        1219,
+        1065
+      ],
+      "rightMarginFraction": 0.0279,
+      "topMarginFraction": 0.1858,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09782",
+      "dutchName": "Araguaiastekelstaart",
+      "scientificName": "Synallaxis simoni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09782-dynamic.png",
+      "sha256": "45503808fa27abaef6836e967f4d21243801db817079d7d556079ac2dea084fc",
+      "width": 1110,
+      "height": 1417,
+      "alphaBoundsAt8": [
+        41,
+        191,
+        936,
+        1375
+      ],
+      "rightMarginFraction": 0.1568,
+      "topMarginFraction": 0.1348,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01942",
+      "dutchName": "Araripemanakin",
+      "scientificName": "Chiroxiphia bokermanni",
+      "role": "primary",
+      "file": "birdnet-v3-BN01942-primary.png",
+      "sha256": "e19d969b25cba6b878110d4ec4f18174229299da30e941ff718fe2e77cfa24de",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        48,
+        137,
+        1106,
+        1126
+      ],
+      "rightMarginFraction": 0.118,
+      "topMarginFraction": 0.1093,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01942",
+      "dutchName": "Araripemanakin",
+      "scientificName": "Chiroxiphia bokermanni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01942-dynamic.png",
+      "sha256": "c1302ae7abe83155e94ab82baa38714b585b69784793218c26d18bc8efc79383",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        57,
+        96,
+        1014,
+        1338
+      ],
+      "rightMarginFraction": 0.1144,
+      "topMarginFraction": 0.0699,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05241",
+      "dutchName": "Araucariameesstekelstaart",
+      "scientificName": "Leptasthenura setaria",
+      "role": "primary",
+      "file": "birdnet-v3-BN05241-primary.png",
+      "sha256": "44fc4d2440ddbdd8d58268fa2ba0093c29d6dbd2893424bcb78d6ff823c97d1f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        66,
+        241,
+        1195,
+        1187
+      ],
+      "rightMarginFraction": 0.047,
+      "topMarginFraction": 0.1922,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05241",
+      "dutchName": "Araucariameesstekelstaart",
+      "scientificName": "Leptasthenura setaria",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05241-dynamic.png",
+      "sha256": "7f33aca1aeb263805ed572faa18ee63e3e8de9d60cc0c618c2194347637d91fb",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        74,
+        115,
+        949,
+        1411
+      ],
+      "rightMarginFraction": 0.1262,
+      "topMarginFraction": 0.0794,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03776",
+      "dutchName": "Archboldnachtzwaluw",
+      "scientificName": "Eurostopodus archboldi",
+      "role": "primary",
+      "file": "birdnet-v3-BN03776-primary.png",
+      "sha256": "be1ee1cdffd0df9f5e5eba42a2d8fa240950a42c3ff88b2892789151b137e694",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        34,
+        380,
+        1172,
+        991
+      ],
+      "rightMarginFraction": 0.0654,
+      "topMarginFraction": 0.303,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03776",
+      "dutchName": "Archboldnachtzwaluw",
+      "scientificName": "Eurostopodus archboldi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03776-dynamic.png",
+      "sha256": "e77609e9c6a240ec0a6928284efa6c9fbbae335af25f16c1314647e6f0d5e83f",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        30,
+        471,
+        1154,
+        1220
+      ],
+      "rightMarginFraction": 0.0375,
+      "topMarginFraction": 0.359,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06556",
+      "dutchName": "Archboldnewtonia",
+      "scientificName": "Newtonia archboldi",
+      "role": "primary",
+      "file": "birdnet-v3-BN06556-primary.png",
+      "sha256": "09b76b567850fdfbcb88f09b76a0aab8b178f75a0a6b0b2d4f3876d52b149639",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        45,
+        239,
+        1102,
+        1084
+      ],
+      "rightMarginFraction": 0.1212,
+      "topMarginFraction": 0.1906,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06556",
+      "dutchName": "Archboldnewtonia",
+      "scientificName": "Newtonia archboldi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06556-dynamic.png",
+      "sha256": "e4e691368ae1acdb1c7d00a8b1ea15acaf0627a9a955de18ad7d4d79f3b6081b",
+      "width": 1109,
+      "height": 1419,
+      "alphaBoundsAt8": [
+        50,
+        276,
+        976,
+        1371
+      ],
+      "rightMarginFraction": 0.1199,
+      "topMarginFraction": 0.1945,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00807",
+      "dutchName": "Archboldprieelvogel",
+      "scientificName": "Archboldia papuensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN00807-primary.png",
+      "sha256": "29137342282c2ecaf6407e4d9d49f60232a2114912af7ae5c3086c19daa803cb",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        43,
+        185,
+        1128,
+        1162
+      ],
+      "rightMarginFraction": 0.1005,
+      "topMarginFraction": 0.1475,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00807",
+      "dutchName": "Archboldprieelvogel",
+      "scientificName": "Archboldia papuensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00807-dynamic.png",
+      "sha256": "17e97f3b61ac54c25acab38c628429cfc56260e799a8f673c5a617c30b07d168",
+      "width": 1089,
+      "height": 1444,
+      "alphaBoundsAt8": [
+        30,
+        207,
+        999,
+        1412
+      ],
+      "rightMarginFraction": 0.0826,
+      "topMarginFraction": 0.1434,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09121",
+      "dutchName": "Archerfrankolijn",
+      "scientificName": "Scleroptila gutturalis",
+      "role": "primary",
+      "file": "birdnet-v3-BN09121-primary.png",
+      "sha256": "70435bc7ab4ed4f24f13e89c1ca55517f5d9441795ad8d22a8129a2704fb7860",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        60,
+        110,
+        1022,
+        1184
+      ],
+      "rightMarginFraction": 0.185,
+      "topMarginFraction": 0.0877,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09121",
+      "dutchName": "Archerfrankolijn",
+      "scientificName": "Scleroptila gutturalis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09121-dynamic.png",
+      "sha256": "9afd29a0bf28be4d0937933fe0207c8656d7d8f10b0894f1f74e503809a75271",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        54,
+        126,
+        1003,
+        1392
+      ],
+      "rightMarginFraction": 0.0764,
+      "topMarginFraction": 0.087,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03155",
+      "dutchName": "Archerjanfrederik",
+      "scientificName": "Dessonornis archeri",
+      "role": "primary",
+      "file": "birdnet-v3-BN03155-primary.png",
+      "sha256": "ab29da3fba87278163a890503e07072a2974d06f833783a8d8062839cb337352",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        53,
+        164,
+        989,
+        1142
+      ],
+      "rightMarginFraction": 0.2113,
+      "topMarginFraction": 0.1308,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03155",
+      "dutchName": "Archerjanfrederik",
+      "scientificName": "Dessonornis archeri",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03155-dynamic.png",
+      "sha256": "6ca59c23097fe12af9c54f0ab1e01e2817c74222b8332e5221c8f9e3335cbb86",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        61,
+        151,
+        974,
+        1405
+      ],
+      "rightMarginFraction": 0.1031,
+      "topMarginFraction": 0.1043,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
