@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN10024",
+      "birdnetID": "BN10024",
+      "scientificName": "Thalassarche chlororhynchos",
+      "dutchName": "Atlantische geelneusalbatros",
+      "englishName": "Atlantic Yellow-nosed Albatross",
+      "family": "Diomedeidae",
+      "familyEnglish": "Albatrosses",
+      "order": "Procellariiformes",
+      "avibaseID": "avibase-EA2FA918",
+      "ebirdCode": "yenalb2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10737,
+      "referenceURLs": [
+        "https://www.bmis-bycatch.org/sites/default/files/inline-files/ACAP_Bycatch%20ID%20Guide_A5_EN%20WEB%20August%282%29_0.pdf"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06790",
+      "birdnetID": "BN06790",
+      "scientificName": "Onychorhynchus swainsoni",
+      "dutchName": "Atlantische kroontiran",
+      "englishName": "Atlantic Royal Flycatcher",
+      "family": "Onychorhynchidae",
+      "familyEnglish": "Royal Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-D12A2E74",
+      "ebirdCode": "royfly5",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7457,
+      "referenceURLs": [
+        "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22699659A131326693.en"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04365",
+      "birdnetID": "BN04365",
+      "scientificName": "Gygis alba",
+      "dutchName": "Atlantische opaalstern",
+      "englishName": "Atlantic White Tern",
+      "family": "Laridae",
+      "familyEnglish": "Skimmers, Noddies, Terns, and Gulls",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-38B88F11",
+      "ebirdCode": "whiter3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4810,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Atlantic_White-Tern"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02874",
+      "birdnetID": "BN02874",
+      "scientificName": "Curruca deserticola",
+      "dutchName": "Atlasgrasmus",
+      "englishName": "Tristram's Warbler",
+      "family": "Sylviidae",
+      "familyEnglish": "Sylviid Warblers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-D1EF4402",
+      "ebirdCode": "triwar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3174,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Tristram%27s_Warbler"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06767",
+      "birdnetID": "BN06767",
+      "scientificName": "Oenanthe seebohmi",
+      "dutchName": "Atlastapuit",
+      "englishName": "Atlas Wheatear",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-3983013B",
+      "ebirdCode": "norwhe3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7410,
+      "referenceURLs": [
+        "https://senegalwildlife.wordpress.com/2019/02/17/identification-of-seebohms-wheatear-in-senegal/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03873",
+      "birdnetID": "BN03873",
+      "scientificName": "Ficedula speculigera",
+      "dutchName": "Atlasvliegenvanger",
+      "englishName": "Atlas Pied Flycatcher",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-CD1B2156",
+      "ebirdCode": "atlfly1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4280,
+      "referenceURLs": [
+        "https://www.dutchbirding.nl/journal/ref/DB_37%3A175.pdf"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00699",
+      "birdnetID": "BN00699",
+      "scientificName": "Aplonis feadensis",
+      "dutchName": "Atolpurperspreeuw",
+      "englishName": "Atoll Starling",
+      "family": "Sturnidae",
+      "familyEnglish": "Rhabdornises, Starlings, and Mynas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-1DAF4FBC",
+      "ebirdCode": "atosta1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 812,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Atoll_Starling"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04279",
+      "birdnetID": "BN04279",
+      "scientificName": "Grallaria atuensis",
+      "dutchName": "Atuenmierpitta",
+      "englishName": "Atuen Antpitta",
+      "family": "Grallariidae",
+      "familyEnglish": "Antpittas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-4ECE7CED",
+      "ebirdCode": "tawant4",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4699,
+      "referenceURLs": [
+        "https://vorstman.com/vogelgids_andw/en/species/atuen-antpitta.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05287",
+      "birdnetID": "BN05287",
+      "scientificName": "Leucocarbo colensoi",
+      "dutchName": "Aucklandaalscholver",
+      "englishName": "Auckland Shag",
+      "family": "Phalacrocoracidae",
+      "familyEnglish": "Cormorants and Shags",
+      "order": "Suliformes",
+      "avibaseID": "avibase-3B5B61A0",
+      "ebirdCode": "auisha1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.nzbirdsonline.org.nz/species/auckland-island-shag"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02404",
+      "birdnetID": "BN02404",
+      "scientificName": "Coenocorypha aucklandica",
+      "dutchName": "Aucklandsnip",
+      "englishName": "Subantarctic Snipe",
+      "family": "Scolopacidae",
+      "familyEnglish": "Sandpipers and allies",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-02884D9E",
+      "ebirdCode": "subsni1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2665,
+      "referenceURLs": [
+        "https://www.nzbirdsonline.org.nz/species/subantarctic-snipe"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN10024",
+      "Adult Thalassarche chlororhynchos Atlantic Yellow-nosed Albatross. Pale grey head and neck, paler crown, small black triangular eye patch. Blackish mantle and long folded wings, WHITE underparts rump. Long BLACK hooked bill with YELLOW stripe on upper ridge ONLY, stripe broadly rounded at bill base; no yellow along lower edge. Dark eye, grey-pink webbed feet. Slim albatross.",
+      "standing on a small South Atlantic grassy rocky hummock, both wings folded",
+      "https://www.bmis-bycatch.org/sites/default/files/inline-files/ACAP_Bycatch%20ID%20Guide_A5_EN%20WEB%20August%282%29_0.pdf"
+    ],
+    [
+      "BN06790",
+      "Adult male Onychorhynchus swainsoni Atlantic Royal Flycatcher. Dull BROWN upperparts, pale bright CINNAMON rump and tail. Whitish throat, rich ochraceous BUFF underparts with NO breast markings. Very broad long dark bill with paler lower base, brown eyes, dusky feet. Show partly raised RED-ORANGE fan-shaped crown crest with small black/steel-blue tips; crest belongs on head, not extra wing. Both actual wings FOLDED.",
+      "perched on a short Atlantic rainforest twig, partly raising its distinctive crown fan",
+      "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22699659A131326693.en"
+    ],
+    [
+      "BN04365",
+      "Adult nominate Gygis alba ATLANTIC White Tern, NOT blue-billed Gygis candida. Entire plumage pure WHITE, dark large eye with fine black orbital surround. Relatively LONG STOUT BLACK bill, slightly uptilted point, NO electric cobalt-blue basal third. Feathering makes concave arcs over bill bases. Short forked white tail, slender long folded wings, blue-grey tiny feet. No black cap, no red bill.",
+      "standing naturally on a short bare tropical island branch, wings fully folded",
+      "https://www.birdforum.net/opus/Atlantic_White-Tern"
+    ],
+    [
+      "BN02874",
+      "Adult male Curruca deserticola Tristram's Warbler. Blue-grey head upperparts and upper wing coverts, broad RUFous panel on folded wings, rich rusty orange-brown throat breast and belly without abrupt border. Short WHITE moustachial stripe, orange-RED eye ring, brown-orange iris. Long grey-brown tail with subtle pale outer tips, fine dark bill with paler lower base, yellowish-brown legs. No huge white belly.",
+      "perched in a short Atlas mountain thorny shrub twig with two tiny leaves",
+      "https://www.birdforum.net/opus/Tristram%27s_Warbler"
+    ],
+    [
+      "BN06767",
+      "Adult breeding male Oenanthe seebohmi Seebohm's Wheatear. Grey crown back and scapulars, white forehead and supercilium. Black face mask continuing into BLACK chin and THROAT; black folded wings, white breast belly rump and tail base, black inverted T tail pattern with narrow terminal band. Dark eyes black fine bill and black feet. No buff breast or white throat.",
+      "standing alert on a small Atlas mountain rock and tiny dry grass tuft",
+      "https://senegalwildlife.wordpress.com/2019/02/17/identification-of-seebohms-wheatear-in-senegal/"
+    ],
+    [
+      "BN03873",
+      "Adult breeding male Ficedula speculigera Atlas Pied Flycatcher. Black head and back, very LARGE diamond-shaped WHITE forehead patch reaching almost mid-eye line, extensive square WHITE greater-covert/tertial patch and white primary-base patch on folded wings, white throat and underparts. Short white indentation on neck sides but NO full white collar. Pale grey rump, entirely BLACK tail without white outer feathers. Black bill feet, dark brown eyes.",
+      "short North African oak-forest twig with one small leaf",
+      "https://www.dutchbirding.nl/journal/ref/DB_37%3A175.pdf"
+    ],
+    [
+      "BN00699",
+      "Adult Aplonis feadensis Atoll Starling. BLACK head and body with subtle turquoise-GREEN metallic gloss, blackish folded wings and tail softly steel-green. YELLOW to dark yellow iris, black fairly pointed stout starling bill, black feet. Short-to-medium starling tail, no white or chestnut panels, no red iris.",
+      "short tropical atoll twig with two small fruits",
+      "https://www.birdforum.net/opus/Atoll_Starling"
+    ],
+    [
+      "BN04279",
+      "Adult Grallaria atuensis Atuen Antpitta. Plump virtually tailless ground bird on fairly short strong legs. Dark OLIVE-brown crown back and folded wings. CINNAMON-OCHRE throat and undertail, dark olive-ochre breast and belly darkest on breast, small WHITE feather tips make subtle scaled pattern below. Dark brown eyes, short dark stout bill with paler lower base, grey-pink legs. No strongly striped crown or bright red body.",
+      "walking on tiny high Andean mossy grass hummock with one small leaf",
+      "https://vorstman.com/vogelgids_andw/en/species/atuen-antpitta.html"
+    ],
+    [
+      "BN05287",
+      "Adult breeding Leucocarbo colensoi Auckland Island Shag. Black head neck back and folded wings with green-blue sheen, WHITE belly and chin with thin white medial stripe connecting chin to breast. Small white upperwing patch. Tall BLACK recurved head crest, magenta-PINK eye ring, red facial skin and red-orange/purple throat pouch. Orange-yellow rough skin at bill base/gape, NO swollen caruncles. Light BROWN iris, long hooked brown bill dark upper ridge paler pink tip, PALE PINK webbed feet.",
+      "standing on a small isolated subantarctic coastal rock with tiny seaweed tuft",
+      "https://www.nzbirdsonline.org.nz/species/auckland-island-shag"
+    ],
+    [
+      "BN02404",
+      "Adult nominate Coenocorypha aucklandica aucklandica Auckland Island Snipe. Small stocky very long straight slender bill, short tail. Variegated BROWN and blackish upperparts with crisp BUFF edges forming pale lines along back; dark crown stripes and pale buff supercilium, dark eye line, mottled brown chest, almost unmarked OFF-WHITE belly. Dark brown eye, pink-brown bill darker tip, short brownish-pink legs. No barred lower belly.",
+      "probing gently beside tiny damp tussock and leaf litter patch, full long bill clear of frame edge",
+      "https://www.nzbirdsonline.org.nz/species/subantarctic-snipe"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN10024",
+      "dutchName": "Atlantische geelneusalbatros",
+      "scientificName": "Thalassarche chlororhynchos",
+      "role": "primary",
+      "file": "birdnet-v3-BN10024-primary.png",
+      "sha256": "444d1861f1ce215b40af99b6a031f505601db91aaaf38857d52543fd79dbbb9f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        66,
+        175,
+        1096,
+        1167
+      ],
+      "rightMarginFraction": 0.126,
+      "topMarginFraction": 0.1396,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10024",
+      "dutchName": "Atlantische geelneusalbatros",
+      "scientificName": "Thalassarche chlororhynchos",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10024-dynamic.png",
+      "sha256": "95b91604cc3b7e507783265181a3ba6e345c0ad17b2eb8ea5ff05306568d8431",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        46,
+        243,
+        930,
+        1406
+      ],
+      "rightMarginFraction": 0.0918,
+      "topMarginFraction": 0.1582,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06790",
+      "dutchName": "Atlantische kroontiran",
+      "scientificName": "Onychorhynchus swainsoni",
+      "role": "primary",
+      "file": "birdnet-v3-BN06790-primary.png",
+      "sha256": "66da849ef9a0d89528f427350b08246e21401ccfaed6e9286a1e348809df2c7a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        103,
+        110,
+        1075,
+        1166
+      ],
+      "rightMarginFraction": 0.1427,
+      "topMarginFraction": 0.0877,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06790",
+      "dutchName": "Atlantische kroontiran",
+      "scientificName": "Onychorhynchus swainsoni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06790-dynamic.png",
+      "sha256": "1bf1057dd17822f9ab4938afbc1130a3ca80453c7ea9da366de12c969fac2596",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        84,
+        108,
+        899,
+        1426
+      ],
+      "rightMarginFraction": 0.1221,
+      "topMarginFraction": 0.0703,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04365",
+      "dutchName": "Atlantische opaalstern",
+      "scientificName": "Gygis alba",
+      "role": "primary",
+      "file": "birdnet-v3-BN04365-primary.png",
+      "sha256": "b36b924d323890df01dd0e1a1aa1d08b348694b7347a59bc2f66fe6b690fd862",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        61,
+        202,
+        1173,
+        1051
+      ],
+      "rightMarginFraction": 0.0646,
+      "topMarginFraction": 0.1611,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04365",
+      "dutchName": "Atlantische opaalstern",
+      "scientificName": "Gygis alba",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04365-dynamic.png",
+      "sha256": "6430a1ec52406f8005b59d48b5b09b19a17d64e322618dc6b02317a019132cdd",
+      "width": 1081,
+      "height": 1455,
+      "alphaBoundsAt8": [
+        41,
+        218,
+        993,
+        1297
+      ],
+      "rightMarginFraction": 0.0814,
+      "topMarginFraction": 0.1498,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02874",
+      "dutchName": "Atlasgrasmus",
+      "scientificName": "Curruca deserticola",
+      "role": "primary",
+      "file": "birdnet-v3-BN02874-primary.png",
+      "sha256": "e5d0d026dc8a6e673d3c548c623b4f76a4570ba9397f17f514b2b4563160f768",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        122,
+        262,
+        1104,
+        1064
+      ],
+      "rightMarginFraction": 0.1196,
+      "topMarginFraction": 0.2089,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02874",
+      "dutchName": "Atlasgrasmus",
+      "scientificName": "Curruca deserticola",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02874-dynamic.png",
+      "sha256": "7cbdfe43892788eb80fc5677e33e64daae3721aecc099c7701288eb936e33c02",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        42,
+        336,
+        966,
+        1292
+      ],
+      "rightMarginFraction": 0.0566,
+      "topMarginFraction": 0.2188,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06767",
+      "dutchName": "Atlastapuit",
+      "scientificName": "Oenanthe seebohmi",
+      "role": "primary",
+      "file": "birdnet-v3-BN06767-primary.png",
+      "sha256": "92b4d6625c3cbbac5d35c6b382fe35868caa9d4c34dcb8ac09c1a26cec8b574d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        96,
+        215,
+        1000,
+        1081
+      ],
+      "rightMarginFraction": 0.2026,
+      "topMarginFraction": 0.1715,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06767",
+      "dutchName": "Atlastapuit",
+      "scientificName": "Oenanthe seebohmi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06767-dynamic.png",
+      "sha256": "4832b532c8f8a335eaec8a4566e05c1d4eb1da0d7390aacc2b2764f4e50bcf6e",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        73,
+        168,
+        920,
+        1425
+      ],
+      "rightMarginFraction": 0.1016,
+      "topMarginFraction": 0.1094,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03873",
+      "dutchName": "Atlasvliegenvanger",
+      "scientificName": "Ficedula speculigera",
+      "role": "primary",
+      "file": "birdnet-v3-BN03873-primary.png",
+      "sha256": "b33409d98ba69f105da5127c309e32e9e29ff2bfdf2731bb4477a4b1574a1b38",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        99,
+        184,
+        1077,
+        1102
+      ],
+      "rightMarginFraction": 0.1411,
+      "topMarginFraction": 0.1467,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03873",
+      "dutchName": "Atlasvliegenvanger",
+      "scientificName": "Ficedula speculigera",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03873-dynamic.png",
+      "sha256": "f470320f75fa220077e8fdd1cf91f0df0c019120b15f1320f2b3bd9920225ad5",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        111,
+        193,
+        969,
+        1223
+      ],
+      "rightMarginFraction": 0.1537,
+      "topMarginFraction": 0.1405,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00699",
+      "dutchName": "Atolpurperspreeuw",
+      "scientificName": "Aplonis feadensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN00699-primary.png",
+      "sha256": "f0faf38659e8e219a72b821e86e52aa9cf5129e1a462cb8f68a8bf16f8973af3",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        102,
+        175,
+        1141,
+        1098
+      ],
+      "rightMarginFraction": 0.0901,
+      "topMarginFraction": 0.1396,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00699",
+      "dutchName": "Atolpurperspreeuw",
+      "scientificName": "Aplonis feadensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00699-dynamic.png",
+      "sha256": "0625d08edcc5ca935b1d2597998b82e9ec1802270edde3d9379de073e2e5bc99",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        95,
+        239,
+        888,
+        1405
+      ],
+      "rightMarginFraction": 0.1328,
+      "topMarginFraction": 0.1556,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04279",
+      "dutchName": "Atuenmierpitta",
+      "scientificName": "Grallaria atuensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN04279-primary.png",
+      "sha256": "24b5b615763911c08efdcf97f6f8707febbf9d2a5979b1c93ce01c79543bf8fd",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        216,
+        161,
+        968,
+        1171
+      ],
+      "rightMarginFraction": 0.2281,
+      "topMarginFraction": 0.1284,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04279",
+      "dutchName": "Atuenmierpitta",
+      "scientificName": "Grallaria atuensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04279-dynamic.png",
+      "sha256": "26563d3769f09c449bf886f87023274994baa61d7f2c75ff3688e4f2d69d4a45",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        41,
+        256,
+        861,
+        1391
+      ],
+      "rightMarginFraction": 0.1592,
+      "topMarginFraction": 0.1667,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05287",
+      "dutchName": "Aucklandaalscholver",
+      "scientificName": "Leucocarbo colensoi",
+      "role": "primary",
+      "file": "birdnet-v3-BN05287-primary.png",
+      "sha256": "dbb9e20afc286ba5bb0176578f9aec738fda140242ce41df1adce4228070d6ce",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        134,
+        48,
+        996,
+        1202
+      ],
+      "rightMarginFraction": 0.2057,
+      "topMarginFraction": 0.0383,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05287",
+      "dutchName": "Aucklandaalscholver",
+      "scientificName": "Leucocarbo colensoi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05287-dynamic.png",
+      "sha256": "d094778daf150603343a0acbc7995788d595d8c7072245a4a30ff86904567d4e",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        117,
+        25,
+        869,
+        1482
+      ],
+      "rightMarginFraction": 0.1514,
+      "topMarginFraction": 0.0163,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02404",
+      "dutchName": "Aucklandsnip",
+      "scientificName": "Coenocorypha aucklandica",
+      "role": "primary",
+      "file": "birdnet-v3-BN02404-primary.png",
+      "sha256": "d0660a1bdf8c59bea0b6d127b26ab642140660b27bab74e79bbd3faca0a3c452",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        80,
+        220,
+        1163,
+        1094
+      ],
+      "rightMarginFraction": 0.0726,
+      "topMarginFraction": 0.1754,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02404",
+      "dutchName": "Aucklandsnip",
+      "scientificName": "Coenocorypha aucklandica",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02404-dynamic.png",
+      "sha256": "c9356f12e93902e32d1528924c266557ab8978c7399927b4d0dd1bbf982b024a",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        26,
+        379,
+        1089,
+        1182
+      ],
+      "rightMarginFraction": 0.0489,
+      "topMarginFraction": 0.2758,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
