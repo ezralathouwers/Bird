@@ -1,0 +1,321 @@
+{
+  "date": "2026-12-04",
+  "authorization": "Owner: continue and remove old workspace items; all downloaded.",
+  "publishedCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+  "archives": [
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-20-20261204.zip",
+      "sha256": "50d52d78ac4ccd987b0fe8dbe4be7b7e711d01055e34dff510e8677fca18e656",
+      "bytes": 26566111,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-20-20261204.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-29-20261204.zip",
+      "sha256": "6f0212ebabc1a6f07cc71b2b7d261f8c211ce38a9d6ee23ac99ea2d6c724e80e",
+      "bytes": 4769052,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-29-20261204.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-Alagoaspauwies-snavelcorrectie-20261202.zip",
+      "sha256": "5cfccf2488b9d4ca1ab0972b597dcd9e7ba403459fff84bed68893d79745134a",
+      "bytes": 2729071,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-Alagoaspauwies-snavelcorrectie-20261202.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-23-20261204.zip",
+      "sha256": "16dfe8dc83ca22d2b2966d2f2fd482136a12277574592dd584e36f8a6cbdffde",
+      "bytes": 27479830,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-23-20261204.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-20-nieuwe-vogels-import.zip",
+      "sha256": "1d014a5ec27f1ca092475d63125be1efe2b2221be58b76d5f34bd7a980f63bc1",
+      "bytes": 46155061,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-20-nieuwe-vogels-import.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-Alagoaspauwies-aanvulling-20261202.zip",
+      "sha256": "5a7e942aada2db3a0b1efd98be56cb0a76f789b0a149e30db63606f393293dd0",
+      "bytes": 2618295,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-Alagoaspauwies-aanvulling-20261202.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-5-20261201.zip",
+      "sha256": "fd2434bbc24f8d80679e9e2325ca357af1641fe0356f4488705ce5edd656184c",
+      "bytes": 87912700,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-5-20261201.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-26-20261204.zip",
+      "sha256": "022fa262a1cd4030193c4ca07d3c38e988e89d7de87f9b01accf388115364a81",
+      "bytes": 24780528,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-26-20261204.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-8-20261201.zip",
+      "sha256": "13cfda4c513e920f9f9f731f4d9dd7d5bb477a91b6dd085fc81a9b6328b795c3",
+      "bytes": 10900157,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-8-20261201.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-15-20261203.zip",
+      "sha256": "f882bead3186e9f1c1c2049c6ea97c1cf44d8b3129ef3511a1894ebfb038f206",
+      "bytes": 24363654,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-15-20261203.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-6-20261201.zip",
+      "sha256": "1e7a4b516572e49f58adb41d800725236e1c8e7f6475a7e4b8c00ed258904622",
+      "bytes": 38604983,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-6-20261201.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-24-20261204.zip",
+      "sha256": "fb3eb04912659f857a8935d3f44bfa023f386f537f76147c41c6576cd8ba4d7d",
+      "bytes": 29307756,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-24-20261204.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-10-20261202.zip",
+      "sha256": "c3738fd6b7c75b3ed3bb6f6e7c7bb9936181a2f52d09b62568df5da316abcc3e",
+      "bytes": 37405399,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-10-20261202.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-11-20261202.zip",
+      "sha256": "c563667f183c46fe978b382ce5e1c49c66c60011a5de0a49ef3ecdeee92fc95c",
+      "bytes": 43198083,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-11-20261202.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-extra-30-vogels-20261201.zip",
+      "sha256": "efb4a74ad000285fb2bf3bad7faa5264256b5beddbb036bdd8cfbf245bd2ed25",
+      "bytes": 87761039,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-extra-30-vogels-20261201.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-28-20261204.zip",
+      "sha256": "3fc8d92cd1e8d8d53759de3bf02b4505c9b5638f90d67c88e9426e4640835615",
+      "bytes": 13459696,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-28-20261204.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-27-20261204.zip",
+      "sha256": "e042ed28e92ea26d90158cdd82ed627dbfb97d174c3f220571af4851423d9710",
+      "bytes": 26575537,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-27-20261204.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-21-20261204.zip",
+      "sha256": "717f1f4309e3d4ff8fb5441499dc64060df6d1d585e8f6dc0b7434d92cf8d99a",
+      "bytes": 24721224,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-21-20261204.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-13-20261202.zip",
+      "sha256": "4e7995c28d7eb41c6dd692c86c14284148c36e3da929a9f2602491a9870d1a58",
+      "bytes": 8016752,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-13-20261202.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-Akiapolaau-correctie.zip",
+      "sha256": "193b54fcd0b0661344b5f6acb598e5178c7be87fd3e5244fec79b82ac7d4716f",
+      "bytes": 2699766,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-Akiapolaau-correctie.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-25-20261204.zip",
+      "sha256": "77120f6e6e6c974edc9e6e8da802b470a979ed52165a09950c4c06220076687e",
+      "bytes": 29490449,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-25-20261204.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-22-20261204.zip",
+      "sha256": "d1d8fe199f42a90f0be4bcda5655133cbcc7dd3a9a32ed19cb05da1c1cb70317",
+      "bytes": 26675472,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-22-20261204.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-16-20261204.zip",
+      "sha256": "594c36972347d562f75ddf6119a2ea57627e2c400532e22ba83f1c40d9df7c36",
+      "bytes": 25269061,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-16-20261204.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-7-20261201.zip",
+      "sha256": "893af9e052486a3555ae5982130423fda3354ff0d1c9c42e0cfad9bf69f849e3",
+      "bytes": 13116752,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-7-20261201.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-extra2-30-vogels-20261201.zip",
+      "sha256": "5e846dd38f83b1c424af0a155a91e02ae5456f547be55410e86797c3ec8b3eb6",
+      "bytes": 89959232,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-extra2-30-vogels-20261201.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-17-20261204.zip",
+      "sha256": "deadfc60244fb8e53370dec4329019d68eb830c7e7f81c2ff5b1a3bfe1b25551",
+      "bytes": 23683829,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-17-20261204.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-19-20261204.zip",
+      "sha256": "dac554bd35d0f02dc955c4712ca3fadf8efede60ecf00364faa8859c39db81c6",
+      "bytes": 25594701,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-19-20261204.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-20-nieuwe-vogels-20261130.zip",
+      "sha256": "cf1fe385976266f264ef6059c857cd0ab07d9200a2592dfa10cecf149ebec99d",
+      "bytes": 46102669,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-20-nieuwe-vogels-20261130.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-alle-nieuwe-vogels-import.zip",
+      "sha256": "2f9c197011dc4562590698cc7fba696d0ef0688accb030080b16dcd4915a8fa1",
+      "bytes": 66943,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-alle-nieuwe-vogels-import.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-18-20261204.zip",
+      "sha256": "b79cd758a3b8fe06f9eca4c1b5c74500e7080b6abb2de860b2c892c7582a9f35",
+      "bytes": 25365518,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-18-20261204.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-30-volgende-vogels-20261201.zip",
+      "sha256": "e60e49d08f04f35aeffdd8dc9b45eb8f7f56cb28116e52c6fa0ed03654d01fb4",
+      "bytes": 80609157,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-30-volgende-vogels-20261201.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-4-20261201.zip",
+      "sha256": "2a34dfaaea332d0db072b0a684ccd06903c15d18e9b4f3638c6e357a3bb94d83",
+      "bytes": 88540592,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-4-20261201.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-9-20261201.zip",
+      "sha256": "445f021a466c0d47d62e518e08bddc77329a45033f2da5b890dbe586dcccc202",
+      "bytes": 11088881,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-9-20261201.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-12-20261202.zip",
+      "sha256": "4ab70cd7ec9516dd31407d65b1980f5d9713b96e5659cda227ad602c61bc4c63",
+      "bytes": 15421163,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-12-20261202.zip"
+    },
+    {
+      "path": "/workspace/work/Bird/Scripts/Birder-reeks-14-20261203.zip",
+      "sha256": "55569fc7f4578d6678c5be6c07f7ce661baecf188cbc3605515a498f3fcfdfd9",
+      "bytes": 5734724,
+      "gitCommit": "f53f280ff309df029f6774037f2535a940cf5e19",
+      "gitPath": "Scripts/Birder-reeks-14-20261203.zip"
+    }
+  ],
+  "removedLocalPaths": [
+    "/workspace/work/Bird/Scripts/Birder-reeks-20-20261204.zip",
+    "/workspace/work/Bird/Scripts/Birder-reeks-29-20261204.zip",
+    "/workspace/work/Bird/Scripts/Birder-Alagoaspauwies-snavelcorrectie-20261202.zip",
+    "/workspace/work/Bird/Scripts/Birder-reeks-23-20261204.zip",
+    "/workspace/work/Bird/Scripts/Birder-20-nieuwe-vogels-import.zip",
+    "/workspace/work/Bird/Scripts/Birder-Alagoaspauwies-aanvulling-20261202.zip",
+    "/workspace/work/Bird/Scripts/Birder-reeks-5-20261201.zip",
+    "/workspace/work/Bird/Scripts/Birder-reeks-26-20261204.zip",
+    "/workspace/work/Bird/Scripts/Birder-reeks-8-20261201.zip",
+    "/workspace/work/Bird/Scripts/Birder-reeks-15-20261203.zip",
+    "/workspace/work/Bird/Scripts/Birder-reeks-6-20261201.zip",
+    "/workspace/work/Bird/Scripts/Birder-reeks-24-20261204.zip",
+    "/workspace/work/Bird/Scripts/Birder-reeks-10-20261202.zip",
+    "/workspace/work/Bird/Scripts/Birder-reeks-11-20261202.zip",
+    "/workspace/work/Bird/Scripts/Birder-extra-30-vogels-20261201.zip",
+    "/workspace/work/Bird/Scripts/Birder-reeks-28-20261204.zip",
+    "/workspace/work/Bird/Scripts/Birder-reeks-27-20261204.zip",
+    "/workspace/work/Bird/Scripts/Birder-reeks-21-20261204.zip",
+    "/workspace/work/Bird/Scripts/Birder-reeks-13-20261202.zip",
+    "/workspace/work/Bird/Scripts/Birder-Akiapolaau-correctie.zip",
+    "/workspace/work/Bird/Scripts/Birder-reeks-25-20261204.zip",
+    "/workspace/work/Bird/Scripts/Birder-reeks-22-20261204.zip",
+    "/workspace/work/Bird/Scripts/Birder-reeks-16-20261204.zip",
+    "/workspace/work/Bird/Scripts/Birder-reeks-7-20261201.zip",
+    "/workspace/work/Bird/Scripts/Birder-extra2-30-vogels-20261201.zip",
+    "/workspace/work/Bird/Scripts/Birder-reeks-17-20261204.zip",
+    "/workspace/work/Bird/Scripts/Birder-reeks-19-20261204.zip",
+    "/workspace/work/Bird/Scripts/Birder-20-nieuwe-vogels-20261130.zip",
+    "/workspace/work/Bird/Scripts/Birder-alle-nieuwe-vogels-import.zip",
+    "/workspace/work/Bird/Scripts/Birder-reeks-18-20261204.zip",
+    "/workspace/work/Bird/Scripts/Birder-30-volgende-vogels-20261201.zip",
+    "/workspace/work/Bird/Scripts/Birder-reeks-4-20261201.zip",
+    "/workspace/work/Bird/Scripts/Birder-reeks-9-20261201.zip",
+    "/workspace/work/Bird/Scripts/Birder-reeks-12-20261202.zip",
+    "/workspace/work/Bird/Scripts/Birder-reeks-14-20261203.zip",
+    "/workspace/artwork-chat-20261204-extra9/Birder-reeks-25.zip",
+    "/workspace/artwork-chat-20261204-extra11/Birder-reeks-27.zip",
+    "/workspace/artwork-chat-20261204-extra3/Birder-reeks-19.zip",
+    "/workspace/artwork-chat-20261204-extra5/Birder-reeks-21.zip",
+    "/workspace/artwork-chat-20261204-extra12/Birder-reeks-28.zip",
+    "/workspace/artwork-chat-20261204-extra13/Birder-reeks-29.zip",
+    "/workspace/artwork-chat-20261204-extra4/Birder-reeks-20.zip",
+    "/workspace/artwork-chat-20261204/Birder-reeks-16.zip",
+    "/workspace/artwork-chat-20261203-extra/Birder-reeks-15.zip",
+    "/workspace/artwork-chat-20261201-extra4/Birder-reeks-5.zip",
+    "/workspace/artwork-chat-20261203/Birder-reeks-14.zip",
+    "/workspace/artwork-chat-20261204-extra10/Birder-reeks-26.zip",
+    "/workspace/artwork-chat-20261201-extra7/Birder-reeks-8.zip",
+    "/workspace/artwork-chat-20261201-extra5/Birder-reeks-6.zip",
+    "/workspace/artwork-chat-20261202-extra/Birder-reeks-11.zip",
+    "/workspace/artwork-chat-20261201-extra2/Birder-extra-vogels.zip",
+    "/workspace/artwork-chat-20261204-extra2/Birder-reeks-18.zip",
+    "/workspace/artwork-chat-20261204-extra7/Birder-reeks-23.zip",
+    "/workspace/artwork-chat-20261201-extra3/Birder-reeks-4.zip",
+    "/workspace/artwork-chat-20261201/Birder-30-volgende-vogels.zip",
+    "/workspace/artwork-chat-20261201-extra8/Birder-reeks-9.zip",
+    "/workspace/artwork-chat-20261202-extra2/Birder-reeks-12.zip",
+    "/workspace/artwork-chat-20261202-alagoas-correctie/Birder-Alagoaspauwies-snavelcorrectie.zip",
+    "/workspace/artwork-chat-20261202-alagoas/Birder-Alagoaspauwies-aanvulling.zip",
+    "/workspace/artwork-chat-20261201-extra6/Birder-reeks-7.zip",
+    "/workspace/artwork-chat-20261204-extra/Birder-reeks-17.zip",
+    "/workspace/artwork-chat-20261201-extra/Birder-extra-vogels.zip",
+    "/workspace/artwork-chat-20261202-extra3/Birder-reeks-13.zip",
+    "/workspace/artwork-chat-20261202/Birder-reeks-10.zip",
+    "/workspace/artwork-chat-20261204-extra6/Birder-reeks-22.zip",
+    "/workspace/artwork-chat-20261204-extra8/Birder-reeks-24.zip"
+  ],
+  "restore": "git show COMMIT:PATH > local-file; git update-index --no-skip-worktree -- PATH"
+}
