@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN00464",
+      "birdnetID": "BN00464",
+      "scientificName": "Anas aucklandica",
+      "dutchName": "Aucklandtaling",
+      "englishName": "Auckland Teal",
+      "family": "Anatidae",
+      "familyEnglish": "Ducks, Swans, and Geese",
+      "order": "Anseriformes",
+      "avibaseID": "avibase-92C1E596",
+      "ebirdCode": "auitea1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.nzbirdsonline.org.nz/species/auckland-island-teal"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04838",
+      "birdnetID": "BN04838",
+      "scientificName": "Ichthyaetus audouinii",
+      "dutchName": "Audouins meeuw",
+      "englishName": "Audouin's Gull",
+      "family": "Laridae",
+      "familyEnglish": "Skimmers, Noddies, Terns, and Gulls",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-F7B9355E",
+      "ebirdCode": "audgul1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5335,
+      "referenceURLs": [
+        "https://www.rac-spa.org/sites/default/files/doc_bycatch/final_identification_guide_20_12.pdf"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08593",
+      "birdnetID": "BN08593",
+      "scientificName": "Puffinus lherminieri",
+      "dutchName": "Audubonpijlstormvogel",
+      "englishName": "Sargasso Shearwater",
+      "family": "Procellariidae",
+      "familyEnglish": "Petrels, Shearwaters, and Diving Petrels",
+      "order": "Procellariiformes",
+      "avibaseID": "avibase-06C36D41",
+      "ebirdCode": "audshe",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9330,
+      "referenceURLs": [
+        "https://birdfinding.info/audubons-shearwater/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10010",
+      "birdnetID": "BN10010",
+      "scientificName": "Tetrao urogallus",
+      "dutchName": "Auerhoen",
+      "englishName": "Western Capercaillie",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-C3221EE2",
+      "ebirdCode": "wescap1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10712,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Western_Capercaillie"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01296",
+      "birdnetID": "BN01296",
+      "scientificName": "Buteo augur",
+      "dutchName": "Augurbuizerd",
+      "englishName": "Augur Buzzard",
+      "family": "Accipitridae",
+      "familyEnglish": "Kites, Old World Vultures, Eagles, and Hawks",
+      "order": "Accipitriformes",
+      "avibaseID": "avibase-EBDC03AA",
+      "ebirdCode": "augbuz2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1527,
+      "referenceURLs": [
+        "https://tanzaniabirds.net/African_birds/buzzard_augur/augur.htm"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04459",
+      "birdnetID": "BN04459",
+      "scientificName": "Haplophaedia aureliae",
+      "dutchName": "Aureliapluimbroekje",
+      "englishName": "Greenish Puffleg",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-A10F06E5",
+      "ebirdCode": "grepuf1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4920,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Greenish_puffleg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08715",
+      "birdnetID": "BN08715",
+      "scientificName": "Pytilia phoenicoptera",
+      "dutchName": "Aurora-astrild",
+      "englishName": "Red-winged Pytilia",
+      "family": "Estrildidae",
+      "familyEnglish": "Munias, Parrotfinches, Waxbills, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C7891867",
+      "ebirdCode": "rewpyt1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.my-gambia.com/mymagazine/bird-red-winged-pytilia/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01656",
+      "birdnetID": "BN01656",
+      "scientificName": "Carpodacus waltoni",
+      "dutchName": "Auroraroodmus",
+      "englishName": "Pink-rumped Rosefinch",
+      "family": "Fringillidae",
+      "familyEnglish": "Finches, Euphonias, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-1A121D37",
+      "ebirdCode": "pirros1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1917,
+      "referenceURLs": [
+        "https://www.shanghaibirding.com/birds-of-china/pink-rumped-rosefinch/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08121",
+      "birdnetID": "BN08121",
+      "scientificName": "Porzana fluminea",
+      "dutchName": "Australisch porseleinhoen",
+      "englishName": "Australian Crake",
+      "family": "Rallidae",
+      "familyEnglish": "Rails, Gallinules, and Coots",
+      "order": "Gruiformes",
+      "avibaseID": "avibase-C1F82F7A",
+      "ebirdCode": "auscra1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8871,
+      "referenceURLs": [
+        "https://www.nzbirdsonline.org.nz/species/australian-crake"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10287",
+      "birdnetID": "BN10287",
+      "scientificName": "Tribonyx ventralis",
+      "dutchName": "Australisch waterhoen",
+      "englishName": "Black-tailed Nativehen",
+      "family": "Rallidae",
+      "familyEnglish": "Rails, Gallinules, and Coots",
+      "order": "Gruiformes",
+      "avibaseID": "avibase-B0A6B924",
+      "ebirdCode": "btnhen1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4444,
+      "referenceURLs": [
+        "https://manins.net.au/birds/black-tailed_nativehen/index.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN00464",
+      "Adult male Anas aucklandica Auckland Island Teal, FLIGHTLESS. Darkish BROWN bird with subtle GREEN head iridescence, dark CHESTNUT breast, conspicuously barred light/dark brown flanks, smudgy white patch at tail base. Conspicuous narrow WHITE eye ring around dark brown eye. Dark-grey bill legs and webbed feet. Extremely SHORT folded wings only half-way along back, not typical long flying duck wings.",
+      "walking on a small subantarctic peaty shore patch with two short sedges",
+      "https://www.nzbirdsonline.org.nz/species/auckland-island-teal"
+    ],
+    [
+      "BN04838",
+      "Adult breeding Ichthyaetus audouinii Audouin's Gull. Slender gull, snow-WHITE head neck underparts tail, PALE GREY mantle folded wings with black primary tips bearing small WHITE pearl-like tips. Deep RED bill with black subterminal ring and narrow yellow tip, dark iris and fine crimson eye ring. Grey-GREEN legs and webbed feet. No yellow legs or all yellow bill.",
+      "standing on a small Mediterranean beach rock with one tiny grass tuft",
+      "https://www.rac-spa.org/sites/default/files/doc_bycatch/final_identification_guide_20_12.pdf"
+    ],
+    [
+      "BN08593",
+      "Adult nominate Puffinus lherminieri Audubon's / Sargasso Shearwater. Small slim shearwater with distinctly dark BROWN upperparts crown folded wings and tail, clean WHITE throat belly breast, brown cheek extending below eye, dark undertail coverts. Relatively long dark tail and thin dark grey BLACK hooked bill. Dark eyes, pinkish-grey webbed feet with darker outer side. No black cap sharply separated like a gull.",
+      "resting upright naturally on small isolated limestone coastal ledge with tiny dry grass; both wings folded",
+      "https://birdfinding.info/audubons-shearwater/"
+    ],
+    [
+      "BN10010",
+      "Adult male Tetrao urogallus Western Capercaillie. Very large dark grouse, dark grey head and neck, stiff black throat beard, metallic GREEN breast, brownish folded wings with single WHITE shoulder spot, blackish belly with scattered small white marks. Huge broad rounded black tail lightly white-spotted, not lyre-shaped. Heavy hooked IVORY bill, scarlet eyebrow wattles above brown eyes, grey feathered legs and dark toes. Wings both folded.",
+      "standing in display on small mossy boreal pine-forest hummock, rounded tail partly fanned, head in right profile",
+      "https://www.birdforum.net/opus/Western_Capercaillie"
+    ],
+    [
+      "BN01296",
+      "Adult pale-morph male Buteo augur Augur Buzzard. Blackish to dark slate upperparts head and folded wings, pure WHITE throat breast belly and underleg feathering. Very short unbarred rich orange-RED tail. Dark eyes, yellow cere and yellow feet with black claws, black hooked bill. No reddish breast, no long barred tail.",
+      "standing on a small East African highland rock with sparse grass",
+      "https://tanzaniabirds.net/African_birds/buzzard_augur/augur.htm"
+    ],
+    [
+      "BN04459",
+      "Adult male nominate Haplophaedia aureliae Greenish Puffleg. Compact hummingbird with GREEN upperparts, coppery hue on head neck and rump. Duller green underparts with subtle GREYISH-WHITE scaling, dark bronze-green shortish tail. Conspicuous leg puffs WHITE outside and buff inside. Straight slender BLACK bill, dark eye, tiny black feet. No bright coloured gorget, no long tail rackets. Both wings folded.",
+      "perched on a short Andean cloud-forest twig beside a small tubular flower",
+      "https://en.wikipedia.org/wiki/Greenish_puffleg"
+    ],
+    [
+      "BN08715",
+      "Adult male nominate Pytilia phoenicoptera Red-winged Pytilia / Aurora Waxbill. Plain GREY head neck back and upper breast, dark grey folded wings with broad CRIMSON coverts and red outer flight-feather edges; RED rump and tail. Lower breast belly grey with fine pale WHITE barring/scaling. RED iris, dark grey-BLACK slender conical bill, grey-pink legs. NO red face or red bill, no olive green back.",
+      "standing on a tiny savanna grass patch with one short seed stem nearby",
+      "https://www.my-gambia.com/mymagazine/bird-red-winged-pytilia/"
+    ],
+    [
+      "BN01656",
+      "Adult male Carpodacus waltoni eos Pink-rumped Rosefinch. Base colour bright PINK, rump and vent whitish-pink; crown nape and back streaked brownish-black and grey. Deep red front eyebrow broadening paler PINK behind eye, brown eyestripe, frosty pink cheeks, crimson face fades to pink throat/breast and off-white belly. Buff-brown flanks with fine dark streaks. Brown folded wings with pale rosy edges, brown-horn conical bill, pale brown feet, dark brown eyes.",
+      "short alpine rhododendron twig with two small leaves, whole bird visible",
+      "https://www.shanghaibirding.com/birds-of-china/pink-rumped-rosefinch/"
+    ],
+    [
+      "BN08121",
+      "Adult Porzana fluminea Australian Spotted Crake. Small plump rail, SLATE-GREY face throat breast belly, brown-olive upperparts and folded wings finely marked with white spots, barred black/WHITE flanks and pale undertail. Short cocked tail. RED iris, yellow-GREEN bill with small RED blaze at base, greenish-yellow legs and long toes. No all red bill or large frontal shield.",
+      "walking beside a tiny muddy wetland patch with two short reeds, toes fully visible",
+      "https://www.nzbirdsonline.org.nz/species/australian-crake"
+    ],
+    [
+      "BN10287",
+      "Adult Tribonyx ventralis Black-tailed Nativehen. Olive-BROWN upperparts, SLATE GREY head breast and belly, distinct white streaky spots on flanks, narrow BLACK tail carried upright, no white tail edges. YELLOW eye, pale GREEN bill and small frontal shield with yellowish tip and small RED area at lower mandible base. Bright coral pink-RED long legs, long toes. Not grey-legged Tasmanian nativehen.",
+      "walking across tiny inland Australian dry grassy wetland-edge hummock, upright black tail",
+      "https://manins.net.au/birds/black-tailed_nativehen/index.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN00464",
+      "dutchName": "Aucklandtaling",
+      "scientificName": "Anas aucklandica",
+      "role": "primary",
+      "file": "birdnet-v3-BN00464-primary.png",
+      "sha256": "75f6fb7c816f85003a0e460f32adc603f91d3d311e9180b746832bff0f304ea6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        63,
+        235,
+        1155,
+        1103
+      ],
+      "rightMarginFraction": 0.0789,
+      "topMarginFraction": 0.1874,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00464",
+      "dutchName": "Aucklandtaling",
+      "scientificName": "Anas aucklandica",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00464-dynamic.png",
+      "sha256": "7dce7bab81bb51dfb504ab93405d33e9576e7f93da2b4ef27493434c280439f8",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        34,
+        302,
+        1035,
+        1246
+      ],
+      "rightMarginFraction": 0.0961,
+      "topMarginFraction": 0.2198,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04838",
+      "dutchName": "Audouins meeuw",
+      "scientificName": "Ichthyaetus audouinii",
+      "role": "primary",
+      "file": "birdnet-v3-BN04838-primary.png",
+      "sha256": "673d3c7185299e30fb65b631223a46747d6c54d446d55b910599774d99a77854",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        60,
+        225,
+        1150,
+        1102
+      ],
+      "rightMarginFraction": 0.0829,
+      "topMarginFraction": 0.1794,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04838",
+      "dutchName": "Audouins meeuw",
+      "scientificName": "Ichthyaetus audouinii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04838-dynamic.png",
+      "sha256": "3a0e1d2850de177d3966c9dfb448b38f5854e2e84032415131c6244f2f2c7956",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        29,
+        293,
+        923,
+        1393
+      ],
+      "rightMarginFraction": 0.0986,
+      "topMarginFraction": 0.1908,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08593",
+      "dutchName": "Audubonpijlstormvogel",
+      "scientificName": "Puffinus lherminieri",
+      "role": "primary",
+      "file": "birdnet-v3-BN08593-primary.png",
+      "sha256": "dbcd18db98b96e02eecbc17107e48efedc90471520ce82247e9982b5de93d6bd",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        39,
+        243,
+        1161,
+        1082
+      ],
+      "rightMarginFraction": 0.0742,
+      "topMarginFraction": 0.1938,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08593",
+      "dutchName": "Audubonpijlstormvogel",
+      "scientificName": "Puffinus lherminieri",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08593-dynamic.png",
+      "sha256": "c2052cc44deecab62eabb1209b31b8ad6bc562a29ff1f1314960852adf6612e5",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        45,
+        330,
+        935,
+        1387
+      ],
+      "rightMarginFraction": 0.0869,
+      "topMarginFraction": 0.2148,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10010",
+      "dutchName": "Auerhoen",
+      "scientificName": "Tetrao urogallus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10010-primary.png",
+      "sha256": "74d32861dcc0882c7061ba4090dfed6658a5c4b88f796041e3d1c6a1251b93d1",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        31,
+        143,
+        1006,
+        1161
+      ],
+      "rightMarginFraction": 0.1978,
+      "topMarginFraction": 0.114,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10010",
+      "dutchName": "Auerhoen",
+      "scientificName": "Tetrao urogallus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10010-dynamic.png",
+      "sha256": "6b39d1d107a7c9584b75026087984a0ab3ad9e7078129e8b3eefe33c63d336f2",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        34,
+        164,
+        1042,
+        1312
+      ],
+      "rightMarginFraction": 0.09,
+      "topMarginFraction": 0.1194,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01296",
+      "dutchName": "Augurbuizerd",
+      "scientificName": "Buteo augur",
+      "role": "primary",
+      "file": "birdnet-v3-BN01296-primary.png",
+      "sha256": "b82dee2f8fb4a3e18e340d2a01d62dc176cc53d25c213f0a2191ab76cac13fa4",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        151,
+        141,
+        970,
+        1168
+      ],
+      "rightMarginFraction": 0.2265,
+      "topMarginFraction": 0.1124,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01296",
+      "dutchName": "Augurbuizerd",
+      "scientificName": "Buteo augur",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01296-dynamic.png",
+      "sha256": "47a4f9382c8dfd01fc7f10be5d4868177c8dc5227cfba8137524ae60f12a4967",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        99,
+        143,
+        817,
+        1421
+      ],
+      "rightMarginFraction": 0.2021,
+      "topMarginFraction": 0.0931,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04459",
+      "dutchName": "Aureliapluimbroekje",
+      "scientificName": "Haplophaedia aureliae",
+      "role": "primary",
+      "file": "birdnet-v3-BN04459-primary.png",
+      "sha256": "4073cb7b9a6b4b1c365bf7871912a62e747130e73703003b611c3eef85bc1ac9",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        135,
+        242,
+        1150,
+        1098
+      ],
+      "rightMarginFraction": 0.0829,
+      "topMarginFraction": 0.193,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04459",
+      "dutchName": "Aureliapluimbroekje",
+      "scientificName": "Haplophaedia aureliae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04459-dynamic.png",
+      "sha256": "46e63499d7e822013ea5dea151bc06da6b7343ce7f35cd8c0a944793e5384190",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        97,
+        273,
+        879,
+        1343
+      ],
+      "rightMarginFraction": 0.1416,
+      "topMarginFraction": 0.1777,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08715",
+      "dutchName": "Aurora-astrild",
+      "scientificName": "Pytilia phoenicoptera",
+      "role": "primary",
+      "file": "birdnet-v3-BN08715-primary.png",
+      "sha256": "2e35844dbcbee7aa770d9253e5a9a20fcb6b1bcf41495aecd05e0c406374cd35",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        82,
+        240,
+        1104,
+        1066
+      ],
+      "rightMarginFraction": 0.1196,
+      "topMarginFraction": 0.1914,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08715",
+      "dutchName": "Aurora-astrild",
+      "scientificName": "Pytilia phoenicoptera",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08715-dynamic.png",
+      "sha256": "6f27a1e2f15049d2a5462cd003a328b17552944f42fbcc6b41b51098e6091399",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        97,
+        313,
+        911,
+        1244
+      ],
+      "rightMarginFraction": 0.1104,
+      "topMarginFraction": 0.2038,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01656",
+      "dutchName": "Auroraroodmus",
+      "scientificName": "Carpodacus waltoni",
+      "role": "primary",
+      "file": "birdnet-v3-BN01656-primary.png",
+      "sha256": "0fcff7f782707dea83e83e85c8b1d85d655705b33810842a23d5aac1126285d5",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        78,
+        214,
+        1060,
+        1127
+      ],
+      "rightMarginFraction": 0.1547,
+      "topMarginFraction": 0.1707,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01656",
+      "dutchName": "Auroraroodmus",
+      "scientificName": "Carpodacus waltoni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01656-dynamic.png",
+      "sha256": "a696361f305d7f9d5981ba3ea22fc7a2363c6f33a273f6b690b7bbe772b9a151",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        46,
+        193,
+        971,
+        1344
+      ],
+      "rightMarginFraction": 0.0518,
+      "topMarginFraction": 0.1257,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08121",
+      "dutchName": "Australisch porseleinhoen",
+      "scientificName": "Porzana fluminea",
+      "role": "primary",
+      "file": "birdnet-v3-BN08121-primary.png",
+      "sha256": "8a88f28cc49ab161fb0335f9d6fe560979fd036ddd54e1ebad8b990a8393969f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        105,
+        204,
+        1006,
+        1054
+      ],
+      "rightMarginFraction": 0.1978,
+      "topMarginFraction": 0.1627,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08121",
+      "dutchName": "Australisch porseleinhoen",
+      "scientificName": "Porzana fluminea",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08121-dynamic.png",
+      "sha256": "a492cc73f0d17614d68088e4ef0f1afdd53c5603b25e7e142d9be5e90177cf5f",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        43,
+        336,
+        925,
+        1195
+      ],
+      "rightMarginFraction": 0.0967,
+      "topMarginFraction": 0.2188,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10287",
+      "dutchName": "Australisch waterhoen",
+      "scientificName": "Tribonyx ventralis",
+      "role": "primary",
+      "file": "birdnet-v3-BN10287-primary.png",
+      "sha256": "3f485a07dc7ee49ff688b1ad0c7be4fa5d5314c7805af5bec3cc7dd713d99e84",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        169,
+        169,
+        1017,
+        1148
+      ],
+      "rightMarginFraction": 0.189,
+      "topMarginFraction": 0.1348,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10287",
+      "dutchName": "Australisch waterhoen",
+      "scientificName": "Tribonyx ventralis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10287-dynamic.png",
+      "sha256": "b8a9f10c5464067d3179998606303cf29e7d1a4e786d64c304bfb5aa17f50dcb",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        35,
+        372,
+        941,
+        1371
+      ],
+      "rightMarginFraction": 0.0811,
+      "topMarginFraction": 0.2422,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
