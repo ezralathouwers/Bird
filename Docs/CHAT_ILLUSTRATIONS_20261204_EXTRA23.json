@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN04419",
+      "birdnetID": "BN04419",
+      "scientificName": "Haematopus fuliginosus",
+      "dutchName": "Australische zwarte scholekster",
+      "englishName": "Sooty Oystercatcher",
+      "family": "Haematopodidae",
+      "familyEnglish": "Oystercatchers",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-D89E4A2C",
+      "ebirdCode": "soooys1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4863,
+      "referenceURLs": [
+        "https://threatenedspecies.bionet.nsw.gov.au/profile?id=10385"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04603",
+      "birdnetID": "BN04603",
+      "scientificName": "Hesperiphona vespertina",
+      "dutchName": "Avonddikbek",
+      "englishName": "Evening Grosbeak",
+      "family": "Fringillidae",
+      "familyEnglish": "Finches, Euphonias, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C6B5497C",
+      "ebirdCode": "evegro",
+      "aliases": [
+        "Coccothraustes vespertinus"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2633,
+      "referenceURLs": [
+        "https://www.allaboutbirds.org/guide/Evening_Grosbeak/id"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08100",
+      "birdnetID": "BN08100",
+      "scientificName": "Pooecetes gramineus",
+      "dutchName": "Avondgors",
+      "englishName": "Vesper Sparrow",
+      "family": "Passerellidae",
+      "familyEnglish": "New World Sparrows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-3647E146",
+      "ebirdCode": "vesspa",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8843,
+      "referenceURLs": [
+        "https://www.allaboutbirds.org/guide/Vesper_Sparrow/id"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00939",
+      "birdnetID": "BN00939",
+      "scientificName": "Asthenes ayacuchensis",
+      "dutchName": "Ayacuchodistelstaart",
+      "englishName": "Ayacucho Thistletail",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-E67415D7",
+      "ebirdCode": "vilthi3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1068,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Ayacucho_thistletail"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04280",
+      "birdnetID": "BN04280",
+      "scientificName": "Grallaria ayacuchensis",
+      "dutchName": "Ayacuchomierpitta",
+      "englishName": "Ayacucho Antpitta",
+      "family": "Grallariidae",
+      "familyEnglish": "Antpittas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-2A3E14B1",
+      "ebirdCode": "ayaant1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4700,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Ayacucho_antpitta"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08330",
+      "birdnetID": "BN08330",
+      "scientificName": "Psilopsiagon aymara",
+      "dutchName": "Aymaraparkiet",
+      "englishName": "Grey-hooded Parakeet",
+      "family": "Psittacidae",
+      "familyEnglish": "African and New World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-2F6F57F8",
+      "ebirdCode": "gyhpar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9114,
+      "referenceURLs": [
+        "https://vorstman.com/vogelgids_andw/en/species/grey-hooded-parakeet.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04631",
+      "birdnetID": "BN04631",
+      "scientificName": "Hieraaetus ayresii",
+      "dutchName": "Ayresarend",
+      "englishName": "Ayres's Hawk-Eagle",
+      "family": "Accipitridae",
+      "familyEnglish": "Kites, Old World Vultures, Eagles, and Hawks",
+      "order": "Accipitriformes",
+      "avibaseID": "avibase-7DF00403",
+      "ebirdCode": "ayheag1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Ayres_Hawk-Eagle"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09755",
+      "birdnetID": "BN09755",
+      "scientificName": "Synallaxis azarae",
+      "dutchName": "Azarastekelstaart",
+      "englishName": "Azara's Spinetail",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C4F2C3B6",
+      "ebirdCode": "azaspi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10483,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Azara%27s_spinetail"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02960",
+      "birdnetID": "BN02960",
+      "scientificName": "Cyanopica cyanus",
+      "dutchName": "Aziatische blauwe ekster",
+      "englishName": "Azure-winged Magpie",
+      "family": "Corvidae",
+      "familyEnglish": "Crows, Jays, and Magpies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-659D6E44",
+      "ebirdCode": "azwmag2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3254,
+      "referenceURLs": [
+        "https://avifauna.hkbws.org.hk/species/0260/033300"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07698",
+      "birdnetID": "BN07698",
+      "scientificName": "Picumnus innominatus",
+      "dutchName": "Aziatische dwergspecht",
+      "englishName": "Speckled Piculet",
+      "family": "Picidae",
+      "familyEnglish": "Woodpeckers",
+      "order": "Piciformes",
+      "avibaseID": "avibase-2458C837",
+      "ebirdCode": "spepic1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8407,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Speckled_piculet"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN04419",
+      "Adult nominate Haematopus fuliginosus Sooty Oystercatcher. Entire plumage BLACK including belly rump and tail. Long straight strong orange-RED chisel bill, orange-red eye ring and iris, sturdy coral-PINK legs and feet. Both wings completely folded.",
+      "standing on a small isolated coastal rock with one tiny shell",
+      "https://threatenedspecies.bionet.nsw.gov.au/profile?id=10385"
+    ],
+    [
+      "BN04603",
+      "Adult male Hesperiphona vespertina Evening Grosbeak. Stocky finch with enormous pale greenish-IVORY conical bill. Dark brown head, brilliant YELLOW forehead and eyebrow, yellow body, BLACK folded wings with large WHITE secondary patch, short black tail. Dark eyes, pinkish feet.",
+      "perched on a short boreal twig with two small seeds",
+      "https://www.allaboutbirds.org/guide/Evening_Grosbeak/id"
+    ],
+    [
+      "BN08100",
+      "Adult Pooecetes gramineus Vesper Sparrow. Grey-BROWN streaked upperparts, dull white underparts with dark streaks on breast and flanks. Prominent WHITE eye ring and white outer tail feathers, small CHESTNUT shoulder patch on folded wing. Longish notched tail, horn conical bill, dark brown eyes and pinkish brown legs.",
+      "standing on tiny dry grassland patch with two short grass stems",
+      "https://www.allaboutbirds.org/guide/Vesper_Sparrow/id"
+    ],
+    [
+      "BN00939",
+      "Adult Asthenes ayacuchensis Ayacucho Thistletail. Brown face and faint paler eyebrow, brown crown faint dark spots, brown back and rump. Dark brown folded wings rufous-edged. Long ragged deeply forked pale rufous-brown tail with sparse barbs. GREY chin with bright reddish-CHESTNUT centre; rest of underparts plain DARK GREY. Dark brown iris, dark grey-black bill, dark blue-grey feet.",
+      "perched on short montane Polylepis twig with full ragged tail inside frame",
+      "https://en.wikipedia.org/wiki/Ayacucho_thistletail"
+    ],
+    [
+      "BN04280",
+      "Adult Grallaria ayacuchensis Ayacucho Antpitta. Stocky almost tailless bird, long dusky-GREY legs, BLACK bill and dark brown eyes. Dark reddish yellow-BROWN upperparts; face throat breast and upper belly sides yellowish RED-brown. Lower belly light BUFF with subtle pale grey mottling, undertail PINKISH WHITE. Not uniformly orange-red throughout.",
+      "standing on tiny mossy forest leaf patch",
+      "https://en.wikipedia.org/wiki/Ayacucho_antpitta"
+    ],
+    [
+      "BN08330",
+      "Adult Psilopsiagon aymara Grey-hooded Parakeet. Slender small parakeet, long pointed graduated tail. Grey-BROWN hood, pale grey-white throat and breast, yellow-GREEN belly and flanks, green back and completely folded wings. Small pale pinkish HORN bill, dark eyes, grey-pink feet.",
+      "perched on short dry Andean twig with a tiny fruit",
+      "https://vorstman.com/vogelgids_andw/en/species/grey-hooded-parakeet.html"
+    ],
+    [
+      "BN04631",
+      "Adult normal morph Hieraaetus ayresii Ayres Hawk-Eagle. Small eagle dark brown-black upperparts, rounded head with small nuchal crest. WHITE underparts heavily dark teardrop-blotched and streaked on breast belly feathered legs; white shoulder patches, broad barred tail. Dark YELLOW iris, greenish yellow cere and toes, black hooked bill. Both wings folded naturally.",
+      "perched on a short African woodland branch",
+      "https://www.birdforum.net/opus/Ayres_Hawk-Eagle"
+    ],
+    [
+      "BN09755",
+      "Adult nominate Synallaxis azarae Azara Spinetail. Brownish GREY face faint pale eyebrow, dark grey-brown forecrown, RUFous hindcrown and nape, olive-brown back rump. RUFous chestnut folded wings dark tipped, dull chestnut graduated pointed tail. Grey chin and throat edges with sooty BLACK throat centre, grey-brown breast and paler grey belly, brownish flanks. Dark eyes and bill, grey feet.",
+      "perched on small montane scrub twig",
+      "https://en.wikipedia.org/wiki/Azara%27s_spinetail"
+    ],
+    [
+      "BN02960",
+      "Adult Chinese Cyanopica cyanus Azure-winged Magpie. BLACK hood, grey-mauve mantle, powder BLUE folded wings and long graduated blue tail with WHITE TIPS. Pale grey-cream underparts, black bill feet, dark brown eye. No blue head or white wing panel.",
+      "perched on short mixed-woodland twig, full long tail visible",
+      "https://avifauna.hkbws.org.hk/species/0260/033300"
+    ],
+    [
+      "BN07698",
+      "Adult male Picumnus innominatus Speckled Piculet. Tiny short-tailed woodpecker, OLIVE GREEN back, two WHITE head stripes separated by dark olive eye band. Cream-white underparts with distinct black SPOTS; male orange and brown forecrown. Small straight pointed black bill, brown eyes, dark slate zygodactyl feet. Both wings folded, no extra wing.",
+      "clinging naturally to short isolated bamboo stem, whole bird visible",
+      "https://en.wikipedia.org/wiki/Speckled_piculet"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN04419",
+      "dutchName": "Australische zwarte scholekster",
+      "scientificName": "Haematopus fuliginosus",
+      "role": "primary",
+      "file": "birdnet-v3-BN04419-primary.png",
+      "sha256": "14254c18c13326c7e2e50421407526bf0f55b552036e606f4118da477628d255",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        78,
+        205,
+        1101,
+        1084
+      ],
+      "rightMarginFraction": 0.122,
+      "topMarginFraction": 0.1635,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04419",
+      "dutchName": "Australische zwarte scholekster",
+      "scientificName": "Haematopus fuliginosus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04419-dynamic.png",
+      "sha256": "9bbf8bc38fa1c68ec132c8f03976d1f1d280b3c3a8ac1ab1c69e70968d586757",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        22,
+        241,
+        959,
+        1411
+      ],
+      "rightMarginFraction": 0.0635,
+      "topMarginFraction": 0.1569,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04603",
+      "dutchName": "Avonddikbek",
+      "scientificName": "Hesperiphona vespertina",
+      "role": "primary",
+      "file": "birdnet-v3-BN04603-primary.png",
+      "sha256": "974b341e47c7bd505e42e5a62bd1edc3ce1d5cb7c2b2b29bc893174fa654213e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        105,
+        172,
+        1049,
+        1065
+      ],
+      "rightMarginFraction": 0.1635,
+      "topMarginFraction": 0.1372,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04603",
+      "dutchName": "Avonddikbek",
+      "scientificName": "Hesperiphona vespertina",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04603-dynamic.png",
+      "sha256": "e40594791db858e9c480d53ad9b004b60eb35427b99f9b87a146f92dfb40c883",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        41,
+        202,
+        942,
+        1375
+      ],
+      "rightMarginFraction": 0.0801,
+      "topMarginFraction": 0.1315,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08100",
+      "dutchName": "Avondgors",
+      "scientificName": "Pooecetes gramineus",
+      "role": "primary",
+      "file": "birdnet-v3-BN08100-primary.png",
+      "sha256": "98fc79bafdf404026276d5c25a523f9baf2dfc80078eff0b32bdb1aac391a923",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        116,
+        213,
+        1090,
+        1020
+      ],
+      "rightMarginFraction": 0.1308,
+      "topMarginFraction": 0.1699,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08100",
+      "dutchName": "Avondgors",
+      "scientificName": "Pooecetes gramineus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08100-dynamic.png",
+      "sha256": "d4c9adbbf44e05f80f61550c9bebb4ec2f812cea065f2715f07cd1288c87655e",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        52,
+        306,
+        920,
+        1270
+      ],
+      "rightMarginFraction": 0.1016,
+      "topMarginFraction": 0.1992,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00939",
+      "dutchName": "Ayacuchodistelstaart",
+      "scientificName": "Asthenes ayacuchensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN00939-primary.png",
+      "sha256": "c2bbad091f927255721a909113264ea345a17513f53f74343c8110f4b659391f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        56,
+        207,
+        1113,
+        1124
+      ],
+      "rightMarginFraction": 0.1124,
+      "topMarginFraction": 0.1651,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00939",
+      "dutchName": "Ayacuchodistelstaart",
+      "scientificName": "Asthenes ayacuchensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00939-dynamic.png",
+      "sha256": "39d0727378c0849d63ac9c99cedf0e3fde85814d75ebaba5814992d8114ee308",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        54,
+        207,
+        925,
+        1433
+      ],
+      "rightMarginFraction": 0.0967,
+      "topMarginFraction": 0.1348,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04280",
+      "dutchName": "Ayacuchomierpitta",
+      "scientificName": "Grallaria ayacuchensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN04280-primary.png",
+      "sha256": "6ac21e5247f2f314ee5c15f5d9f23e86bd261caaddbbf65dad4ad69112f0487c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        259,
+        113,
+        966,
+        1180
+      ],
+      "rightMarginFraction": 0.2297,
+      "topMarginFraction": 0.0901,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04280",
+      "dutchName": "Ayacuchomierpitta",
+      "scientificName": "Grallaria ayacuchensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04280-dynamic.png",
+      "sha256": "824af531fdaf72686b0a933d7e3be17d97fa22d173283cecf785799654f4506a",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        122,
+        165,
+        900,
+        1432
+      ],
+      "rightMarginFraction": 0.1211,
+      "topMarginFraction": 0.1074,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08330",
+      "dutchName": "Aymaraparkiet",
+      "scientificName": "Psilopsiagon aymara",
+      "role": "primary",
+      "file": "birdnet-v3-BN08330-primary.png",
+      "sha256": "d9666d5b01039a15b6be0ea95563e09848d69b81a322a8978d838dfc91be493c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        87,
+        228,
+        990,
+        1136
+      ],
+      "rightMarginFraction": 0.2105,
+      "topMarginFraction": 0.1818,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08330",
+      "dutchName": "Aymaraparkiet",
+      "scientificName": "Psilopsiagon aymara",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08330-dynamic.png",
+      "sha256": "71c14b36096577d89278ae68aef2d385b491c187c6be976c3c45c308cbb408dc",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        56,
+        234,
+        888,
+        1407
+      ],
+      "rightMarginFraction": 0.1328,
+      "topMarginFraction": 0.1523,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04631",
+      "dutchName": "Ayresarend",
+      "scientificName": "Hieraaetus ayresii",
+      "role": "primary",
+      "file": "birdnet-v3-BN04631-primary.png",
+      "sha256": "5792572718302f5ae8be42f6a9545c94e35523d21313d7b7db5e9bb8f08b17c0",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        126,
+        159,
+        895,
+        1140
+      ],
+      "rightMarginFraction": 0.2863,
+      "topMarginFraction": 0.1268,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04631",
+      "dutchName": "Ayresarend",
+      "scientificName": "Hieraaetus ayresii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04631-dynamic.png",
+      "sha256": "ca5b54f2bf839cdaae0bc1d2e8194145ef57bda18a1695a8cd7ef5e9f10da5b4",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        37,
+        219,
+        878,
+        1429
+      ],
+      "rightMarginFraction": 0.1426,
+      "topMarginFraction": 0.1426,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09755",
+      "dutchName": "Azarastekelstaart",
+      "scientificName": "Synallaxis azarae",
+      "role": "primary",
+      "file": "birdnet-v3-BN09755-primary.png",
+      "sha256": "7f5dacd50623d806123dd071411b0c1121269fa4bb68efffa3ba33e15e39732f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        73,
+        207,
+        1153,
+        1076
+      ],
+      "rightMarginFraction": 0.0805,
+      "topMarginFraction": 0.1651,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09755",
+      "dutchName": "Azarastekelstaart",
+      "scientificName": "Synallaxis azarae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09755-dynamic.png",
+      "sha256": "e95fde10f5c474ca87ca01acff9b3ab0bc749f04485f371ff49a83175b2e5244",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        54,
+        258,
+        903,
+        1399
+      ],
+      "rightMarginFraction": 0.1182,
+      "topMarginFraction": 0.168,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02960",
+      "dutchName": "Aziatische blauwe ekster",
+      "scientificName": "Cyanopica cyanus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02960-primary.png",
+      "sha256": "bf650133a8949ecfd80cddb6a8a11c9e42187b4fd7c2ddd4324e17a25d5418bc",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        61,
+        265,
+        1161,
+        1070
+      ],
+      "rightMarginFraction": 0.0742,
+      "topMarginFraction": 0.2113,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02960",
+      "dutchName": "Aziatische blauwe ekster",
+      "scientificName": "Cyanopica cyanus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02960-dynamic.png",
+      "sha256": "6dba40871821f610951f988b71264f2088a3838e323da7095ec1a5d9b2f43b68",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        73,
+        170,
+        923,
+        1456
+      ],
+      "rightMarginFraction": 0.0986,
+      "topMarginFraction": 0.1107,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07698",
+      "dutchName": "Aziatische dwergspecht",
+      "scientificName": "Picumnus innominatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN07698-primary.png",
+      "sha256": "8ac4d26687068d69c8cce402fa8c223f539509a66bc292247ebdcdae075b6fa6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        200,
+        162,
+        961,
+        1116
+      ],
+      "rightMarginFraction": 0.2337,
+      "topMarginFraction": 0.1292,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07698",
+      "dutchName": "Aziatische dwergspecht",
+      "scientificName": "Picumnus innominatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07698-dynamic.png",
+      "sha256": "9103f7c0bb532a414d4fddf1a79bce733b64c69554dc19ed4a5848704fa377f8",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        181,
+        188,
+        851,
+        1373
+      ],
+      "rightMarginFraction": 0.1689,
+      "topMarginFraction": 0.1224,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
