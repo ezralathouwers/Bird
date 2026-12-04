@@ -1,0 +1,359 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN06974",
+      "birdnetID": "BN06974",
+      "scientificName": "Oxyura vittata",
+      "dutchName": "Argentijnse stekelstaart",
+      "englishName": "Lake Duck",
+      "family": "Anatidae",
+      "familyEnglish": "Ducks, Swans, and Geese",
+      "order": "Anseriformes",
+      "avibaseID": "avibase-079A8245",
+      "ebirdCode": "lakduc1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7664,
+      "referenceURLs": [
+        "https://www.military-airshows.co.uk/wildfowl/wildfowl/lake-duck.htm"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00845",
+      "birdnetID": "BN00845",
+      "scientificName": "Argusianus argus",
+      "dutchName": "Argusfazant",
+      "englishName": "Great Argus",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-F9F6A725",
+      "ebirdCode": "grearg1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 965,
+      "referenceURLs": [
+        "https://forestry.sarawak.gov.my/web/subpage/webpage_view/841"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03777",
+      "birdnetID": "BN03777",
+      "scientificName": "Eurostopodus argus",
+      "dutchName": "Argusnachtzwaluw",
+      "englishName": "Spotted Nightjar",
+      "family": "Caprimulgidae",
+      "familyEnglish": "Nightjars and Nighthawks",
+      "order": "Caprimulgiformes",
+      "avibaseID": "avibase-28BD3EB7",
+      "ebirdCode": "sponig1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4186,
+      "referenceURLs": [
+        "https://www.mdahlem.net/birds/13/spnightj.php"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04601",
+      "birdnetID": "BN04601",
+      "scientificName": "Herpsilochmus stotzi",
+      "dutchName": "Aripuanamiersluiper",
+      "englishName": "Aripuana Antwren",
+      "family": "Thamnophilidae",
+      "familyEnglish": "Antbirds, Antshrikes, Antwrens, and Antvireos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-F1E7B851",
+      "ebirdCode": "ajpant1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5062,
+      "referenceURLs": [
+        "https://vorstman.com/vogelgids_amaz/en/species/aripuana-antwren.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05294",
+      "birdnetID": "BN05294",
+      "scientificName": "Leuconotopicus arizonae",
+      "dutchName": "Arizonaspecht",
+      "englishName": "Arizona Woodpecker",
+      "family": "Picidae",
+      "familyEnglish": "Woodpeckers",
+      "order": "Piciformes",
+      "avibaseID": "avibase-0DA5CC35",
+      "ebirdCode": "ariwoo",
+      "aliases": [
+        "Dryobates arizonae"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3651,
+      "referenceURLs": [
+        "https://www.allaboutbirds.org/guide/Arizona_Woodpecker/id"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN06974",
+      "Adult male breeding Oxyura vittata, Lake Duck. Compact stiff-tailed duck, entirely BLACK head and neck, deep CHESTNUT body with dark folded wings, whitish lower abdomen, long stiff grey-black tail cocked gently upwards. Broad vivid SKY BLUE bill, brown eyes, short dark grey WEBBED feet. No WHITE cheek patch or green head.",
+      "standing naturally on tiny muddy lake-bank patch with a few sedge shoots, both webbed feet visible",
+      "https://www.military-airshows.co.uk/wildfowl/wildfowl/lake-duck.htm"
+    ],
+    [
+      "BN00845",
+      "Adult male nominate Great Argus Argusianus argus. Huge slender pheasant with small bare BLUE head and upper neck, short dark crest, yellow-ivory bill, reddish-brown iris, long RED legs. Rusty brown body densely stippled buff/black, darker rufous underparts. Enormously elongated secondary wing feathers patterned with golden-buff eye-spots lie FOLDED along each flank. Two enormously long central brown mottled tail feathers, whole tail must fit. Resting side profile, BOTH wings FOLDED. No peacock tail fan, no spread display, no extra wing.",
+      "walking slowly on a tiny forest-floor leaf patch, normal resting plumage, whole very long tail extends diagonally inside canvas",
+      "https://forestry.sarawak.gov.my/web/subpage/webpage_view/841"
+    ],
+    [
+      "BN03777",
+      "Adult Eurostopodus argus, Spotted Nightjar. Broad flat head, tiny downcurved dark GREY bill, dark brown eyes, tiny grey-brown feet. Dark grey-brown cryptic plumage intricately rufous/grey streaked and barred, small WHITE patch on each side throat, pale spots on outer primaries. Long mottled dark tail extends clearly beyond folded dark wing tips. Low horizontal resting posture, no long upright legs, no large ear tufts.",
+      "resting low on tiny sandy gravel ground fragment beside two dry grass stems",
+      "https://www.mdahlem.net/birds/13/spnightj.php"
+    ],
+    [
+      "BN04601",
+      "Adult male Herpsilochmus stotzi, Aripuana antwren. Small grey-backed bird with BLACK crown and nape, LONG WHITISH eyebrow, black eyestripe. Folded wings black with white-tipped coverts making two bars, white edges on flight feathers. Long black tail with LARGE WHITE tips and outer edges. Pale creamy white throat and whitish breast belly. Thin black bill, brown eye, slate grey feet. No orange crown or dark throat bib.",
+      "short Amazonian campinarana twig with one small leaf",
+      "https://vorstman.com/vogelgids_amaz/en/species/aripuana-antwren.html"
+    ],
+    [
+      "BN05294",
+      "Adult male Arizona woodpecker Leuconotopicus arizonae. Plain WARM BROWN back mantle crown and folded wings, large WHITE cheek patch with dark brown malar stripe, cream-white underparts heavily spotted DARK BROWN. Small RED NAPE patch only, no whole red cap. Stiff brown tail, straight grey pointed woodpecker bill, dark brown eyes, grey zygodactyl feet. No black-white barred back.",
+      "clinging to a short diagonal oak branch fragment, both folded wings and natural zygodactyl grip",
+      "https://www.allaboutbirds.org/guide/Arizona_Woodpecker/id"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN06974",
+      "dutchName": "Argentijnse stekelstaart",
+      "scientificName": "Oxyura vittata",
+      "role": "primary",
+      "file": "birdnet-v3-BN06974-primary.png",
+      "sha256": "9eceeaae749b72fc2ed629f4bd88a1b5c421502f76a29e6e0ffbcbaaac996dc8",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        35,
+        208,
+        1152,
+        1151
+      ],
+      "rightMarginFraction": 0.0813,
+      "topMarginFraction": 0.1659,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06974",
+      "dutchName": "Argentijnse stekelstaart",
+      "scientificName": "Oxyura vittata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06974-dynamic.png",
+      "sha256": "929f1d9e8cbcd63a693c73bf592671bcfcabd27677059fdcaac7338c3455c63c",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        32,
+        147,
+        1083,
+        1287
+      ],
+      "rightMarginFraction": 0.0541,
+      "topMarginFraction": 0.107,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00845",
+      "dutchName": "Argusfazant",
+      "scientificName": "Argusianus argus",
+      "role": "primary",
+      "file": "birdnet-v3-BN00845-primary.png",
+      "sha256": "8c57cfe0ba7f3d5f97c44c1afe13cefaa8ffaa3a92223c525df5409ba4aabf66",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        27,
+        218,
+        1205,
+        1064
+      ],
+      "rightMarginFraction": 0.0391,
+      "topMarginFraction": 0.1738,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00845",
+      "dutchName": "Argusfazant",
+      "scientificName": "Argusianus argus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00845-dynamic.png",
+      "sha256": "c2975038f0a4e98aeb06536a8a0658215f47b3ed7b19b5bc43fb67e0106677ee",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        20,
+        179,
+        1158,
+        1261
+      ],
+      "rightMarginFraction": 0.0342,
+      "topMarginFraction": 0.1364,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03777",
+      "dutchName": "Argusnachtzwaluw",
+      "scientificName": "Eurostopodus argus",
+      "role": "primary",
+      "file": "birdnet-v3-BN03777-primary.png",
+      "sha256": "6a53b3299745ceb65c4254c4044ab6f9b36f7fd1fd87998af9afc4b8565bb10f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        21,
+        392,
+        1207,
+        905
+      ],
+      "rightMarginFraction": 0.0375,
+      "topMarginFraction": 0.3126,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03777",
+      "dutchName": "Argusnachtzwaluw",
+      "scientificName": "Eurostopodus argus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03777-dynamic.png",
+      "sha256": "a4f7431ad9d8e83da8695956063d1bca2238d7a645177341bcb585ac7a31c151",
+      "width": 1196,
+      "height": 1315,
+      "alphaBoundsAt8": [
+        14,
+        354,
+        1155,
+        1067
+      ],
+      "rightMarginFraction": 0.0343,
+      "topMarginFraction": 0.2692,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04601",
+      "dutchName": "Aripuanamiersluiper",
+      "scientificName": "Herpsilochmus stotzi",
+      "role": "primary",
+      "file": "birdnet-v3-BN04601-primary.png",
+      "sha256": "5ea60569179553b48e39c45a07dfb7ce6759f1f3be12f24d2a810bd8a65944cc",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        46,
+        227,
+        1182,
+        1090
+      ],
+      "rightMarginFraction": 0.0574,
+      "topMarginFraction": 0.181,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04601",
+      "dutchName": "Aripuanamiersluiper",
+      "scientificName": "Herpsilochmus stotzi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04601-dynamic.png",
+      "sha256": "e409a2691405b64700b817c4af0bfb25e41478d33e4a2c43c65f562cc4216245",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        29,
+        178,
+        1047,
+        1393
+      ],
+      "rightMarginFraction": 0.0359,
+      "topMarginFraction": 0.1229,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05294",
+      "dutchName": "Arizonaspecht",
+      "scientificName": "Leuconotopicus arizonae",
+      "role": "primary",
+      "file": "birdnet-v3-BN05294-primary.png",
+      "sha256": "9514a142f9e6e8b25b940b6ce18803b8069242b12c6daf84532af1f79a9f0428",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        85,
+        108,
+        1051,
+        1220
+      ],
+      "rightMarginFraction": 0.1619,
+      "topMarginFraction": 0.0861,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05294",
+      "dutchName": "Arizonaspecht",
+      "scientificName": "Leuconotopicus arizonae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05294-dynamic.png",
+      "sha256": "02da74ff2098924fcc9baab482998e79c62330c597e3a670188b7ea6ece00b7e",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        114,
+        39,
+        941,
+        1510
+      ],
+      "rightMarginFraction": 0.0811,
+      "topMarginFraction": 0.0254,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
