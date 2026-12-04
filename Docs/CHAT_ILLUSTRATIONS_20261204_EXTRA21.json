@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN07809",
+      "birdnetID": "BN07809",
+      "scientificName": "Pitta versicolor",
+      "dutchName": "Australische pitta",
+      "englishName": "Noisy Pitta",
+      "family": "Pittidae",
+      "familyEnglish": "Pittas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-1A23027E",
+      "ebirdCode": "noipit1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8527,
+      "referenceURLs": [
+        "https://www.mdahlem.net/birds/15/noisypit.php"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02620",
+      "birdnetID": "BN02620",
+      "scientificName": "Corvus coronoides",
+      "dutchName": "Australische raaf",
+      "englishName": "Australian Raven",
+      "family": "Corvidae",
+      "familyEnglish": "Crows, Jays, and Magpies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-1D45897E",
+      "ebirdCode": "ausrav1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2899,
+      "referenceURLs": [
+        "https://australian.museum/learn/animals/birds/australian-raven/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10302",
+      "birdnetID": "BN10302",
+      "scientificName": "Trichoglossus moluccanus",
+      "dutchName": "Australische regenbooglori",
+      "englishName": "Rainbow Lorikeet",
+      "family": "Psittaculidae",
+      "familyEnglish": "Old World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-DF6532E2",
+      "ebirdCode": "railor5",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11008,
+      "referenceURLs": [
+        "https://parrots.org/encyclopedia/rainbow-lorikeet/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07245",
+      "birdnetID": "BN07245",
+      "scientificName": "Peltohyas australis",
+      "dutchName": "Australische renplevier",
+      "englishName": "Inland Dotterel",
+      "family": "Charadriidae",
+      "familyEnglish": "Plovers and Lapwings",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-C1DC658F",
+      "ebirdCode": "inldot2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://birdlife.org.au/news/march-bird-of-the-month-inland-dotterel/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01197",
+      "birdnetID": "BN01197",
+      "scientificName": "Botaurus poiciloptilus",
+      "dutchName": "Australische roerdomp",
+      "englishName": "Australasian Bittern",
+      "family": "Ardeidae",
+      "familyEnglish": "Herons, Egrets, and Bitterns",
+      "order": "Pelecaniformes",
+      "avibaseID": "avibase-F18D7DF7",
+      "ebirdCode": "ausbit1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1397,
+      "referenceURLs": [
+        "https://heronconservation.org/herons-of-the-world/list/australasian-bittern/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02587",
+      "birdnetID": "BN02587",
+      "scientificName": "Coracina novaehollandiae",
+      "dutchName": "Australische rupsvogel",
+      "englishName": "Black-faced Cuckooshrike",
+      "family": "Campephagidae",
+      "familyEnglish": "Cuckooshrikes",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-EBACA7A4",
+      "ebirdCode": "bkfcus1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2861,
+      "referenceURLs": [
+        "https://birdsqueensland.org.au/bird/black-faced-cuckoo-shrike/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00160",
+      "birdnetID": "BN00160",
+      "scientificName": "Aerodramus terraereginae",
+      "dutchName": "Australische salangaan",
+      "englishName": "Australian Swiftlet",
+      "family": "Apodidae",
+      "familyEnglish": "Swifts",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-CB433EED",
+      "ebirdCode": "ausswi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 177,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Australian_Swiftlet"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00504",
+      "birdnetID": "BN00504",
+      "scientificName": "Anhinga novaehollandiae",
+      "dutchName": "Australische slangenhalsvogel",
+      "englishName": "Australasian Darter",
+      "family": "Anhingidae",
+      "familyEnglish": "Anhinga and Darters",
+      "order": "Suliformes",
+      "avibaseID": "avibase-C57D9973",
+      "ebirdCode": "darter4",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 609,
+      "referenceURLs": [
+        "https://birdlife.org.au/bird-profiles/australasian-darter/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04332",
+      "birdnetID": "BN04332",
+      "scientificName": "Grallina cyanoleuca",
+      "dutchName": "Australische slijkekster",
+      "englishName": "Magpie-lark",
+      "family": "Monarchidae",
+      "familyEnglish": "Monarch Flycatchers, Paradise Flycatchers, and Shrikebills",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-40BC6550",
+      "ebirdCode": "maglar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4752,
+      "referenceURLs": [
+        "https://www.nzbirdsonline.org.nz/species/magpie-lark"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09385",
+      "birdnetID": "BN09385",
+      "scientificName": "Spatula rhynchotis",
+      "dutchName": "Australische slobeend",
+      "englishName": "Australasian Shoveler",
+      "family": "Anatidae",
+      "familyEnglish": "Ducks, Swans, and Geese",
+      "order": "Anseriformes",
+      "avibaseID": "avibase-A21E7645",
+      "ebirdCode": "aussho1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10139,
+      "referenceURLs": [
+        "https://www.nzbirdsonline.org.nz/species/australasian-shoveler"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN07809",
+      "Adult nominate Pitta versicolor Noisy Pitta. Squat nearly tailless bird, CHESTNUT crown, BLACK face/eye mask, buff-YELLOW throat breast and belly with central BLACK lower-belly stripe and vivid RED vent. GREEN back and folded wings with bright BLUE shoulder/wing patch, blue rump and tiny tail. Dark eyes stout black bill, long flesh-pink legs. No all-black breast or entirely black crown.",
+      "walking on tiny rainforest leaf litter near a small naturally isolated mossy snail-anvil stone",
+      "https://www.mdahlem.net/birds/15/noisypit.php"
+    ],
+    [
+      "BN02620",
+      "Adult nominate Corvus coronoides Australian Raven. Entire glossy BLACK plumage with blue-purple sheen, robust black bill and black feet. Conspicuously long SHAGGY THROAT HACKLES form drooping beard, WHITE iris with pale blue orbital ring. Grey feather bases mostly hidden. Heavy raven proportions and wedge-rounded tail, both wings folded. No white plumage patches.",
+      "perched on a short isolated eucalyptus branch, throat beard clearly visible",
+      "https://australian.museum/learn/animals/birds/australian-raven/"
+    ],
+    [
+      "BN10302",
+      "Adult nominate Trichoglossus moluccanus Rainbow Lorikeet. BLUE-purple head and neck, yellow-GREEN nape collar, bright GREEN back folded wings and long tail. Orange-RED breast with yellow feather edges, dark BLUE belly, GREEN flanks and thighs, yellow-green undertail. Bright RED-orange hooked bill and RED iris, grey feet. No red collar or blue back; entire long tail inside canvas.",
+      "perched on a short flowering eucalyptus twig with two small blossoms, wings both folded",
+      "https://parrots.org/encyclopedia/rainbow-lorikeet/"
+    ],
+    [
+      "BN07245",
+      "Adult Peltohyas australis Inland Dotterel. Sandy BUFF upperparts with dark brown mottling/scaling, pale buff face with BLACK band across crown continuing DOWN through eye, white throat and breast with distinctive BLACK Y/anchor-shaped breast marking, rufous patch on belly. Dark brown eye, short black bill and pale brown legs. No red eye ring or long crest.",
+      "walking on tiny arid inland Australian stony grassland patch with a small dry tuft",
+      "https://birdlife.org.au/news/march-bird-of-the-month-inland-dotterel/"
+    ],
+    [
+      "BN01197",
+      "Adult Botaurus poiciloptilus Australasian Bittern. Large stocky thick-necked heron, mottled dark BROWN buff and black camouflage upperparts and folded wings. Pale buff throat/front of long thick neck strongly vertically streaked BROWN, dark brown crown and malar stripe, yellow eye. Straight stout straw/brownish-YELLOW bill with dark upper ridge, yellow-green legs and long toes. No bright rufous unmarked back.",
+      "standing in natural alert reedbed posture beside two short rush stems, full head and bill clear of top/right margins",
+      "https://heronconservation.org/herons-of-the-world/list/australasian-bittern/"
+    ],
+    [
+      "BN02587",
+      "Adult Coracina novaehollandiae Black-faced Cuckooshrike. BLUE-GREY crown back folded wings and long tail, BLACK face and throat, paler grey breast shading to WHITE belly/vent. Fine pale feather edges on wings, dark brown eyes, short black slightly hooked bill, black feet. No white eyebrow or barred belly.",
+      "perched on a short open woodland eucalyptus twig with one small leaf",
+      "https://birdsqueensland.org.au/bird/black-faced-cuckoo-shrike/"
+    ],
+    [
+      "BN00160",
+      "Adult nominate Aerodramus terraereginae Australian Swiftlet. Tiny swiftlet, dark BROWN upperparts, slightly paler GREY-BROWN rump (not bright white), pale grey-brown underparts, shallowly forked short tail and long narrow pointed wings FOLDED at sides. Tiny dark bill, dark eye, tiny black clinging feet. No white throat/rump stripe and no red patch. Natural VERTICAL clinging pose, not a songbird standing horizontally.",
+      "clinging vertically to a small isolated cave limestone fragment, all edges finish inside canvas",
+      "https://www.birdforum.net/opus/Australian_Swiftlet"
+    ],
+    [
+      "BN00504",
+      "Adult male Anhinga novaehollandiae Australasian Darter. Very long slender kinked dark neck and long pointed straight YELLOWISH spear bill, brownish BLACK body, chestnut-brown breast, glossy black folded wings finely streaked WHITE silver-grey and brown. Pale white-brown stripe from bill along neck side, long graduated black tail. Dark yellowish-brown eye, grey-black webbed feet. No hooked cormorant bill.",
+      "perched naturally on a short waterside dead branch, both wings FOLDED, long neck curved gently",
+      "https://birdlife.org.au/bird-profiles/australasian-darter/"
+    ],
+    [
+      "BN04332",
+      "Adult male Grallina cyanoleuca Magpie-lark. Slender BLACK and WHITE ground songbird. Black crown face THROAT and upper breast with broad WHITE eyebrow, white belly and shoulders, black folded wings with large white patches and black tail edged/tipped white. Pale off-WHITE slender pointed bill, pale yellow-white iris, black long legs feet. No female white throat or black magpie hooked bill.",
+      "walking across a tiny short park grass patch near one small muddy leaf",
+      "https://www.nzbirdsonline.org.nz/species/magpie-lark"
+    ],
+    [
+      "BN09385",
+      "Adult breeding male Spatula rhynchotis Australasian Shoveler. BLUE-GREY head/neck with vertical WHITE crescent at base of huge BLACK spatulate bill, bill nearly twice as broad at tip as base. YELLOW eye, white breast, CHESTNUT flanks, large white patch at tail base. Brown back, folded wings with blue coverts white bar and green speculum, orange webbed feet. No green northern-shoveler head.",
+      "standing naturally on tiny muddy wetland bank with one short sedge, whole broad bill fully inside frame",
+      "https://www.nzbirdsonline.org.nz/species/australasian-shoveler"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN07809",
+      "dutchName": "Australische pitta",
+      "scientificName": "Pitta versicolor",
+      "role": "primary",
+      "file": "birdnet-v3-BN07809-primary.png",
+      "sha256": "96535ca80b84864090e61a3d9748296180cd69d936e6487a3dbf2a08855230f0",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        183,
+        132,
+        980,
+        1161
+      ],
+      "rightMarginFraction": 0.2185,
+      "topMarginFraction": 0.1053,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07809",
+      "dutchName": "Australische pitta",
+      "scientificName": "Pitta versicolor",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07809-dynamic.png",
+      "sha256": "e8c62235e1aa4bbee01e42e097d8f236227da8454ff0cffbe5b40b2fd075b9b4",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        47,
+        186,
+        968,
+        1347
+      ],
+      "rightMarginFraction": 0.0547,
+      "topMarginFraction": 0.1211,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02620",
+      "dutchName": "Australische raaf",
+      "scientificName": "Corvus coronoides",
+      "role": "primary",
+      "file": "birdnet-v3-BN02620-primary.png",
+      "sha256": "940673795777ffaffc0ef36746560eefc6cd9bf8b58cb58a0fe161e90e5dfb86",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        92,
+        220,
+        1155,
+        1106
+      ],
+      "rightMarginFraction": 0.0789,
+      "topMarginFraction": 0.1754,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02620",
+      "dutchName": "Australische raaf",
+      "scientificName": "Corvus coronoides",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02620-dynamic.png",
+      "sha256": "907f38a74d7901814986d3eeb0931f67602ab232f0efab503c2090c4334c83b2",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        54,
+        182,
+        936,
+        1458
+      ],
+      "rightMarginFraction": 0.0859,
+      "topMarginFraction": 0.1185,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10302",
+      "dutchName": "Australische regenbooglori",
+      "scientificName": "Trichoglossus moluccanus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10302-primary.png",
+      "sha256": "b9c9a89f5dfe87c526a0daf56d1e30cb93af40cfa0dcbebf5d6cb3aa7f8ecf0a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        63,
+        193,
+        1093,
+        1108
+      ],
+      "rightMarginFraction": 0.1284,
+      "topMarginFraction": 0.1539,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10302",
+      "dutchName": "Australische regenbooglori",
+      "scientificName": "Trichoglossus moluccanus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10302-dynamic.png",
+      "sha256": "0021d5423a2b0b8a5c22dcc07d4ea174862c857a11507f07f409cc27f8c8eafb",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        53,
+        123,
+        873,
+        1451
+      ],
+      "rightMarginFraction": 0.1475,
+      "topMarginFraction": 0.0801,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07245",
+      "dutchName": "Australische renplevier",
+      "scientificName": "Peltohyas australis",
+      "role": "primary",
+      "file": "birdnet-v3-BN07245-primary.png",
+      "sha256": "f810d59fb95e0355316a5c010e947dec159dc97b089d627437ae123457dbc226",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        85,
+        164,
+        1040,
+        1160
+      ],
+      "rightMarginFraction": 0.1707,
+      "topMarginFraction": 0.1308,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07245",
+      "dutchName": "Australische renplevier",
+      "scientificName": "Peltohyas australis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07245-dynamic.png",
+      "sha256": "a7cd9389960ab80dc7948fcb978ee1739b157a77138cded47e62c758605ecbd2",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        72,
+        245,
+        962,
+        1304
+      ],
+      "rightMarginFraction": 0.1142,
+      "topMarginFraction": 0.1692,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01197",
+      "dutchName": "Australische roerdomp",
+      "scientificName": "Botaurus poiciloptilus",
+      "role": "primary",
+      "file": "birdnet-v3-BN01197-primary.png",
+      "sha256": "21b720a2cef2d50ea8411bfd5fb783c53f48d9d419245220596a6ef62cc49ef9",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        135,
+        126,
+        1029,
+        1190
+      ],
+      "rightMarginFraction": 0.1794,
+      "topMarginFraction": 0.1005,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01197",
+      "dutchName": "Australische roerdomp",
+      "scientificName": "Botaurus poiciloptilus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01197-dynamic.png",
+      "sha256": "a4f3e5948f7c23fc135d45548ecbef4da5443f976737d9bf756094412f192a76",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        81,
+        125,
+        940,
+        1447
+      ],
+      "rightMarginFraction": 0.082,
+      "topMarginFraction": 0.0814,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02587",
+      "dutchName": "Australische rupsvogel",
+      "scientificName": "Coracina novaehollandiae",
+      "role": "primary",
+      "file": "birdnet-v3-BN02587-primary.png",
+      "sha256": "50ed7392b10cfe82f58be9c8e4b4670b215b1f8e1296e79d2058f221717a9e41",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        61,
+        200,
+        1062,
+        1128
+      ],
+      "rightMarginFraction": 0.1531,
+      "topMarginFraction": 0.1595,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02587",
+      "dutchName": "Australische rupsvogel",
+      "scientificName": "Coracina novaehollandiae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02587-dynamic.png",
+      "sha256": "ac3d55f53edb3cb704c876f07214856d701f1407a333032b2686df0d15d36d95",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        51,
+        177,
+        853,
+        1430
+      ],
+      "rightMarginFraction": 0.167,
+      "topMarginFraction": 0.1152,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00160",
+      "dutchName": "Australische salangaan",
+      "scientificName": "Aerodramus terraereginae",
+      "role": "primary",
+      "file": "birdnet-v3-BN00160-primary.png",
+      "sha256": "610335bc4729b876983f1a70cbfa4a9d4ca060cb5a206fd9fcb79581ffc29df6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        328,
+        68,
+        855,
+        1189
+      ],
+      "rightMarginFraction": 0.3182,
+      "topMarginFraction": 0.0542,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00160",
+      "dutchName": "Australische salangaan",
+      "scientificName": "Aerodramus terraereginae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00160-dynamic.png",
+      "sha256": "a768e5d21fb3e4b5fb18921255fcc2fdf6ae6ecbcce299a424edacadc48c4b05",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        218,
+        149,
+        788,
+        1405
+      ],
+      "rightMarginFraction": 0.2305,
+      "topMarginFraction": 0.097,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00504",
+      "dutchName": "Australische slangenhalsvogel",
+      "scientificName": "Anhinga novaehollandiae",
+      "role": "primary",
+      "file": "birdnet-v3-BN00504-primary.png",
+      "sha256": "3c58043903c64fda2d148ba0adafadfccfc747c1ddfc40c4953b0800f198b8b8",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        70,
+        131,
+        1179,
+        1161
+      ],
+      "rightMarginFraction": 0.0598,
+      "topMarginFraction": 0.1045,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00504",
+      "dutchName": "Australische slangenhalsvogel",
+      "scientificName": "Anhinga novaehollandiae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00504-dynamic.png",
+      "sha256": "559b3d50106678c228aabd6e53378e16bb6abbe5455dad6452ed24e98e762c85",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        73,
+        102,
+        896,
+        1467
+      ],
+      "rightMarginFraction": 0.125,
+      "topMarginFraction": 0.0664,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04332",
+      "dutchName": "Australische slijkekster",
+      "scientificName": "Grallina cyanoleuca",
+      "role": "primary",
+      "file": "birdnet-v3-BN04332-primary.png",
+      "sha256": "66af4d0172095158a7f409c672cc4ea23379dce216c6b49cfc032c4b692aa9d4",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        109,
+        167,
+        1097,
+        1081
+      ],
+      "rightMarginFraction": 0.1252,
+      "topMarginFraction": 0.1332,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04332",
+      "dutchName": "Australische slijkekster",
+      "scientificName": "Grallina cyanoleuca",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04332-dynamic.png",
+      "sha256": "5fac8305e928593cf112c6d759ce4d5299fb319d8757a7be3f58aafc6f8f8f75",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        61,
+        198,
+        1095,
+        1204
+      ],
+      "rightMarginFraction": 0.0867,
+      "topMarginFraction": 0.1509,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09385",
+      "dutchName": "Australische slobeend",
+      "scientificName": "Spatula rhynchotis",
+      "role": "primary",
+      "file": "birdnet-v3-BN09385-primary.png",
+      "sha256": "2c5451d72960adaa8420632281ab3f717942b768310c5b8ff4bf9b8ed38fba8d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        34,
+        245,
+        1156,
+        1105
+      ],
+      "rightMarginFraction": 0.0781,
+      "topMarginFraction": 0.1954,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09385",
+      "dutchName": "Australische slobeend",
+      "scientificName": "Spatula rhynchotis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09385-dynamic.png",
+      "sha256": "f05897645b5f8249cf88d0bf507b4f613eefdea5b4c3eb38ef40f5b8cdae52cf",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        29,
+        229,
+        1066,
+        1242
+      ],
+      "rightMarginFraction": 0.069,
+      "topMarginFraction": 0.1667,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
