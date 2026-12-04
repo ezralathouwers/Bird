@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN02214",
+      "birdnetID": "BN02214",
+      "scientificName": "Cinnyris oustaleti",
+      "dutchName": "Angolese honingzuiger",
+      "englishName": "Oustalet's Sunbird",
+      "family": "Nectariniidae",
+      "familyEnglish": "Spiderhunters and Sunbirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-F2C131F9",
+      "ebirdCode": "oussun2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2499,
+      "referenceURLs": [
+        "https://vorstman.com/vogelgids_zafr/en/species/oustalets-sunbird.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05591",
+      "birdnetID": "BN05591",
+      "scientificName": "Macrosphenus pulitzeri",
+      "dutchName": "Angolese langsnavelzanger",
+      "englishName": "Pulitzer's Longbill",
+      "family": "Macrosphenidae",
+      "familyEnglish": "African Longbills, Crombecs, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-AD967279",
+      "ebirdCode": "pullon1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6174,
+      "referenceURLs": [
+        "https://vorstman.com/vogelgids_zafr/en/species/pulitzers-longbill.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00381",
+      "birdnetID": "BN00381",
+      "scientificName": "Amirafra angolensis",
+      "dutchName": "Angolese leeuwerik",
+      "englishName": "Angola Lark",
+      "family": "Alaudidae",
+      "familyEnglish": "Larks",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-CA07B8DE",
+      "ebirdCode": "anglar1",
+      "aliases": [
+        "Mirafra angolensis"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6636,
+      "referenceURLs": [
+        "https://vorstman.com/vogelgids_zafr/en/species/angola-lark.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07837",
+      "birdnetID": "BN07837",
+      "scientificName": "Platysteira albifrons",
+      "dutchName": "Angolese lelvliegenvanger",
+      "englishName": "White-fronted Wattle-eye",
+      "family": "Platysteiridae",
+      "familyEnglish": "Wattle-eyes and Batises",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-E8A10389",
+      "ebirdCode": "wfweye1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8586,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/White-fronted_Wattle-eye"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07547",
+      "birdnetID": "BN07547",
+      "scientificName": "Phyllastrephus fulviventris",
+      "dutchName": "Angolese loofbuulbuul",
+      "englishName": "Pale-olive Greenbul",
+      "family": "Pycnonotidae",
+      "familyEnglish": "Bulbuls",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-146387FC",
+      "ebirdCode": "paogre1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://vorstman.com/vogelgids_zafr/en/species/pale-olive-greenbul.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07793",
+      "birdnetID": "BN07793",
+      "scientificName": "Pitta angolensis",
+      "dutchName": "Angolese pitta",
+      "englishName": "African Pitta",
+      "family": "Pittidae",
+      "familyEnglish": "Pittas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-373286B2",
+      "ebirdCode": "afrpit1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8512,
+      "referenceURLs": [
+        "https://healtheducationlibrary.dhse.gov.sl/index.php/files/473/MINISTORY-OF-HEALTH/210/EPA-Compendium-Threatened-and-Rare-Forest-Fauna-in-Sierra-LeoneFinal-Report1.pdf"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01134",
+      "birdnetID": "BN01134",
+      "scientificName": "Batis minulla",
+      "dutchName": "Angolese vliegenvanger",
+      "englishName": "Angola Batis",
+      "family": "Platysteiridae",
+      "familyEnglish": "Wattle-eyes and Batises",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-F254EE2D",
+      "ebirdCode": "angbat1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1296,
+      "referenceURLs": [
+        "https://birdnet.cornell.edu/taxonomy/species/Batis%20minulla"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04662",
+      "birdnetID": "BN04662",
+      "scientificName": "Hirundo angolensis",
+      "dutchName": "Angolese zwaluw",
+      "englishName": "Angola Swallow",
+      "family": "Hirundinidae",
+      "familyEnglish": "Swallows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B418B155",
+      "ebirdCode": "angswa1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5113,
+      "referenceURLs": [
+        "https://vorstman.com/vogelgids_zafr/en/species/angola-swallow.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05592",
+      "birdnetID": "BN05592",
+      "scientificName": "Magumma parva",
+      "dutchName": "Anianiau",
+      "englishName": "Anianiau",
+      "family": "Fringillidae",
+      "familyEnglish": "Finches, Euphonias, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-55DDF05C",
+      "ebirdCode": "aniani",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6183,
+      "referenceURLs": [
+        "https://dlnr.hawaii.gov/wildlife/birds/anianiau/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00501",
+      "birdnetID": "BN00501",
+      "scientificName": "Anhima cornuta",
+      "dutchName": "Anioema",
+      "englishName": "Horned Screamer",
+      "family": "Anhimidae",
+      "familyEnglish": "Screamers",
+      "order": "Anseriformes",
+      "avibaseID": "avibase-71BA40DC",
+      "ebirdCode": "horscr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 606,
+      "referenceURLs": [
+        "https://animaldiversity.org/accounts/Anhima_cornuta/"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN02214",
+      "Adult MALE nominate Oustalet's Sunbird Cinnyris oustaleti: tiny sunbird with short gently decurved black bill, iridescent metallic green head throat and back, narrow glossy BLUE-VIOLET breast band, WHITE belly and undertail, dark brown folded wings and dark short tail. Small orange-yellow pectoral feather tufts at sides of breast, NOT extra wings. Dark brown eyes, black legs. No crimson breast band or long tail streamers.",
+      "perched upright beside two small native woodland flowers on a short thin twig, bill clear and wings completely folded",
+      "https://vorstman.com/vogelgids_zafr/en/species/oustalets-sunbird.html"
+    ],
+    [
+      "BN05591",
+      "Adult Pulitzer's Longbill Macrosphenus pulitzeri: small plain warbler with comparatively long tapering tail and noticeably long straight dark bill; olive grey-brown upperparts and folded wings/tail, greyer head, whitish throat, pale grey breast/flanks, buff-yellowish wash on flanks/undertail. Pale brown reddish iris, grey legs. Very restrained pale eyebrow/lores, no bold black-white face, no green wing panel or yellow whole belly.",
+      "resting on a short tangle of liana with two small dry-forest leaves, long bill unobstructed",
+      "https://vorstman.com/vogelgids_zafr/en/species/pulitzers-longbill.html"
+    ],
+    [
+      "BN00381",
+      "Adult nominate Angola Lark Amirafra angolensis: large stocky lark, NO obvious crest, short tail, stout slightly downcurved horn-grey bill with paler lower base. Rufous brown crown/mantle/back broadly streaked blackish, pale buff eyebrow, rufous-edged folded wings, WHITE throat, warm buff breast heavily dark drop-spotted and streaked, paler buff belly, brown eye and pinkish brown legs with natural long hind claw. No pipit-like thin bill.",
+      "standing on a tiny dry earth mound with two short plateau grass tussocks",
+      "https://vorstman.com/vogelgids_zafr/en/species/angola-lark.html"
+    ],
+    [
+      "BN07837",
+      "Adult MALE White-fronted Wattle-eye Platysteira albifrons: tiny compact flycatcher with slate GREY crown mantle and back rather than all black, narrow WHITE forehead/loral line, dark face, vivid RED fleshy wattle above dark brown eye, black folded wings with white stripe, dark short tail. WHITE throat and belly separated by narrow BLACK breast band. Broad short flattened black bill and dark grey feet. No orange iris or chestnut throat.",
+      "perched on a short forest-edge twig with two small leaves, eye wattle visible",
+      "https://www.birdforum.net/opus/White-fronted_Wattle-eye"
+    ],
+    [
+      "BN07547",
+      "Adult Pale-olive Greenbul Phyllastrephus fulviventris: fairly large long-tailed plain greenbul with NO crest, pale olive-brown head/mantle/folded wings, slightly greyer head, rufous brown rump and long rounded tail. Off-white throat, warm buff-ochre breast/flanks/belly with paler belly centre. Rather long slender dark bill pale lower mandible, BROWN eyes, greyish pink feet. No red eye or bright yellow belly.",
+      "perched low on a short leafy shaded forest twig with two small curling leaves",
+      "https://vorstman.com/vogelgids_zafr/en/species/pale-olive-greenbul.html"
+    ],
+    [
+      "BN07793",
+      "Adult nominate African Pitta Pitta angolensis: compact plump ground bird, VERY SHORT black tail, fairly long sturdy pinkish grey legs, dark brown iris and strong black pointed bill. Black crown and broad black eyemask separated by broad golden buff eyebrow; pale buff pinkish throat, cinnamon-buff breast, bright RED lower belly and undertail; dark green mantle/folded wings, turquoise blue shoulder and rump patches with small white wing patch. No green breast or blue whole belly. Wings completely folded.",
+      "standing alert on a tiny tropical forest floor vignette of two dry leaves and a small fern",
+      "https://healtheducationlibrary.dhse.gov.sl/index.php/files/473/MINISTORY-OF-HEALTH/210/EPA-Compendium-Threatened-and-Rare-Forest-Fauna-in-Sierra-LeoneFinal-Report1.pdf"
+    ],
+    [
+      "BN01134",
+      "Adult MALE Angola Batis Batis minulla: tiny dumpy pied bird, blue-grey forehead/crown, white lores spot, broad glossy BLACK eyemask wraps to nape with small white nape spot. Grey mantle, black-grey rump with small white marks; folded black wings narrow white feather edges and WHITE wingstripe; black tail white outer feathers. WHITE throat/body with complete BLACK breast band and grey undertail. Short stout black bill, orange-yellow iris, dark grey legs. NO fleshy red eye wattle.",
+      "perched on a short native woodland twig with two small leaves, breast band clear",
+      "https://birdnet.cornell.edu/taxonomy/species/Batis%20minulla"
+    ],
+    [
+      "BN04662",
+      "Adult Angola Swallow Hirundo angolensis: compact swallow with short moderately forked tail and only short outer extensions, glossy steel-blue head/back/folded wings, RUFous forehead throat and upper breast; narrow incomplete blue-black breast band broken centrally, remaining underparts dingy GREY-BROWN not white. Grey undertail pale edges, restrained white spots in tail. Tiny black bill, dark eye, short blackish feet. Two long pointed wings completely folded at SIDES, no Barn Swallow streamers.",
+      "resting on a short naturally weathered wooden twig above a tiny isolated reed sprig, wings fully folded",
+      "https://vorstman.com/vogelgids_zafr/en/species/angola-swallow.html"
+    ],
+    [
+      "BN05592",
+      "Adult MALE Anianiau Magumma parva: tiny Hawaiian honeycreeper, rounded head and short tail, brilliant lemon YELLOW face throat breast belly and yellow-green crown/back, olive edged darker folded wings/tail; small dark brown eye without a strong black mask. Short fine sharp-tipped gently downcurved PALE pinkish horn yellow-grey bill, pale pinkish grey legs. Bill not long sickle-shaped, no black lores patch like Amakihi, no red or orange plumage.",
+      "perched beside a small red ohia blossom and two leathery native leaves on a short twig, bill empty and fully visible",
+      "https://dlnr.hawaii.gov/wildlife/birds/anianiau/"
+    ],
+    [
+      "BN00501",
+      "Adult Horned Screamer Anhima cornuta: huge heavy goose-like wetland bird with small head and moderately long neck. Long thin flexible IVORY quill-horn curves forward from forehead, fully inside generous top margin; small blackish slightly hooked bill. Blackish brown head/neck/body/wings finely white-flecked crown/throat/neck/upperbreast, clean WHITE belly; orange brown iris; very robust slate grey legs, huge long-toed grey feet with only vestigial webbing. Both wings fully FOLDED; no visible spurs mistaken for extra wing, no duck flat bill.",
+      "standing on a tiny wet marshbank vignette with a couple small sedges, all long toes visible",
+      "https://animaldiversity.org/accounts/Anhima_cornuta/"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN02214",
+      "dutchName": "Angolese honingzuiger",
+      "scientificName": "Cinnyris oustaleti",
+      "role": "primary",
+      "file": "birdnet-v3-BN02214-primary.png",
+      "sha256": "8f84063426996e96b3dc655ee5bb48443f9485ccc6dff3b00b9e6f760fef8a16",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        135,
+        187,
+        1089,
+        1084
+      ],
+      "rightMarginFraction": 0.1316,
+      "topMarginFraction": 0.1491,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02214",
+      "dutchName": "Angolese honingzuiger",
+      "scientificName": "Cinnyris oustaleti",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02214-dynamic.png",
+      "sha256": "94546db7f0037a666f5f1de38b301636ba114a8752502e7b1cbf3ae94c40ee43",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        131,
+        296,
+        915,
+        1329
+      ],
+      "rightMarginFraction": 0.1064,
+      "topMarginFraction": 0.1927,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05591",
+      "dutchName": "Angolese langsnavelzanger",
+      "scientificName": "Macrosphenus pulitzeri",
+      "role": "primary",
+      "file": "birdnet-v3-BN05591-primary.png",
+      "sha256": "635836b3488321b490592ceac1ec4624162c5fe3fce1ee5b7b072727f138f8a7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        54,
+        273,
+        1184,
+        1064
+      ],
+      "rightMarginFraction": 0.0558,
+      "topMarginFraction": 0.2177,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05591",
+      "dutchName": "Angolese langsnavelzanger",
+      "scientificName": "Macrosphenus pulitzeri",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05591-dynamic.png",
+      "sha256": "a053b77dc0c47b7f78eb3e19b3a90148ad7b03f157a8107e98803cc7d307cd0d",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        58,
+        215,
+        1085,
+        1298
+      ],
+      "rightMarginFraction": 0.0524,
+      "topMarginFraction": 0.1565,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00381",
+      "dutchName": "Angolese leeuwerik",
+      "scientificName": "Amirafra angolensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN00381-primary.png",
+      "sha256": "a09b968655ad97363eca8e26d836631f853556f730e24dd2ff76b4d4bd9c5e1b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        119,
+        134,
+        1095,
+        1155
+      ],
+      "rightMarginFraction": 0.1268,
+      "topMarginFraction": 0.1069,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00381",
+      "dutchName": "Angolese leeuwerik",
+      "scientificName": "Amirafra angolensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00381-dynamic.png",
+      "sha256": "33068e93b520898c57f911cd557680bf576853cbb44a81d81dde13469266cd80",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        89,
+        245,
+        911,
+        1341
+      ],
+      "rightMarginFraction": 0.1104,
+      "topMarginFraction": 0.1595,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07837",
+      "dutchName": "Angolese lelvliegenvanger",
+      "scientificName": "Platysteira albifrons",
+      "role": "primary",
+      "file": "birdnet-v3-BN07837-primary.png",
+      "sha256": "1807e770bee04df4be1a15d5eab55b57dbe969eeb8f656e96f9bda20047b3786",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        164,
+        163,
+        1086,
+        1084
+      ],
+      "rightMarginFraction": 0.134,
+      "topMarginFraction": 0.13,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07837",
+      "dutchName": "Angolese lelvliegenvanger",
+      "scientificName": "Platysteira albifrons",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07837-dynamic.png",
+      "sha256": "585da196d3bb773f1242355ee37ef18919dfffa0a182205ecfa2d71d644f9467",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        74,
+        312,
+        914,
+        1354
+      ],
+      "rightMarginFraction": 0.1074,
+      "topMarginFraction": 0.2031,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07547",
+      "dutchName": "Angolese loofbuulbuul",
+      "scientificName": "Phyllastrephus fulviventris",
+      "role": "primary",
+      "file": "birdnet-v3-BN07547-primary.png",
+      "sha256": "20d8b76a268930ea41a184d228434794947845da8c946c95bd69c600afba2b36",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        97,
+        178,
+        1151,
+        1165
+      ],
+      "rightMarginFraction": 0.0821,
+      "topMarginFraction": 0.1419,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07547",
+      "dutchName": "Angolese loofbuulbuul",
+      "scientificName": "Phyllastrephus fulviventris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07547-dynamic.png",
+      "sha256": "4e374d73052a9f403f5613d1217fbfcb757979fd11e9e59f736c1201f5eb9698",
+      "width": 1060,
+      "height": 1484,
+      "alphaBoundsAt8": [
+        126,
+        288,
+        915,
+        1365
+      ],
+      "rightMarginFraction": 0.1368,
+      "topMarginFraction": 0.1941,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07793",
+      "dutchName": "Angolese pitta",
+      "scientificName": "Pitta angolensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN07793-primary.png",
+      "sha256": "95dd714072586160b860d4527295957be520d5a619aef499fb483851da988b92",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        225,
+        104,
+        1059,
+        1159
+      ],
+      "rightMarginFraction": 0.1555,
+      "topMarginFraction": 0.0829,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07793",
+      "dutchName": "Angolese pitta",
+      "scientificName": "Pitta angolensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07793-dynamic.png",
+      "sha256": "0eee5a367148c38ab884b2e5dc2ab79f1ca295c95cbcd5f933cf836b5a827836",
+      "width": 1060,
+      "height": 1484,
+      "alphaBoundsAt8": [
+        147,
+        180,
+        940,
+        1345
+      ],
+      "rightMarginFraction": 0.1132,
+      "topMarginFraction": 0.1213,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01134",
+      "dutchName": "Angolese vliegenvanger",
+      "scientificName": "Batis minulla",
+      "role": "primary",
+      "file": "birdnet-v3-BN01134-primary.png",
+      "sha256": "4f8e83ee5503cab4dbc35a9a4d847ed805cf0dc77f89b18c431af1adbfdf9b97",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        124,
+        188,
+        1086,
+        1076
+      ],
+      "rightMarginFraction": 0.134,
+      "topMarginFraction": 0.1499,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01134",
+      "dutchName": "Angolese vliegenvanger",
+      "scientificName": "Batis minulla",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01134-dynamic.png",
+      "sha256": "87cb8419f2d6c7b4b03f29810ef2b9f4ea78b768e452d9e6b76793821bded8fd",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        88,
+        227,
+        930,
+        1307
+      ],
+      "rightMarginFraction": 0.0918,
+      "topMarginFraction": 0.1478,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04662",
+      "dutchName": "Angolese zwaluw",
+      "scientificName": "Hirundo angolensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN04662-primary.png",
+      "sha256": "dbd46f31c6188aab47a6638dbf3f7911ac7fd1f93262747a5c337f4020a1e0b4",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        108,
+        224,
+        1057,
+        1072
+      ],
+      "rightMarginFraction": 0.1571,
+      "topMarginFraction": 0.1786,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04662",
+      "dutchName": "Angolese zwaluw",
+      "scientificName": "Hirundo angolensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04662-dynamic.png",
+      "sha256": "831555205e08f34f3e1cbca24f6ed331c92e2bf7b08e588344920db79b637dba",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        113,
+        201,
+        867,
+        1367
+      ],
+      "rightMarginFraction": 0.1533,
+      "topMarginFraction": 0.1309,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05592",
+      "dutchName": "Anianiau",
+      "scientificName": "Magumma parva",
+      "role": "primary",
+      "file": "birdnet-v3-BN05592-primary.png",
+      "sha256": "5549792172e30f0e59f4191b8c7dd6a53e2d2d8aee8c456ae0b89a6091891cc9",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        135,
+        207,
+        1063,
+        1096
+      ],
+      "rightMarginFraction": 0.1523,
+      "topMarginFraction": 0.1651,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05592",
+      "dutchName": "Anianiau",
+      "scientificName": "Magumma parva",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05592-dynamic.png",
+      "sha256": "3921eab456c6fe9186ae254bc1e47694b4ac536accff1a32997eda70764cf763",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        68,
+        300,
+        949,
+        1296
+      ],
+      "rightMarginFraction": 0.0732,
+      "topMarginFraction": 0.1953,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00501",
+      "dutchName": "Anioema",
+      "scientificName": "Anhima cornuta",
+      "role": "primary",
+      "file": "birdnet-v3-BN00501-primary.png",
+      "sha256": "58da1397a70eabbcd0b4ce645eebcd553cb2354ab837f9240a07a82528675448",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        222,
+        69,
+        1057,
+        1204
+      ],
+      "rightMarginFraction": 0.1571,
+      "topMarginFraction": 0.055,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00501",
+      "dutchName": "Anioema",
+      "scientificName": "Anhima cornuta",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00501-dynamic.png",
+      "sha256": "c22c4d66d13d0d2213420fb00fb1b412c88538b77abfc83e77c952aa5ed0d41a",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        62,
+        129,
+        926,
+        1453
+      ],
+      "rightMarginFraction": 0.0957,
+      "topMarginFraction": 0.084,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
