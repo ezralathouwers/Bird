@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN04231",
+      "birdnetID": "BN04231",
+      "scientificName": "Glaucidium jardinii",
+      "dutchName": "Andesdwerguil",
+      "englishName": "Andean Pygmy Owl",
+      "family": "Strigidae",
+      "familyEnglish": "Owls",
+      "order": "Strigiformes",
+      "avibaseID": "avibase-431CE379",
+      "ebirdCode": "anpowl1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4653,
+      "referenceURLs": [
+        "https://www.idt.gov.co/sites/default/files/BogotaGuiadeAves2019.pdf"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03456",
+      "birdnetID": "BN03456",
+      "scientificName": "Elaenia pallatangae",
+      "dutchName": "Andeselenia",
+      "englishName": "Sierran Elaenia",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-A443B64D",
+      "ebirdCode": "sieela3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3789,
+      "referenceURLs": [
+        "https://www.vorstman.com/vogelgids_andw/en/species/sierran-elaenia.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07503",
+      "birdnetID": "BN07503",
+      "scientificName": "Phoenicoparrus andinus",
+      "dutchName": "Andesflamingo",
+      "englishName": "Andean Flamingo",
+      "family": "Phoenicopteridae",
+      "familyEnglish": "Flamingos",
+      "order": "Phoenicopteriformes",
+      "avibaseID": "avibase-F85B3F92",
+      "ebirdCode": "andfla2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8173,
+      "referenceURLs": [
+        "https://www.peruaves.org/phoenicopteridae/andean-flamingo-phoenicoparrus-andinus/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01963",
+      "birdnetID": "BN01963",
+      "scientificName": "Chloephaga melanoptera",
+      "dutchName": "Andesgans",
+      "englishName": "Andean Goose",
+      "family": "Anatidae",
+      "familyEnglish": "Ducks, Swans, and Geese",
+      "order": "Anseriformes",
+      "avibaseID": "avibase-BB29610F",
+      "ebirdCode": "andgoo1",
+      "aliases": [
+        "Oressochen melanopterus"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2223,
+      "referenceURLs": [
+        "https://www.slim-bridge.co.uk/andean%20goose.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00165",
+      "birdnetID": "BN00165",
+      "scientificName": "Aeronautes andecolus",
+      "dutchName": "Andesgierzwaluw",
+      "englishName": "Andean Swift",
+      "family": "Apodidae",
+      "familyEnglish": "Swifts",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-B9CF96D5",
+      "ebirdCode": "andswi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 180,
+      "referenceURLs": [
+        "https://www.vorstman.com/vogelgids_andw/en/species/andean-swift.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02420",
+      "birdnetID": "BN02420",
+      "scientificName": "Colaptes rupicola",
+      "dutchName": "Andesgrondspecht",
+      "englishName": "Andean Flicker",
+      "family": "Picidae",
+      "familyEnglish": "Woodpeckers",
+      "order": "Piciformes",
+      "avibaseID": "avibase-12DFD1C8",
+      "ebirdCode": "andfli1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2680,
+      "referenceURLs": [
+        "https://www.oiseaux-birds.com/card-andean-flicker.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10085",
+      "birdnetID": "BN10085",
+      "scientificName": "Theristicus branickii",
+      "dutchName": "Andesibis",
+      "englishName": "Andean Ibis",
+      "family": "Threskiornithidae",
+      "familyEnglish": "Ibises and Spoonbills",
+      "order": "Pelecaniformes",
+      "avibaseID": "avibase-B7BFD1E9",
+      "ebirdCode": "bkfibi2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10795,
+      "referenceURLs": [
+        "https://www.tandfonline.com/doi/abs/10.1676/10-162.1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10658",
+      "birdnetID": "BN10658",
+      "scientificName": "Vanellus resplendens",
+      "dutchName": "Andeskievit",
+      "englishName": "Andean Lapwing",
+      "family": "Charadriidae",
+      "familyEnglish": "Plovers and Lapwings",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-D0591043",
+      "ebirdCode": "andlap1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11323,
+      "referenceURLs": [
+        "https://vorstman.com/vogelgids_andw/en/species/andean-lapwing.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05108",
+      "birdnetID": "BN05108",
+      "scientificName": "Laniisoma buckleyi",
+      "dutchName": "Andesklauwiercotinga",
+      "englishName": "Andean Laniisoma",
+      "family": "Tityridae",
+      "familyEnglish": "Tityras, Becards, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-73808E99",
+      "ebirdCode": "shlcot2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5640,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Andean_laniisoma"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08794",
+      "birdnetID": "BN08794",
+      "scientificName": "Recurvirostra andina",
+      "dutchName": "Andeskluut",
+      "englishName": "Andean Avocet",
+      "family": "Recurvirostridae",
+      "familyEnglish": "Stilts and Avocets",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-30CBE57B",
+      "ebirdCode": "andavo1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9524,
+      "referenceURLs": [
+        "https://vorstman.com/vogelgids_andw/en/species/andean-avocet.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN04231",
+      "Adult Andean Pygmy Owl Glaucidium jardinii, DARK BROWN morph. Tiny rounded owl, NO ear tufts. Dark brown head/back/wings/tail with fine white crown streaks and white spots on wing coverts, white eyebrows and moustache, white underparts densely vertically streaked dark brown. Yellow iris, pale yellow-green short bill, feathered tarsi and yellow toes. Dark tail with five or six narrow pale bars. No enormous facial disc or false frontal eyes.",
+      "On a short mossy cloud-forest twig with two small leaves.",
+      "https://www.idt.gov.co/sites/default/files/BogotaGuiadeAves2019.pdf"
+    ],
+    [
+      "BN03456",
+      "Adult Sierran Elaenia Elaenia pallatangae. Olive upperparts, short rounded slightly raised crest with small partly concealed white crown patch, fine whitish eye-ring, grey-olive throat and breast, pale yellow belly, dark wings with TWO cream-yellow wing bars and pale tertial edges. Small narrow dark bill with pale lower-mandible base, brown eyes, dark grey legs. Not a bright yellow kiskadee or black-white masked flycatcher.",
+      "On a thin twig with small berries and sparse leaves.",
+      "https://www.vorstman.com/vogelgids_andw/en/species/sierran-elaenia.html"
+    ],
+    [
+      "BN07503",
+      "Adult Andean Flamingo Phoenicoparrus andinus. Tall elegant very long curved neck and long thin YELLOW legs with yellow webbed feet, only three forward toes/no hind toe. Very pale pink-white body with richer rose neck and wing coverts; conspicuous black folded flight feathers forming a black rear triangle. Heavy bent-down bill pale yellow basal half and extensive BLACK distal half; yellow iris. Not James's Flamingo with red legs or Chilean with grey/pink legs.",
+      "Standing on a small salt-lake shallows vignette with a few crystals and subtle water ripples, whole feet visible.",
+      "https://www.peruaves.org/phoenicopteridae/andean-flamingo-phoenicoparrus-andinus/"
+    ],
+    [
+      "BN01963",
+      "Adult Andean Goose Chloephaga melanoptera. Stocky goose with white head/neck/body, contrasting black flight feathers and black tail, pale grey-black scalloping on folded wing coverts, white lesser coverts. Tiny coral-pink/red bill with BLACK nail, light red-orange legs and webbed feet, dark brown eyes. Short bill relative to head; no orange elongated domestic goose bill.",
+      "Walking beside a tiny alpine lake puddle with two short puna grass tufts.",
+      "https://www.slim-bridge.co.uk/andean%20goose.html"
+    ],
+    [
+      "BN00165",
+      "Adult Andean Swift Aeronautes andecolus. Slender grey-brown crown/mantle/long narrow pointed wings and deeply forked dark tail, broad WHITE nape collar, white rump, white throat/breast/belly with grey-brown flanks. Tiny dark bill, dark eye, extremely short dark legs with natural hooked clinging toes. RESTING upright body, wings both completely folded as very long pointed feathers at sides, tiny feet curled as if clinging, NOT walking or standing like a songbird.",
+      "Clinging upright to a small rough cliff fragment, all rock edges ending inside frame.",
+      "https://www.vorstman.com/vogelgids_andw/en/species/andean-swift.html"
+    ],
+    [
+      "BN02420",
+      "Adult male NOMINATE Andean Flicker Colaptes rupicola rupicola. Brown/buff-white barred back and folded wings, creamy buff face/underparts, orange-buff breast with black spots/chevrons, mostly plain buff belly. Dark slate-grey forehead/crown/hindneck with small red nape; narrow black malar stripe with RED rear tip (male). Pale yellow iris, long pointed black chisel bill broad base, grey zygodactyl feet, dark barred pointed tail. No solid red crown, no red on whole face.",
+      "Foraging on small Andean rocky ground vignette with short grass tufts, both wings folded.",
+      "https://www.oiseaux-birds.com/card-andean-flicker.html"
+    ],
+    [
+      "BN10085",
+      "Adult Andean Ibis Theristicus branickii, not lowland Black-faced Ibis. Rufous-chestnut crown, face and nape merging to buff neck, grey mantle and folded wing coverts, grey breast band above broad WHITE lower-breast/belly patch, black lower belly/undertail and black flight feathers. Long moderately decurved dark bill (shorter than Black-faced Ibis), no dangling throat wattle, narrow black bare lores, red iris, short red legs. Not an all-white ibis or bald red-headed ibis.",
+      "Walking on small damp puna meadow patch with short coarse grass.",
+      "https://www.tandfonline.com/doi/abs/10.1676/10-162.1"
+    ],
+    [
+      "BN10658",
+      "Adult Andean Lapwing Vanellus resplendens. Plain pale grey head/neck/breast and white belly, olive-brown mantle and wing coverts with subtle purple-green sheen, folded black primary tips, dark tail band. NO crest and no black throat or breast bib. Red iris and eye-ring, pink-red straight bill with BLACK tip, long pink-red legs. Not Southern Lapwing.",
+      "On small wet high-Andean grass and pebble vignette.",
+      "https://vorstman.com/vogelgids_andw/en/species/andean-lapwing.html"
+    ],
+    [
+      "BN05108",
+      "Adult male nominate Andean Laniisoma Laniisoma buckleyi buckleyi. Compact sturdy bird with BLACK cap, olive-green face/back/folded wings/tail, pale green-yellow eye-ring, bright yellow underparts with a few black throat spots and black scalloped bars on breast SIDES and flanks, centre belly largely plain yellow. Long slightly hooked black-steel upper bill, grey-green lower mandible, dark reddish-brown iris, olive-grey legs. Not black-headed/red-billed Pipreola and not wholly black-scaled belly.",
+      "Perched on short mossy vine with a few small leaves.",
+      "https://en.wikipedia.org/wiki/Andean_laniisoma"
+    ],
+    [
+      "BN08794",
+      "Adult Andean Avocet Recurvirostra andina. Entire head, neck, breast, belly and rump WHITE, whole back/folded wings/tail BLACK without white wing stripe. Long slender strongly upcurved BLACK bill, red iris, relatively SHORT blue-grey legs with dark grey slightly webbed feet. White head no black cap, no orange head, no long pink stilt legs.",
+      "Wading on small shallow high-altitude salt-lake vignette with a few pebbles, both feet visible.",
+      "https://vorstman.com/vogelgids_andw/en/species/andean-avocet.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN04231",
+      "dutchName": "Andesdwerguil",
+      "scientificName": "Glaucidium jardinii",
+      "role": "primary",
+      "file": "birdnet-v3-BN04231-primary.png",
+      "sha256": "f6407d1f79d4d8f8b14736beb255ab65b19a3a20fefd7d5c2c693f84f5d0f95c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        157,
+        104,
+        1046,
+        1162
+      ],
+      "rightMarginFraction": 0.1659,
+      "topMarginFraction": 0.0829,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04231",
+      "dutchName": "Andesdwerguil",
+      "scientificName": "Glaucidium jardinii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04231-dynamic.png",
+      "sha256": "b6c398f9db74ee2c66f919a668c4a7ae4ddaa75ed25c2d252adb4a78b5140c3a",
+      "width": 1063,
+      "height": 1480,
+      "alphaBoundsAt8": [
+        92,
+        94,
+        1010,
+        1404
+      ],
+      "rightMarginFraction": 0.0499,
+      "topMarginFraction": 0.0635,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03456",
+      "dutchName": "Andeselenia",
+      "scientificName": "Elaenia pallatangae",
+      "role": "primary",
+      "file": "birdnet-v3-BN03456-primary.png",
+      "sha256": "ca5c23575309d69c8cdefae93300551f0efa26947185cbf2b170b3835f33a953",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        81,
+        132,
+        1133,
+        1106
+      ],
+      "rightMarginFraction": 0.0965,
+      "topMarginFraction": 0.1053,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03456",
+      "dutchName": "Andeselenia",
+      "scientificName": "Elaenia pallatangae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03456-dynamic.png",
+      "sha256": "95836f3a18bebe696a7b45c0135f58ad38b3b7b58c5ba00980043dafec5701b2",
+      "width": 1096,
+      "height": 1435,
+      "alphaBoundsAt8": [
+        55,
+        161,
+        1004,
+        1383
+      ],
+      "rightMarginFraction": 0.0839,
+      "topMarginFraction": 0.1122,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07503",
+      "dutchName": "Andesflamingo",
+      "scientificName": "Phoenicoparrus andinus",
+      "role": "primary",
+      "file": "birdnet-v3-BN07503-primary.png",
+      "sha256": "6f2193ae8522b5c256efb623ef7f2d678ddf3e4cdc250cea05cf3c4e901676e8",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        193,
+        32,
+        1019,
+        1206
+      ],
+      "rightMarginFraction": 0.1874,
+      "topMarginFraction": 0.0255,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07503",
+      "dutchName": "Andesflamingo",
+      "scientificName": "Phoenicoparrus andinus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07503-dynamic.png",
+      "sha256": "2f14ed7356f41bd95e460db47f649807fe55cb8d185251786900f9d6cac28802",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        48,
+        51,
+        964,
+        1500
+      ],
+      "rightMarginFraction": 0.0586,
+      "topMarginFraction": 0.0332,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01963",
+      "dutchName": "Andesgans",
+      "scientificName": "Chloephaga melanoptera",
+      "role": "primary",
+      "file": "birdnet-v3-BN01963-primary.png",
+      "sha256": "cd10be8654f9e7886731b95684660a1b1a569a33b47f474a5b425cbeddecac11",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        61,
+        113,
+        1117,
+        1164
+      ],
+      "rightMarginFraction": 0.1093,
+      "topMarginFraction": 0.0901,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01963",
+      "dutchName": "Andesgans",
+      "scientificName": "Chloephaga melanoptera",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01963-dynamic.png",
+      "sha256": "1494b4380581738190e3dd219d679f443fa6777824586b248d1983ee126b2ca3",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        37,
+        113,
+        1156,
+        1250
+      ],
+      "rightMarginFraction": 0.0359,
+      "topMarginFraction": 0.0861,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00165",
+      "dutchName": "Andesgierzwaluw",
+      "scientificName": "Aeronautes andecolus",
+      "role": "primary",
+      "file": "birdnet-v3-BN00165-primary.png",
+      "sha256": "18fda42bb27ac1d1fe538eb740bb22c5419ad6302c28401cda3de0e572c097b8",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        333,
+        52,
+        967,
+        1222
+      ],
+      "rightMarginFraction": 0.2289,
+      "topMarginFraction": 0.0415,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00165",
+      "dutchName": "Andesgierzwaluw",
+      "scientificName": "Aeronautes andecolus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00165-dynamic.png",
+      "sha256": "9995cf4908e2dac57f1f03122065b9d5a9dfafa0b434e8d180730b52ff7658c6",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        203,
+        98,
+        808,
+        1490
+      ],
+      "rightMarginFraction": 0.2109,
+      "topMarginFraction": 0.0638,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02420",
+      "dutchName": "Andesgrondspecht",
+      "scientificName": "Colaptes rupicola",
+      "role": "primary",
+      "file": "birdnet-v3-BN02420-primary.png",
+      "sha256": "88695a858abad266a02a001911e2ceb1cf117bf92c495e0e982827fe5568bbfe",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        94,
+        101,
+        1204,
+        1195
+      ],
+      "rightMarginFraction": 0.0399,
+      "topMarginFraction": 0.0805,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02420",
+      "dutchName": "Andesgrondspecht",
+      "scientificName": "Colaptes rupicola",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02420-dynamic.png",
+      "sha256": "29eab747922f6d9c4b7701ac1d868908ef39db289831d9ca95c08330661ec925",
+      "width": 1098,
+      "height": 1433,
+      "alphaBoundsAt8": [
+        60,
+        229,
+        1039,
+        1379
+      ],
+      "rightMarginFraction": 0.0537,
+      "topMarginFraction": 0.1598,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10085",
+      "dutchName": "Andesibis",
+      "scientificName": "Theristicus branickii",
+      "role": "primary",
+      "file": "birdnet-v3-BN10085-primary.png",
+      "sha256": "186e3ad5794de41a302972ff343b5641612a3fbdf2a5c1e71a2ab592f4b6ad5a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        96,
+        144,
+        1152,
+        1126
+      ],
+      "rightMarginFraction": 0.0813,
+      "topMarginFraction": 0.1148,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10085",
+      "dutchName": "Andesibis",
+      "scientificName": "Theristicus branickii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10085-dynamic.png",
+      "sha256": "4ca2edb4fefa42fb94c9ec841fa6ad82e76f2128c3d435a9e4baed41a25858b5",
+      "width": 1159,
+      "height": 1356,
+      "alphaBoundsAt8": [
+        50,
+        167,
+        1095,
+        1289
+      ],
+      "rightMarginFraction": 0.0552,
+      "topMarginFraction": 0.1232,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10658",
+      "dutchName": "Andeskievit",
+      "scientificName": "Vanellus resplendens",
+      "role": "primary",
+      "file": "birdnet-v3-BN10658-primary.png",
+      "sha256": "709f8b05163e3afbd99afbed6cff0b91c182fa27a0a9f287bfa5e4dedcf2c8d6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        111,
+        88,
+        1113,
+        1181
+      ],
+      "rightMarginFraction": 0.1124,
+      "topMarginFraction": 0.0702,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10658",
+      "dutchName": "Andeskievit",
+      "scientificName": "Vanellus resplendens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10658-dynamic.png",
+      "sha256": "3d7a946c875afaaa5bbabde4d8be6b53aaba2470e2d2ae6e633b99d2de179972",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        50,
+        138,
+        1039,
+        1388
+      ],
+      "rightMarginFraction": 0.0433,
+      "topMarginFraction": 0.0953,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05108",
+      "dutchName": "Andesklauwiercotinga",
+      "scientificName": "Laniisoma buckleyi",
+      "role": "primary",
+      "file": "birdnet-v3-BN05108-primary.png",
+      "sha256": "ff7fc90153bd5ef3baa200be89b8dbbec9d1025f3e4192bd52fb625e4cac14a0",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        80,
+        161,
+        1202,
+        1140
+      ],
+      "rightMarginFraction": 0.0415,
+      "topMarginFraction": 0.1284,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05108",
+      "dutchName": "Andesklauwiercotinga",
+      "scientificName": "Laniisoma buckleyi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05108-dynamic.png",
+      "sha256": "d2974bdc003b1185d3a260e6f1f44e74d0d992023f8a8f0dbafd68076135076b",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        79,
+        113,
+        1051,
+        1346
+      ],
+      "rightMarginFraction": 0.0821,
+      "topMarginFraction": 0.0822,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08794",
+      "dutchName": "Andeskluut",
+      "scientificName": "Recurvirostra andina",
+      "role": "primary",
+      "file": "birdnet-v3-BN08794-primary.png",
+      "sha256": "bedb54102c3b7d6efe8fd6e7b0e98c70b91624a90430472aa6577b2265843425",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        41,
+        185,
+        1204,
+        1121
+      ],
+      "rightMarginFraction": 0.0399,
+      "topMarginFraction": 0.1475,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08794",
+      "dutchName": "Andeskluut",
+      "scientificName": "Recurvirostra andina",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08794-dynamic.png",
+      "sha256": "7a772a3c49c43c98ff6a2b98a9a9fdbaf87e992655d166a61aac607ea64252da",
+      "width": 1129,
+      "height": 1393,
+      "alphaBoundsAt8": [
+        40,
+        175,
+        1085,
+        1336
+      ],
+      "rightMarginFraction": 0.039,
+      "topMarginFraction": 0.1256,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
