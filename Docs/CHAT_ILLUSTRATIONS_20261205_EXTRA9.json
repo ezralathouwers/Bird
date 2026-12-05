@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN07757",
+      "birdnetID": "BN07757",
+      "scientificName": "Pipra fasciicauda",
+      "dutchName": "Bandstaartmanakin",
+      "englishName": "Band-tailed Manakin",
+      "family": "Pipridae",
+      "familyEnglish": "Manakins",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8FB9A452",
+      "ebirdCode": "batman1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8470,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Band-tailed_manakin"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10062",
+      "birdnetID": "BN10062",
+      "scientificName": "Thamnophilus melanothorax",
+      "dutchName": "Bandstaartmierklauwier",
+      "englishName": "Band-tailed Antshrike",
+      "family": "Thamnophilidae",
+      "familyEnglish": "Antbirds, Antshrikes, Antwrens, and Antvireos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-4AEAE517",
+      "ebirdCode": "batant2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10774,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Band-tailed_Antshrike"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01359",
+      "birdnetID": "BN01359",
+      "scientificName": "Cacicus latirostris",
+      "dutchName": "Bandstaartoropendola",
+      "englishName": "Band-tailed Cacique",
+      "family": "Icteridae",
+      "familyEnglish": "New World Blackbirds, Troupials, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-E3289E7B",
+      "ebirdCode": "batoro1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1588,
+      "referenceURLs": [
+        "https://birdnet.cornell.edu/taxonomy/species/Cacicus%20latirostris"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08915",
+      "birdnetID": "BN08915",
+      "scientificName": "Rhopospina alaudina",
+      "dutchName": "Bandstaartsierragors",
+      "englishName": "Band-tailed Sierra Finch",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-41CB1805",
+      "ebirdCode": "btsfin1",
+      "aliases": [
+        "Porphyrospiza alaudina"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8866,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Band-tailed_sierra_finch"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07249",
+      "birdnetID": "BN07249",
+      "scientificName": "Penelope argyrotis",
+      "dutchName": "Bandstaartsjakohoen",
+      "englishName": "Band-tailed Guan",
+      "family": "Cracidae",
+      "familyEnglish": "Guans, Curassows, and Chachalacas",
+      "order": "Galliformes",
+      "avibaseID": "avibase-540D21F5",
+      "ebirdCode": "batgua1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7929,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Band-tailed_guan"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02234",
+      "birdnetID": "BN02234",
+      "scientificName": "Circaetus cinerascens",
+      "dutchName": "Bandstaartslangenarend",
+      "englishName": "Western Banded Snake Eagle",
+      "family": "Accipitridae",
+      "familyEnglish": "Kites, Old World Vultures, Eagles, and Hawks",
+      "order": "Accipitriformes",
+      "avibaseID": "avibase-4327F813",
+      "ebirdCode": "baseag1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2513,
+      "referenceURLs": [
+        "https://doi.org/10.2305/IUCN.UK.2016-3.RLTS.T22695277A93500599.en"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00676",
+      "birdnetID": "BN00676",
+      "scientificName": "Apaloderma vittatum",
+      "dutchName": "Bandstaarttrogon",
+      "englishName": "Bar-tailed Trogon",
+      "family": "Trogonidae",
+      "familyEnglish": "Trogons",
+      "order": "Trogoniformes",
+      "avibaseID": "avibase-2F2CB724",
+      "ebirdCode": "battro1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 786,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Bar-tailed_trogon"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02323",
+      "birdnetID": "BN02323",
+      "scientificName": "Cladorhynchus leucocephalus",
+      "dutchName": "Bandsteltkluut",
+      "englishName": "Banded Stilt",
+      "family": "Recurvirostridae",
+      "familyEnglish": "Stilts and Avocets",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-9A90A865",
+      "ebirdCode": "bansti1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2589,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Banded_Stilt"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00320",
+      "birdnetID": "BN00320",
+      "scientificName": "Amadina fasciata",
+      "dutchName": "Bandvink",
+      "englishName": "Cut-throat Finch",
+      "family": "Estrildidae",
+      "familyEnglish": "Munias, Parrotfinches, Waxbills, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-CDDA63E0",
+      "ebirdCode": "cutthr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 366,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Cut-throat_finch"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02133",
+      "birdnetID": "BN02133",
+      "scientificName": "Cinclodes fuscus",
+      "dutchName": "Bandvleugelwipstaart",
+      "englishName": "Buff-winged Cinclodes",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-FF52966F",
+      "ebirdCode": "buwcin1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2423,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Buff-winged_Cinclodes"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN07757",
+      "Band-tailed Manakin, Pipra fasciicauda, adult MALE nominate fasciicauda. Tiny round manakin: yellow FACE and THROAT; red crown, nape, upper mantle and upper breast; yellow belly; remaining back and folded wings black; short black tail with a distinct WHITE transverse basal band. No long tail wires. Small pale bill, dark eye, orange legs.",
+      "perched on a slender tropical forest twig with two small leaves",
+      "https://en.wikipedia.org/wiki/Band-tailed_manakin"
+    ],
+    [
+      "BN10062",
+      "Band-tailed Antshrike, Thamnophilus melanothorax, adult MALE. Glossy blue-black head, body, wings and short broad tail, obvious white scapular patch, separate small white wing-covert spots and a conspicuous broad WHITE tail band. Stout dark hooked antshrike bill; dark grey legs. Compact bulky forest antshrike, not a long-tailed magpie.",
+      "perched on a mossy Guianan understory branch with two leaves",
+      "https://www.birdforum.net/opus/Band-tailed_Antshrike"
+    ],
+    [
+      "BN01359",
+      "Band-tailed Cacique, Cacicus latirostris, adult male. Mostly BLACK glossy icterid; chestnut CROWN, NAPE and UPPER BACK; folded wings subtly glossy blue-black. Long tail with BLACK central pair, YELLOW outer feathers with broad BLACK terminal tips forming a tail band. No yellow rump. Broad-based pointed ivory bill with a dusky tip, blue iris, dark legs.",
+      "perched on a small Amazonian river-edge branch with two leaves",
+      "https://birdnet.cornell.edu/taxonomy/species/Cacicus%20latirostris"
+    ],
+    [
+      "BN08915",
+      "Band-tailed Sierra Finch, Rhopospina alaudina, adult MALE NOMINATE. Slim grey finch, grey head and breast, slightly dark lores and fine dark crown streaks, lead-grey back with broad blackish streaks, plain grey rump; blackish wings grey edged. White belly and vent, grey-buff flanks. Long blackish tail with wide WHITE midband on all except central feathers. Pointed orange-YELLOW bill, orange-YELLOW legs, brown iris.",
+      "standing on a little central-Chilean dry scrub rock with a few grasses",
+      "https://en.wikipedia.org/wiki/Band-tailed_sierra_finch"
+    ],
+    [
+      "BN07249",
+      "Band-tailed Guan, Penelope argyrotis, adult NOMINATE. Large long-tailed guan: dark brown to dark rufous upperparts with conspicuous thin WHITE feather streaks, olive-brown breast and paler brown belly; PALE GREY to WHITE FACE, prominent bare RED throat dewlap. Broad CHESTNUT terminal tail band, dark bill, reddish legs. Natural galliform shape, no peacock tail or casque.",
+      "standing on a small Venezuelan cloud-forest branch with a few leaves",
+      "https://en.wikipedia.org/wiki/Band-tailed_guan"
+    ],
+    [
+      "BN02234",
+      "Western Banded Snake Eagle, Circaetus cinerascens, adult. Chunky grey-BROWN raptor with large rounded head, grey-brown head neck breast, brown back and folded wings. Lower belly and thighs whitish lightly barred brown. SHORT dark tail with ONE BROAD pale white mid-band. Yellow eyes, orange-yellow cere, black hooked tip, bare yellow legs. NOT three tail bands and not a featherless vulture.",
+      "perched upright on a short riverside woodland limb with two leaves",
+      "https://doi.org/10.2305/IUCN.UK.2016-3.RLTS.T22695277A93500599.en"
+    ],
+    [
+      "BN00676",
+      "Bar-tailed Trogon, Apaloderma vittatum, adult MALE. Blue-black head with bronze sheen, small yellow-orange bare patches below eye; yellow bill and feet. Iridescent violet-bluegreen upper breast, bright RED remaining underparts. GREEN back, dark folded wings finely pale vermiculated; long broad tail blue/purple-black above, narrowly black-WHITE BARRED underside visible at side. No continuous broad white collar.",
+      "perched on a compact African montane forest branch with two leaves",
+      "https://en.wikipedia.org/wiki/Bar-tailed_trogon"
+    ],
+    [
+      "BN02323",
+      "Banded Stilt, Cladorhynchus leucocephalus, adult breeding. White head, neck and body, BLACK folded wings and back; broad deep CHESTNUT breast band extending toward flanks; very long thin PINK legs, slender straight BLACK needle bill, dark eye. No black head cap or curved avocet bill. Full long legs and toes.",
+      "standing on a small isolated Australian salt-lake mud patch with a few saltbush leaves",
+      "https://www.birdforum.net/opus/Banded_Stilt"
+    ],
+    [
+      "BN00320",
+      "Cut-throat Finch, Amadina fasciata, adult MALE. Pale sandy brown small thick-billed finch with fine black flecks and scallops across crown back flanks and breast; WHITE chin and cheeks; distinct narrow bright RED band across lower throat, chestnut brown central BELLY patch. Black-brown tail, fleshy pink legs, stout pale horn conical bill. No red cap or red entire face.",
+      "perched on a tiny dry African grass stem with a seed head",
+      "https://en.wikipedia.org/wiki/Cut-throat_finch"
+    ],
+    [
+      "BN02133",
+      "Buff-winged Cinclodes, Cinclodes fuscus, adult. Plain earthy brown upperparts, pale buff eyebrow, dark brown eye stripe, white THROAT with very fine brown barring at sides; buff-tan underparts, rufous-buff wing stripe across folded wings; brown tail, dark legs, fairly short almost straight pointed dark bill. Do not invent bright blue or black-and-white body panels.",
+      "standing on a small Patagonian streamside stone with a few grass blades",
+      "https://www.birdforum.net/opus/Buff-winged_Cinclodes"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN07757",
+      "dutchName": "Bandstaartmanakin",
+      "scientificName": "Pipra fasciicauda",
+      "role": "primary",
+      "file": "birdnet-v3-BN07757-primary.png",
+      "sha256": "a41b1fd7820d0562bbe707f04deb17abbb6200cb9611a78f064796b2efea2cc5",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        142,
+        231,
+        1046,
+        1032
+      ],
+      "rightMarginFraction": 0.1659,
+      "topMarginFraction": 0.1842,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07757",
+      "dutchName": "Bandstaartmanakin",
+      "scientificName": "Pipra fasciicauda",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07757-dynamic.png",
+      "sha256": "e7e14590e6b14e5358089a5d302a84d050c521cc13649cf19b6dbbcb0b54d240",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        113,
+        365,
+        935,
+        1265
+      ],
+      "rightMarginFraction": 0.0869,
+      "topMarginFraction": 0.2376,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10062",
+      "dutchName": "Bandstaartmierklauwier",
+      "scientificName": "Thamnophilus melanothorax",
+      "role": "primary",
+      "file": "birdnet-v3-BN10062-primary.png",
+      "sha256": "0c6d29e49ab29f4d52a097a5bc18fcdfd3b9d8a1e27d8ae50be28ce8b0334357",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        123,
+        228,
+        1126,
+        1080
+      ],
+      "rightMarginFraction": 0.1021,
+      "topMarginFraction": 0.1818,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10062",
+      "dutchName": "Bandstaartmierklauwier",
+      "scientificName": "Thamnophilus melanothorax",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10062-dynamic.png",
+      "sha256": "c7ca7b10ad10ca0a1c1e3e21bb818827b804d4752f1a29fb6fd17d4238e10612",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        116,
+        364,
+        994,
+        1313
+      ],
+      "rightMarginFraction": 0.0847,
+      "topMarginFraction": 0.2514,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01359",
+      "dutchName": "Bandstaartoropendola",
+      "scientificName": "Cacicus latirostris",
+      "role": "primary",
+      "file": "birdnet-v3-BN01359-primary.png",
+      "sha256": "bd31f53f8322b7ab6ba4fabbd78908c178ee8fca52b9d668fe65a3f622d1ae47",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        132,
+        199,
+        1080,
+        1065
+      ],
+      "rightMarginFraction": 0.1388,
+      "topMarginFraction": 0.1587,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01359",
+      "dutchName": "Bandstaartoropendola",
+      "scientificName": "Cacicus latirostris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01359-dynamic.png",
+      "sha256": "c5be0367fb9438134d9212ba7eb0f3ee3ce8b9a0ecf3d3bb1755bcebf2ecd7fe",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        82,
+        258,
+        965,
+        1381
+      ],
+      "rightMarginFraction": 0.0576,
+      "topMarginFraction": 0.168,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08915",
+      "dutchName": "Bandstaartsierragors",
+      "scientificName": "Rhopospina alaudina",
+      "role": "primary",
+      "file": "birdnet-v3-BN08915-primary.png",
+      "sha256": "58461865d0f6add88653c21dd7aa507fb53184cc8294ca06f708ef04db6b7f52",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        142,
+        229,
+        1085,
+        1091
+      ],
+      "rightMarginFraction": 0.1348,
+      "topMarginFraction": 0.1826,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08915",
+      "dutchName": "Bandstaartsierragors",
+      "scientificName": "Rhopospina alaudina",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08915-dynamic.png",
+      "sha256": "3e2af9629930ad6c9c28a44184a7d971011ba38e8864d5aee446e3147d6dd0eb",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        168,
+        271,
+        1062,
+        1239
+      ],
+      "rightMarginFraction": 0.1143,
+      "topMarginFraction": 0.2066,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07249",
+      "dutchName": "Bandstaartsjakohoen",
+      "scientificName": "Penelope argyrotis",
+      "role": "primary",
+      "file": "birdnet-v3-BN07249-primary.png",
+      "sha256": "ba21a60867cdb2b8db4989ee22cde20691139b2cbe23072820c1d9302085d2b3",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        77,
+        172,
+        1178,
+        1090
+      ],
+      "rightMarginFraction": 0.0606,
+      "topMarginFraction": 0.1372,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07249",
+      "dutchName": "Bandstaartsjakohoen",
+      "scientificName": "Penelope argyrotis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07249-dynamic.png",
+      "sha256": "76fed77f218071e58436a0462dcfd89d46d19df9d279c20002ae490fd574404d",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        39,
+        289,
+        900,
+        1385
+      ],
+      "rightMarginFraction": 0.1211,
+      "topMarginFraction": 0.1882,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02234",
+      "dutchName": "Bandstaartslangenarend",
+      "scientificName": "Circaetus cinerascens",
+      "role": "primary",
+      "file": "birdnet-v3-BN02234-primary.png",
+      "sha256": "16d1cec1d595f84222fb6f6351692d2513a71e92260bcd3cb6cddf8a3bd22a6f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        199,
+        137,
+        1036,
+        1131
+      ],
+      "rightMarginFraction": 0.1738,
+      "topMarginFraction": 0.1093,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02234",
+      "dutchName": "Bandstaartslangenarend",
+      "scientificName": "Circaetus cinerascens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02234-dynamic.png",
+      "sha256": "5c196a20c2412412d02c7c7de043e70dc1e861d7535ef4472f112f1fc8bc4b1c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        112,
+        208,
+        884,
+        1413
+      ],
+      "rightMarginFraction": 0.1367,
+      "topMarginFraction": 0.1354,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00676",
+      "dutchName": "Bandstaarttrogon",
+      "scientificName": "Apaloderma vittatum",
+      "role": "primary",
+      "file": "birdnet-v3-BN00676-primary.png",
+      "sha256": "bfb7c4dfd97679d92a79294b88583c4fa769cb2d4c72633954fb7809a06167c5",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        251,
+        140,
+        993,
+        1150
+      ],
+      "rightMarginFraction": 0.2081,
+      "topMarginFraction": 0.1116,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00676",
+      "dutchName": "Bandstaarttrogon",
+      "scientificName": "Apaloderma vittatum",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00676-dynamic.png",
+      "sha256": "4cbba1a33c072b05423cfdb219cf12bf337708c1f26550b02d3214ee093e040d",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        151,
+        225,
+        909,
+        1431
+      ],
+      "rightMarginFraction": 0.1123,
+      "topMarginFraction": 0.1465,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02323",
+      "dutchName": "Bandsteltkluut",
+      "scientificName": "Cladorhynchus leucocephalus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02323-primary.png",
+      "sha256": "8711bc3bf7b8e7e7b2b6394658b2e10e577eb41410c513004a4517468ef2b2e0",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        245,
+        131,
+        1052,
+        1136
+      ],
+      "rightMarginFraction": 0.1611,
+      "topMarginFraction": 0.1045,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02323",
+      "dutchName": "Bandsteltkluut",
+      "scientificName": "Cladorhynchus leucocephalus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02323-dynamic.png",
+      "sha256": "eba49e925ead3c37d9f1741ff6d146f43cddfc119217ddcdfdc390dbccf89bbc",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        74,
+        259,
+        884,
+        1382
+      ],
+      "rightMarginFraction": 0.1367,
+      "topMarginFraction": 0.1686,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00320",
+      "dutchName": "Bandvink",
+      "scientificName": "Amadina fasciata",
+      "role": "primary",
+      "file": "birdnet-v3-BN00320-primary.png",
+      "sha256": "b927288c09cc6b7597360a539a5fcd151b13153ebf68eb330736efbce2d27c24",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        129,
+        220,
+        1088,
+        1074
+      ],
+      "rightMarginFraction": 0.1324,
+      "topMarginFraction": 0.1754,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00320",
+      "dutchName": "Bandvink",
+      "scientificName": "Amadina fasciata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00320-dynamic.png",
+      "sha256": "50e1ba829d248778bdfd45afd657d2d7a435b17e88bf5dafd72e6cc2faec5cdd",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        109,
+        291,
+        973,
+        1387
+      ],
+      "rightMarginFraction": 0.0498,
+      "topMarginFraction": 0.1895,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02133",
+      "dutchName": "Bandvleugelwipstaart",
+      "scientificName": "Cinclodes fuscus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02133-primary.png",
+      "sha256": "35f123b7d57ae181d74973b9271a75a33b2f377b68dc9883ee9f09d5bbdc3558",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        151,
+        259,
+        1092,
+        1061
+      ],
+      "rightMarginFraction": 0.1292,
+      "topMarginFraction": 0.2065,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02133",
+      "dutchName": "Bandvleugelwipstaart",
+      "scientificName": "Cinclodes fuscus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02133-dynamic.png",
+      "sha256": "b3dc79bdc10198510ba70a60f31d1929b31ab78e8c0a5b105c0010e524415002",
+      "width": 1064,
+      "height": 1478,
+      "alphaBoundsAt8": [
+        72,
+        325,
+        960,
+        1324
+      ],
+      "rightMarginFraction": 0.0977,
+      "topMarginFraction": 0.2199,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
