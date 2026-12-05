@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN02985",
+      "birdnetID": "BN02985",
+      "scientificName": "Cymbilaimus sanctaemariae",
+      "dutchName": "Bamboemierklauwier",
+      "englishName": "Bamboo Antshrike",
+      "family": "Thamnophilidae",
+      "familyEnglish": "Antbirds, Antshrikes, Antwrens, and Antvireos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-279C7965",
+      "ebirdCode": "bamant1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3292,
+      "referenceURLs": [
+        "https://www.peruaves.org/thamnophilidae/bamboo-antshrike-cymbilaimus-sanctaemariae/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03633",
+      "birdnetID": "BN03633",
+      "scientificName": "Erythrura hyperythra",
+      "dutchName": "Bamboepapegaaiamadine",
+      "englishName": "Tawny-breasted Parrotfinch",
+      "family": "Estrildidae",
+      "familyEnglish": "Munias, Parrotfinches, Waxbills, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-CF1F8158",
+      "ebirdCode": "tabpar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Tawny-breasted_parrotfinch"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04895",
+      "birdnetID": "BN04895",
+      "scientificName": "Iduna similis",
+      "dutchName": "Bamboerietzanger",
+      "englishName": "Mountain Yellow Warbler",
+      "family": "Acrocephalidae",
+      "familyEnglish": "Reed Warblers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-E999FD2D",
+      "ebirdCode": "moywar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5390,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Mountain_Yellow_Warbler"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04099",
+      "birdnetID": "BN04099",
+      "scientificName": "Gecinulus viridis",
+      "dutchName": "Bamboespecht",
+      "englishName": "Bamboo Woodpecker",
+      "family": "Picidae",
+      "familyEnglish": "Woodpeckers",
+      "order": "Piciformes",
+      "avibaseID": "avibase-E74A1CB3",
+      "ebirdCode": "bamwoo1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4530,
+      "referenceURLs": [
+        "https://birdforum.net/opus/Bamboo_Woodpecker"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06158",
+      "birdnetID": "BN06158",
+      "scientificName": "Muscicapa muttui",
+      "dutchName": "Bamboevliegenvanger",
+      "englishName": "Brown-breasted Flycatcher",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-472841E9",
+      "ebirdCode": "brbfly2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6756,
+      "referenceURLs": [
+        "https://avifauna.hkbws.org.hk/species/0400/047800"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00651",
+      "birdnetID": "BN00651",
+      "scientificName": "Apalis bamendae",
+      "dutchName": "Bamenda-apalis",
+      "englishName": "Bamenda Apalis",
+      "family": "Cisticolidae",
+      "familyEnglish": "Cisticolas and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C3B16DBB",
+      "ebirdCode": "bamapa1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11670,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Bamenda_Apalis"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07843",
+      "birdnetID": "BN07843",
+      "scientificName": "Platysteira laticincta",
+      "dutchName": "Bamendalelvliegenvanger",
+      "englishName": "Banded Wattle-eye",
+      "family": "Platysteiridae",
+      "familyEnglish": "Wattle-eyes and Batises",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-95172DDC",
+      "ebirdCode": "baweye1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://birdforum.net/opus/Banded_Wattle-eye"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06403",
+      "birdnetID": "BN06403",
+      "scientificName": "Myzomela boiei",
+      "dutchName": "Bandadwerghoningeter",
+      "englishName": "Banda Islands Myzomela",
+      "family": "Meliphagidae",
+      "familyEnglish": "Honeyeaters",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-736A8BF6",
+      "ebirdCode": "banmyz2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6995,
+      "referenceURLs": [
+        "https://novataxa.blogspot.com/2025/03/myzomela.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07810",
+      "birdnetID": "BN07810",
+      "scientificName": "Pitta vigorsii",
+      "dutchName": "Bandapitta",
+      "englishName": "Banda Sea Pitta",
+      "family": "Pittidae",
+      "familyEnglish": "Pittas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-A0DC7F79",
+      "ebirdCode": "elepit6",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8528,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Banda_Sea_Pitta"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04738",
+      "birdnetID": "BN04738",
+      "scientificName": "Hylexetastes stresemanni",
+      "dutchName": "Bandbuikmuisspecht",
+      "englishName": "Bar-bellied Woodcreeper",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8DA960E6",
+      "ebirdCode": "babwoo1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5212,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Bar-bellied_woodcreeper"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN02985",
+      "Cymbilaimus sanctaemariae adult male: small compact antshrike with little raised crest and plain BLACK forehead/crown. Rest of body narrowly barred black and white, black wings/tail crossed with fine white bands. Dark BROWN iris, heavy dark bill with hooked tip. No red eyes, no bars on crown.",
+      "short bamboo twig with two leaves",
+      "https://www.peruaves.org/thamnophilidae/bamboo-antshrike-cymbilaimus-sanctaemariae/"
+    ],
+    [
+      "BN03633",
+      "Erythrura hyperythra adult male nominate Java: tiny compact parrotfinch, emerald GREEN back folded wings and tail, small bright BLUE forehead patch. Tawny orange face throat chest and belly with green sides, no red face or belly patch. Short stout BLACK conical bill brown iris pinkish-red legs. Blue confined to forehead not entire head/throat.",
+      "short bamboo seed stem with narrow leaves",
+      "https://en.wikipedia.org/wiki/Tawny-breasted_parrotfinch"
+    ],
+    [
+      "BN04895",
+      "Iduna similis adult: small African warbler, olive crown nape and back all similar tone, olive folded wings and tail, strong YELLOW eyebrow and yellow throat chest belly and vent. Slender pointed blackish bill paler lower base, brown eye grey-brown feet. No contrasting brown cap, no face mask.",
+      "short montane thicket twig with leaves",
+      "https://www.birdforum.net/opus/Mountain_Yellow_Warbler"
+    ],
+    [
+      "BN04099",
+      "Gecinulus viridis adult male: medium green woodpecker, RED crown to nape, buff-brown yellow-tinged face throat and head sides, yellowish olive-green back and folded wings with faint buff barring; darker olive-brown underside, dark tail. Pale yellowish chisel bill grey legs. Not chestnut-backed Pale-headed Woodpecker, no bold black-white head stripes.",
+      "short bamboo culm fragment with natural ending both ends within frame",
+      "https://birdforum.net/opus/Bamboo_Woodpecker"
+    ],
+    [
+      "BN06158",
+      "Muscicapa muttui adult: compact brown flycatcher with GREYISH nape contrasting warm brown back/rump/tail, warm rufous-edged folded wing coverts. Distinct white loral patch, pale eye-ring and dark eye, white throat, broad diffuse warm BROWN breast band and white lower belly. Relatively long dark bill hooked at tip with mostly pale lower mandible; pale PINK legs. No blue or orange breast.",
+      "short forest twig with two leaves",
+      "https://avifauna.hkbws.org.hk/species/0400/047800"
+    ],
+    [
+      "BN00651",
+      "Apalis bamendae adult: small slender long-tailed apalis, dark GREY head and crown, olive-brown back folded wings, dark grey underparts, prominent small CHESTNUT throat patch. Thin black bill brown iris dark grey feet. No yellow belly or white face. Whole long tail included.",
+      "short Cameroon forest-edge twig with leaves",
+      "https://www.birdforum.net/opus/Bamenda_Apalis"
+    ],
+    [
+      "BN07843",
+      "Platysteira laticincta adult MALE: small compact wattle-eye, glossy blue-black head and upperparts, WHITE throat and white underparts crossed by broad blue-black band on lower breast/belly. Bare RED wattle ABOVE eye, dark iris and short black flycatcher bill. No large white wing patch, no red entire face; not black-throated female.",
+      "short Bamenda montane forest twig with leaves",
+      "https://birdforum.net/opus/Banded_Wattle-eye"
+    ],
+    [
+      "BN06403",
+      "Myzomela boiei sensu stricto adult MALE BANDA ISLANDS: scarlet RED head neck throat upper breast mantle and rump; black orbital area folded wings tail. BROAD BLACK breast band extending onto LOWER breast; lower belly flanks and vent DUSKY grey-buff, not clean cream-white like Babar Myzomela. Fine decurved black nectar bill brown legs. Correct species diagnostic dark lower body.",
+      "short flowering Banda woodland twig",
+      "https://novataxa.blogspot.com/2025/03/myzomela.html"
+    ],
+    [
+      "BN07810",
+      "Pitta vigorsii adult: plump terrestrial pitta with short tail and long pinkish-grey legs, BLACK head/hindneck with whitish lateral crown stripe above eye, WHITE chin/upper throat. Dark green back, turquoise-blue rump and shoulder patch, black flight feathers and tiny white primary patch, dark tail with green tip. Cinnamon-buff underparts, central belly patch BLACK anteriorly then scarlet RED vent. Strong black bill. Not completely black head without pale crown stripe.",
+      "small forest leaf-litter vignette and one tiny fern",
+      "https://www.birdforum.net/opus/Banda_Sea_Pitta"
+    ],
+    [
+      "BN04738",
+      "Hylexetastes stresemanni adult nominate: large heavy woodcreeper with SHORT MASSIVE reddish-brown bill and relatively short stiff tail. Brown/olive head upper back and coverts, fine pale forehead streaks, plain face pale lores, whitish throat heavily dark-streaked, olive upper breast pale black-bordered streaks; plain olive lower breast then fine black bars on olive belly/vent. Rufous-chestnut lower back wings tail. Red-brown iris grey-green feet. Not woodpecker, no red crown.",
+      "short rainforest trunk fragment ending naturally inside frame",
+      "https://en.wikipedia.org/wiki/Bar-bellied_woodcreeper"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN02985",
+      "dutchName": "Bamboemierklauwier",
+      "scientificName": "Cymbilaimus sanctaemariae",
+      "role": "primary",
+      "file": "birdnet-v3-BN02985-primary.png",
+      "sha256": "add755863c2cb5470b2e4402e0115a13158b480968417c4becbc54f2d2c26537",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        135,
+        227,
+        1092,
+        1068
+      ],
+      "rightMarginFraction": 0.1292,
+      "topMarginFraction": 0.181,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02985",
+      "dutchName": "Bamboemierklauwier",
+      "scientificName": "Cymbilaimus sanctaemariae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02985-dynamic.png",
+      "sha256": "f318a36e69db6d6b91ba2f9c0776fe63d1c8b9a3c6ae4d1247c6cd486b14fee8",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        71,
+        302,
+        1042,
+        1260
+      ],
+      "rightMarginFraction": 0.0405,
+      "topMarginFraction": 0.2086,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03633",
+      "dutchName": "Bamboepapegaaiamadine",
+      "scientificName": "Erythrura hyperythra",
+      "role": "primary",
+      "file": "birdnet-v3-BN03633-primary.png",
+      "sha256": "c6e9bed8c2e97e391ab363769423f37d0f6f6a2a425c6510a660d2a4bed804ab",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        135,
+        259,
+        1066,
+        1056
+      ],
+      "rightMarginFraction": 0.1499,
+      "topMarginFraction": 0.2065,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03633",
+      "dutchName": "Bamboepapegaaiamadine",
+      "scientificName": "Erythrura hyperythra",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03633-dynamic.png",
+      "sha256": "ad8657b01aec0e64de8b60d04c283eeb6e9f4e51677fd5b93ab99bdab66fa9b5",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        75,
+        335,
+        937,
+        1371
+      ],
+      "rightMarginFraction": 0.085,
+      "topMarginFraction": 0.2181,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04895",
+      "dutchName": "Bamboerietzanger",
+      "scientificName": "Iduna similis",
+      "role": "primary",
+      "file": "birdnet-v3-BN04895-primary.png",
+      "sha256": "21212b2b59009028333dd8e5814b3b4bec06264c59cb4d32a700c320dca1848f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        91,
+        276,
+        1176,
+        1061
+      ],
+      "rightMarginFraction": 0.0622,
+      "topMarginFraction": 0.2201,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04895",
+      "dutchName": "Bamboerietzanger",
+      "scientificName": "Iduna similis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04895-dynamic.png",
+      "sha256": "a9508862d34ae164fdd5f2d8cd7ff3c1e195a54ab3a2632d8d85823a63d348a6",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        68,
+        373,
+        996,
+        1232
+      ],
+      "rightMarginFraction": 0.0829,
+      "topMarginFraction": 0.2576,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04099",
+      "dutchName": "Bamboespecht",
+      "scientificName": "Gecinulus viridis",
+      "role": "primary",
+      "file": "birdnet-v3-BN04099-primary.png",
+      "sha256": "8c5de4a613b94a037d5583b10a9ec3cb7c897353177c518f17123eaad8478d4e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        270,
+        221,
+        1040,
+        1139
+      ],
+      "rightMarginFraction": 0.1707,
+      "topMarginFraction": 0.1762,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04099",
+      "dutchName": "Bamboespecht",
+      "scientificName": "Gecinulus viridis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04099-dynamic.png",
+      "sha256": "fc13f9653480afc512e46e9d5dbd978cdb2eb505aae789d18b4c9c904e4a59fa",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        141,
+        216,
+        921,
+        1423
+      ],
+      "rightMarginFraction": 0.1006,
+      "topMarginFraction": 0.1406,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06158",
+      "dutchName": "Bamboevliegenvanger",
+      "scientificName": "Muscicapa muttui",
+      "role": "primary",
+      "file": "birdnet-v3-BN06158-primary.png",
+      "sha256": "3b16c6d6fecf219b908656a51cb16ce048f90dde35660e0301ec283a31891eab",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        181,
+        230,
+        1082,
+        1090
+      ],
+      "rightMarginFraction": 0.1372,
+      "topMarginFraction": 0.1834,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06158",
+      "dutchName": "Bamboevliegenvanger",
+      "scientificName": "Muscicapa muttui",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06158-dynamic.png",
+      "sha256": "8001b881b23a4073faa58276755aae4b1aff5f8d9ec830a020e32f2d47b90060",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        105,
+        235,
+        931,
+        1244
+      ],
+      "rightMarginFraction": 0.1427,
+      "topMarginFraction": 0.1623,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00651",
+      "dutchName": "Bamenda-apalis",
+      "scientificName": "Apalis bamendae",
+      "role": "primary",
+      "file": "birdnet-v3-BN00651-primary.png",
+      "sha256": "d4540d4c30474f9e758ac79d63434aecfd5f1fbeaf717e0b9caa08325736ae77",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        79,
+        353,
+        1152,
+        967
+      ],
+      "rightMarginFraction": 0.0813,
+      "topMarginFraction": 0.2815,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00651",
+      "dutchName": "Bamenda-apalis",
+      "scientificName": "Apalis bamendae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00651-dynamic.png",
+      "sha256": "33552a3652b066a475781d65a7cdddea8f89547f722dccc11581a73fa99ce9b6",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        51,
+        401,
+        962,
+        1228
+      ],
+      "rightMarginFraction": 0.0605,
+      "topMarginFraction": 0.2611,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07843",
+      "dutchName": "Bamendalelvliegenvanger",
+      "scientificName": "Platysteira laticincta",
+      "role": "primary",
+      "file": "birdnet-v3-BN07843-primary.png",
+      "sha256": "efa9a1cfea3117ff5f1b08f9a36fb0a35d30b62bd82c9e8966def41b898962d3",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        176,
+        195,
+        1086,
+        1102
+      ],
+      "rightMarginFraction": 0.134,
+      "topMarginFraction": 0.1555,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07843",
+      "dutchName": "Bamendalelvliegenvanger",
+      "scientificName": "Platysteira laticincta",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07843-dynamic.png",
+      "sha256": "2f755655de7d76ab0e08fe725d711a66a125aaec7c521cabadcf2a468e572a72",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        47,
+        285,
+        953,
+        1274
+      ],
+      "rightMarginFraction": 0.1225,
+      "topMarginFraction": 0.1968,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06403",
+      "dutchName": "Bandadwerghoningeter",
+      "scientificName": "Myzomela boiei",
+      "role": "primary",
+      "file": "birdnet-v3-BN06403-primary.png",
+      "sha256": "a7e82975f09000ddd0e47c1867d495c8826f34d99acf24aaee81303fd3070991",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        139,
+        203,
+        1121,
+        1059
+      ],
+      "rightMarginFraction": 0.1061,
+      "topMarginFraction": 0.1619,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06403",
+      "dutchName": "Bandadwerghoningeter",
+      "scientificName": "Myzomela boiei",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06403-dynamic.png",
+      "sha256": "b45dea1c2147937b292f6164d32d788b7350f94224301213fd4f93ff1ee041d3",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        102,
+        313,
+        926,
+        1272
+      ],
+      "rightMarginFraction": 0.0957,
+      "topMarginFraction": 0.2038,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07810",
+      "dutchName": "Bandapitta",
+      "scientificName": "Pitta vigorsii",
+      "role": "primary",
+      "file": "birdnet-v3-BN07810-primary.png",
+      "sha256": "a1d3610f66e423526e8bd1e7df9d5e83d30ba46517d0bf43cd89eb88ea085a22",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        253,
+        132,
+        1035,
+        1161
+      ],
+      "rightMarginFraction": 0.1746,
+      "topMarginFraction": 0.1053,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07810",
+      "dutchName": "Bandapitta",
+      "scientificName": "Pitta vigorsii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07810-dynamic.png",
+      "sha256": "de406a5fa3181a191411ba9ad126b2269006efd35cd4a7c406330f23e0cf379b",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        119,
+        292,
+        948,
+        1285
+      ],
+      "rightMarginFraction": 0.1271,
+      "topMarginFraction": 0.2017,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04738",
+      "dutchName": "Bandbuikmuisspecht",
+      "scientificName": "Hylexetastes stresemanni",
+      "role": "primary",
+      "file": "birdnet-v3-BN04738-primary.png",
+      "sha256": "d8f3f9028aa182c12d4ccc0a5c52ff4d830622f3d7c096f7e95e68ae4efa192c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        212,
+        147,
+        1015,
+        1154
+      ],
+      "rightMarginFraction": 0.1906,
+      "topMarginFraction": 0.1172,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04738",
+      "dutchName": "Bandbuikmuisspecht",
+      "scientificName": "Hylexetastes stresemanni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04738-dynamic.png",
+      "sha256": "0c1094115bd50b0972035b1984bf75199b0b1de628c369760fd2605d8bc1fc5c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        112,
+        162,
+        835,
+        1466
+      ],
+      "rightMarginFraction": 0.1846,
+      "topMarginFraction": 0.1055,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
