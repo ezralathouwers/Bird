@@ -698,5 +698,13 @@
       "installationReady": false,
       "anatomyReviewPending": true
     }
+  ],
+  "corrections": [
+    {
+      "id": "birdnet-v3:BN10574",
+      "role": "dynamic",
+      "original": "/workspace/generated_images/exec-52e3e2c6-caec-4de3-bd0b-44a45ff4802e.png",
+      "path": "/workspace/generated_images/exec-99ded725-942d-48d0-85f0-a8fc747f46bf.png"
+    }
   ]
 }

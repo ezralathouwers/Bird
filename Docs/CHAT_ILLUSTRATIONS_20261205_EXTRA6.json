@@ -1,0 +1,366 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN03872",
+      "birdnetID": "BN03872",
+      "scientificName": "Ficedula semitorquata",
+      "dutchName": "Balkanvliegenvanger",
+      "englishName": "Semicollared Flycatcher",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-BE56C141",
+      "ebirdCode": "semfly1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4279,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Semicollared_Flycatcher"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05725",
+      "birdnetID": "BN05725",
+      "scientificName": "Megascops seductus",
+      "dutchName": "Balsasschreeuwuil",
+      "englishName": "Balsas Screech Owl",
+      "family": "Strigidae",
+      "familyEnglish": "Owls",
+      "order": "Strigiformes",
+      "avibaseID": "avibase-1C5C4EBB",
+      "ebirdCode": "basowl",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6314,
+      "referenceURLs": [
+        "https://www.owlpages.com/owls/species.php?s=900"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00004",
+      "birdnetID": "BN00004",
+      "scientificName": "Abroscopus superciliaris",
+      "dutchName": "Bamboeboszanger",
+      "englishName": "Yellow-bellied Warbler",
+      "family": "Cettiidae",
+      "familyEnglish": "Bush Warblers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-A8F5D21F",
+      "ebirdCode": "yebwar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3,
+      "referenceURLs": [
+        "https://indianbirds.in/pdfs/IB_9_5_6_Singh_Panda_YellowbelliedWarbler.pdf"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08394",
+      "birdnetID": "BN08394",
+      "scientificName": "Pternistis nobilis",
+      "dutchName": "Bamboefrankolijn",
+      "englishName": "Handsome Spurfowl",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-DA7CA265",
+      "ebirdCode": "hanfra2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9167,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Handsome_Spurfowl"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09101",
+      "birdnetID": "BN09101",
+      "scientificName": "Schoeniclus variabilis",
+      "dutchName": "Bamboegors",
+      "englishName": "Grey Bunting",
+      "family": "Emberizidae",
+      "familyEnglish": "Old World Buntings",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-DB4D5342",
+      "ebirdCode": "grybun",
+      "aliases": [
+        "Emberiza variabilis"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3882,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Grey_Bunting"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN03872",
+      "Ficedula semitorquata adult breeding male: black crown head and upperparts, large white forehead patch, WHITE throat and underside, incomplete WHITE HALF COLLAR at sides of nape which does NOT join across back. Pale grey rump, large white folded-wing patch plus separate white median covert bar, white outer tail sides, broad black bill dark eyes black legs. Not complete-collared flycatcher.",
+      "short Balkan deciduous oak twig with leaves",
+      "https://www.birdforum.net/opus/Semicollared_Flycatcher"
+    ],
+    [
+      "BN05725",
+      "Megascops seductus adult: fairly large compact screech owl with short ear tufts, GREYISH BROWN mottled plumage, dark shaft streaks crossed by fine brown bars below. Grey-brown facial disc dark-rimmed with white facial markings, brown/dark brown irises, greenish bill and cere. No yellow eyes, no pure reddish morph. Head turned slightly right showing face, exactly two folded wings.",
+      "short dry thorn-forest branch with one small leaf",
+      "https://www.owlpages.com/owls/species.php?s=900"
+    ],
+    [
+      "BN00004",
+      "Abroscopus superciliaris adult: tiny plump bamboo warbler with grey head and long conspicuous WHITE supercilium and partial white eyering, WHITE chin/throat, olive-green nape mantle wings, bright yellow lower breast belly vent. Small dark sturdy pointed bill, dark eye, flesh-brown feet. No orange throat or black crown stripes.",
+      "short bamboo twig with two slender leaves",
+      "https://indianbirds.in/pdfs/IB_9_5_6_Singh_Panda_YellowbelliedWarbler.pdf"
+    ],
+    [
+      "BN08394",
+      "Pternistis nobilis adult male: compact handsome forest spurfowl, grey head and neck, dark red-brown back folded wings and tail, rufous-grey finely patterned underparts. Bright RED bill, RED bare eye-ring and RED legs, brown iris. Feathered throat, not large naked red throat wattle; natural compact ground bird proportions.",
+      "small montane bamboo forest leaf-litter vignette",
+      "https://www.birdforum.net/opus/Handsome_Spurfowl"
+    ],
+    [
+      "BN09101",
+      "Schoeniclus variabilis (Emberiza variabilis) adult male Grey Bunting: plain dark SLATE GREY head face throat and all underparts; mantle black-streaked, black wing feathers with broad slate-grey edges to coverts tertials, plain dark tail WITHOUT WHITE. Small stout grey-horn conical bill with pinkish lower base, brown eyes pink-brown legs. No rufous cap or yellow eyebrow, not streaky brown female.",
+      "short dwarf bamboo twig with two leaves",
+      "https://www.birdforum.net/opus/Grey_Bunting"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN03872",
+      "dutchName": "Balkanvliegenvanger",
+      "scientificName": "Ficedula semitorquata",
+      "role": "primary",
+      "file": "birdnet-v3-BN03872-primary.png",
+      "sha256": "9fc9cec7e80de71236fdd1c89d2b5f4545fbce88b187a1ff1e707a349219f570",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        105,
+        179,
+        1140,
+        1053
+      ],
+      "rightMarginFraction": 0.0909,
+      "topMarginFraction": 0.1427,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03872",
+      "dutchName": "Balkanvliegenvanger",
+      "scientificName": "Ficedula semitorquata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03872-dynamic.png",
+      "sha256": "a340c66bf82163cd3ea9e295f3af712a0b7b405638e9a4b8b6f3119e2e489b0e",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        133,
+        194,
+        1046,
+        1217
+      ],
+      "rightMarginFraction": 0.1276,
+      "topMarginFraction": 0.1479,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05725",
+      "dutchName": "Balsasschreeuwuil",
+      "scientificName": "Megascops seductus",
+      "role": "primary",
+      "file": "birdnet-v3-BN05725-primary.png",
+      "sha256": "70b0ccff7741e1872ece6836f9092cb4186a4571bb05c21926951f7630ace3f7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        160,
+        107,
+        979,
+        1181
+      ],
+      "rightMarginFraction": 0.2193,
+      "topMarginFraction": 0.0853,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05725",
+      "dutchName": "Balsasschreeuwuil",
+      "scientificName": "Megascops seductus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05725-dynamic.png",
+      "sha256": "21e7a39cc802c826f99dad604a3c85c1f1f4ff1c56756243a109829326ebdde4",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        118,
+        140,
+        974,
+        1303
+      ],
+      "rightMarginFraction": 0.1493,
+      "topMarginFraction": 0.1019,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00004",
+      "dutchName": "Bamboeboszanger",
+      "scientificName": "Abroscopus superciliaris",
+      "role": "primary",
+      "file": "birdnet-v3-BN00004-primary.png",
+      "sha256": "bd7faeefdac562250c9b0aaa7450699185f1bf0cbf947406dba32ab8488900eb",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        92,
+        281,
+        1129,
+        1085
+      ],
+      "rightMarginFraction": 0.0997,
+      "topMarginFraction": 0.2241,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00004",
+      "dutchName": "Bamboeboszanger",
+      "scientificName": "Abroscopus superciliaris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00004-dynamic.png",
+      "sha256": "34dcdd1f79f74d7993616530915db472dac87f44b0b4bc1e7cb1cc4dbd3900ec",
+      "width": 1142,
+      "height": 1378,
+      "alphaBoundsAt8": [
+        84,
+        351,
+        1052,
+        1219
+      ],
+      "rightMarginFraction": 0.0788,
+      "topMarginFraction": 0.2547,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08394",
+      "dutchName": "Bamboefrankolijn",
+      "scientificName": "Pternistis nobilis",
+      "role": "primary",
+      "file": "birdnet-v3-BN08394-primary.png",
+      "sha256": "3ded8777263a83f2d2487413efecc0dcac170d63b33e9466256599b1388a33a9",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        92,
+        155,
+        1079,
+        1151
+      ],
+      "rightMarginFraction": 0.1396,
+      "topMarginFraction": 0.1236,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08394",
+      "dutchName": "Bamboefrankolijn",
+      "scientificName": "Pternistis nobilis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08394-dynamic.png",
+      "sha256": "ec0313e6ed476fc51755325c20b76fe5bb0e70dc2d5b07cf658559ddb0497c5f",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        65,
+        135,
+        1090,
+        1208
+      ],
+      "rightMarginFraction": 0.0909,
+      "topMarginFraction": 0.1029,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09101",
+      "dutchName": "Bamboegors",
+      "scientificName": "Schoeniclus variabilis",
+      "role": "primary",
+      "file": "birdnet-v3-BN09101-primary.png",
+      "sha256": "150a97e0bd423a16ea3589bdba91f97cf5f9837042d94a07f94281eeadb0b2e5",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        77,
+        204,
+        1154,
+        1122
+      ],
+      "rightMarginFraction": 0.0797,
+      "topMarginFraction": 0.1627,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09101",
+      "dutchName": "Bamboegors",
+      "scientificName": "Schoeniclus variabilis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09101-dynamic.png",
+      "sha256": "f21881eb8bb36e25c97a98afc4cb5229754ae6f6c47d5dee432df718f3928f1c",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        81,
+        289,
+        1058,
+        1154
+      ],
+      "rightMarginFraction": 0.1176,
+      "topMarginFraction": 0.2203,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ],
+  "skippedKnownExisting": [
+    {
+      "speciesID": "birdnet-v3:BN04855",
+      "dutchName": "Baltimoretroepiaal",
+      "reason": "Already visible in user app screenshots; previously requested dynamic illustration correction."
+    }
+  ]
+}
