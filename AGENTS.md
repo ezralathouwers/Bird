@@ -307,3 +307,10 @@ generation, app-code changes or user-data changes. See Docs/CHAT_SERIES_IMPORT_2
 Owner storage clarification, 3 December 2026: retaining duplicate unpacked chat artwork is unnecessary. After SHA-256 verification against PNG originals in retained, CRC-checked downloadable ZIPs, local generated/unpacked work PNG copies may be removed. Preserve all ZIP packages, app files and metadata; keep an archive/hash index for restoration. This supersedes preserving every loose work copy, not preservation of original image data in archives.
 
 Owner storage override, 4 December 2026: the owner confirms all delivered packages through series 29 are saved and explicitly authorizes removing old workspace items to continue chat generation. Their published ZIPs may be evicted locally after checking exact bytes against a pushed Git commit. Preserve app files and catalog/selection/hash metadata. Keep commit/path/hash restoration records; do not rewrite Git history or remove published downloads. Tracked evicted ZIP paths use local skip-worktree flags, so no repository deletion is committed. This approval does not imply the owner has downloaded later series.
+
+Owner continuation, 5 December 2026: “je mag geschiedenis wissen en verder doen”.
+Local previously delivered archive copies through series 49 were evicted after
+exact verification against pushed commit 97d0cb2; published downloads and Git
+history remain intact. Restoration records are in
+Docs/CHAT_ARTWORK_LOCAL_CLEANUP_20261205.json. This is workspace cleanup,
+not confirmation that every archive was downloaded and not approval of new art.
