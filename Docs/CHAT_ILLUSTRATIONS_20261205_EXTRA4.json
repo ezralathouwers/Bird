@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN04595",
+      "birdnetID": "BN04595",
+      "scientificName": "Herpsilochmus pileatus",
+      "dutchName": "Bahiamiersluiper",
+      "englishName": "Bahia Antwren",
+      "family": "Thamnophilidae",
+      "familyEnglish": "Antbirds, Antshrikes, Antwrens, and Antvireos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-E6581183",
+      "ebirdCode": "bahant1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5055,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Bahia_Antwren"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08914",
+      "birdnetID": "BN08914",
+      "scientificName": "Rhopornis ardesiacus",
+      "dutchName": "Bahiamiervogel",
+      "englishName": "Slender Antbird",
+      "family": "Thamnophilidae",
+      "familyEnglish": "Antbirds, Antshrikes, Antwrens, and Antvireos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-48150C82",
+      "ebirdCode": "sleant1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9649,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Slender_Antbird"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09163",
+      "birdnetID": "BN09163",
+      "scientificName": "Scytalopus gonzagai",
+      "dutchName": "Bahiamuistapaculo",
+      "englishName": "Boa Nova Tapaculo",
+      "family": "Rhinocryptidae",
+      "familyEnglish": "Tapaculos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-1B8BDC64",
+      "ebirdCode": "sertap1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9922,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Boa_Nova_tapaculo"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06685",
+      "birdnetID": "BN06685",
+      "scientificName": "Nyctiprogne vielliardi",
+      "dutchName": "Bahianachtzwaluw",
+      "englishName": "Plain-tailed Nighthawk",
+      "family": "Caprimulgidae",
+      "familyEnglish": "Nightjars and Nighthawks",
+      "order": "Caprimulgiformes",
+      "avibaseID": "avibase-966B3BB3",
+      "ebirdCode": "bahnig1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7295,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Plain-tailed_nighthawk"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09764",
+      "birdnetID": "BN09764",
+      "scientificName": "Synallaxis cinerea",
+      "dutchName": "Bahiastekelstaart",
+      "englishName": "Bahia Spinetail",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-19D03376",
+      "ebirdCode": "bahspi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10492,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Bahia_Spinetail"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03473",
+      "birdnetID": "BN03473",
+      "scientificName": "Eleoscytalopus psychopompus",
+      "dutchName": "Bahiatapaculo",
+      "englishName": "Bahia Tapaculo",
+      "family": "Rhinocryptidae",
+      "familyEnglish": "Tapaculos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-47F6D5B9",
+      "ebirdCode": "bahtap1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3806,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Bahia_tapaculo"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01729",
+      "birdnetID": "BN01729",
+      "scientificName": "Centronyx bairdii",
+      "dutchName": "Bairdgors",
+      "englishName": "Baird's Sparrow",
+      "family": "Passerellidae",
+      "familyEnglish": "New World Sparrows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-67EFC061",
+      "ebirdCode": "baispa",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1993,
+      "referenceURLs": [
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/management-plans/bairds-sparrow-2025.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01408",
+      "birdnetID": "BN01408",
+      "scientificName": "Calidris bairdii",
+      "dutchName": "Bairds strandloper",
+      "englishName": "Baird's Sandpiper",
+      "family": "Scolopacidae",
+      "familyEnglish": "Sandpipers and allies",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-1F1AD154",
+      "ebirdCode": "baisan",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1651,
+      "referenceURLs": [
+        "https://www.nzbirdsonline.org.nz/species/bairds-sandpiper"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06263",
+      "birdnetID": "BN06263",
+      "scientificName": "Myiodynastes bairdii",
+      "dutchName": "Bairdtiran",
+      "englishName": "Baird's Flycatcher",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-977CA271",
+      "ebirdCode": "baifly1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6850,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Baird%27s_flycatcher"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10375",
+      "birdnetID": "BN10375",
+      "scientificName": "Trogon bairdii",
+      "dutchName": "Bairdtrogon",
+      "englishName": "Baird's Trogon",
+      "family": "Trogonidae",
+      "familyEnglish": "Trogons",
+      "order": "Trogoniformes",
+      "avibaseID": "avibase-8FEE6F95",
+      "ebirdCode": "baitro1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11082,
+      "referenceURLs": [
+        "https://www.oiseaux.net/en/oiseaux/baird.s.trogon.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN04595",
+      "Herpsilochmus pileatus adult male: tiny grey antwren, black crown and thick black eyeline, pale eyebrow, black folded wings with white-tipped coverts making two bars, black tail with white tips; pale grey-white underside. Small black bill grey feet. No red cap.",
+      "short restinga twig with small leaves",
+      "https://www.birdforum.net/opus/Bahia_Antwren"
+    ],
+    [
+      "BN08914",
+      "Rhopornis ardesiacus adult male: slender long-tailed ash-grey antbird, paler grey underparts and triangular BLACK throat patch. Black folded wings with fine white wingbars, long black tail and fairly long black bill, vivid red iris. No rufous female crown.",
+      "small dry forest leaf-litter vignette beside a low twig",
+      "https://www.birdforum.net/opus/Slender_Antbird"
+    ],
+    [
+      "BN09163",
+      "Scytalopus gonzagai adult male: very small round-bodied mouse-like tapaculo, overall dark slate grey plumage with slightly paler grey underside, tiny short rounded tail, small dark pointed bill, brown iris, yellow-brown legs. No huge tail, no white bib or bright belly.",
+      "small mossy Atlantic Forest root and two fallen leaves",
+      "https://en.wikipedia.org/wiki/Boa_Nova_tapaculo"
+    ],
+    [
+      "BN06685",
+      "Nyctiprogne vielliardi adult: small dark brown cryptically mottled nighthawk, grey-white speckled upperparts and breast, long BLACKISH folded wings and dark plain tail WITHOUT a white tail band. Tiny broad-gaped bill, large dark eye, short feet. Resting horizontal posture, no owl ears, no spread wings.",
+      "small dry river-bank stone and sparse dry leaves",
+      "https://en.wikipedia.org/wiki/Plain-tailed_nighthawk"
+    ],
+    [
+      "BN09764",
+      "Synallaxis cinerea catalog name, Bahia Spinetail also called Synallaxis whitneyi: brown-olive back, RUFOUS crown folded wings and long narrow pointed tail, small buff eyebrow, dark GREY face throat and grey-brown belly. Dark slender bill. Not pale-bellied Rufous-capped Spinetail; keep taxonomy ID unchanged.",
+      "short montane scrub twig with leaves",
+      "https://www.birdforum.net/opus/Bahia_Spinetail"
+    ],
+    [
+      "BN03473",
+      "Eleoscytalopus psychopompus adult: tiny plump tapaculo blue-grey head and back, reddish-brown rump, WHITE throat chest belly, chestnut flanks and vent WITHOUT barring. Tiny white loral spot, short cocked tail, small dark bill and pinkish brown feet. Not all-grey Scytalopus.",
+      "small lowland forest root with fern and leaf litter",
+      "https://en.wikipedia.org/wiki/Bahia_tapaculo"
+    ],
+    [
+      "BN01729",
+      "Centronyx bairdii adult: small stocky short-tailed sparrow, warm ochre-buff face and broad ochre median crown stripe, black-streaked crown sides, two dark spots behind cheek, fine dark malar stripe, brown-black streaked back with pale feather edges. Buff upper breast with thin necklace of fine black streaks; pale unmarked belly. Pale pink bill and legs.",
+      "small prairie grass tuft and short dry seed stem",
+      "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/management-plans/bairds-sparrow-2025.html"
+    ],
+    [
+      "BN01408",
+      "Calidris bairdii adult breeding: elongated small sandpiper with broad buff finely streaked breast, white lower belly, dark brown mottled upperparts with pale buff feather edges, pale eyebrow. VERY long folded primary tips project beyond tail, short black legs, fine straight/slightly drooping all-black bill. No yellow legs or strongly curved bill.",
+      "small sandy mudflat patch with one pebble",
+      "https://www.nzbirdsonline.org.nz/species/bairds-sandpiper"
+    ],
+    [
+      "BN06263",
+      "Myiodynastes bairdii adult: large heavy-billed flycatcher with pale sandy forehead and sandy brown crown faint grey streaks, wide black eye mask. Olive-brown back, rufous rump and mostly rufous tail, dark folded wings broadly edged cinnamon. Whitish throat with faint grey streaks, creamy pale yellow breast faint streaks and plain creamy yellow belly. Black bill pale basal mandible grey-black feet. No bright lemon kiskadee yellow.",
+      "short dry woodland branch with two leaves",
+      "https://en.wikipedia.org/wiki/Baird%27s_flycatcher"
+    ],
+    [
+      "BN10375",
+      "Trogon bairdii adult male: dark blue-violet head nape and upper breast with BLACK face/throat; pale BLUE stout bill and blue orbital ring. Emerald green/turquoise back, grey folded wing coverts without strong vermiculations; black flight feathers edged white. Orange-red belly directly meets dark breast, NO WHITE BREAST BAND. Broad white tail underside with narrow black terminal line, green-bronze upperside; blue-grey feet.",
+      "short rainforest branch with a few small leaves",
+      "https://www.oiseaux.net/en/oiseaux/baird.s.trogon.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN04595",
+      "dutchName": "Bahiamiersluiper",
+      "scientificName": "Herpsilochmus pileatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN04595-primary.png",
+      "sha256": "0274380d7dc7b036ae1825abcfd3ea2801b520defcc9875b8da6a5e4518af121",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        82,
+        254,
+        1169,
+        1066
+      ],
+      "rightMarginFraction": 0.0678,
+      "topMarginFraction": 0.2026,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04595",
+      "dutchName": "Bahiamiersluiper",
+      "scientificName": "Herpsilochmus pileatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04595-dynamic.png",
+      "sha256": "69c2b303e964e1d915f53c48b69f730442bf179ad72b273a3d065601ffd785ae",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        100,
+        320,
+        1051,
+        1218
+      ],
+      "rightMarginFraction": 0.1234,
+      "topMarginFraction": 0.2439,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08914",
+      "dutchName": "Bahiamiervogel",
+      "scientificName": "Rhopornis ardesiacus",
+      "role": "primary",
+      "file": "birdnet-v3-BN08914-primary.png",
+      "sha256": "c204abf66f8a65fd25b45dee9f06a4836ed4895caa4dd66c93c0c32a197ffc05",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        79,
+        258,
+        1175,
+        1001
+      ],
+      "rightMarginFraction": 0.063,
+      "topMarginFraction": 0.2057,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08914",
+      "dutchName": "Bahiamiervogel",
+      "scientificName": "Rhopornis ardesiacus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08914-dynamic.png",
+      "sha256": "3bf222e3073031729e6ebc67d80bac20e0d1029f5398476ea204b626fb71700a",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        85,
+        331,
+        1065,
+        1130
+      ],
+      "rightMarginFraction": 0.1118,
+      "topMarginFraction": 0.2523,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09163",
+      "dutchName": "Bahiamuistapaculo",
+      "scientificName": "Scytalopus gonzagai",
+      "role": "primary",
+      "file": "birdnet-v3-BN09163-primary.png",
+      "sha256": "d3133836728debb5a3e5b8be1d2b9fca9946bc7a83657161ff0babff816884ac",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        147,
+        254,
+        1078,
+        1109
+      ],
+      "rightMarginFraction": 0.1404,
+      "topMarginFraction": 0.2026,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09163",
+      "dutchName": "Bahiamuistapaculo",
+      "scientificName": "Scytalopus gonzagai",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09163-dynamic.png",
+      "sha256": "06b23f9f5256cfcee7d8c7985daab5b7e96772ce743e0d634328622d3fe58198",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        62,
+        389,
+        921,
+        1360
+      ],
+      "rightMarginFraction": 0.1006,
+      "topMarginFraction": 0.2533,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06685",
+      "dutchName": "Bahianachtzwaluw",
+      "scientificName": "Nyctiprogne vielliardi",
+      "role": "primary",
+      "file": "birdnet-v3-BN06685-primary.png",
+      "sha256": "78bffff821a5ba0edf079e704be7de24ef10afdfb2019255d9d93a0871200ce7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        38,
+        367,
+        1163,
+        953
+      ],
+      "rightMarginFraction": 0.0726,
+      "topMarginFraction": 0.2927,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06685",
+      "dutchName": "Bahianachtzwaluw",
+      "scientificName": "Nyctiprogne vielliardi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06685-dynamic.png",
+      "sha256": "8167be24b02eccf9aebfbbc50054ee9dcd44679b1be736cc53297980e8eb897b",
+      "width": 1147,
+      "height": 1372,
+      "alphaBoundsAt8": [
+        57,
+        402,
+        1075,
+        1175
+      ],
+      "rightMarginFraction": 0.0628,
+      "topMarginFraction": 0.293,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09764",
+      "dutchName": "Bahiastekelstaart",
+      "scientificName": "Synallaxis cinerea",
+      "role": "primary",
+      "file": "birdnet-v3-BN09764-primary.png",
+      "sha256": "7155f1a2087566e073b347a432d55d7447f6958713ca92bb8dae0d3fe4e84de7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        48,
+        370,
+        1197,
+        986
+      ],
+      "rightMarginFraction": 0.0455,
+      "topMarginFraction": 0.2951,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09764",
+      "dutchName": "Bahiastekelstaart",
+      "scientificName": "Synallaxis cinerea",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09764-dynamic.png",
+      "sha256": "8e5698c2c4238007500b60bd008bc6f1a63def0bafeb36763aad59384796a989",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        61,
+        213,
+        1145,
+        1253
+      ],
+      "rightMarginFraction": 0.045,
+      "topMarginFraction": 0.1623,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03473",
+      "dutchName": "Bahiatapaculo",
+      "scientificName": "Eleoscytalopus psychopompus",
+      "role": "primary",
+      "file": "birdnet-v3-BN03473-primary.png",
+      "sha256": "5570b99e267d9f3de075662539cb727c7c0a815d68b0250bf5ccd6354117cc2d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        92,
+        204,
+        1153,
+        1118
+      ],
+      "rightMarginFraction": 0.0805,
+      "topMarginFraction": 0.1627,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03473",
+      "dutchName": "Bahiatapaculo",
+      "scientificName": "Eleoscytalopus psychopompus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03473-dynamic.png",
+      "sha256": "2240c79c708a30bed9038b11125309e36786de4dc03f909d84082957731c640f",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        56,
+        146,
+        1067,
+        1210
+      ],
+      "rightMarginFraction": 0.1101,
+      "topMarginFraction": 0.1113,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01729",
+      "dutchName": "Bairdgors",
+      "scientificName": "Centronyx bairdii",
+      "role": "primary",
+      "file": "birdnet-v3-BN01729-primary.png",
+      "sha256": "0cde7f8481bd19f17ed99f824d15144aa9d114e568ba11ba7cc23158758ef1de",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        113,
+        176,
+        1031,
+        1081
+      ],
+      "rightMarginFraction": 0.1778,
+      "topMarginFraction": 0.1404,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01729",
+      "dutchName": "Bairdgors",
+      "scientificName": "Centronyx bairdii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01729-dynamic.png",
+      "sha256": "d6dd40aec722ed2c2d7a052771163fa9f148cbd858b4d8d0b0d331762beaac89",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        121,
+        176,
+        1037,
+        1166
+      ],
+      "rightMarginFraction": 0.1351,
+      "topMarginFraction": 0.1341,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01408",
+      "dutchName": "Bairds strandloper",
+      "scientificName": "Calidris bairdii",
+      "role": "primary",
+      "file": "birdnet-v3-BN01408-primary.png",
+      "sha256": "b1be71503b61d00e2752bba118a3ccbd56ca73a5d05c3f4a74a22ab597f132d9",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        64,
+        290,
+        1147,
+        1058
+      ],
+      "rightMarginFraction": 0.0853,
+      "topMarginFraction": 0.2313,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01408",
+      "dutchName": "Bairds strandloper",
+      "scientificName": "Calidris bairdii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01408-dynamic.png",
+      "sha256": "980b93ba20be5857d2bad65cdb8c20ece6e258ab68f4a351236ffab212abd436",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        69,
+        327,
+        1065,
+        1095
+      ],
+      "rightMarginFraction": 0.1118,
+      "topMarginFraction": 0.2492,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06263",
+      "dutchName": "Bairdtiran",
+      "scientificName": "Myiodynastes bairdii",
+      "role": "primary",
+      "file": "birdnet-v3-BN06263-primary.png",
+      "sha256": "f7976d82b2fde284179c59a56ebeaaf27818175b0d4e542cef371687c0aa2e0e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        78,
+        193,
+        1134,
+        1107
+      ],
+      "rightMarginFraction": 0.0957,
+      "topMarginFraction": 0.1539,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06263",
+      "dutchName": "Bairdtiran",
+      "scientificName": "Myiodynastes bairdii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06263-dynamic.png",
+      "sha256": "4c7bcd2d231b955240d730afa93ba3f64f5e8cf6d198c8ce09b191b4488bc69d",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        97,
+        181,
+        1010,
+        1282
+      ],
+      "rightMarginFraction": 0.1179,
+      "topMarginFraction": 0.1317,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10375",
+      "dutchName": "Bairdtrogon",
+      "scientificName": "Trogon bairdii",
+      "role": "primary",
+      "file": "birdnet-v3-BN10375-primary.png",
+      "sha256": "cf4feead08751731e35cc009ef4be45551635e5ea2e4a3bb02d860f4391d9f2d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        165,
+        93,
+        1049,
+        1203
+      ],
+      "rightMarginFraction": 0.1635,
+      "topMarginFraction": 0.0742,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10375",
+      "dutchName": "Bairdtrogon",
+      "scientificName": "Trogon bairdii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10375-dynamic.png",
+      "sha256": "b05eccd5c1e3161a86b597c404780b2778df8e39655a5ab298e26ca0f9ff3c10",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        72,
+        204,
+        853,
+        1421
+      ],
+      "rightMarginFraction": 0.167,
+      "topMarginFraction": 0.1328,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
