@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN08661",
+      "birdnetID": "BN08661",
+      "scientificName": "Pyrilia barrabandi",
+      "dutchName": "Barrabandpapegaai",
+      "englishName": "Orange-cheeked Parrot",
+      "family": "Psittacidae",
+      "familyEnglish": "African and New World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-05B5B7D0",
+      "ebirdCode": "orcpar2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8447,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Orange-cheeked_parrot"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08071",
+      "birdnetID": "BN08071",
+      "scientificName": "Polytelis swainsonii",
+      "dutchName": "Barrabandparkiet",
+      "englishName": "Superb Parrot",
+      "family": "Psittaculidae",
+      "familyEnglish": "Old World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-CF255B3F",
+      "ebirdCode": "suppar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8819,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Superb_parrot"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02535",
+      "birdnetID": "BN02535",
+      "scientificName": "Contopus lugubris",
+      "dutchName": "Barrancapiewie",
+      "englishName": "Dark Pewee",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8D6C036A",
+      "ebirdCode": "darpew1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2802,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Dark_pewee"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01224",
+      "birdnetID": "BN01224",
+      "scientificName": "Bradypterus barratti",
+      "dutchName": "Barrattstruikzanger",
+      "englishName": "Barratt's Warbler",
+      "family": "Locustellidae",
+      "familyEnglish": "Grasshopper Warblers, Grassbirds, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-6A8A9135",
+      "ebirdCode": "afswar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1428,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Barratt%27s_warbler"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02829",
+      "birdnetID": "BN02829",
+      "scientificName": "Crypturellus bartletti",
+      "dutchName": "Bartlett-tinamoe",
+      "englishName": "Bartlett's Tinamou",
+      "family": "Tinamidae",
+      "familyEnglish": "Tinamous",
+      "order": "Tinamiformes",
+      "avibaseID": "avibase-88B9ABC1",
+      "ebirdCode": "bartin2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3120,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Bartlett%27s_tinamou"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04013",
+      "birdnetID": "BN04013",
+      "scientificName": "Gallicolumba crinigera",
+      "dutchName": "Bartlettdolksteekduif",
+      "englishName": "Mindanao Bleeding-heart",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-F868CF77",
+      "ebirdCode": "minblh1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4413,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Mindanao_bleeding-heart"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09038",
+      "birdnetID": "BN09038",
+      "scientificName": "Sarothrura watersi",
+      "dutchName": "Bartlettral",
+      "englishName": "Slender-billed Flufftail",
+      "family": "Sarothruridae",
+      "familyEnglish": "Flufftails",
+      "order": "Gruiformes",
+      "avibaseID": "avibase-E3A4AF84",
+      "ebirdCode": "slbflu1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9775,
+      "referenceURLs": [
+        "https://www.oiseaux-birds.com/card-slender-billed-flufftail.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01102",
+      "birdnetID": "BN01102",
+      "scientificName": "Bartramia longicauda",
+      "dutchName": "Bartrams ruiter",
+      "englishName": "Upland Sandpiper",
+      "family": "Scolopacidae",
+      "familyEnglish": "Sandpipers and allies",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-BF1DA86E",
+      "ebirdCode": "uplsan",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1261,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Upland_sandpiper"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08634",
+      "birdnetID": "BN08634",
+      "scientificName": "Pycnonotus tympanistrigus",
+      "dutchName": "Barusanbuulbuul",
+      "englishName": "Spot-necked Bulbul",
+      "family": "Pycnonotidae",
+      "familyEnglish": "Bulbuls",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-1DAB56C6",
+      "ebirdCode": "spnbul1",
+      "aliases": [
+        "Alcurus tympanistrigus"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9376,
+      "referenceURLs": [
+        "https://avibirds.com/bulbuls-of-asia-pycnonotidae/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05579",
+      "birdnetID": "BN05579",
+      "scientificName": "Macropygia modiglianii",
+      "dutchName": "Barusankoekoeksduif",
+      "englishName": "Barusan Cuckoo-Dove",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-94D0405A",
+      "ebirdCode": "barcud1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6160,
+      "referenceURLs": [
+        "https://repository.si.edu/server/api/core/bitstreams/14123eaa-3681-4573-9ee9-1f4af59b4c5f/content"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN08661",
+      "Orange-cheeked Parrot, Pyrilia barrabandi, adult NOMINATE. Green body, OLIVE throat and breast, BLACK head with bright YELLOW-orange cheek patch, conspicuous WHITE orbital ring brown eye. Yellow thighs, yellow-orange wing bend and lesser coverts, blue tips of wing/tail, dark grey hooked bill, grey feet. Short parrot tail. Not all-orange cheeks/thighs of aurantiigena.",
+      "perched on a short Amazonian rainforest twig with two leaves",
+      "https://en.wikipedia.org/wiki/Orange-cheeked_parrot"
+    ],
+    [
+      "BN08071",
+      "Superb Parrot, Polytelis swainsonii, adult MALE. Elegant slender bright GREEN parakeet with long tapering green-blue tail, bright YELLOW face and throat and a distinct SCARLET band across upper chest just below yellow throat. Green crown and nape, reddish pink hooked bill, yellow-orange iris, grey feet. No red cap.",
+      "perched on a small eucalyptus limb with two narrow leaves",
+      "https://en.wikipedia.org/wiki/Superb_parrot"
+    ],
+    [
+      "BN02535",
+      "Dark Pewee, Contopus lugubris, adult. Sooty-GREY upperparts, darkest on conspicuously CRESTED crown; blackish wings/tail with grey edges and one weak wingbar. Pale grey throat, slightly lighter OLIVE-GREY underparts turning pale yellowish on lower belly. Dark wide flycatcher bill, dark eye and legs. No bold white eyebrow or white wing panel.",
+      "perched upright on a short Costa Rican montane forest branch with two leaves",
+      "https://en.wikipedia.org/wiki/Dark_pewee"
+    ],
+    [
+      "BN01224",
+      "Barratt's Warbler, Bradypterus barratti, adult nominate. Plain chocolate-BROWN upperparts with rufous wash crown rump tail and folded wings. Dark brown cheeks and greyish-BUFF eyebrow. Buffy grey-white chin/throat with thin dark streaks continuing onto upper breast; grey-white central belly; olive-brown flanks and vent. Black thin bill, brown eyes, dark brown feet. Rounded short wings and graduated brown tail.",
+      "perched low on a South African montane scrub twig with two leaves",
+      "https://en.wikipedia.org/wiki/Barratt%27s_warbler"
+    ],
+    [
+      "BN02829",
+      "Bartlett's Tinamou, Crypturellus bartletti, adult. Round small-tailed forest tinamou, BROWN upperparts barred BLACK, blackish crown; WHITE throat and central BELLY, remaining underparts RUFUS with BLACK-barred flanks. Slender straight grey horn bill, pinkish-grey legs, brown eyes. No crest or chicken comb; tail almost concealed.",
+      "standing on a little Amazonian leaf-litter patch with two leaves",
+      "https://en.wikipedia.org/wiki/Bartlett%27s_tinamou"
+    ],
+    [
+      "BN04013",
+      "Mindanao Bleeding-heart, Gallicolumba crinigera, adult nominate. Ground dove with metallic GREEN forehead crown nape and mantle, chocolate-brown back/rump green edged, purplish-brown tail. WHITE chin THROAT and upper breast with one large solid dark RED plumage patch at breast center; lower breast belly rusty buff-orange. Grey-brown folded wings with distinct pale wingbars, pink-red feet, dark slender pigeon bill. Red breast marking is feathers, not an actual wound.",
+      "standing on a compact Philippine rainforest leaf-litter patch with two leaves",
+      "https://en.wikipedia.org/wiki/Mindanao_bleeding-heart"
+    ],
+    [
+      "BN09038",
+      "Slender-billed Flufftail, Sarothrura watersi, adult MALE. Tiny rail with short fluffy tail; dull CHESTNUT head neck breast and mantle, pale mostly WHITISH chin throat. Dark BROWN back rump and folded wings with only indistinct darker streaks. Uniform ASHY-BROWN belly flanks undertail, chestnut tail with black tips. Slender BLACK bill, brown eyes, pinkish-brown legs and long rail toes. Not heavily white-spotted or black-bellied.",
+      "standing on a little Madagascar montane wetland sedge patch, all toes visible",
+      "https://www.oiseaux-birds.com/card-slender-billed-flufftail.html"
+    ],
+    [
+      "BN01102",
+      "Upland Sandpiper, Bartramia longicauda, adult. Small DOVE-like head on long slender neck, long YELLOW legs, fairly short straight yellowish bill with dark tip. Brown-black heavily marbled upperparts and folded wings, fine dark streaks neck breast flanks; WHITE central belly vent, pale eye-ring and dark eye, unusually long brown-barred tail. Not a curlew bill.",
+      "standing on an isolated North American prairie grass patch with a few seed heads",
+      "https://en.wikipedia.org/wiki/Upland_sandpiper"
+    ],
+    [
+      "BN08634",
+      "Spot-necked Bulbul, Pycnonotus tympanistrigus (catalog Dutch Barusanbuulbuul), adult. Small dull BROWN upperparts, OLIVE-greenish crown nape mantle, dark brown folded wings olive edged. Whitish cheeks/face with BLACK malar/ear markings, distinct small YELLOW crescent spot below ear-coverts on side of neck. WHITE throat, whitish underparts heavily mottled BROWN across breast, darker brown flanks, yellow-tinged vent. Dark brown bill/legs, yellow-brown eyes. No tall crest or red vent.",
+      "perched on a small Sumatran forest twig with two leaves",
+      "https://avibirds.com/bulbuls-of-asia-pycnonotidae/"
+    ],
+    [
+      "BN05579",
+      "Barusan Cuckoo-Dove, Macropygia modiglianii, adult male NOMINATE of Nias. Slender long-tailed dove, warm rich RUFOUS-brown head neck breast and belly, darker rusty-brown folded wings and upperparts, slightly paler buffy CHIN, dark brown long graduated tail with subtle dark barring. Slight bronze-green neck sheen, slender dark pigeon bill, reddish-pink legs, brown-red iris. No grey fruit-dove head or white wing stripes.",
+      "perched on a small Nias island forest branch with two leaves",
+      "https://repository.si.edu/server/api/core/bitstreams/14123eaa-3681-4573-9ee9-1f4af59b4c5f/content"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN08661",
+      "dutchName": "Barrabandpapegaai",
+      "scientificName": "Pyrilia barrabandi",
+      "role": "primary",
+      "file": "birdnet-v3-BN08661-primary.png",
+      "sha256": "488d099050311e19e272af32619ebd1bca5620453ba19bddc42061115f49f18a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        206,
+        165,
+        1043,
+        1058
+      ],
+      "rightMarginFraction": 0.1683,
+      "topMarginFraction": 0.1316,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08661",
+      "dutchName": "Barrabandpapegaai",
+      "scientificName": "Pyrilia barrabandi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08661-dynamic.png",
+      "sha256": "989f44ddada29fde321ac84d7d15df1efed377d8aa865d9c5ca73d237c56a2e1",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        138,
+        257,
+        880,
+        1345
+      ],
+      "rightMarginFraction": 0.1406,
+      "topMarginFraction": 0.1673,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08071",
+      "dutchName": "Barrabandparkiet",
+      "scientificName": "Polytelis swainsonii",
+      "role": "primary",
+      "file": "birdnet-v3-BN08071-primary.png",
+      "sha256": "06dee78a0356b98e642a410ad4afb2e5e3bab6696281da5d94ead074040b0dd3",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        111,
+        186,
+        1091,
+        1103
+      ],
+      "rightMarginFraction": 0.13,
+      "topMarginFraction": 0.1483,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08071",
+      "dutchName": "Barrabandparkiet",
+      "scientificName": "Polytelis swainsonii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08071-dynamic.png",
+      "sha256": "89ebedd0c77d5236c6f3ecbedc3d17e714efda7fdbea88fd466258696ea97234",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        94,
+        174,
+        857,
+        1454
+      ],
+      "rightMarginFraction": 0.1631,
+      "topMarginFraction": 0.1133,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02535",
+      "dutchName": "Barrancapiewie",
+      "scientificName": "Contopus lugubris",
+      "role": "primary",
+      "file": "birdnet-v3-BN02535-primary.png",
+      "sha256": "9cdd10cadbaa415cd961c1c9e978e6ef6c79c5459b95cc513f0c89f9d419dc81",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        179,
+        168,
+        984,
+        1138
+      ],
+      "rightMarginFraction": 0.2153,
+      "topMarginFraction": 0.134,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02535",
+      "dutchName": "Barrancapiewie",
+      "scientificName": "Contopus lugubris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02535-dynamic.png",
+      "sha256": "f204ff222429902b12ab9e48a97017de2af837ea2d0972982e818c023bf791a3",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        138,
+        258,
+        879,
+        1380
+      ],
+      "rightMarginFraction": 0.1416,
+      "topMarginFraction": 0.168,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01224",
+      "dutchName": "Barrattstruikzanger",
+      "scientificName": "Bradypterus barratti",
+      "role": "primary",
+      "file": "birdnet-v3-BN01224-primary.png",
+      "sha256": "bce59f79d5c2a57db451d6b30b264788ccf3f0b867a47223adb64d4004d149ae",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        89,
+        236,
+        1152,
+        1062
+      ],
+      "rightMarginFraction": 0.0813,
+      "topMarginFraction": 0.1882,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01224",
+      "dutchName": "Barrattstruikzanger",
+      "scientificName": "Bradypterus barratti",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01224-dynamic.png",
+      "sha256": "c960135b3206bc92a981e011d60bdaf2f930c1c7726663ed2654171658835fe9",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        110,
+        258,
+        1047,
+        1129
+      ],
+      "rightMarginFraction": 0.1268,
+      "topMarginFraction": 0.1966,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02829",
+      "dutchName": "Bartlett-tinamoe",
+      "scientificName": "Crypturellus bartletti",
+      "role": "primary",
+      "file": "birdnet-v3-BN02829-primary.png",
+      "sha256": "fa1829fb61900e363255bd54aed06b3437340a702f12dd0c12c518f87f41edd7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        198,
+        162,
+        1040,
+        1141
+      ],
+      "rightMarginFraction": 0.1707,
+      "topMarginFraction": 0.1292,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02829",
+      "dutchName": "Bartlett-tinamoe",
+      "scientificName": "Crypturellus bartletti",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02829-dynamic.png",
+      "sha256": "650678418dd33196542c1e186f996ef10c2daf4c6e3f1f5b65516ea6211357c1",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        78,
+        348,
+        875,
+        1323
+      ],
+      "rightMarginFraction": 0.1455,
+      "topMarginFraction": 0.2266,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04013",
+      "dutchName": "Bartlettdolksteekduif",
+      "scientificName": "Gallicolumba crinigera",
+      "role": "primary",
+      "file": "birdnet-v3-BN04013-primary.png",
+      "sha256": "8262df8f997f998d7cd81cf9cc3caead2fd9b9afe99f49a56cbb230c5324fff3",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        119,
+        176,
+        1081,
+        1095
+      ],
+      "rightMarginFraction": 0.138,
+      "topMarginFraction": 0.1404,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04013",
+      "dutchName": "Bartlettdolksteekduif",
+      "scientificName": "Gallicolumba crinigera",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04013-dynamic.png",
+      "sha256": "3ea570124050bd887a9d8286007eba7748aeec4b65c2bdebea32824f64d22e14",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        73,
+        304,
+        1001,
+        1275
+      ],
+      "rightMarginFraction": 0.0783,
+      "topMarginFraction": 0.2099,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09038",
+      "dutchName": "Bartlettral",
+      "scientificName": "Sarothrura watersi",
+      "role": "primary",
+      "file": "birdnet-v3-BN09038-primary.png",
+      "sha256": "d671c4595be86e07b30c241efe89faf90bd62f75c2c5f4a1bb9aa53d93997724",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        185,
+        226,
+        1083,
+        1088
+      ],
+      "rightMarginFraction": 0.1364,
+      "topMarginFraction": 0.1802,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09038",
+      "dutchName": "Bartlettral",
+      "scientificName": "Sarothrura watersi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09038-dynamic.png",
+      "sha256": "5fcc4904be2358284b6bb81e5a58b01f8ac28f15beb28c42edbb52e6ab688a0c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        43,
+        320,
+        896,
+        1302
+      ],
+      "rightMarginFraction": 0.125,
+      "topMarginFraction": 0.2083,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01102",
+      "dutchName": "Bartrams ruiter",
+      "scientificName": "Bartramia longicauda",
+      "role": "primary",
+      "file": "birdnet-v3-BN01102-primary.png",
+      "sha256": "748728fc2ff42f034af40df2a68bff8e2805504a661d827eb5782cac236c6b4a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        89,
+        148,
+        1067,
+        1130
+      ],
+      "rightMarginFraction": 0.1491,
+      "topMarginFraction": 0.118,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01102",
+      "dutchName": "Bartrams ruiter",
+      "scientificName": "Bartramia longicauda",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01102-dynamic.png",
+      "sha256": "ee56fc0a15469f953dd3a66ffb254631f2c02e2e994c65c3a94da14766b133a4",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        100,
+        223,
+        945,
+        1251
+      ],
+      "rightMarginFraction": 0.1298,
+      "topMarginFraction": 0.154,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08634",
+      "dutchName": "Barusanbuulbuul",
+      "scientificName": "Pycnonotus tympanistrigus",
+      "role": "primary",
+      "file": "birdnet-v3-BN08634-primary.png",
+      "sha256": "76ea6a6f0b70ccae856f51a9fd175e3bf05d1366af4f4206e31115cc0ae3bfb8",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        115,
+        242,
+        1120,
+        1089
+      ],
+      "rightMarginFraction": 0.1069,
+      "topMarginFraction": 0.193,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08634",
+      "dutchName": "Barusanbuulbuul",
+      "scientificName": "Pycnonotus tympanistrigus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08634-dynamic.png",
+      "sha256": "629e1770147a0f742b17730958244c9476779205b471dd2af4adddae31075b03",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        89,
+        227,
+        983,
+        1298
+      ],
+      "rightMarginFraction": 0.0948,
+      "topMarginFraction": 0.1568,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05579",
+      "dutchName": "Barusankoekoeksduif",
+      "scientificName": "Macropygia modiglianii",
+      "role": "primary",
+      "file": "birdnet-v3-BN05579-primary.png",
+      "sha256": "cc180fda8621b196d20075a0fa0b154008da8d714d62198af08c513036b95e7c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        101,
+        300,
+        1201,
+        1112
+      ],
+      "rightMarginFraction": 0.0423,
+      "topMarginFraction": 0.2392,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05579",
+      "dutchName": "Barusankoekoeksduif",
+      "scientificName": "Macropygia modiglianii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05579-dynamic.png",
+      "sha256": "c029e20079e57d658ca64def8950209381253d0c80f02f5405c37cbab0b22563",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        114,
+        250,
+        941,
+        1422
+      ],
+      "rightMarginFraction": 0.0811,
+      "topMarginFraction": 0.1628,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
