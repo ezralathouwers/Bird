@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN07973",
+      "birdnetID": "BN07973",
+      "scientificName": "Poecilostreptus cabanisi",
+      "dutchName": "Azuurstuittangare",
+      "englishName": "Azure-rumped Tanager",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-62E26A11",
+      "ebirdCode": "azrtan1",
+      "aliases": [
+        "Calliste cabanisi|Tangara cabanisi"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8730,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Azure-rumped_tanager"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03701",
+      "birdnetID": "BN03701",
+      "scientificName": "Eumyias thalassinus",
+      "dutchName": "Azuurvliegenvanger",
+      "englishName": "Verditer Flycatcher",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-1DF0E856",
+      "ebirdCode": "verfly4",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4102,
+      "referenceURLs": [
+        "https://avifauna.hkbws.org.hk/species/0400/048800"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09255",
+      "birdnetID": "BN09255",
+      "scientificName": "Setophaga cerulea",
+      "dutchName": "Azuurzanger",
+      "englishName": "Cerulean Warbler",
+      "family": "Parulidae",
+      "familyEnglish": "New World Warblers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-D00EC2C9",
+      "ebirdCode": "cerwar",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10013,
+      "referenceURLs": [
+        "https://mdc.mo.gov/discover-nature/field-guide/cerulean-warbler"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06802",
+      "birdnetID": "BN06802",
+      "scientificName": "Oreonympha nobilis",
+      "dutchName": "Baardbergnimf",
+      "englishName": "Bearded Mountaineer",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-C03BAEB7",
+      "ebirdCode": "beamou1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7486,
+      "referenceURLs": [
+        "https://www.c82.net/hummingbirds/bird/oreonympha-nobilis"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05876",
+      "birdnetID": "BN05876",
+      "scientificName": "Melocichla mentalis",
+      "dutchName": "Baardgrasvogel",
+      "englishName": "Moustached Grass Warbler",
+      "family": "Macrosphenidae",
+      "familyEnglish": "African Longbills, Crombecs, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-1478AA79",
+      "ebirdCode": "mogwar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6458,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Moustached_Grass_Warbler"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04914",
+      "birdnetID": "BN04914",
+      "scientificName": "Indicator exilis",
+      "dutchName": "Baardhoningspeurder",
+      "englishName": "Least Honeyguide",
+      "family": "Indicatoridae",
+      "familyEnglish": "Honeyguides",
+      "order": "Piciformes",
+      "avibaseID": "avibase-BFF3AA65",
+      "ebirdCode": "leahon2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5419,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Least_Honeyguide"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03160",
+      "birdnetID": "BN03160",
+      "scientificName": "Dicaeum annae",
+      "dutchName": "Baardhoningvogel",
+      "englishName": "Golden-rumped Flowerpecker",
+      "family": "Dicaeidae",
+      "familyEnglish": "Flowerpeckers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-6D0266CC",
+      "ebirdCode": "gorflo1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://api.pageplace.de/preview/DT0400.9781408135679_A23937746/preview-9781408135679_A23937746.pdf"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08192",
+      "birdnetID": "BN08192",
+      "scientificName": "Procnias averano",
+      "dutchName": "Baardklokvogel",
+      "englishName": "Bearded Bellbird",
+      "family": "Cotingidae",
+      "familyEnglish": "Cotingas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C5682CE4",
+      "ebirdCode": "beabel1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8951,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Bearded_bellbird"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05982",
+      "birdnetID": "BN05982",
+      "scientificName": "Microdynamis parva",
+      "dutchName": "Baardkoekoek",
+      "englishName": "Dwarf Koel",
+      "family": "Cuculidae",
+      "familyEnglish": "Cuckoos",
+      "order": "Cuculiformes",
+      "avibaseID": "avibase-FADB9F50",
+      "ebirdCode": "dwakoe1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6560,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Dwarf_Koel"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04829",
+      "birdnetID": "BN04829",
+      "scientificName": "Ianthocincla cineracea",
+      "dutchName": "Baardlijstergaai",
+      "englishName": "Moustached Laughingthrush",
+      "family": "Leiothrichidae",
+      "familyEnglish": "Laughingthrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-01F5F4C6",
+      "ebirdCode": "moulau1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4485,
+      "referenceURLs": [
+        "https://en.wikisource.org/wiki/The_Fauna_of_British_India%2C_including_Ceylon_and_Burma/Birds/Order_Passeres/Family_Timaliid%C3%A6/Subfamily_Timaliin%C3%A6/Genus_Ianthocincla"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN07973",
+      "Adult Poecilostreptus cabanisi Azure-rumped Tanager. Mostly pale BLUE body and underparts, purplish BLUE crown, dark black lores and lower ear-coverts, distinctive BLACK spots across chest. Folded wings and tail dark blue-black with blue feather edges, vivid azure rump. Thick short black bill, dark brown eyes, grey feet. No orange breast or solid black belly.",
+      "perched on short cloudforest fruiting twig with two small berries",
+      "https://en.wikipedia.org/wiki/Azure-rumped_tanager"
+    ],
+    [
+      "BN03701",
+      "Adult male nominate Eumyias thalassinus Verditer Flycatcher. Entirely greenish TURQUOISE BLUE head throat breast belly and rump, brighter forehead and throat, darker slate-blue folded flight feathers and tail. BLACK lores and small black eye patch, slender black bill, brown eyes, black feet. No orange or white belly.",
+      "perched upright on short Himalayan broadleaf twig with one leaf",
+      "https://avifauna.hkbws.org.hk/species/0400/048800"
+    ],
+    [
+      "BN09255",
+      "Adult breeding male Setophaga cerulea Cerulean Warbler. Sky BLUE crown back with fine dark streaks, WHITE throat belly, narrow dark BLUE-BLACK breast necklace and dark flank streaks. Two clear WHITE wing bars across naturally folded dark blue wings, white tail markings, thin pointed black bill and dark eyes, dark feet. No black throat.",
+      "perched on short deciduous woodland twig with two fresh leaves",
+      "https://mdc.mo.gov/discover-nature/field-guide/cerulean-warbler"
+    ],
+    [
+      "BN06802",
+      "Adult male nominate Oreonympha nobilis Bearded Mountaineer. Large long-tailed hummingbird, bronzy-BROWN back folded wings and central tail. BLUE crown with black central stripe, black cheeks and sides throat, narrow iridescent beard green nearest bill grading PURPLE lower. White-grey sides neck breast, grey-buff mottled belly. Deeply forked long tail with conspicuous WHITE outer feathers dark bronze inner tips. Straight black bill dark eyes black feet. Both wings fully folded.",
+      "perched on short Andean scrub twig with one small red flower, entire tail visible",
+      "https://www.c82.net/hummingbirds/bird/oreonympha-nobilis"
+    ],
+    [
+      "BN05876",
+      "Adult nominate Melocichla mentalis Moustached Grass Warbler. Large plain olive-BROWN warbler, slightly rufous forehead rump, broad rounded dark brown tail. WHITE eyebrow face chin throat, narrow black line below eye and distinct BLACK malar stripe separated by white moustachial area. Plain warm buff-white breast belly, olive-brown flanks, unstreaked back. Brown eyes, dark horn bill pale lower base, pink-brown legs.",
+      "clinging naturally between two short strong rank grass stems, two folded wings",
+      "https://www.birdforum.net/opus/Moustached_Grass_Warbler"
+    ],
+    [
+      "BN04914",
+      "Adult nominate Indicator exilis Least Honeyguide. Small sturdy bird dark olive-BROWN upperparts, yellow-green edges folded wing feathers, dark olive-GREY face, small WHITE loral spot, BLACK malar stripe. Light grey-olive breast, paler belly, fine sharp dark streaks on flanks. Short thick grey horn bill, dark brown eyes and grey feet, short tail pale outer feathers. No red cap.",
+      "perched on short African forest twig with one small leaf",
+      "https://www.birdforum.net/opus/Least_Honeyguide"
+    ],
+    [
+      "BN03160",
+      "Adult male Dicaeum annae Golden-rumped Flowerpecker. Tiny compact short-tailed flowerpecker, OLIVE GREEN head back folded wings, bright GOLDEN YELLOW rump. WHITE throat and white malar stripe beside dark olive cheek, yellowish underparts streaked olive-GREY. Short stout dark grey bill, dark eyes and grey feet. No red crown or orange belly.",
+      "perched on slender Lesser Sunda twig with two tiny berries",
+      "https://api.pageplace.de/preview/DT0400.9781408135679_A23937746/preview-9781408135679_A23937746.pdf"
+    ],
+    [
+      "BN08192",
+      "Adult male Procnias averano Bearded Bellbird. Stout broadheaded cotinga, warm chestnut BROWN head and upper neck, WHITE/grey-white body belly and back, BLACK folded wings with white mottling/edges. Several thin black UNFEATHERED stringy wattles hang from chin/throat as beard. Broad black bill slightly hooked tip, dark eyes and grey-black legs. No horn above bill, no third wing.",
+      "perched on short tropical fruiting branch, throat beard visible with bill closed",
+      "https://en.wikipedia.org/wiki/Bearded_bellbird"
+    ],
+    [
+      "BN05982",
+      "Adult male nominate Microdynamis parva Dwarf Koel. Small cuckoo, BROWN upperparts and naturally folded wings, glossy BLACK crown and broad black MALAR streak, WHITE stripe below eye/cheek. Rich BUFF throat breast grading buff-white belly, brown medium-long tail. RED iris, short curved BLACK bill, dark grey zygodactyl feet. No all-black male body or barred juvenile belly.",
+      "perched on short New Guinea forest fruiting twig with one tiny fruit",
+      "https://www.birdforum.net/opus/Dwarf_Koel"
+    ],
+    [
+      "BN04829",
+      "Adult nominate Ianthocincla cineracea Moustached Laughingthrush. BLACK forehead crown nape; dull WHITE lores broad eyebrow ear coverts below eye, black narrow line over ear coverts and broad BLACK moustachial streak. Olive-ASHY back folded wings and tail, flight feathers and tail with BLACK subterminal bands and WHITE tips. Pale buff throat fine black shaft streaks, buff belly whitish centre, olive flanks. Pale yellow-orange iris, horn-brown bill paler lower mandible, dull fleshy legs.",
+      "standing on tiny montane forest leaf patch beside short bamboo fragment",
+      "https://en.wikisource.org/wiki/The_Fauna_of_British_India%2C_including_Ceylon_and_Burma/Birds/Order_Passeres/Family_Timaliid%C3%A6/Subfamily_Timaliin%C3%A6/Genus_Ianthocincla"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN07973",
+      "dutchName": "Azuurstuittangare",
+      "scientificName": "Poecilostreptus cabanisi",
+      "role": "primary",
+      "file": "birdnet-v3-BN07973-primary.png",
+      "sha256": "696598b7d5e9cf522bde5aaccb9ad649cc1944cc293d62086f054c0a57a18975",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        91,
+        243,
+        1160,
+        1087
+      ],
+      "rightMarginFraction": 0.075,
+      "topMarginFraction": 0.1938,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07973",
+      "dutchName": "Azuurstuittangare",
+      "scientificName": "Poecilostreptus cabanisi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07973-dynamic.png",
+      "sha256": "3547d62a48f0f6a69bb67766d5428c246226c59f70beb31f68495b01e53b9abc",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        78,
+        310,
+        928,
+        1317
+      ],
+      "rightMarginFraction": 0.0938,
+      "topMarginFraction": 0.2018,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03701",
+      "dutchName": "Azuurvliegenvanger",
+      "scientificName": "Eumyias thalassinus",
+      "role": "primary",
+      "file": "birdnet-v3-BN03701-primary.png",
+      "sha256": "5029c0b4d8a3ae241ba709634c906e862047921675efda8096ba3f39ba55db5e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        82,
+        165,
+        1163,
+        1134
+      ],
+      "rightMarginFraction": 0.0726,
+      "topMarginFraction": 0.1316,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03701",
+      "dutchName": "Azuurvliegenvanger",
+      "scientificName": "Eumyias thalassinus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03701-dynamic.png",
+      "sha256": "0a6d808cd86cce1a5172a465de26d3f478d40d5e6a9d4584677f375fb50f50ac",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        91,
+        261,
+        868,
+        1348
+      ],
+      "rightMarginFraction": 0.1523,
+      "topMarginFraction": 0.1699,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09255",
+      "dutchName": "Azuurzanger",
+      "scientificName": "Setophaga cerulea",
+      "role": "primary",
+      "file": "birdnet-v3-BN09255-primary.png",
+      "sha256": "9ce4141e055b7a854d3c410eb12a1b2ac40419ed833df583ef1f0dd40f4bd034",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        69,
+        286,
+        1195,
+        1063
+      ],
+      "rightMarginFraction": 0.047,
+      "topMarginFraction": 0.2281,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09255",
+      "dutchName": "Azuurzanger",
+      "scientificName": "Setophaga cerulea",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09255-dynamic.png",
+      "sha256": "21b2f0c50179f4c38179dbf2d39a7d3067d9a540c8e7ef54f8f6244445a25ccc",
+      "width": 1105,
+      "height": 1424,
+      "alphaBoundsAt8": [
+        88,
+        323,
+        1018,
+        1248
+      ],
+      "rightMarginFraction": 0.0787,
+      "topMarginFraction": 0.2268,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06802",
+      "dutchName": "Baardbergnimf",
+      "scientificName": "Oreonympha nobilis",
+      "role": "primary",
+      "file": "birdnet-v3-BN06802-primary.png",
+      "sha256": "6b5776c0ef9c3fa0000a249406eba854c0783c90b552041265cb0b749e217b13",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        147,
+        136,
+        1105,
+        1186
+      ],
+      "rightMarginFraction": 0.1188,
+      "topMarginFraction": 0.1085,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06802",
+      "dutchName": "Baardbergnimf",
+      "scientificName": "Oreonympha nobilis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06802-dynamic.png",
+      "sha256": "566cc79b97c64cb0ebf38ee7a1d447dff3b61dcb3f41cd4d9248a23edbd69c01",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        84,
+        148,
+        949,
+        1433
+      ],
+      "rightMarginFraction": 0.0732,
+      "topMarginFraction": 0.0964,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05876",
+      "dutchName": "Baardgrasvogel",
+      "scientificName": "Melocichla mentalis",
+      "role": "primary",
+      "file": "birdnet-v3-BN05876-primary.png",
+      "sha256": "d829a82890ce5bdfc88dc98c9d34b8cd7f97b249c944b56a1bfdf082c28d1408",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        55,
+        224,
+        1188,
+        1100
+      ],
+      "rightMarginFraction": 0.0526,
+      "topMarginFraction": 0.1786,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05876",
+      "dutchName": "Baardgrasvogel",
+      "scientificName": "Melocichla mentalis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05876-dynamic.png",
+      "sha256": "18c58f5062ddd2d23b778e30a95ac772f70f305c6cf7d5679eed6d57def484a9",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        49,
+        230,
+        953,
+        1328
+      ],
+      "rightMarginFraction": 0.1225,
+      "topMarginFraction": 0.1588,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04914",
+      "dutchName": "Baardhoningspeurder",
+      "scientificName": "Indicator exilis",
+      "role": "primary",
+      "file": "birdnet-v3-BN04914-primary.png",
+      "sha256": "a9e798921952f4591f5c7bcb45bfab5af1335cf1f289f597812c338c5928656f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        80,
+        236,
+        1079,
+        1063
+      ],
+      "rightMarginFraction": 0.1396,
+      "topMarginFraction": 0.1882,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04914",
+      "dutchName": "Baardhoningspeurder",
+      "scientificName": "Indicator exilis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04914-dynamic.png",
+      "sha256": "978762b8b710637c6dec87cfa59f44e0f7c6cd6c8e4522b139fdb7600bd79400",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        147,
+        242,
+        1009,
+        1146
+      ],
+      "rightMarginFraction": 0.1585,
+      "topMarginFraction": 0.1845,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03160",
+      "dutchName": "Baardhoningvogel",
+      "scientificName": "Dicaeum annae",
+      "role": "primary",
+      "file": "birdnet-v3-BN03160-primary.png",
+      "sha256": "8770c638f31f89e8874e7a6efa0706a4100f5d0ca66a32d51fa162e8cc99c3d4",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        137,
+        230,
+        1092,
+        1082
+      ],
+      "rightMarginFraction": 0.1292,
+      "topMarginFraction": 0.1834,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03160",
+      "dutchName": "Baardhoningvogel",
+      "scientificName": "Dicaeum annae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03160-dynamic.png",
+      "sha256": "25a0034980645e9c6476356c24188523db460718f719c24561b0ac6b88e3fb8f",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        117,
+        361,
+        949,
+        1327
+      ],
+      "rightMarginFraction": 0.0732,
+      "topMarginFraction": 0.235,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08192",
+      "dutchName": "Baardklokvogel",
+      "scientificName": "Procnias averano",
+      "role": "primary",
+      "file": "birdnet-v3-BN08192-primary.png",
+      "sha256": "0ea68a7c26688f86160215754a002cbd96136b56fb0ea6ed98c2a1963d400757",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        110,
+        146,
+        1133,
+        1138
+      ],
+      "rightMarginFraction": 0.0965,
+      "topMarginFraction": 0.1164,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08192",
+      "dutchName": "Baardklokvogel",
+      "scientificName": "Procnias averano",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08192-dynamic.png",
+      "sha256": "35f9b52e04cc39ebd838098550879381b5982dd0577b0d0aafdf68165a90d1ab",
+      "width": 1124,
+      "height": 1399,
+      "alphaBoundsAt8": [
+        129,
+        212,
+        896,
+        1322
+      ],
+      "rightMarginFraction": 0.2028,
+      "topMarginFraction": 0.1515,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05982",
+      "dutchName": "Baardkoekoek",
+      "scientificName": "Microdynamis parva",
+      "role": "primary",
+      "file": "birdnet-v3-BN05982-primary.png",
+      "sha256": "708b643b2caaf9dcb6b8ccd3da9ce69913de8f5e30818deecdcfcd3e60a5b149",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        78,
+        222,
+        1134,
+        1069
+      ],
+      "rightMarginFraction": 0.0957,
+      "topMarginFraction": 0.177,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05982",
+      "dutchName": "Baardkoekoek",
+      "scientificName": "Microdynamis parva",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05982-dynamic.png",
+      "sha256": "8edaae074b4d9219c76b0e6eceb0f30f45455fd118b93fe86a81ccf388c96c6d",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        99,
+        249,
+        972,
+        1350
+      ],
+      "rightMarginFraction": 0.105,
+      "topMarginFraction": 0.172,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04829",
+      "dutchName": "Baardlijstergaai",
+      "scientificName": "Ianthocincla cineracea",
+      "role": "primary",
+      "file": "birdnet-v3-BN04829-primary.png",
+      "sha256": "4cc256f36843ee637ef9eb8f425f084b34260dd1b95e5c46f50958bcd9f9b162",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        99,
+        240,
+        1167,
+        1060
+      ],
+      "rightMarginFraction": 0.0694,
+      "topMarginFraction": 0.1914,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04829",
+      "dutchName": "Baardlijstergaai",
+      "scientificName": "Ianthocincla cineracea",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04829-dynamic.png",
+      "sha256": "34012bfee58f3355bb3a1502d4ba59e5355ba39ddd499a591885b74a4b62cf41",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        86,
+        266,
+        1114,
+        1188
+      ],
+      "rightMarginFraction": 0.0709,
+      "topMarginFraction": 0.2027,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
