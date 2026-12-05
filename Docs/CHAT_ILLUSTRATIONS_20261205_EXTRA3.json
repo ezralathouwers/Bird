@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN05885",
+      "birdnetID": "BN05885",
+      "scientificName": "Melopyrrha violacea",
+      "dutchName": "Bahamadikbekje",
+      "englishName": "Greater Antillean Bullfinch",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-CAE909E3",
+      "ebirdCode": "grabul1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6464,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Greater_Antillean_Bullfinch"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10574",
+      "birdnetID": "BN10574",
+      "scientificName": "Tyrannus caudifasciatus",
+      "dutchName": "Bahamakoningstiran",
+      "englishName": "Loggerhead Kingbird",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-7E0CD776",
+      "ebirdCode": "logkin",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11243,
+      "referenceURLs": [
+        "https://www.audubon.org/field-guide/bird/loggerhead-kingbird"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04169",
+      "birdnetID": "BN04169",
+      "scientificName": "Geothlypis rostrata",
+      "dutchName": "Bahamamaskerzanger",
+      "englishName": "Bahama Yellowthroat",
+      "family": "Parulidae",
+      "familyEnglish": "New World Warblers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B9A6C6E7",
+      "ebirdCode": "bahyel1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4597,
+      "referenceURLs": [
+        "https://birdforum.net/opus/Bahama_Yellowthroat"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05765",
+      "birdnetID": "BN05765",
+      "scientificName": "Melanerpes superciliaris",
+      "dutchName": "Bahamaspecht",
+      "englishName": "West Indian Woodpecker",
+      "family": "Picidae",
+      "familyEnglish": "Woodpeckers",
+      "order": "Piciformes",
+      "avibaseID": "avibase-0B09B2B5",
+      "ebirdCode": "weiwoo1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6365,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/West_Indian_woodpecker"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06029",
+      "birdnetID": "BN06029",
+      "scientificName": "Mimus gundlachii",
+      "dutchName": "Bahamaspotlijster",
+      "englishName": "Bahama Mockingbird",
+      "family": "Mimidae",
+      "familyEnglish": "Mockingbirds and Thrashers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-38C451EA",
+      "ebirdCode": "bahmoc",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6611,
+      "referenceURLs": [
+        "https://www.sdakotabirds.com/species/bahama_mockingbird_info.htm"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04867",
+      "birdnetID": "BN04867",
+      "scientificName": "Icterus northropi",
+      "dutchName": "Bahamatroepiaal",
+      "englishName": "Bahama Oriole",
+      "family": "Icteridae",
+      "familyEnglish": "New World Blackbirds, Troupials, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C70AA182",
+      "ebirdCode": "graori3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5365,
+      "referenceURLs": [
+        "https://doi.org/10.2305/IUCN.UK.2021-3.RLTS.T22736369A197193663.en"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09262",
+      "birdnetID": "BN09262",
+      "scientificName": "Setophaga flavescens",
+      "dutchName": "Bahamazanger",
+      "englishName": "Bahama Warbler",
+      "family": "Parulidae",
+      "familyEnglish": "New World Warblers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-25333CB5",
+      "ebirdCode": "yetwar3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10020,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Bahama_Warbler"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09829",
+      "birdnetID": "BN09829",
+      "scientificName": "Tachycineta cyaneoviridis",
+      "dutchName": "Bahamazwaluw",
+      "englishName": "Bahama Swallow",
+      "family": "Hirundinidae",
+      "familyEnglish": "Swallows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-EB65944A",
+      "ebirdCode": "bahswa",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10547,
+      "referenceURLs": [
+        "https://birdforum.net/opus/Bahama_Swallow"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09587",
+      "birdnetID": "BN09587",
+      "scientificName": "Stigmatura bahiae",
+      "dutchName": "Bahiakwikstaarttiran",
+      "englishName": "Bahia Wagtail-Tyrant",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-99C6BEEA",
+      "ebirdCode": "leswat2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10342,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Bahia_wagtail-tyrant"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07570",
+      "birdnetID": "BN07570",
+      "scientificName": "Phylloscartes beckeri",
+      "dutchName": "Bahialooftiran",
+      "englishName": "Bahia Tyrannulet",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-F6C138EF",
+      "ebirdCode": "bahtyr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8262,
+      "referenceURLs": [
+        "https://birdforum.net/opus/Bahia_Tyrannulet"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN05885",
+      "Melopyrrha violacea adult male, nominate Bahamas form: compact strong huge conical black bill; plumage otherwise deep black with small reddish-orange eyebrow, reddish-orange throat patch and undertail-coverts. No red crown, no red breast or wing patch. Black legs.",
+      "short leafy fruiting twig",
+      "https://www.birdforum.net/opus/Greater_Antillean_Bullfinch"
+    ],
+    [
+      "BN10574",
+      "Tyrannus caudifasciatus adult: large chunky head black crown and heavy broad black flycatcher bill, charcoal grey-brown back and folded wings, white throat and underparts with grey upper breast shading, black squared tail with crisp white terminal band. Not yellow-bellied.",
+      "short dry tropical woodland branch with two leaves",
+      "https://www.audubon.org/field-guide/bird/loggerhead-kingbird"
+    ],
+    [
+      "BN04169",
+      "Geothlypis rostrata adult male: robust large-billed yellowthroat, olive green back and wings; broad black face mask bordered above by grey forecrown/crown, yellow throat breast and underparts fading paler belly. Black bill, pink-brown legs. No huge white eyebrow or blue body.",
+      "short low scrub twig with a few small leaves",
+      "https://birdforum.net/opus/Bahama_Yellowthroat"
+    ],
+    [
+      "BN05765",
+      "Melanerpes superciliaris adult male nominate: red crown nape hindneck, narrow black supercilium extending toward red nape; otherwise buff-white face and throat. Black and buff-white barred back and folded wings, grey-buff chest, orange-red small belly patch, barred white flanks. Black chisel bill, reddish brown iris, olive-grey zygodactyl feet. No red entire breast.",
+      "short dead palm trunk fragment ending naturally within frame",
+      "https://en.wikipedia.org/wiki/West_Indian_woodpecker"
+    ],
+    [
+      "BN06029",
+      "Mimus gundlachii adult: large long-tailed mockingbird, grey-brown above with pale back streaks, white chin and pale grey-buff underside, strong dark elongated flank streaks and a narrow dark throat/malar stripe; subdued pale eyebrow, slightly downcurved black bill. Long dark tail with narrow pale tips, grey legs. No large white wing patch or broad white outer-tail panels.",
+      "short coastal scrub branch with small berries",
+      "https://www.sdakotabirds.com/species/bahama_mockingbird_info.htm"
+    ],
+    [
+      "BN04867",
+      "Icterus northropi adult male: slender black oriole with gently decurved black bill, basal lower mandible blue-grey. Black head throat upper breast back wings and tail, lemon-YELLOW lower breast belly thighs rump lower back and undertail. Tiny white tips/fringes to dark flight feathers, not massive white panel. Dark iris blue-grey legs; yellow not orange, no yellow head.",
+      "short palm stem with a small naturally ending frond",
+      "https://doi.org/10.2305/IUCN.UK.2021-3.RLTS.T22736369A197193663.en"
+    ],
+    [
+      "BN09262",
+      "Setophaga flavescens adult: grey unstriped crown and back, black and white face pattern with narrow pale yellow superciliary line, yellow throat and belly fading to white lower belly, bold black flank streaks. Dark folded wings with pale wingbars, unusually slender long pointed black bill and relatively long legs/tail. Not a solid yellow warbler.",
+      "short Caribbean pine twig with small needle cluster",
+      "https://www.birdforum.net/opus/Bahama_Warbler"
+    ],
+    [
+      "BN09829",
+      "Tachycineta cyaneoviridis adult: small streamlined swallow with dark glossy blue-green crown and upperparts, steel blue folded wings, immaculate WHITE chin throat and all underparts, deeply forked dark tail. Black tiny bill feet legs. No chestnut forehead or throat. Both wings folded along lateral body, never above/below body.",
+      "slender twig with a tiny pine needle cluster",
+      "https://birdforum.net/opus/Bahama_Swallow"
+    ],
+    [
+      "BN09587",
+      "Stigmatura bahiae adult: small slim long-tailed tyrant, warm brownish crown and back, thin pale yellow eyebrow, dark eyeline on pale yellow face. Dusky wings with broad WHITE edging creating clear white closed-wing patch. Long dark tail with large white ovals at outer feather tips, pale yellow-white basal outer-tail band. Medium yellow throat and underbody slightly grey-olive upper breast. Black bill feet, brown iris. Not a wagtail with white belly.",
+      "short caatinga twig with sparse little leaves; tail gently cocked but no spread wings",
+      "https://en.wikipedia.org/wiki/Bahia_wagtail-tyrant"
+    ],
+    [
+      "BN07570",
+      "Phylloscartes beckeri adult: tiny slender tyrannulet olive green above with faint grey central crown, narrow BUFF eyering and supraloral stripe, short creamy eyebrow behind eye. Whitish-yellow throat chest, pale yellow central belly olive sides, two yellowish wing bars and green flight feather fringes. Small dark bill legs, proportionate long tail. No bold black mask or bright yellow whole head.",
+      "thin moist montane forest twig with two small leaves",
+      "https://birdforum.net/opus/Bahia_Tyrannulet"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN05885",
+      "dutchName": "Bahamadikbekje",
+      "scientificName": "Melopyrrha violacea",
+      "role": "primary",
+      "file": "birdnet-v3-BN05885-primary.png",
+      "sha256": "7a82305224fe019ae880ae284bcaf830cacae44130323c664becda77a31447af",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        80,
+        223,
+        1083,
+        1093
+      ],
+      "rightMarginFraction": 0.1364,
+      "topMarginFraction": 0.1778,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05885",
+      "dutchName": "Bahamadikbekje",
+      "scientificName": "Melopyrrha violacea",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05885-dynamic.png",
+      "sha256": "74712e3f9b8abb4c0d7debc73cf0c0c540220269c11d8b5dcb991be3e3929499",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        60,
+        212,
+        1083,
+        1215
+      ],
+      "rightMarginFraction": 0.0967,
+      "topMarginFraction": 0.1616,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10574",
+      "dutchName": "Bahamakoningstiran",
+      "scientificName": "Tyrannus caudifasciatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10574-primary.png",
+      "sha256": "6f011364a11cf8450a6dcfec5884dfea67fe6816210db15266ef4895cbd77062",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        125,
+        219,
+        1127,
+        1108
+      ],
+      "rightMarginFraction": 0.1013,
+      "topMarginFraction": 0.1746,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10574",
+      "dutchName": "Bahamakoningstiran",
+      "scientificName": "Tyrannus caudifasciatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10574-dynamic.png",
+      "sha256": "dad8c491b8cbdef0ddd7c084b3050e254820dcb644911562257e45c9b91e3a80",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        64,
+        314,
+        966,
+        1328
+      ],
+      "rightMarginFraction": 0.0566,
+      "topMarginFraction": 0.2044,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04169",
+      "dutchName": "Bahamamaskerzanger",
+      "scientificName": "Geothlypis rostrata",
+      "role": "primary",
+      "file": "birdnet-v3-BN04169-primary.png",
+      "sha256": "fd8bd9d6e1a37660c37d9a6dec364221c37bc2edb4e00559ed1cf1c26bbe7aa1",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        68,
+        253,
+        1137,
+        1063
+      ],
+      "rightMarginFraction": 0.0933,
+      "topMarginFraction": 0.2018,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04169",
+      "dutchName": "Bahamamaskerzanger",
+      "scientificName": "Geothlypis rostrata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04169-dynamic.png",
+      "sha256": "7a1b288e3447b080cf4f70447b289f56159e7c8e6364b12905b95c3d8a458b69",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        88,
+        218,
+        1088,
+        1207
+      ],
+      "rightMarginFraction": 0.0926,
+      "topMarginFraction": 0.1662,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05765",
+      "dutchName": "Bahamaspecht",
+      "scientificName": "Melanerpes superciliaris",
+      "role": "primary",
+      "file": "birdnet-v3-BN05765-primary.png",
+      "sha256": "015aa356203d0d7601fe92ae7614dd12729da66b7aac9d539f68ea6cdcf25cb2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        180,
+        132,
+        1093,
+        1171
+      ],
+      "rightMarginFraction": 0.1284,
+      "topMarginFraction": 0.1053,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05765",
+      "dutchName": "Bahamaspecht",
+      "scientificName": "Melanerpes superciliaris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05765-dynamic.png",
+      "sha256": "2a58f74c3e2f4da80d2375d3d2eaa5608e65ed2eede72a3718edc9cf71ee8146",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        177,
+        159,
+        834,
+        1464
+      ],
+      "rightMarginFraction": 0.1855,
+      "topMarginFraction": 0.1035,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06029",
+      "dutchName": "Bahamaspotlijster",
+      "scientificName": "Mimus gundlachii",
+      "role": "primary",
+      "file": "birdnet-v3-BN06029-primary.png",
+      "sha256": "700ab8ec35c0110bf4d63dac0a79fe5ddc2286650f9c7c1707370f2a310c0c9f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        75,
+        245,
+        1179,
+        1060
+      ],
+      "rightMarginFraction": 0.0598,
+      "topMarginFraction": 0.1954,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06029",
+      "dutchName": "Bahamaspotlijster",
+      "scientificName": "Mimus gundlachii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06029-dynamic.png",
+      "sha256": "a08daf2edb1c48497d006ebc35ba387efc183395e3086425c66ec4d3f480a6bf",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        46,
+        236,
+        1141,
+        1247
+      ],
+      "rightMarginFraction": 0.0484,
+      "topMarginFraction": 0.1799,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04867",
+      "dutchName": "Bahamatroepiaal",
+      "scientificName": "Icterus northropi",
+      "role": "primary",
+      "file": "birdnet-v3-BN04867-primary.png",
+      "sha256": "34e0a83f0972c61a4c11b6e813051a7dfe569c28fd199f917f0a5b7291fa0806",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        124,
+        243,
+        1155,
+        1057
+      ],
+      "rightMarginFraction": 0.0789,
+      "topMarginFraction": 0.1938,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04867",
+      "dutchName": "Bahamatroepiaal",
+      "scientificName": "Icterus northropi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04867-dynamic.png",
+      "sha256": "df63914286b29210d4208c973f6739de620af01de0356f938fdfe2a1d4729d98",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        102,
+        219,
+        1052,
+        1202
+      ],
+      "rightMarginFraction": 0.1226,
+      "topMarginFraction": 0.1669,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09262",
+      "dutchName": "Bahamazanger",
+      "scientificName": "Setophaga flavescens",
+      "role": "primary",
+      "file": "birdnet-v3-BN09262-primary.png",
+      "sha256": "ec146d3dca408fbfe2e033dbbd677632f2f4b5a67b5bcceb0b401955cb7b1ace",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        73,
+        221,
+        1198,
+        1038
+      ],
+      "rightMarginFraction": 0.0447,
+      "topMarginFraction": 0.1762,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09262",
+      "dutchName": "Bahamazanger",
+      "scientificName": "Setophaga flavescens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09262-dynamic.png",
+      "sha256": "8e7ecee34a8e92bf7a889e9365b303f0a9e114646f7ad3bcd4963dd53e1b436a",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        81,
+        249,
+        1061,
+        1171
+      ],
+      "rightMarginFraction": 0.1151,
+      "topMarginFraction": 0.1898,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09829",
+      "dutchName": "Bahamazwaluw",
+      "scientificName": "Tachycineta cyaneoviridis",
+      "role": "primary",
+      "file": "birdnet-v3-BN09829-primary.png",
+      "sha256": "8b311a871c72459a1841fed6cbbab62ab30128dde1b8dd9ba25de3a96022e446",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        130,
+        259,
+        1147,
+        1090
+      ],
+      "rightMarginFraction": 0.0853,
+      "topMarginFraction": 0.2065,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09829",
+      "dutchName": "Bahamazwaluw",
+      "scientificName": "Tachycineta cyaneoviridis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09829-dynamic.png",
+      "sha256": "eba2acfb7bcdfc3033c84f3e0dfe84fcbeaf0fe368d6b7ef4200ef60dc89fc7f",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        84,
+        263,
+        1050,
+        1267
+      ],
+      "rightMarginFraction": 0.083,
+      "topMarginFraction": 0.1914,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09587",
+      "dutchName": "Bahiakwikstaarttiran",
+      "scientificName": "Stigmatura bahiae",
+      "role": "primary",
+      "file": "birdnet-v3-BN09587-primary.png",
+      "sha256": "360d0cad6b2e48d681f78540f4a710a0872b39544a4be89a8bae25707cf18d47",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        78,
+        229,
+        1173,
+        1082
+      ],
+      "rightMarginFraction": 0.0646,
+      "topMarginFraction": 0.1826,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09587",
+      "dutchName": "Bahiakwikstaarttiran",
+      "scientificName": "Stigmatura bahiae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09587-dynamic.png",
+      "sha256": "9b56441a767b8619c11e692f50fbdb076c3c6b65efa5866b49169153d650fa7c",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        58,
+        307,
+        1012,
+        1225
+      ],
+      "rightMarginFraction": 0.1162,
+      "topMarginFraction": 0.2234,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07570",
+      "dutchName": "Bahialooftiran",
+      "scientificName": "Phylloscartes beckeri",
+      "role": "primary",
+      "file": "birdnet-v3-BN07570-primary.png",
+      "sha256": "1141b6939991c2920ff4fe95da7e881d0a08ba69a48a9d088587842aeeac5e06",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        108,
+        261,
+        1134,
+        1037
+      ],
+      "rightMarginFraction": 0.0957,
+      "topMarginFraction": 0.2081,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07570",
+      "dutchName": "Bahialooftiran",
+      "scientificName": "Phylloscartes beckeri",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07570-dynamic.png",
+      "sha256": "bb2879a0cc5d997d9c4353e58c4330cc21d3e48e7bb4f0119a48858d2661c0e5",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        93,
+        326,
+        1006,
+        1299
+      ],
+      "rightMarginFraction": 0.0737,
+      "topMarginFraction": 0.2251,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
