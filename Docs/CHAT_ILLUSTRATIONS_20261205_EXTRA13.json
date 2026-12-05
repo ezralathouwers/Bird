@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN03848",
+      "birdnetID": "BN03848",
+      "scientificName": "Ficedula basilanica",
+      "dutchName": "Basilanvliegenvanger",
+      "englishName": "Little Slaty Flycatcher",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-F5DB600C",
+      "ebirdCode": "lisfly1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4256,
+      "referenceURLs": [
+        "https://www.birdingphilippines.com/the-uncommon-little-slaty-flycatcher-hd/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00060",
+      "birdnetID": "BN00060",
+      "scientificName": "Acrocephalus griseldis",
+      "dutchName": "Basrakarekiet",
+      "englishName": "Basra Reed Warbler",
+      "family": "Acrocephalidae",
+      "familyEnglish": "Reed Warblers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-0D42A253",
+      "ebirdCode": "barwar2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 90,
+      "referenceURLs": [
+        "https://www.vorstman.com/vogelgids_namo/en/species/basra-reed-warbler.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02328",
+      "birdnetID": "BN02328",
+      "scientificName": "Clanga clanga",
+      "dutchName": "Bastaardarend",
+      "englishName": "Greater Spotted Eagle",
+      "family": "Accipitridae",
+      "familyEnglish": "Kites, Old World Vultures, Eagles, and Hawks",
+      "order": "Accipitriformes",
+      "avibaseID": "avibase-BAC4CA22",
+      "ebirdCode": "grseag1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 851,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Greater_spotted_eagle"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02798",
+      "birdnetID": "BN02798",
+      "scientificName": "Crithagra symonsi",
+      "dutchName": "Basutokanarie",
+      "englishName": "Drakensberg Siskin",
+      "family": "Fringillidae",
+      "familyEnglish": "Finches, Euphonias, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-875794B9",
+      "ebirdCode": "drasis2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3079,
+      "referenceURLs": [
+        "https://vorstman.com/vogelgids_zafr/en/species/drakensberg-siskin.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09982",
+      "birdnetID": "BN09982",
+      "scientificName": "Terathopius ecaudatus",
+      "dutchName": "Bateleur",
+      "englishName": "Bateleur",
+      "family": "Accipitridae",
+      "familyEnglish": "Kites, Old World Vultures, Eagles, and Hawks",
+      "order": "Accipitriformes",
+      "avibaseID": "avibase-6CBD8724",
+      "ebirdCode": "batele1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10682,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Bateleur"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00731",
+      "birdnetID": "BN00731",
+      "scientificName": "Apus batesi",
+      "dutchName": "Batesgierzwaluw",
+      "englishName": "Bates's Swift",
+      "family": "Apodidae",
+      "familyEnglish": "Swifts",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-16A54020",
+      "ebirdCode": "batswi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Bates%27s_swift"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02174",
+      "birdnetID": "BN02174",
+      "scientificName": "Cinnyris batesi",
+      "dutchName": "Bateshoningzuiger",
+      "englishName": "Bates's Sunbird",
+      "family": "Nectariniidae",
+      "familyEnglish": "Spiderhunters and Sunbirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-DD180188",
+      "ebirdCode": "batsun2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2465,
+      "referenceURLs": [
+        "https://vorstman.com/vogelgids_zafr/en/species/batess-sunbird.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01578",
+      "birdnetID": "BN01578",
+      "scientificName": "Caprimulgus batesi",
+      "dutchName": "Batesnachtzwaluw",
+      "englishName": "Bates's Nightjar",
+      "family": "Caprimulgidae",
+      "familyEnglish": "Nightjars and Nighthawks",
+      "order": "Caprimulgiformes",
+      "avibaseID": "avibase-CCA7AB2D",
+      "ebirdCode": "batnig2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1838,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Bates%27s_nightjar"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09991",
+      "birdnetID": "BN09991",
+      "scientificName": "Terpsiphone batesi",
+      "dutchName": "Batespradijsmonarch",
+      "englishName": "Bates's Paradise Flycatcher",
+      "family": "Monarchidae",
+      "familyEnglish": "Monarch Flycatchers, Paradise Flycatchers, and Shrikebills",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-67C09E17",
+      "ebirdCode": "batpaf1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://vorstman.com/vogelgids_zafr/en/species/batess-paradise-flycatcher.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06401",
+      "birdnetID": "BN06401",
+      "scientificName": "Myzomela batjanensis",
+      "dutchName": "Batjandwerghoningeter",
+      "englishName": "Bacan Myzomela",
+      "family": "Meliphagidae",
+      "familyEnglish": "Honeyeaters",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-DA741383",
+      "ebirdCode": "sulmyz3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Bacan_Myzomela"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN03848",
+      "Little Slaty Flycatcher, Ficedula basilanica, adult male nominate. Small SLATY-GREY head back and tail, brownish flight feathers. Short distinct WHITE stripe just BEHIND eye, dark lores; WHITE belly, pale grey throat and breast with grey wash on flanks. Dark slender bill, dark eye, grey feet. No orange breast or blue frontal blaze.",
+      "perched on a short Mindanao understory twig with two small leaves",
+      "https://www.birdingphilippines.com/the-uncommon-little-slaty-flycatcher-hd/"
+    ],
+    [
+      "BN00060",
+      "Basra Reed Warbler, Acrocephalus griseldis, adult. Slim large reed warbler, plain cold OLIVE/GREY-BROWN crown back and long folded wings, not warm rufous rump. Striking WHITE underparts, light grey-buff flanks; narrow distinct WHITE eyebrow to just behind eye, dark lore. Long straight SLENDER bill dark upper mandible pale lower base, grey legs and brown eyes. Fine natural raised crown.",
+      "clinging to a short reed stem with a few narrow leaves in Mesopotamian marsh habitat",
+      "https://www.vorstman.com/vogelgids_namo/en/species/basra-reed-warbler.html"
+    ],
+    [
+      "BN02328",
+      "Greater Spotted Eagle, Clanga clanga, adult typical dark morph. Large robust dark CHOCOLATE-BROWN eagle, slightly lighter brown nape, broad rounded head, dark BROWN iris, yellow cere and black hooked tip. Dark brown wings fully folded, darker tail, legs feathered brown to yellow toes. No juvenile rows of large pale wing spots, no white shoulder patches, no golden nape. Full feet and talons.",
+      "perched on a short wetland tree limb with two leaves",
+      "https://en.wikipedia.org/wiki/Greater_spotted_eagle"
+    ],
+    [
+      "BN02798",
+      "Drakensberg Siskin, Crithagra symonsi, adult MALE. Olive-yellow lightly streaked head, bright YELLOW throat and yellow central underparts dulled on flanks. Light BROWN finely streaked mantle, brown folded wing coverts, BROWN rump and uppertail, pale-edged dark brown flights and tail. Small pale horn conical bill, dark eyes and brown feet. No black cap, no bright yellow rump.",
+      "perched on a small Drakensberg rocky alpine scrub twig with grass seeds",
+      "https://vorstman.com/vogelgids_zafr/en/species/drakensberg-siskin.html"
+    ],
+    [
+      "BN09982",
+      "Bateleur, Terathopius ecaudatus, adult MALE dark morph. Distinctively very SHORT-TAILED eagle, BLACK head neck breast belly, CHESTNUT back and rump, pale GREY shoulders and folded wing coverts with BLACK flight feathers. Bare bright RED cere FACE and red legs/feet, yellowish horn hooked bill black tip, brown iris. Broad black feathered head with short shaggy nape. No long eagle tail.",
+      "perched on a short African savanna dead branch, all talons visible",
+      "https://en.wikipedia.org/wiki/Bateleur"
+    ],
+    [
+      "BN00731",
+      "Bates's Swift, Apus batesi, adult. Tiny slender swift, glossy BLACK/dark sooty plumage, only indistinct PALE throat patch. Deeply FORKED tail held slightly parted, long slender pointed wings folded correctly along body, tiny black bill and tiny clinging feet. No white rump or white belly. Upright natural clinging pose, not passerine standing legs.",
+      "clinging to a small isolated African rainforest bark fragment, both wings folded",
+      "https://en.wikipedia.org/wiki/Bates%27s_swift"
+    ],
+    [
+      "BN02174",
+      "Bates's Sunbird, Cinnyris batesi, adult male. VERY SMALL and entirely non-iridescent: dull OLIVE-GREEN head/back/wings, paler GREY-OLIVE underside with faint yellowish BELLY wash. Short fairly STRAIGHT slender dark bill, short square darker tail with narrow pale tips, dark eyes and legs. Pale yellow pectoral tufts mostly concealed. No metallic head, no red chest, no long curved bill.",
+      "perched on a small Central African mistletoe twig with a tiny flower",
+      "https://vorstman.com/vogelgids_zafr/en/species/batess-sunbird.html"
+    ],
+    [
+      "BN01578",
+      "Bates's Nightjar, Caprimulgus batesi, adult MALE. Large-headed long-tailed DARK BROWN forest nightjar, upperparts and folded wings intricate black BUFF streaks/spots, subtle buff hindneck collar. Whitish THROAT, blackish brown breast speckled BUFF, belly buff-barred. Tiny dark bill, huge dark eyes, rictal bristles, short grey-brown feet. Small white wingtip mark and WHITE tips on outer two tail feathers, not massive white wing patches. Low horizontal resting pose.",
+      "resting lengthwise on a short fallen Congolian rainforest log with two leaves",
+      "https://en.wikipedia.org/wiki/Bates%27s_nightjar"
+    ],
+    [
+      "BN09991",
+      "Bates's Paradise Flycatcher, Terpsiphone batesi, adult MALE. Dark SLATE-GREY head with BLUE gloss, narrow BLUE eye-ring, no prominent crest. BLUE-GREY throat breast belly and GREY undertail. Bright RUFOUS back folded wings and tail, modestly elongated two central rufous tail feathers. Short broad-based bluegrey bill and greyblue feet, dark iris. Not glossy black-crested or red-bellied.",
+      "perched on a short Central African forest twig with two leaves",
+      "https://vorstman.com/vogelgids_zafr/en/species/batess-paradise-flycatcher.html"
+    ],
+    [
+      "BN06401",
+      "Bacan Myzomela, Myzomela batjanensis, adult MALE. Dark SCARLET RED head neck throat and central mantle stripe through rump; BLACK scapulars wings and tail. Narrow BLACK loral-eye stripe around eye and behind eye. PALE grey-brown to grey-white belly flanks and vent with subtle OLIVE-YELLOW central belly wash. Slender gently downcurved black bill, dark eyes/feet. No broad black breast band.",
+      "perched on a short Bacan montane flowering twig with two small leaves",
+      "https://www.birdforum.net/opus/Bacan_Myzomela"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN03848",
+      "dutchName": "Basilanvliegenvanger",
+      "scientificName": "Ficedula basilanica",
+      "role": "primary",
+      "file": "birdnet-v3-BN03848-primary.png",
+      "sha256": "fe88e85f3f7d636f25cfaa9ddcf3c2b7b259819fab4bcb3313d053bb74485a84",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        127,
+        205,
+        1128,
+        1063
+      ],
+      "rightMarginFraction": 0.1005,
+      "topMarginFraction": 0.1635,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03848",
+      "dutchName": "Basilanvliegenvanger",
+      "scientificName": "Ficedula basilanica",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03848-dynamic.png",
+      "sha256": "a0d2d90e91ffffc82f737e9d471c7726d34bda5028b975fed0da774796a437e3",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        158,
+        243,
+        1010,
+        1197
+      ],
+      "rightMarginFraction": 0.1576,
+      "topMarginFraction": 0.1852,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00060",
+      "dutchName": "Basrakarekiet",
+      "scientificName": "Acrocephalus griseldis",
+      "role": "primary",
+      "file": "birdnet-v3-BN00060-primary.png",
+      "sha256": "b0c7ccc594b943c401ea1ec81815d2b610545b1b1945f89152d29099e4774d94",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        86,
+        147,
+        1168,
+        1118
+      ],
+      "rightMarginFraction": 0.0686,
+      "topMarginFraction": 0.1172,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00060",
+      "dutchName": "Basrakarekiet",
+      "scientificName": "Acrocephalus griseldis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00060-dynamic.png",
+      "sha256": "7fc6d574f91fc33c7ce2e9b234e9b04d46ffb061b4f85bcf58695ee7afaffcf7",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        146,
+        209,
+        936,
+        1385
+      ],
+      "rightMarginFraction": 0.0859,
+      "topMarginFraction": 0.1361,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02328",
+      "dutchName": "Bastaardarend",
+      "scientificName": "Clanga clanga",
+      "role": "primary",
+      "file": "birdnet-v3-BN02328-primary.png",
+      "sha256": "d72b80648f03c4944b6f9675fc3c180ecc837c4cebd75264fdbe9047bcd8c444",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        134,
+        130,
+        1078,
+        1176
+      ],
+      "rightMarginFraction": 0.1404,
+      "topMarginFraction": 0.1037,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02328",
+      "dutchName": "Bastaardarend",
+      "scientificName": "Clanga clanga",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02328-dynamic.png",
+      "sha256": "6f281e6412f63614fbd508f8ff01fead2d9cdc8305cd72c968ae6c8fde03345a",
+      "width": 1064,
+      "height": 1478,
+      "alphaBoundsAt8": [
+        100,
+        187,
+        902,
+        1380
+      ],
+      "rightMarginFraction": 0.1523,
+      "topMarginFraction": 0.1265,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02798",
+      "dutchName": "Basutokanarie",
+      "scientificName": "Crithagra symonsi",
+      "role": "primary",
+      "file": "birdnet-v3-BN02798-primary.png",
+      "sha256": "8feb3c5bab8d2d889fdc37c5acfd24f474f6a0e85af58b0c9907173fd6e516ce",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        162,
+        235,
+        1077,
+        1092
+      ],
+      "rightMarginFraction": 0.1411,
+      "topMarginFraction": 0.1874,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02798",
+      "dutchName": "Basutokanarie",
+      "scientificName": "Crithagra symonsi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02798-dynamic.png",
+      "sha256": "5ba0cde361e3a27c76f5f7e5f0bbaf26d6a8c553f1d82b6810687ee15c904e43",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        120,
+        274,
+        891,
+        1285
+      ],
+      "rightMarginFraction": 0.1796,
+      "topMarginFraction": 0.1892,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09982",
+      "dutchName": "Bateleur",
+      "scientificName": "Terathopius ecaudatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN09982-primary.png",
+      "sha256": "fa34e6f14485a5ebbf0e1e644f57f7ba00b1e833809b3ebfd2f67d8ad527cefa",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        168,
+        157,
+        1053,
+        1152
+      ],
+      "rightMarginFraction": 0.1603,
+      "topMarginFraction": 0.1252,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09982",
+      "dutchName": "Bateleur",
+      "scientificName": "Terathopius ecaudatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09982-dynamic.png",
+      "sha256": "9512a0c1d58e119241d2906638f8f91f15b63f3fb973daa74422de188a509b8d",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        140,
+        252,
+        863,
+        1452
+      ],
+      "rightMarginFraction": 0.1572,
+      "topMarginFraction": 0.1641,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00731",
+      "dutchName": "Batesgierzwaluw",
+      "scientificName": "Apus batesi",
+      "role": "primary",
+      "file": "birdnet-v3-BN00731-primary.png",
+      "sha256": "c46383a4deafdc1f6748e9966db2db7f1a486b1c84f247207cc24a0c98780f46",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        274,
+        201,
+        1002,
+        1188
+      ],
+      "rightMarginFraction": 0.201,
+      "topMarginFraction": 0.1603,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00731",
+      "dutchName": "Batesgierzwaluw",
+      "scientificName": "Apus batesi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00731-dynamic.png",
+      "sha256": "62e172e9acc2bd84df4765843d6339dff2c523b1755a0f632df2544558fb50d5",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        233,
+        237,
+        806,
+        1316
+      ],
+      "rightMarginFraction": 0.2129,
+      "topMarginFraction": 0.1543,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02174",
+      "dutchName": "Bateshoningzuiger",
+      "scientificName": "Cinnyris batesi",
+      "role": "primary",
+      "file": "birdnet-v3-BN02174-primary.png",
+      "sha256": "520edc37dcf235b3752163297536e5b584035925b2f32c41ac65627595b4973a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        158,
+        258,
+        1118,
+        1051
+      ],
+      "rightMarginFraction": 0.1085,
+      "topMarginFraction": 0.2057,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02174",
+      "dutchName": "Bateshoningzuiger",
+      "scientificName": "Cinnyris batesi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02174-dynamic.png",
+      "sha256": "58224958150875af0e5dbed317044dd3af048f264a3792fd2935f1f9932553b4",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        130,
+        307,
+        905,
+        1304
+      ],
+      "rightMarginFraction": 0.1162,
+      "topMarginFraction": 0.1999,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01578",
+      "dutchName": "Batesnachtzwaluw",
+      "scientificName": "Caprimulgus batesi",
+      "role": "primary",
+      "file": "birdnet-v3-BN01578-primary.png",
+      "sha256": "d0b20775e470d9636d4f04f2de072dce80ddfe257ac13e83bb3b2edb4ff88076",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        43,
+        380,
+        1212,
+        913
+      ],
+      "rightMarginFraction": 0.0335,
+      "topMarginFraction": 0.303,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01578",
+      "dutchName": "Batesnachtzwaluw",
+      "scientificName": "Caprimulgus batesi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01578-dynamic.png",
+      "sha256": "d572cc23fffca75125d56f545225a1248cbdca81e40e1f863a659f15613068b1",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        27,
+        577,
+        992,
+        1090
+      ],
+      "rightMarginFraction": 0.0312,
+      "topMarginFraction": 0.3757,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09991",
+      "dutchName": "Batespradijsmonarch",
+      "scientificName": "Terpsiphone batesi",
+      "role": "primary",
+      "file": "birdnet-v3-BN09991-primary.png",
+      "sha256": "62f63ad23ada218da76807c21a16a82716ab3c9126f77a5853030b251d551e10",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        52,
+        255,
+        1191,
+        1139
+      ],
+      "rightMarginFraction": 0.0502,
+      "topMarginFraction": 0.2033,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09991",
+      "dutchName": "Batespradijsmonarch",
+      "scientificName": "Terpsiphone batesi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09991-dynamic.png",
+      "sha256": "66a8d05ce2c5a435e97e1cbb420d3c1bdb2f00292cb01e87ca11a08c99df05e3",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        112,
+        246,
+        947,
+        1326
+      ],
+      "rightMarginFraction": 0.0752,
+      "topMarginFraction": 0.1602,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06401",
+      "dutchName": "Batjandwerghoningeter",
+      "scientificName": "Myzomela batjanensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN06401-primary.png",
+      "sha256": "bebf40b2d272d6e837b56dac88f5c715d29e26a3d3cf764ac82367fd6fe730e5",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        101,
+        203,
+        1150,
+        1092
+      ],
+      "rightMarginFraction": 0.0829,
+      "topMarginFraction": 0.1619,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06401",
+      "dutchName": "Batjandwerghoningeter",
+      "scientificName": "Myzomela batjanensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06401-dynamic.png",
+      "sha256": "488631fd5e245c0607cfd8e2b9cc88209cd9a9c66736ff9ccaf48d3d1ee23f2d",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        86,
+        321,
+        897,
+        1344
+      ],
+      "rightMarginFraction": 0.124,
+      "topMarginFraction": 0.209,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ],
+  "completedOn": "2026-12-06",
+  "recoveryNote": "Three native generator outputs saved before interruption were visually matched and recovered without regeneration."
+}
