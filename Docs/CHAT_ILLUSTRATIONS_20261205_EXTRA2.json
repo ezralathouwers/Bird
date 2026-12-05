@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN10720",
+      "birdnetID": "BN10720",
+      "scientificName": "Vireo altiloquus",
+      "dutchName": "Baardvireo",
+      "englishName": "Black-whiskered Vireo",
+      "family": "Vireonidae",
+      "familyEnglish": "Shrike-babblers, Erpornis, and Vireos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-F57ECDC5",
+      "ebirdCode": "bkwvir",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11361,
+      "referenceURLs": [
+        "https://www.dominicagardens.com/black-whiskered-vireo.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10557",
+      "birdnetID": "BN10557",
+      "scientificName": "Tychaedon barbata",
+      "dutchName": "Baardwaaierstaart",
+      "englishName": "Miombo Scrub Robin",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8CFA2604",
+      "ebirdCode": "misrob1",
+      "aliases": [
+        "Cercotrichas barbata"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2059,
+      "referenceURLs": [
+        "https://vorstman.com/vogelgids_zafr/en/species/miombo-scrub-robin.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06400",
+      "birdnetID": "BN06400",
+      "scientificName": "Myzomela babarensis",
+      "dutchName": "Babardwerghoningeter",
+      "englishName": "Babar Myzomela",
+      "family": "Meliphagidae",
+      "familyEnglish": "Honeyeaters",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-44F179A2",
+      "ebirdCode": "banmyz4",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://novataxa.blogspot.com/2025/03/myzomela.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07018",
+      "birdnetID": "BN07018",
+      "scientificName": "Pachycephala sharpei",
+      "dutchName": "Babarfluiter",
+      "englishName": "Babar Whistler",
+      "family": "Pachycephalidae",
+      "familyEnglish": "Whistlers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-1F32AD36",
+      "ebirdCode": "yetwhi6",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2024/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05333",
+      "birdnetID": "BN05333",
+      "scientificName": "Lichmera squamata",
+      "dutchName": "Babarhoningeter",
+      "englishName": "Scaly-breasted Honeyeater",
+      "family": "Meliphagidae",
+      "familyEnglish": "Honeyeaters",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B5BB0FC3",
+      "ebirdCode": "whthon2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5891,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/White-tufted_Honeyeater"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10685",
+      "birdnetID": "BN10685",
+      "scientificName": "Vermivora bachmanii",
+      "dutchName": "Bachmanzanger",
+      "englishName": "Bachman's Warbler",
+      "family": "Parulidae",
+      "familyEnglish": "New World Warblers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-207491AE",
+      "ebirdCode": "bacwar",
+      "aliases": [],
+      "extinction": "Possibly Extinct",
+      "checklistSpecies": true,
+      "soundIndex": 11339,
+      "referenceURLs": [
+        "https://www.fws.gov/species/bachmans-warbler-vermivora-bachmanii"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07868",
+      "birdnetID": "BN07868",
+      "scientificName": "Ploceus baglafecht",
+      "dutchName": "Baglafechtwever",
+      "englishName": "Baglafecht Weaver",
+      "family": "Ploceidae",
+      "familyEnglish": "Weavers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-BE1FE156",
+      "ebirdCode": "bagwea1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8612,
+      "referenceURLs": [
+        "https://www.oiseaux.net/en/oiseaux/baglafecht.weaver.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05214",
+      "birdnetID": "BN05214",
+      "scientificName": "Leonardina woodi",
+      "dutchName": "Bagobovliegenvanger",
+      "englishName": "Bagobo Babbler",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-85E10874",
+      "ebirdCode": "bagbab2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5743,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Bagobo_babbler"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09343",
+      "birdnetID": "BN09343",
+      "scientificName": "Sitta insularis",
+      "dutchName": "Bahamaboomklever",
+      "englishName": "Bahama Nuthatch",
+      "family": "Sittidae",
+      "familyEnglish": "Nuthatches",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-71CBBD81",
+      "ebirdCode": "bnhnut2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10098,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Bahama_Nuthatch"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06534",
+      "birdnetID": "BN06534",
+      "scientificName": "Nesophlox evelynae",
+      "dutchName": "Bahamaboself",
+      "englishName": "Bahama Woodstar",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-00D11273",
+      "ebirdCode": "bahwoo",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7144,
+      "referenceURLs": [
+        "https://www.vorstman.com/vogelgids_cari/en/species/bahama-woodstar.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN10720",
+      "Adult nominate Vireo altiloquus Black-whiskered Vireo. Olive-GREEN upperparts, grey-brown crown, long buff-WHITE supercilium and dark stripe through eye. Thin BLACK malar whisker beside white throat, white breast belly faint yellowish flanks/undertail. RED iris, strong blackish grey bill slightly hooked tip, blue-grey feet. Both wings folded. No wingbars or bright yellow whole body.",
+      "perched on short Caribbean broadleaf twig with two small berries",
+      "https://www.dominicagardens.com/black-whiskered-vireo.html"
+    ],
+    [
+      "BN10557",
+      "Adult Tychaedon barbata Miombo Scrub Robin. Olive-BROWN back folded wings and tail, warm rich orange-RUFOUS breast flanks, paler white centre belly. Bold WHITE eyebrow bordered black above, black eye stripe, white throat with broad BLACK malar stripe. Dark eyes, slender black bill, pink-brown legs. Natural moderately long brown/rufous tail, no giant fan.",
+      "perched on low short miombo twig above tiny dry leaf patch",
+      "https://vorstman.com/vogelgids_zafr/en/species/miombo-scrub-robin.html"
+    ],
+    [
+      "BN06400",
+      "Adult male Myzomela babarensis Babar Myzomela. Small slender honeyeater, SCARLET RED head throat neck upper back rump, BLACK folded wings and tail and a NARROW BLACK band confined to upper breast. Lower breast belly flanks and vent pale CREAM WHITE, not dusky grey. Dark brown iris, fine downcurved black bill and blackish feet. No red entire belly, no broad black breast covering lower breast.",
+      "perched on slender Babar flowering twig with two small blossoms, wings folded",
+      "https://novataxa.blogspot.com/2025/03/myzomela.html"
+    ],
+    [
+      "BN07018",
+      "Adult male Pachycephala sharpei Babar Whistler. Golden whistler-type plumage, BLACK head hood, clear WHITE throat enclosed below by BLACK breast band, YELLOW lower breast and belly and rear neck collar, olive-GREEN back folded wings, dark tail. Strong short black bill, dark brown eyes and grey-black feet. Crucial WHITE throat, never yellow throat; not uniformly drab or entirely white-bellied Wallacean Whistler.",
+      "perched on short Babar forest twig with one small leaf",
+      "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2024/"
+    ],
+    [
+      "BN05333",
+      "Adult Lichmera squamata Scaly-breasted White-tufted Honeyeater. Small honeyeater olive-BROWN back folded wings and tail with yellow-olive feather edges, greyish head, distinct small WHITE ear tuft behind dark eye. Pale grey-white throat breast belly with dark grey feather margins creating SCALED breast and upper belly. Long fine downcurved black bill, brown iris and grey feet. No red head or yellow whole belly.",
+      "perched on short Lesser Sunda flowering twig with one small leaf",
+      "https://www.birdforum.net/opus/White-tufted_Honeyeater"
+    ],
+    [
+      "BN10685",
+      "Adult male Vermivora bachmanii Bachman Warbler, catalog status Possibly Extinct retained. Small fine-billed warbler olive-GREEN above, grey hindcrown nape, BLACK forecrown patch behind YELLOW forehead. Yellow eye-ring lores eyebrow throat and breast, conspicuous BLACK bib on lower throat/upper breast, pale yellow lower belly. Dark folded wings with subtle pale fringes, grey legs black pointed bill dark eyes. No broad white wing panels.",
+      "perched on short southeastern swamp-forest twig with two small leaves, wings folded",
+      "https://www.fws.gov/species/bachmans-warbler-vermivora-bachmanii"
+    ],
+    [
+      "BN07868",
+      "Adult breeding male nominate Ploceus baglafecht Baglafecht Weaver of Ethiopia. Golden YELLOW forehead crown and throat surrounding BLACK eye mask extending ear coverts. Grey-green nape, olive back spotted brown, brown folded wings and tail edged yellow, YELLOW breast and WHITISH GREY belly. Pale yellow iris, strong pointed black conical bill and flesh-pink feet. Not all-black back or all-yellow belly of reichenowi.",
+      "perched on short Ethiopian highland twig with a short grass strand nearby, no nest",
+      "https://www.oiseaux.net/en/oiseaux/baglafecht.weaver.html"
+    ],
+    [
+      "BN05214",
+      "Adult Leonardina woodi Bagobo Babbler. Compact secretive bird, rich RUFOUS-BROWN crown back folded wings and tail. Grey face breast and upper belly, small WHITE throat, RUFOUS lower belly undertail. Short dark horn bill, dark brown eyes, sturdy pink-brown feet. No blue plumage, no white eyebrow.",
+      "standing on tiny damp Mindanao montane forest leaf patch with a small fern tip",
+      "https://en.wikipedia.org/wiki/Bagobo_babbler"
+    ],
+    [
+      "BN09343",
+      "Adult Sitta insularis Bahama Nuthatch. Tiny short-tailed nuthatch, BROWN crown, dark blackish eye line contrasting paler cheek, small pale nape spot. Blue-GREY back and folded wings, clean WHITE throat extending well down breast, pale buff-white belly. Long slender dark pointed bill, dark brown eyes, grey feet. No black cap, no orange belly.",
+      "clinging head slightly down on short isolated Bahamian pine bark fragment, whole bird visible",
+      "https://www.birdforum.net/opus/Bahama_Nuthatch"
+    ],
+    [
+      "BN06534",
+      "Adult male Nesophlox evelynae Bahama Woodstar. Tiny hummingbird metallic GREEN crown back folded wings, glittering MAGENTA PURPLE gorget with WHITE breast band below. Green and cinnamon flanks, cinnamon-buff belly with paler centre, dark narrow forked tail without lyre-shaped outer feathers. Slender slightly downcurved black bill, dark eyes black feet. Both wings folded; no purple forehead band of Inagua Woodstar.",
+      "perched on slender Bahamian flowering twig with one small pink blossom, full tail visible",
+      "https://www.vorstman.com/vogelgids_cari/en/species/bahama-woodstar.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN10720",
+      "dutchName": "Baardvireo",
+      "scientificName": "Vireo altiloquus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10720-primary.png",
+      "sha256": "6fee3abd87ec9590a7eef49ac2f660f7a5a3bbdc6361d0c927b5bbf6b2b9e93c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        60,
+        255,
+        1202,
+        1110
+      ],
+      "rightMarginFraction": 0.0415,
+      "topMarginFraction": 0.2033,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10720",
+      "dutchName": "Baardvireo",
+      "scientificName": "Vireo altiloquus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10720-dynamic.png",
+      "sha256": "634cd916e73cc49b29bb310008ec9cb62eb5c8e6ca4162252076cc835736aeca",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        106,
+        146,
+        1055,
+        1183
+      ],
+      "rightMarginFraction": 0.1201,
+      "topMarginFraction": 0.1113,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10557",
+      "dutchName": "Baardwaaierstaart",
+      "scientificName": "Tychaedon barbata",
+      "role": "primary",
+      "file": "birdnet-v3-BN10557-primary.png",
+      "sha256": "0cbf23f55d4f09be7d02b2229217ad2d77c5d11c1e6468c30a2b354b6183c092",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        69,
+        221,
+        1157,
+        1074
+      ],
+      "rightMarginFraction": 0.0774,
+      "topMarginFraction": 0.1762,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10557",
+      "dutchName": "Baardwaaierstaart",
+      "scientificName": "Tychaedon barbata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10557-dynamic.png",
+      "sha256": "4dd2480e4fce90305a842eeb8e66d6b54f4d20a62fd2ae6b34656b0ec76d85e5",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        74,
+        285,
+        990,
+        1248
+      ],
+      "rightMarginFraction": 0.1354,
+      "topMarginFraction": 0.2074,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06400",
+      "dutchName": "Babardwerghoningeter",
+      "scientificName": "Myzomela babarensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN06400-primary.png",
+      "sha256": "4179125b50a2a3ec7c6e2d7acab9078f8ca0cc33bf957b4d71f77b6f5fee28c3",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        142,
+        263,
+        1111,
+        1070
+      ],
+      "rightMarginFraction": 0.114,
+      "topMarginFraction": 0.2097,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06400",
+      "dutchName": "Babardwerghoningeter",
+      "scientificName": "Myzomela babarensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06400-dynamic.png",
+      "sha256": "124bb2c321aa92838e92af8c42b3a1fc07830e3f1b634b6c3947c8ae32f8abfc",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        117,
+        192,
+        1096,
+        1217
+      ],
+      "rightMarginFraction": 0.0859,
+      "topMarginFraction": 0.1463,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07018",
+      "dutchName": "Babarfluiter",
+      "scientificName": "Pachycephala sharpei",
+      "role": "primary",
+      "file": "birdnet-v3-BN07018-primary.png",
+      "sha256": "830d21a1af43d82eb4488b2a74f828157dc1479baadb3a9a03fd55d8ee3122c8",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        110,
+        215,
+        1113,
+        1071
+      ],
+      "rightMarginFraction": 0.1124,
+      "topMarginFraction": 0.1715,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07018",
+      "dutchName": "Babarfluiter",
+      "scientificName": "Pachycephala sharpei",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07018-dynamic.png",
+      "sha256": "c2ea4db85a4a3294b2597f5258e7595b1635a55c2cf50acc081c36d6ba4047a7",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        147,
+        228,
+        1021,
+        1184
+      ],
+      "rightMarginFraction": 0.1485,
+      "topMarginFraction": 0.1738,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05333",
+      "dutchName": "Babarhoningeter",
+      "scientificName": "Lichmera squamata",
+      "role": "primary",
+      "file": "birdnet-v3-BN05333-primary.png",
+      "sha256": "ffae18e54b51090f858c3f0fff600948b64c89e2cd3ddeadd7bd8cc5e1ca651e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        139,
+        224,
+        1157,
+        1094
+      ],
+      "rightMarginFraction": 0.0774,
+      "topMarginFraction": 0.1786,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05333",
+      "dutchName": "Babarhoningeter",
+      "scientificName": "Lichmera squamata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05333-dynamic.png",
+      "sha256": "47b27bc57b329ffca3a1737a649b5846aa8335c6369a9114e9dbb9b36ac785bf",
+      "width": 1053,
+      "height": 1493,
+      "alphaBoundsAt8": [
+        108,
+        333,
+        881,
+        1183
+      ],
+      "rightMarginFraction": 0.1633,
+      "topMarginFraction": 0.223,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10685",
+      "dutchName": "Bachmanzanger",
+      "scientificName": "Vermivora bachmanii",
+      "role": "primary",
+      "file": "birdnet-v3-BN10685-primary.png",
+      "sha256": "32d15e7ddd1d4be679ec9ed0ed3dd28b7d429ea6fd45c38ee339309350d7f18e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        92,
+        260,
+        1150,
+        1073
+      ],
+      "rightMarginFraction": 0.0829,
+      "topMarginFraction": 0.2073,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10685",
+      "dutchName": "Bachmanzanger",
+      "scientificName": "Vermivora bachmanii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10685-dynamic.png",
+      "sha256": "fb68f643480d5d8ad22dcb4be4a3fb8c7b5cb0531d8c71e58857820cb1b88299",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        127,
+        290,
+        1003,
+        1119
+      ],
+      "rightMarginFraction": 0.1635,
+      "topMarginFraction": 0.221,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07868",
+      "dutchName": "Baglafechtwever",
+      "scientificName": "Ploceus baglafecht",
+      "role": "primary",
+      "file": "birdnet-v3-BN07868-primary.png",
+      "sha256": "1f020753134c5f13191c9e5e28a7f0b142e398151f3e5af8bcca042d914b53ca",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        119,
+        201,
+        1105,
+        1083
+      ],
+      "rightMarginFraction": 0.1188,
+      "topMarginFraction": 0.1603,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07868",
+      "dutchName": "Baglafechtwever",
+      "scientificName": "Ploceus baglafecht",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07868-dynamic.png",
+      "sha256": "f7eccbe67704060420750078c993b9331989ce5c360c05b260690ba8a3223409",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        111,
+        179,
+        1031,
+        1208
+      ],
+      "rightMarginFraction": 0.1401,
+      "topMarginFraction": 0.1364,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05214",
+      "dutchName": "Bagobovliegenvanger",
+      "scientificName": "Leonardina woodi",
+      "role": "primary",
+      "file": "birdnet-v3-BN05214-primary.png",
+      "sha256": "a2dbd5c46ed9fc720679829f78b755088a2f3bda48c7eaca257b743740d9b2dd",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        74,
+        229,
+        1149,
+        1094
+      ],
+      "rightMarginFraction": 0.0837,
+      "topMarginFraction": 0.1826,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05214",
+      "dutchName": "Bagobovliegenvanger",
+      "scientificName": "Leonardina woodi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05214-dynamic.png",
+      "sha256": "b1bf2e8e3b1956a62929b548f0413f70a3d1a7c1cbfa95f62315fb1d25370097",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        91,
+        246,
+        1032,
+        1189
+      ],
+      "rightMarginFraction": 0.1393,
+      "topMarginFraction": 0.1875,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09343",
+      "dutchName": "Bahamaboomklever",
+      "scientificName": "Sitta insularis",
+      "role": "primary",
+      "file": "birdnet-v3-BN09343-primary.png",
+      "sha256": "3e23d89d09c5fc87bc867c38ef3c1166999dae3820cd3e51526512204deeec79",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        84,
+        264,
+        1181,
+        1042
+      ],
+      "rightMarginFraction": 0.0582,
+      "topMarginFraction": 0.2105,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09343",
+      "dutchName": "Bahamaboomklever",
+      "scientificName": "Sitta insularis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09343-dynamic.png",
+      "sha256": "cd9153e2fac8fdc39d22f1af29c46711673ed40a290bb6db8174eb68cdc47ce9",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        50,
+        381,
+        1011,
+        1316
+      ],
+      "rightMarginFraction": 0.0691,
+      "topMarginFraction": 0.2631,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06534",
+      "dutchName": "Bahamaboself",
+      "scientificName": "Nesophlox evelynae",
+      "role": "primary",
+      "file": "birdnet-v3-BN06534-primary.png",
+      "sha256": "ab0d7fb9f1ae029fccf624764ab673ed17862284a0069b68131d2f33a2566701",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        159,
+        255,
+        1105,
+        1090
+      ],
+      "rightMarginFraction": 0.1188,
+      "topMarginFraction": 0.2033,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06534",
+      "dutchName": "Bahamaboself",
+      "scientificName": "Nesophlox evelynae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06534-dynamic.png",
+      "sha256": "dd14c42adcb6408d02b1049ac41cd97664473d38b708cad241100812ddb6ffbb",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        120,
+        171,
+        972,
+        1377
+      ],
+      "rightMarginFraction": 0.105,
+      "topMarginFraction": 0.1181,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
