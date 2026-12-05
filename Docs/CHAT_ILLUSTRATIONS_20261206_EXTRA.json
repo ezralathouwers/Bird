@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN05827",
+      "birdnetID": "BN05827",
+      "scientificName": "Melidectes belfordi",
+      "dutchName": "Belfordhoningeter",
+      "englishName": "Belford's Melidectes",
+      "family": "Meliphagidae",
+      "familyEnglish": "Honeyeaters",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-4EB37F7A",
+      "ebirdCode": "belmel1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6424,
+      "referenceURLs": [
+        "https://fieldguides.com/triplists/png13.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05648",
+      "birdnetID": "BN05648",
+      "scientificName": "Manorina melanophrys",
+      "dutchName": "Belhoningeter",
+      "englishName": "Bell Miner",
+      "family": "Meliphagidae",
+      "familyEnglish": "Honeyeaters",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-7E6D62E4",
+      "ebirdCode": "belmin1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6235,
+      "referenceURLs": [
+        "https://australian.museum/learn/animals/birds/bell-miner/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00915",
+      "birdnetID": "BN00915",
+      "scientificName": "Artemisiospiza belli",
+      "dutchName": "Bellgors",
+      "englishName": "Bell's Sparrow",
+      "family": "Passerellidae",
+      "familyEnglish": "New World Sparrows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-87878948",
+      "ebirdCode": "belspa2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1032,
+      "referenceURLs": [
+        "https://www.audubon.org/field-guide/bird/bells-sparrow"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10723",
+      "birdnetID": "BN10723",
+      "scientificName": "Vireo bellii",
+      "dutchName": "Bellvireo",
+      "englishName": "Bell's Vireo",
+      "family": "Vireonidae",
+      "familyEnglish": "Shrike-babblers, Erpornis, and Vireos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C3168495",
+      "ebirdCode": "belvir",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11364,
+      "referenceURLs": [
+        "https://www.allaboutbirds.org/guide/Bells_Vireo/id"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09484",
+      "birdnetID": "BN09484",
+      "scientificName": "Sporophila beltoni",
+      "dutchName": "Beltondikbekje",
+      "englishName": "Tropeiro Seedeater",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8C17A126",
+      "ebirdCode": "trosee1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10234,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Tropeiro_seedeater"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04400",
+      "birdnetID": "BN04400",
+      "scientificName": "Gyps bengalensis",
+      "dutchName": "Bengaalse gier",
+      "englishName": "White-rumped Vulture",
+      "family": "Accipitridae",
+      "familyEnglish": "Kites, Old World Vultures, Eagles, and Hawks",
+      "order": "Accipitriformes",
+      "avibaseID": "avibase-FC2346E6",
+      "ebirdCode": "whrvul1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4839,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/White-rumped_vulture"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07854",
+      "birdnetID": "BN07854",
+      "scientificName": "Plocealauda assamica",
+      "dutchName": "Bengaalse leeuwerik",
+      "englishName": "Bengal Bush Lark",
+      "family": "Alaudidae",
+      "familyEnglish": "Larks",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-86345D55",
+      "ebirdCode": "benbus1",
+      "aliases": [
+        "Mirafra assamica"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6638,
+      "referenceURLs": [
+        "https://en.wikisource.org/wiki/Pet_Birds_of_Bengal/The_Bharat_and_its_kindred_%28Lark%29"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03013",
+      "birdnetID": "BN03013",
+      "scientificName": "Cyornis poliogenys",
+      "dutchName": "Bengaalse niltava",
+      "englishName": "Pale-chinned Flycatcher",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-786EFC15",
+      "ebirdCode": "pacblf1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3322,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Pale-chinned_flycatcher"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01254",
+      "birdnetID": "BN01254",
+      "scientificName": "Bubo bengalensis",
+      "dutchName": "Bengaalse oehoe",
+      "englishName": "Indian Eagle-Owl",
+      "family": "Strigidae",
+      "familyEnglish": "Owls",
+      "order": "Strigiformes",
+      "avibaseID": "avibase-C4D3F66E",
+      "ebirdCode": "roeowl1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1469,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Indian_eagle-owl"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01734",
+      "birdnetID": "BN01734",
+      "scientificName": "Centropus bengalensis",
+      "dutchName": "Bengaalse spoorkoekoek",
+      "englishName": "Lesser Coucal",
+      "family": "Cuculidae",
+      "familyEnglish": "Cuckoos",
+      "order": "Cuculiformes",
+      "avibaseID": "avibase-FD7D022A",
+      "ebirdCode": "lescou1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1998,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Lesser_coucal"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN05827",
+      "Belford's Melidectes, Melidectes belfordi, adult. Large New Guinea honeyeater, sooty BLACKISH-GREY head/body with olive-brown folded wings and tail, grey scaly/streaked underside. Black forehead, clear WHITE brow and ear/moustache streak, conspicuous PALE BLUE bare skin around eye. Long downcurved BLACKISH bill, blackish legs, brown iris, NO throat wattles. Not yellow eye skin or pale bill of Yellow-browed Melidectes.",
+      "perched on a short New Guinea cloud-forest branch with two leaves",
+      "https://fieldguides.com/triplists/png13.html"
+    ],
+    [
+      "BN05648",
+      "Bell Miner, Manorina melanophrys, adult. Medium small honeyeater, OLIVE-GREEN body/head/back, darker olive wings and yellower belly. Short downcurved bright YELLOW bill, bare RED-ORANGE patch behind eye, orange-yellow legs, brown eyes. Narrow black brow/lores and dark small moustachial streak, yellow feathers before eye. No grey miner plumage, no large black cap.",
+      "perched on a compact eucalyptus twig with two leaves",
+      "https://australian.museum/learn/animals/birds/bell-miner/"
+    ],
+    [
+      "BN00915",
+      "Bell's Sparrow, Artemisiospiza belli, adult NOMINATE. Plain dark GREY head, WHITE loral spot, thin white eye-ring, broad WHITE moustache bordered below by bold BLACK malar stripe. Brown finely dark-streaked back, brown folded wings pale edged, WHITE belly and throat with small black central BREAST SPOT, grey flanks. Long dark tail, fine grey horn conical bill and pinkish-grey legs. Not Sagebrush Sparrow's paler strongly streaked crown.",
+      "standing on a little California chaparral twig with two sage leaves",
+      "https://www.audubon.org/field-guide/bird/bells-sparrow"
+    ],
+    [
+      "BN10723",
+      "Bell's Vireo, Vireo bellii, adult nominate. Small dull OLIVE-GREY back, grey HEAD, dark eye faint broken WHITE eye-ring and tiny pale lore. Whitish throat/belly, yellowish-olive wash FLANKS and lower belly. Dark grey folded wings with TWO faint whitish wingbars lower more prominent, short dark olive tail, small grey slightly hooked bill, dark legs. No bold white eyebrow or bright yellow spectacles.",
+      "perched on a small North American riverside scrub twig with two leaves",
+      "https://www.allaboutbirds.org/guide/Bells_Vireo/id"
+    ],
+    [
+      "BN09484",
+      "Tropeiro Seedeater, Sporophila beltoni, adult MALE. Lead-GREY head and breast with subtle BLUE cast, faint darker crown streaks, small pale arc beneath eye. Bluegrey back, blackish folded wings pale olive-grey fringes and SMALL WHITE PRIMARY BASE PATCH. Whitish lower belly/vent, blackish tail fine pale tips. Thick rounded bright YELLOW conical bill, dark iris and lead-black legs. No black cap, no red chest.",
+      "perched on a tall southern Brazilian grass stem with seeds",
+      "https://en.wikipedia.org/wiki/Tropeiro_seedeater"
+    ],
+    [
+      "BN04400",
+      "White-rumped Vulture, Gyps bengalensis, adult. Robust dark BLACKISH-BROWN vulture with bare dark grey head/neck, WHITE neck ruff, dark body and folded wings, distinct WHITE RUMP patch just above short dark tail. Pale grey strong hooked bill, dark eyes, grey legs and heavy talons. White rump visible at rear in side-threequarter view. No fully white body or feathered eagle head.",
+      "perched on a short Indian dry woodland dead limb",
+      "https://en.wikipedia.org/wiki/White-rumped_vulture"
+    ],
+    [
+      "BN07854",
+      "Bengal Bush Lark, Plocealauda assamica, adult. Compact short-tailed lark, dark ASHY BROWN upperparts with bold blackish feather-center streaks and pale edges; brown crown finely streaked, short pale buff eyebrow. Buffy WHITE throat and underside, dark breast streaks, pale belly. Dark wings with broad RUFOUS/CHESTNUT edges, strong short horn bill, pinkish-brown legs, dark iris. No very tall spiky crest.",
+      "standing on a little Bengali dry stony grass patch",
+      "https://en.wikisource.org/wiki/Pet_Birds_of_Bengal/The_Bharat_and_its_kindred_%28Lark%29"
+    ],
+    [
+      "BN03013",
+      "Pale-chinned Flycatcher, Cyornis poliogenys, adult nominate. DULL bluish-GREY head back and tail, brownish flight feathers. WHITISH chin THROAT, muted RUFOUS upper breast band fading to WHITE lower breast and BELLY, dull buff flanks. Broad-based dark flycatcher bill, large dark eye, grey-brown feet. Not bright cobalt blue or fully orange throat.",
+      "perched on a small northeastern Indian forest twig with two leaves",
+      "https://en.wikipedia.org/wiki/Pale-chinned_flycatcher"
+    ],
+    [
+      "BN01254",
+      "Indian Eagle-Owl, Bubo bengalensis, adult. Large tufted owl with ORANGE irises, dark blackish hooked bill, buff-rufous facial disc edged dark, long brown-black EAR TUFTS. Tawny brown dark-spotted/mottled upperparts, buff breast bold dark vertical streaks, pale buff belly fine dark bars; powerful feathered legs and dark talons. Natural owl right-threequarter torso head turned toward viewer, no extra eye or beak.",
+      "standing on a small Indian rocky scrub ledge with sparse grass",
+      "https://en.wikipedia.org/wiki/Indian_eagle-owl"
+    ],
+    [
+      "BN01734",
+      "Lesser Coucal, Centropus bengalensis, adult BREEDING nominate. Small slender coucal with BLACK head throat chest and underside, chestnut-RUFOUS mantle and folded wings, very long black graduated TAIL. Fine pale shaft streaks on head/nape and upper back, red-brown iris, short curved BLACK bill, dark legs and long toes. Not Greater Coucal's large thick body; no nonbreeding buff-barred head.",
+      "perched on a short Asian marsh grass clump stem with two leaves",
+      "https://en.wikipedia.org/wiki/Lesser_coucal"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN05827",
+      "dutchName": "Belfordhoningeter",
+      "scientificName": "Melidectes belfordi",
+      "role": "primary",
+      "file": "birdnet-v3-BN05827-primary.png",
+      "sha256": "cd69a791cdcb30200ae75d65df305523151330ecf0d685c327fedcb58fd8f7ad",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        60,
+        168,
+        1205,
+        1138
+      ],
+      "rightMarginFraction": 0.0391,
+      "topMarginFraction": 0.134,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05827",
+      "dutchName": "Belfordhoningeter",
+      "scientificName": "Melidectes belfordi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05827-dynamic.png",
+      "sha256": "d0f753aaa0272c9e33ab9a4a1b2e276db721a38302edd20ae2add3d8b7acbeff",
+      "width": 1103,
+      "height": 1426,
+      "alphaBoundsAt8": [
+        66,
+        194,
+        1042,
+        1324
+      ],
+      "rightMarginFraction": 0.0553,
+      "topMarginFraction": 0.136,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05648",
+      "dutchName": "Belhoningeter",
+      "scientificName": "Manorina melanophrys",
+      "role": "primary",
+      "file": "birdnet-v3-BN05648-primary.png",
+      "sha256": "e1d471ed3e14c56124de25962c22fff4696125f44bbae5ec28e1eee7f8fb6938",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        72,
+        172,
+        1167,
+        1075
+      ],
+      "rightMarginFraction": 0.0694,
+      "topMarginFraction": 0.1372,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05648",
+      "dutchName": "Belhoningeter",
+      "scientificName": "Manorina melanophrys",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05648-dynamic.png",
+      "sha256": "3dd179861baa95c4675d2bdcd00850e82ed8d75a73c1560c024e3f96637817b7",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        64,
+        290,
+        929,
+        1409
+      ],
+      "rightMarginFraction": 0.0928,
+      "topMarginFraction": 0.1888,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00915",
+      "dutchName": "Bellgors",
+      "scientificName": "Artemisiospiza belli",
+      "role": "primary",
+      "file": "birdnet-v3-BN00915-primary.png",
+      "sha256": "b07d0a437745f83247eaa4e1b200f49b302904186762b0c4182391a371ae62c3",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        82,
+        219,
+        1145,
+        1057
+      ],
+      "rightMarginFraction": 0.0869,
+      "topMarginFraction": 0.1746,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00915",
+      "dutchName": "Bellgors",
+      "scientificName": "Artemisiospiza belli",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00915-dynamic.png",
+      "sha256": "28d1d64920e9e96552dad8815ce7a09648ecd4dd768d35a33bc0c73466a812ff",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        90,
+        223,
+        1081,
+        1211
+      ],
+      "rightMarginFraction": 0.0984,
+      "topMarginFraction": 0.17,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10723",
+      "dutchName": "Bellvireo",
+      "scientificName": "Vireo bellii",
+      "role": "primary",
+      "file": "birdnet-v3-BN10723-primary.png",
+      "sha256": "28adcd7e274ac702a50049fe2b2ea7ce50a2e8ec111749b31056cac6712dea8b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        133,
+        245,
+        1110,
+        1061
+      ],
+      "rightMarginFraction": 0.1148,
+      "topMarginFraction": 0.1954,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10723",
+      "dutchName": "Bellvireo",
+      "scientificName": "Vireo bellii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10723-dynamic.png",
+      "sha256": "8eecaf1f995a56aa3cc10e6bd52646c69c3a398afb5aa1e8de2105ec75017700",
+      "width": 1064,
+      "height": 1478,
+      "alphaBoundsAt8": [
+        82,
+        285,
+        960,
+        1365
+      ],
+      "rightMarginFraction": 0.0977,
+      "topMarginFraction": 0.1928,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09484",
+      "dutchName": "Beltondikbekje",
+      "scientificName": "Sporophila beltoni",
+      "role": "primary",
+      "file": "birdnet-v3-BN09484-primary.png",
+      "sha256": "d2ad73963f0d42f781d3df7e4e38544171ca97e0623cb270625f5a05cb3a4421",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        104,
+        168,
+        1037,
+        1108
+      ],
+      "rightMarginFraction": 0.173,
+      "topMarginFraction": 0.134,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09484",
+      "dutchName": "Beltondikbekje",
+      "scientificName": "Sporophila beltoni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09484-dynamic.png",
+      "sha256": "413b4b563d7a950fe16f6acf808972f4e7c1daf94efd0eabd1aa2a9a380d3c00",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        64,
+        221,
+        969,
+        1471
+      ],
+      "rightMarginFraction": 0.0537,
+      "topMarginFraction": 0.1439,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04400",
+      "dutchName": "Bengaalse gier",
+      "scientificName": "Gyps bengalensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN04400-primary.png",
+      "sha256": "f2255e9081e155b7ba52e29c93cab86b846028b0cd34e8db49d59777baa7c7a6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        115,
+        99,
+        1094,
+        1184
+      ],
+      "rightMarginFraction": 0.1276,
+      "topMarginFraction": 0.0789,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04400",
+      "dutchName": "Bengaalse gier",
+      "scientificName": "Gyps bengalensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04400-dynamic.png",
+      "sha256": "6f3a2ccc3b9e39ea9629a8c4b1be255d3e3493f0ede96849868bd8b3945e6da1",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        70,
+        117,
+        900,
+        1486
+      ],
+      "rightMarginFraction": 0.1211,
+      "topMarginFraction": 0.0762,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07854",
+      "dutchName": "Bengaalse leeuwerik",
+      "scientificName": "Plocealauda assamica",
+      "role": "primary",
+      "file": "birdnet-v3-BN07854-primary.png",
+      "sha256": "6c8678732063bb40c5c58131015507a1ad48275f21e1910f336426b3eb831b08",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        146,
+        166,
+        1063,
+        1156
+      ],
+      "rightMarginFraction": 0.1523,
+      "topMarginFraction": 0.1324,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07854",
+      "dutchName": "Bengaalse leeuwerik",
+      "scientificName": "Plocealauda assamica",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07854-dynamic.png",
+      "sha256": "b3a17c739246fd955810f211f457a326655aa3c52e4e84667b91ceef50c6364f",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        43,
+        286,
+        961,
+        1354
+      ],
+      "rightMarginFraction": 0.0615,
+      "topMarginFraction": 0.1862,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03013",
+      "dutchName": "Bengaalse niltava",
+      "scientificName": "Cyornis poliogenys",
+      "role": "primary",
+      "file": "birdnet-v3-BN03013-primary.png",
+      "sha256": "48ef35eb52ad3e5e7a673cfd285071feae1bea0d62af0b5937abe52d60d104a7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        116,
+        188,
+        1119,
+        1080
+      ],
+      "rightMarginFraction": 0.1077,
+      "topMarginFraction": 0.1499,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03013",
+      "dutchName": "Bengaalse niltava",
+      "scientificName": "Cyornis poliogenys",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03013-dynamic.png",
+      "sha256": "f0da19ba04f87140ca1348dce18fa32b0cb2d73156ccb0b70db08a207a78f87f",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        98,
+        231,
+        872,
+        1391
+      ],
+      "rightMarginFraction": 0.1484,
+      "topMarginFraction": 0.1504,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01254",
+      "dutchName": "Bengaalse oehoe",
+      "scientificName": "Bubo bengalensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN01254-primary.png",
+      "sha256": "b8d2733c74cf4d4c41e38122b3e85155e35aeb5a58a1e7e9f53bb6dc992f5376",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        198,
+        57,
+        944,
+        1213
+      ],
+      "rightMarginFraction": 0.2472,
+      "topMarginFraction": 0.0455,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01254",
+      "dutchName": "Bengaalse oehoe",
+      "scientificName": "Bubo bengalensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01254-dynamic.png",
+      "sha256": "f541c57672f3643dc2a08a08a74066122465df140238e85ba68deb1138b0d2ca",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        26,
+        187,
+        954,
+        1468
+      ],
+      "rightMarginFraction": 0.0684,
+      "topMarginFraction": 0.1217,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01734",
+      "dutchName": "Bengaalse spoorkoekoek",
+      "scientificName": "Centropus bengalensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN01734-primary.png",
+      "sha256": "9bf90ccab99431c45f321253ad12fe0aa745b9c837448b19ef6fb99ab1e7c81e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        42,
+        257,
+        1190,
+        1076
+      ],
+      "rightMarginFraction": 0.051,
+      "topMarginFraction": 0.2049,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01734",
+      "dutchName": "Bengaalse spoorkoekoek",
+      "scientificName": "Centropus bengalensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01734-dynamic.png",
+      "sha256": "948d1805151410a10413a36031164e48a766938bf5e732e195a33093e6593f25",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        84,
+        181,
+        945,
+        1403
+      ],
+      "rightMarginFraction": 0.0771,
+      "topMarginFraction": 0.1178,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
