@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN09949",
+      "birdnetID": "BN09949",
+      "scientificName": "Tauraco bannermani",
+      "dutchName": "Bannermantoerako",
+      "englishName": "Bannerman's Turaco",
+      "family": "Musophagidae",
+      "familyEnglish": "Turacos",
+      "order": "Musophagiformes",
+      "avibaseID": "avibase-2226EEC4",
+      "ebirdCode": "bantur1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://africanconservation.org/species-profile/bannermans-turaco/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07869",
+      "birdnetID": "BN07869",
+      "scientificName": "Ploceus bannermani",
+      "dutchName": "Bannermanwever",
+      "englishName": "Bannerman's Weaver",
+      "family": "Ploceidae",
+      "familyEnglish": "Weavers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8F52076C",
+      "ebirdCode": "banwea1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://birds4africa.org/weaver-research/weavers/3894a/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09967",
+      "birdnetID": "BN09967",
+      "scientificName": "Telacanthura ussheri",
+      "dutchName": "Baobabgierzwaluw",
+      "englishName": "Mottled Spinetail",
+      "family": "Apodidae",
+      "familyEnglish": "Swifts",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-8ACC245F",
+      "ebirdCode": "motspi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10665,
+      "referenceURLs": [
+        "https://vorstman.com/vogelgids_zafr/en/species/mottled-spinetail.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08418",
+      "birdnetID": "BN08418",
+      "scientificName": "Pterodroma baraui",
+      "dutchName": "Baraustormvogel",
+      "englishName": "Barau's Petrel",
+      "family": "Procellariidae",
+      "familyEnglish": "Petrels, Shearwaters, and Diving Petrels",
+      "order": "Procellariiformes",
+      "avibaseID": "avibase-D956176F",
+      "ebirdCode": "barpet1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux-birds.com/card-barau-s-petrel.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05511",
+      "birdnetID": "BN05511",
+      "scientificName": "Loxigilla barbadensis",
+      "dutchName": "Barbadosdikbekje",
+      "englishName": "Barbados Bullfinch",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-AA768553",
+      "ebirdCode": "barbul1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6065,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Barbados_bullfinch"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08380",
+      "birdnetID": "BN08380",
+      "scientificName": "Pternistis bicalcaratus",
+      "dutchName": "Barbarijse frankolijn",
+      "englishName": "Double-spurred Spurfowl",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-D8267ADE",
+      "ebirdCode": "dosfra2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9153,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Double-spurred_spurfowl"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00288",
+      "birdnetID": "BN00288",
+      "scientificName": "Alectoris barbara",
+      "dutchName": "Barbarijse patrijs",
+      "englishName": "Barbary Partridge",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-D44B2846",
+      "ebirdCode": "barpar2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 307,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Barbary_partridge"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09279",
+      "birdnetID": "BN09279",
+      "scientificName": "Setophaga subita",
+      "dutchName": "Barbudazanger",
+      "englishName": "Barbuda Warbler",
+      "family": "Parulidae",
+      "familyEnglish": "New World Warblers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-9346A3C9",
+      "ebirdCode": "barwar",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10037,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Barbuda_warbler"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10696",
+      "birdnetID": "BN10696",
+      "scientificName": "Vidua larvaticola",
+      "dutchName": "Barkastaalvink",
+      "englishName": "Barka Indigobird",
+      "family": "Viduidae",
+      "familyEnglish": "Whydahs and Indigobirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-04D7BC6C",
+      "ebirdCode": "bakind1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Barka_Indigobird"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00008",
+      "birdnetID": "BN00008",
+      "scientificName": "Acanthis flammea",
+      "dutchName": "Barmsijs",
+      "englishName": "Redpoll",
+      "family": "Fringillidae",
+      "familyEnglish": "Finches, Euphonias, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B6C8DDB2",
+      "ebirdCode": "redpol1",
+      "aliases": [
+        "Acanthis cabaret|Carduelis flammea|Acanthis hornemanni"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Redpoll"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN09949",
+      "Bannerman's Turaco, Tauraco bannermani, adult. GREY face/head with prominent ORANGE-RED crown crest and nape; dark GREEN back, paler green neck breast belly, long deep BLUE tail and blue folded wing panel. Red bare orbital skin, short yellowish bill red at base, dark legs. NOT a green crest and not a white-striped cheek. Wings fully folded, red primaries concealed.",
+      "perched on a short Cameroon montane forest branch with two leaves",
+      "https://africanconservation.org/species-profile/bannermans-turaco/"
+    ],
+    [
+      "BN07869",
+      "Bannerman's Weaver, Ploceus bannermani, adult. GOLDEN YELLOW crown and underparts, green upperparts and olive-green folded wings edged yellow. SMALL BLACK face mask around eye and lores, pale creamy-yellow iris contrasting black mask, short pointed black conical bill and pinkish-brown feet. Black limited to FACE, crown yellow; NOT whole black head. Short olive tail.",
+      "perched on a small montane scrub branch with a few grass strands",
+      "https://birds4africa.org/weaver-research/weavers/3894a/"
+    ],
+    [
+      "BN09967",
+      "Mottled Spinetail, Telacanthura ussheri, adult. Compact SOOTY BROWN swift, throat and upper breast finely mottled grey-scaled; narrow WHITE rump band and a second narrower WHITE lower-belly band just before vent. Short SQUARE tail with projecting fine shaft SPINES, broad paddle-shaped wings FULLY FOLDED along sides, tiny black bill and tiny clinging feet. Anatomically swift, NOT swallow, no forked tail. Upright natural clinging pose.",
+      "clinging upright to a small isolated baobab bark fragment, both wings folded",
+      "https://vorstman.com/vogelgids_zafr/en/species/mottled-spinetail.html"
+    ],
+    [
+      "BN08418",
+      "Barau's Petrel, Pterodroma baraui, adult. Medium gadfly petrel with slate-GREY upperparts and white underparts; dark grey crown nape extending around eye, mottled WHITE forehead, WHITE lower face and throat, partial grey collar on sides of neck. Folded wings dark grey/black with subtle lighter feather fringes. Stubby BLACK tube-nosed hooked bill, dark eye, pale PINK legs and basal feet with BLACK outer toes and tips. No gull-yellow bill.",
+      "resting upright with folded wings on a small isolated Reunion volcanic rock with sparse grass",
+      "https://www.oiseaux-birds.com/card-barau-s-petrel.html"
+    ],
+    [
+      "BN05511",
+      "Barbados Bullfinch, Loxigilla barbadensis, adult male. Small stout-billed finch, DARK OLIVE-GREY head back, BROWN folded wings, GREYISH underparts, TAWNY undertail coverts. Both sexes plain brown-grey. Thick dark horn conical bill and brown-grey legs, dark eyes. Absolutely NO red eyebrow or throat, NO black male Lesser Antillean Bullfinch plumage.",
+      "perched on a compact Barbados garden twig with two leaves",
+      "https://en.wikipedia.org/wiki/Barbados_bullfinch"
+    ],
+    [
+      "BN08380",
+      "Double-spurred Spurfowl, Pternistis bicalcaratus, adult male. Brown upperparts dark and cream streaked/spotted; chest/flanks dark brown feathers with CREAM edges and central cream spots. Pale cream finely dark-flecked face, CHESTNUT CROWN, WHITE EYEBROW and white cheek patch, chestnut neck collar. Brown folded wings, dull GREEN legs each with two small natural spurs, yellow-green horn bill. No red bare face or bright red legs.",
+      "standing on a little West African dry woodland earth patch with a few grasses",
+      "https://en.wikipedia.org/wiki/Double-spurred_spurfowl"
+    ],
+    [
+      "BN00288",
+      "Barbary Partridge, Alectoris barbara, adult. Rotund grey-BROWN back, GREY breast, buff belly, PALE GREY face and throat enclosed by broad REDDISH-BROWN gorget speckled WHITE; rufous crown, white flanks with rufous and dark transverse bars. RED bill and RED legs, reddish eye-ring. NOT the black necklace of Red-legged Partridge.",
+      "standing on a small North African dry rocky scrub patch with sparse grasses",
+      "https://en.wikipedia.org/wiki/Barbary_partridge"
+    ],
+    [
+      "BN09279",
+      "Barbuda Warbler, Setophaga subita, adult. Mouse-GREY crown ears and rump; slightly yellow forehead, broad YELLOW eyebrow reaching just behind eye, yellow lower eye arc, dark lores; lemon-YELLOW cheeks chin throat breast, WHITE belly and undertail. Light grey-brown back, blackish folded wings fine grey edges and subdued grey wingbar. Black tail white edges and white outer-tip patches. Blackish thin bill, dark grey-pink legs, dark eyes.",
+      "perched on a small Barbuda dry-scrub twig with two leaves",
+      "https://en.wikipedia.org/wiki/Barbuda_warbler"
+    ],
+    [
+      "BN10696",
+      "Barka Indigobird, Vidua larvaticola, adult BREEDING MALE. Small stout finch almost entirely BLACK with subtle GREENISH metallic gloss, flight feathers DARK BROWN, short rounded black tail. Conspicuously WHITE conical bill, pale GREY legs and feet, dark brown eyes. No long whydah tail and no red bill or legs.",
+      "perched on a thin African savanna grass stem with a seed head",
+      "https://www.birdforum.net/opus/Barka_Indigobird"
+    ],
+    [
+      "BN00008",
+      "Redpoll, Acanthis flammea, adult male nominate common redpoll form. Small streaky grey-BROWN finch with RED forehead crown patch, tiny BLACK chin bib and black lores, pale eyebrow, pale buff-white cheek. Fine dark streaks on back and flanks, two pale wingbars, pink-ROSE wash across breast and rump, whitish belly. Small YELLOW pointed conical bill dark tip, dark legs. Natural modest pink, no fully red head.",
+      "perched on a slender birch twig with a few catkins",
+      "https://en.wikipedia.org/wiki/Redpoll"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN09949",
+      "dutchName": "Bannermantoerako",
+      "scientificName": "Tauraco bannermani",
+      "role": "primary",
+      "file": "birdnet-v3-BN09949-primary.png",
+      "sha256": "a4e563e9b4871243d62f4b7125b5cc5680f57e60e768e7e47965bcfa2eeefdc7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        152,
+        150,
+        1105,
+        1146
+      ],
+      "rightMarginFraction": 0.1188,
+      "topMarginFraction": 0.1196,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09949",
+      "dutchName": "Bannermantoerako",
+      "scientificName": "Tauraco bannermani",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09949-dynamic.png",
+      "sha256": "7908ff453c5adbdf6cfce654560dc46405dca51c242d0349eb4e6ff44fbb9c76",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        81,
+        182,
+        914,
+        1432
+      ],
+      "rightMarginFraction": 0.1074,
+      "topMarginFraction": 0.1185,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07869",
+      "dutchName": "Bannermanwever",
+      "scientificName": "Ploceus bannermani",
+      "role": "primary",
+      "file": "birdnet-v3-BN07869-primary.png",
+      "sha256": "5ca2aa467d03a9d52112dc0f86af408f768e57aab949c3df7dcb54264f5cd537",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        168,
+        199,
+        1086,
+        1098
+      ],
+      "rightMarginFraction": 0.134,
+      "topMarginFraction": 0.1587,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07869",
+      "dutchName": "Bannermanwever",
+      "scientificName": "Ploceus bannermani",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07869-dynamic.png",
+      "sha256": "fd88035e6f86160b5c2eacea05a59dd7a807b12a44ecf196755f7150ea037255",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        110,
+        276,
+        1007,
+        1326
+      ],
+      "rightMarginFraction": 0.0727,
+      "topMarginFraction": 0.1906,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09967",
+      "dutchName": "Baobabgierzwaluw",
+      "scientificName": "Telacanthura ussheri",
+      "role": "primary",
+      "file": "birdnet-v3-BN09967-primary.png",
+      "sha256": "18a7f9560c9e20c20901fe8794d2b4c0fce62a142eaee4d636249257261856d7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        346,
+        131,
+        961,
+        1175
+      ],
+      "rightMarginFraction": 0.2337,
+      "topMarginFraction": 0.1045,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09967",
+      "dutchName": "Baobabgierzwaluw",
+      "scientificName": "Telacanthura ussheri",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09967-dynamic.png",
+      "sha256": "3ef1189b6c7274cb24ef0771e5f718a957ff1ab77e68c5e75c126f88bc866f45",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        258,
+        171,
+        817,
+        1420
+      ],
+      "rightMarginFraction": 0.2021,
+      "topMarginFraction": 0.1113,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08418",
+      "dutchName": "Baraustormvogel",
+      "scientificName": "Pterodroma baraui",
+      "role": "primary",
+      "file": "birdnet-v3-BN08418-primary.png",
+      "sha256": "75f2c8c12a46d77f48177faf07d0d7dd3f24dddba9f8b26c8d8783ddfbaf4383",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        70,
+        255,
+        1161,
+        1042
+      ],
+      "rightMarginFraction": 0.0742,
+      "topMarginFraction": 0.2033,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08418",
+      "dutchName": "Baraustormvogel",
+      "scientificName": "Pterodroma baraui",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08418-dynamic.png",
+      "sha256": "55d896e068d915d1e9aa2e1ad7b8b557f322158e3ba20216955bcdc7a8fa6579",
+      "width": 1206,
+      "height": 1305,
+      "alphaBoundsAt8": [
+        76,
+        282,
+        1078,
+        1240
+      ],
+      "rightMarginFraction": 0.1061,
+      "topMarginFraction": 0.2161,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05511",
+      "dutchName": "Barbadosdikbekje",
+      "scientificName": "Loxigilla barbadensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN05511-primary.png",
+      "sha256": "c52dc26c05d79e54f3870e0406a525212b8e3ce84f0b299651326535a5f4c313",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        128,
+        254,
+        1072,
+        1054
+      ],
+      "rightMarginFraction": 0.1451,
+      "topMarginFraction": 0.2026,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05511",
+      "dutchName": "Barbadosdikbekje",
+      "scientificName": "Loxigilla barbadensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05511-dynamic.png",
+      "sha256": "7afc10ed9c62dc7e904916798b2d84b6da202a36001ddd4665b73a563007eb18",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        83,
+        264,
+        1021,
+        1219
+      ],
+      "rightMarginFraction": 0.1083,
+      "topMarginFraction": 0.1921,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08380",
+      "dutchName": "Barbarijse frankolijn",
+      "scientificName": "Pternistis bicalcaratus",
+      "role": "primary",
+      "file": "birdnet-v3-BN08380-primary.png",
+      "sha256": "49a9ef6c50dc6c11483404c73b20df99deb598b7212c7f3967f7a0406bd113be",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        202,
+        159,
+        1027,
+        1114
+      ],
+      "rightMarginFraction": 0.181,
+      "topMarginFraction": 0.1268,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08380",
+      "dutchName": "Barbarijse frankolijn",
+      "scientificName": "Pternistis bicalcaratus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08380-dynamic.png",
+      "sha256": "9090bcb505899206bc73242b249a14dd201b248de6be2eae29db789dc76b7fa5",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        151,
+        176,
+        1049,
+        1217
+      ],
+      "rightMarginFraction": 0.1251,
+      "topMarginFraction": 0.1341,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00288",
+      "dutchName": "Barbarijse patrijs",
+      "scientificName": "Alectoris barbara",
+      "role": "primary",
+      "file": "birdnet-v3-BN00288-primary.png",
+      "sha256": "92eb8b612c962ce41d93cfe9e1bb5a07aff6945eeda6719d0e7621392ccf4fa8",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        139,
+        112,
+        1051,
+        1166
+      ],
+      "rightMarginFraction": 0.1619,
+      "topMarginFraction": 0.0893,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00288",
+      "dutchName": "Barbarijse patrijs",
+      "scientificName": "Alectoris barbara",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00288-dynamic.png",
+      "sha256": "055d64e3c7b149d063d283239bf9c2525a81dedce86704679c2a892ef9474d83",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        104,
+        208,
+        973,
+        1312
+      ],
+      "rightMarginFraction": 0.1041,
+      "topMarginFraction": 0.1436,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09279",
+      "dutchName": "Barbudazanger",
+      "scientificName": "Setophaga subita",
+      "role": "primary",
+      "file": "birdnet-v3-BN09279-primary.png",
+      "sha256": "78b3c3323174fe3997011213e6bcf88506793ced0c4bb0eced683f5819644a18",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        126,
+        278,
+        1127,
+        1024
+      ],
+      "rightMarginFraction": 0.1013,
+      "topMarginFraction": 0.2217,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09279",
+      "dutchName": "Barbudazanger",
+      "scientificName": "Setophaga subita",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09279-dynamic.png",
+      "sha256": "63a99cb654334af6abf41d8f287f4a7361882492aaeb826f2d154005caa443f5",
+      "width": 1122,
+      "height": 1402,
+      "alphaBoundsAt8": [
+        89,
+        260,
+        963,
+        1191
+      ],
+      "rightMarginFraction": 0.1417,
+      "topMarginFraction": 0.1854,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10696",
+      "dutchName": "Barkastaalvink",
+      "scientificName": "Vidua larvaticola",
+      "role": "primary",
+      "file": "birdnet-v3-BN10696-primary.png",
+      "sha256": "38c145ce0d26a029484865eadb67804b65d45221fac691a944eff93abc0db692",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        215,
+        205,
+        1007,
+        1043
+      ],
+      "rightMarginFraction": 0.197,
+      "topMarginFraction": 0.1635,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10696",
+      "dutchName": "Barkastaalvink",
+      "scientificName": "Vidua larvaticola",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10696-dynamic.png",
+      "sha256": "a6ea17182734e8cfdf34b4b95b046a1148b533252f1765cae413c902158da95b",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        134,
+        270,
+        918,
+        1390
+      ],
+      "rightMarginFraction": 0.1035,
+      "topMarginFraction": 0.1758,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00008",
+      "dutchName": "Barmsijs",
+      "scientificName": "Acanthis flammea",
+      "role": "primary",
+      "file": "birdnet-v3-BN00008-primary.png",
+      "sha256": "719f082d59fa4a6eaa6fdb553cc80ef888b3772095b6e9dfc27f45bac151f1ea",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        97,
+        256,
+        1135,
+        1061
+      ],
+      "rightMarginFraction": 0.0949,
+      "topMarginFraction": 0.2041,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00008",
+      "dutchName": "Barmsijs",
+      "scientificName": "Acanthis flammea",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00008-dynamic.png",
+      "sha256": "4637796ea6e863b8bc7473f2f52d6c4d351c0c9f1a7c8c0cfca9e85c49122431",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        101,
+        222,
+        995,
+        1299
+      ],
+      "rightMarginFraction": 0.0838,
+      "topMarginFraction": 0.1533,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
