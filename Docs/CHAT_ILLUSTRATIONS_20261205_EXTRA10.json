@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN08768",
+      "birdnetID": "BN08768",
+      "scientificName": "Ramphiculus subgularis",
+      "dutchName": "Banggai-jufferduif",
+      "englishName": "Banggai Fruit Dove",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-E5F5E7D2",
+      "ebirdCode": "macfrd3",
+      "aliases": [
+        "Ptilinopus subgularis"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9281,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Banggai_fruit_dove"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03012",
+      "birdnetID": "BN03012",
+      "scientificName": "Cyornis pelingensis",
+      "dutchName": "Banggai-junglevliegenvanger",
+      "englishName": "Banggai Jungle Flycatcher",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-0231D778",
+      "ebirdCode": "banjuf1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3307,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Banggai_Jungle_Flycatcher"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04812",
+      "birdnetID": "BN04812",
+      "scientificName": "Hypsipetes harterti",
+      "dutchName": "Banggaibuulbuul",
+      "englishName": "Banggai Golden Bulbul",
+      "family": "Pycnonotidae",
+      "familyEnglish": "Bulbuls",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-21FADED4",
+      "ebirdCode": "sulgob2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5315,
+      "referenceURLs": [
+        "https://static1.squarespace.com/static/5c1a9e03f407b482a158da87/t/5c2140224d7a9c6cf87d1c1b/1545682979120/Golden-Bulbul.pdf"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06939",
+      "birdnetID": "BN06939",
+      "scientificName": "Otus mendeni",
+      "dutchName": "Banggaidwergooruil",
+      "englishName": "Banggai Scops Owl",
+      "family": "Strigidae",
+      "familyEnglish": "Owls",
+      "order": "Strigiformes",
+      "avibaseID": "avibase-5DB57235",
+      "ebirdCode": "sulsco5",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7635,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Banggai_Scops-Owl"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02655",
+      "birdnetID": "BN02655",
+      "scientificName": "Corvus unicolor",
+      "dutchName": "Banggaikraai",
+      "englishName": "Banggai Crow",
+      "family": "Corvidae",
+      "familyEnglish": "Crows, Jays, and Magpies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8D44B0A0",
+      "ebirdCode": "bancro1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2933,
+      "referenceURLs": [
+        "https://www.scribd.com/document/752897499/BBOC-2010-rediscovery-of-Banggai-Crow-Indrawan-et-al-1009"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03419",
+      "birdnetID": "BN03419",
+      "scientificName": "Edolisoma pelingi",
+      "dutchName": "Banggairupsvogel",
+      "englishName": "Banggai Cicadabird",
+      "family": "Campephagidae",
+      "familyEnglish": "Cuckooshrikes",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-F86CDDED",
+      "ebirdCode": "comcic19",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.worldbirdnames.com/bird/common-cicadabird/18257.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00878",
+      "birdnetID": "BN00878",
+      "scientificName": "Arremon basilicus",
+      "dutchName": "Bangsstruikgors",
+      "englishName": "Sierra Nevada Brushfinch",
+      "family": "Passerellidae",
+      "familyEnglish": "New World Sparrows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-61060774",
+      "ebirdCode": "sthbrf4",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 998,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Sierra_Nevada_brushfinch"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01223",
+      "birdnetID": "BN01223",
+      "scientificName": "Bradypterus bangwaensis",
+      "dutchName": "Bangwastruikzanger",
+      "englishName": "Bangwa Forest Warbler",
+      "family": "Locustellidae",
+      "familyEnglish": "Grasshopper Warblers, Grassbirds, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-AD3FBCA9",
+      "ebirdCode": "banscw1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1427,
+      "referenceURLs": [
+        "https://api.pageplace.de/preview/DT0400.9781408134016_A23937526/preview-9781408134016_A23937526.pdf"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04063",
+      "birdnetID": "BN04063",
+      "scientificName": "Gallus gallus",
+      "dutchName": "Bankivahoen",
+      "englishName": "Red Junglefowl",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-3749777E",
+      "ebirdCode": "redjun",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4462,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Red_junglefowl"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02953",
+      "birdnetID": "BN02953",
+      "scientificName": "Cyanomitra bannermani",
+      "dutchName": "Bannermanhoningzuiger",
+      "englishName": "Bannerman's Sunbird",
+      "family": "Nectariniidae",
+      "familyEnglish": "Spiderhunters and Sunbirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-ED6CD9D5",
+      "ebirdCode": "bansun3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://vorstman.com/vogelgids_zafr/en/species/bannermans-sunbird.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN08768",
+      "Banggai Fruit Dove, Ramphiculus subgularis, adult male. Large GREY and GREEN fruit dove. Forest-green back, folded wings and tail, soft pale grey HEAD, neck and breast, small MAROON chin, buff central chest patch, pale grey belly, dark RED undertail/vent. Yellow bill with maroon base, reddish-purple feet. Do not depict entirely green head or bright red cap.",
+      "perched on a small Banggai rainforest branch with a few fruits",
+      "https://en.wikipedia.org/wiki/Banggai_fruit_dove"
+    ],
+    [
+      "BN03012",
+      "Banggai Jungle Flycatcher, Cyornis pelingensis (formerly Rhinomyias colonus pelingensis), adult. Restrained plain olive-BROWN head and upperparts, warm brown wings, warmer rusty-brown tail, pale white chin throat and belly with muted grey-brown breast and flanks. Slender dark flycatcher bill, large dark eye, greyish legs, understated facial markings. NOT the blue and orange Cyornis flycatchers; not black-capped. Small natural rounded forest flycatcher.",
+      "perched on a small Peleng understory twig with two leaves",
+      "https://www.birdforum.net/opus/Banggai_Jungle_Flycatcher"
+    ],
+    [
+      "BN04812",
+      "Banggai Golden Bulbul, Hypsipetes harterti, adult. Large long-BILLED bulbul with dark oily OLIVE-GREEN crown, upperparts, face and LORES undifferentiated olive, darker olive breast, yellowish olive lower underparts. Long brown-olive tail with narrow YELLOW outer-feather fringes and pale yellowish tips. No bright yellow lores/eyering, no black cap, no crest. Long dark slender slightly hooked bill, short dark tarsi. Less yellow upperparts and darker olive breast than Sula Golden Bulbul.",
+      "perched on a short tropical forest branch with two leaves",
+      "https://static1.squarespace.com/static/5c1a9e03f407b482a158da87/t/5c2140224d7a9c6cf87d1c1b/1545682979120/Golden-Bulbul.pdf"
+    ],
+    [
+      "BN06939",
+      "Banggai Scops Owl, Otus mendeni, adult brown morph. SMALL ear-tufted owl, brown to grey-brown upperparts with white scapular spots, buff-brown facial disc, short pale eyebrow only from bill above mid-eye, yellow irises. Buffy pale underparts with fine brown cross-marking and subdued dark streaks, much weaker streaks than Sulawesi Scops Owl. Short hooked horn bill and small grey feet. Torso in three-quarter right-facing pose, head turned naturally toward viewer.",
+      "perched on a compact Banggai forest branch with two small leaves",
+      "https://www.birdforum.net/opus/Banggai_Scops-Owl"
+    ],
+    [
+      "BN02655",
+      "Banggai Crow, Corvus unicolor, adult. Small entirely BLACK crow with subtle blue-violet sheen, large head and conspicuously large PALE GREY iris. Relatively short sturdy black bill, short rounded tail and short folded wings, black legs. Smaller than Sulawesi Crow, no white plumage, not a long-billed raven.",
+      "perched on a short Peleng forest limb with two leaves",
+      "https://www.scribd.com/document/752897499/BBOC-2010-rediscovery-of-Banggai-Crow-Indrawan-et-al-1009"
+    ],
+    [
+      "BN03419",
+      "Banggai Cicadabird, Edolisoma pelingi, adult MALE. Slate-grey cicadabird with grey HEAD, throat, breast and belly; darker blackish folded wings and tail; smooth plain slate-grey upperparts, no black bib on throat, no rufous female plumage. Black modestly hooked bill and black legs, dark iris. Medium-length straight rounded tail, streamlined cuckooshrike shape.",
+      "perched on a compact Banggai forest branch with two leaves",
+      "https://www.worldbirdnames.com/bird/common-cicadabird/18257.html"
+    ],
+    [
+      "BN00878",
+      "Sierra Nevada Brushfinch, Arremon basilicus, adult. BLACK crown with GREY central stripe, GREY eyebrow extending to nape and behind ear coverts; remaining face BLACK. OLIVE-GREEN upperparts wings and tail. WHITE throat bordered BELOW by narrow BLACK breast band. White central breast belly, brownish olive flanks sides vent. Black conical bill and blackish legs, chestnut-brown iris. No yellow head or chestnut cap.",
+      "standing on a little Santa Marta cloud-forest leaf-litter patch with two leaves",
+      "https://en.wikipedia.org/wiki/Sierra_Nevada_brushfinch"
+    ],
+    [
+      "BN01223",
+      "Bangwa Forest Warbler, Bradypterus bangwaensis, adult. Small rounded short-winged scrub warbler, warm dark brown back crown and tail. Rich CINNAMON-BROWN cheeks sides of neck BREAST BAND flanks and undertail, contrasting with pale cinnamon-washed throat and WHITISH lower breast and central BELLY. Faint pale eyebrow, dark thin pointed bill, brown eyes, pinkish-brown legs; no bold black streaks or bright yellow.",
+      "perched low on a Cameroon montane undergrowth twig with two leaves",
+      "https://api.pageplace.de/preview/DT0400.9781408134016_A23937526/preview-9781408134016_A23937526.pdf"
+    ],
+    [
+      "BN04063",
+      "Red Junglefowl, Gallus gallus, adult wild MALE nominate, natural WILD slender rooster not domestic ornamental breed. Bright red upright single comb and red wattles, white ear patch, golden-orange pointed neck hackles, deep red-brown mantle, orange-gold saddle. Glossy bluegreen-black breast belly and curved sickle tail, chestnut wing coverts, dark green-black folded wing feathers, slate-grey legs with small natural spurs, yellowish horn bill.",
+      "standing on a small Asian forest-edge leaf-litter patch with a few grasses",
+      "https://en.wikipedia.org/wiki/Red_junglefowl"
+    ],
+    [
+      "BN02953",
+      "Bannerman's Sunbird, Cyanomitra bannermani, adult MALE. Iridescent blue-GREEN hood including whole HEAD neck THROAT and UPPER BREAST, extending farther down than Green-headed Sunbird; OLIVE-green back wings, grey belly and undertail, dark short tail. Long slender downcurved BLACK bill, black legs and dark eye. No yellow belly or crimson breast; no long central tail streamers.",
+      "perched on a small Angolan riverine forest twig with one small flower",
+      "https://vorstman.com/vogelgids_zafr/en/species/bannermans-sunbird.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN08768",
+      "dutchName": "Banggai-jufferduif",
+      "scientificName": "Ramphiculus subgularis",
+      "role": "primary",
+      "file": "birdnet-v3-BN08768-primary.png",
+      "sha256": "6a7de4437aa208b234d8cbcd385ab025c4d1342d9f4e8e1a605f906cbb3082aa",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        119,
+        199,
+        1078,
+        1089
+      ],
+      "rightMarginFraction": 0.1404,
+      "topMarginFraction": 0.1587,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08768",
+      "dutchName": "Banggai-jufferduif",
+      "scientificName": "Ramphiculus subgularis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08768-dynamic.png",
+      "sha256": "297aca3ce72ac998dad2006f3d7e58f0b3e999dd43abeef528d3c1983bca4c05",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        91,
+        187,
+        1082,
+        1304
+      ],
+      "rightMarginFraction": 0.055,
+      "topMarginFraction": 0.1361,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03012",
+      "dutchName": "Banggai-junglevliegenvanger",
+      "scientificName": "Cyornis pelingensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN03012-primary.png",
+      "sha256": "30ad950e10977d4da781cb087538f595edd0218f174d83b4674ddd5f8e569aa2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        158,
+        186,
+        1082,
+        1049
+      ],
+      "rightMarginFraction": 0.1372,
+      "topMarginFraction": 0.1483,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03012",
+      "dutchName": "Banggai-junglevliegenvanger",
+      "scientificName": "Cyornis pelingensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03012-dynamic.png",
+      "sha256": "571734110e8ff2955ef4905998701e585b684c056b98655c585d3c9c23b85fab",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        117,
+        288,
+        946,
+        1298
+      ],
+      "rightMarginFraction": 0.1289,
+      "topMarginFraction": 0.1989,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04812",
+      "dutchName": "Banggaibuulbuul",
+      "scientificName": "Hypsipetes harterti",
+      "role": "primary",
+      "file": "birdnet-v3-BN04812-primary.png",
+      "sha256": "436ea535ffb90b9ae434d590aa96eca22ddaefeac5cfd4880ca3c5f2c9e56713",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        159,
+        175,
+        1156,
+        1147
+      ],
+      "rightMarginFraction": 0.0781,
+      "topMarginFraction": 0.1396,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04812",
+      "dutchName": "Banggaibuulbuul",
+      "scientificName": "Hypsipetes harterti",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04812-dynamic.png",
+      "sha256": "2c8e26308e415b4e3c302c8415d627c8c1219d9ff5b8456c78a4149ecc518647",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        86,
+        238,
+        1014,
+        1232
+      ],
+      "rightMarginFraction": 0.1144,
+      "topMarginFraction": 0.1732,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06939",
+      "dutchName": "Banggaidwergooruil",
+      "scientificName": "Otus mendeni",
+      "role": "primary",
+      "file": "birdnet-v3-BN06939-primary.png",
+      "sha256": "64f13604d2b3f4669455013fe6b4a2145e2468fb20c7425d378700346ca8042f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        267,
+        111,
+        969,
+        1168
+      ],
+      "rightMarginFraction": 0.2273,
+      "topMarginFraction": 0.0885,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06939",
+      "dutchName": "Banggaidwergooruil",
+      "scientificName": "Otus mendeni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06939-dynamic.png",
+      "sha256": "615127051fc1854469f44270858d7119d4aa96e49d66740d99cea279dbb47369",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        146,
+        218,
+        919,
+        1358
+      ],
+      "rightMarginFraction": 0.1025,
+      "topMarginFraction": 0.1419,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02655",
+      "dutchName": "Banggaikraai",
+      "scientificName": "Corvus unicolor",
+      "role": "primary",
+      "file": "birdnet-v3-BN02655-primary.png",
+      "sha256": "d4bc726e98471846476caa339b48712eadde3f9c59e49fb1309b77a87f59731d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        177,
+        178,
+        1113,
+        1075
+      ],
+      "rightMarginFraction": 0.1124,
+      "topMarginFraction": 0.1419,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02655",
+      "dutchName": "Banggaikraai",
+      "scientificName": "Corvus unicolor",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02655-dynamic.png",
+      "sha256": "2fadbe6770aba968b613aa500dc2ff01e3f279fc9db2804e29db971ec336cae1",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        81,
+        224,
+        1000,
+        1297
+      ],
+      "rightMarginFraction": 0.0792,
+      "topMarginFraction": 0.1547,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03419",
+      "dutchName": "Banggairupsvogel",
+      "scientificName": "Edolisoma pelingi",
+      "role": "primary",
+      "file": "birdnet-v3-BN03419-primary.png",
+      "sha256": "2823d655713aedab55a6187774b662028521418207c475e5fe932ad4f72d85d1",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        113,
+        256,
+        1096,
+        1025
+      ],
+      "rightMarginFraction": 0.126,
+      "topMarginFraction": 0.2041,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03419",
+      "dutchName": "Banggairupsvogel",
+      "scientificName": "Edolisoma pelingi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03419-dynamic.png",
+      "sha256": "f2683f10f7634a1d710685e2ea9d84133e2a85183b796b4802b6ff574bafff01",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        121,
+        256,
+        1074,
+        1275
+      ],
+      "rightMarginFraction": 0.062,
+      "topMarginFraction": 0.1863,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00878",
+      "dutchName": "Bangsstruikgors",
+      "scientificName": "Arremon basilicus",
+      "role": "primary",
+      "file": "birdnet-v3-BN00878-primary.png",
+      "sha256": "3e4e4a9612e1f424b620ecce7b1eecdae1643e2ed0dbdf7b6d2be3d388438ce1",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        107,
+        261,
+        1084,
+        1046
+      ],
+      "rightMarginFraction": 0.1356,
+      "topMarginFraction": 0.2081,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00878",
+      "dutchName": "Bangsstruikgors",
+      "scientificName": "Arremon basilicus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00878-dynamic.png",
+      "sha256": "9b21d608eb172a085462ce91c166c5d6bc34b9e12222a7fc872bb77c45f7e718",
+      "width": 1144,
+      "height": 1375,
+      "alphaBoundsAt8": [
+        104,
+        345,
+        976,
+        1230
+      ],
+      "rightMarginFraction": 0.1469,
+      "topMarginFraction": 0.2509,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01223",
+      "dutchName": "Bangwastruikzanger",
+      "scientificName": "Bradypterus bangwaensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN01223-primary.png",
+      "sha256": "6ff32c7e7e2f606d7241c430dec74c08ee791e4ed4d5f9656e34e78dacbdc60f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        129,
+        302,
+        1119,
+        1070
+      ],
+      "rightMarginFraction": 0.1077,
+      "topMarginFraction": 0.2408,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01223",
+      "dutchName": "Bangwastruikzanger",
+      "scientificName": "Bradypterus bangwaensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01223-dynamic.png",
+      "sha256": "6d6e6d81066afbd7974eb7634e1ee9f581f6b683a5cf245b51cccd51981bd86c",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        130,
+        288,
+        1066,
+        1161
+      ],
+      "rightMarginFraction": 0.1109,
+      "topMarginFraction": 0.2195,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04063",
+      "dutchName": "Bankivahoen",
+      "scientificName": "Gallus gallus",
+      "role": "primary",
+      "file": "birdnet-v3-BN04063-primary.png",
+      "sha256": "6f1c8e0e6fb6fdf992ab7dbcd2f89eb249f8fe46069f744287846e25b99bbf7b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        88,
+        170,
+        1075,
+        1133
+      ],
+      "rightMarginFraction": 0.1427,
+      "topMarginFraction": 0.1356,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04063",
+      "dutchName": "Bankivahoen",
+      "scientificName": "Gallus gallus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04063-dynamic.png",
+      "sha256": "29e0f4b84ed5b1f392e6507a4aaf436f7136fbc8b1f04842940edde2346b28d0",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        53,
+        276,
+        967,
+        1318
+      ],
+      "rightMarginFraction": 0.1096,
+      "topMarginFraction": 0.1906,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02953",
+      "dutchName": "Bannermanhoningzuiger",
+      "scientificName": "Cyanomitra bannermani",
+      "role": "primary",
+      "file": "birdnet-v3-BN02953-primary.png",
+      "sha256": "ae9230d1ffb75ae479258fbd11ef350ae4c868569642a861bb2842611aa0088d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        178,
+        243,
+        1140,
+        1007
+      ],
+      "rightMarginFraction": 0.0909,
+      "topMarginFraction": 0.1938,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02953",
+      "dutchName": "Bannermanhoningzuiger",
+      "scientificName": "Cyanomitra bannermani",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02953-dynamic.png",
+      "sha256": "e0e8dcaf0548dc75e9ab68fe76724346198af86166032803ee61eff005903213",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        116,
+        351,
+        911,
+        1270
+      ],
+      "rightMarginFraction": 0.1104,
+      "topMarginFraction": 0.2285,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
