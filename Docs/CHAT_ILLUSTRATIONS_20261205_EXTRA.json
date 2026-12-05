@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN07087",
+      "birdnetID": "BN07087",
+      "scientificName": "Panurus biarmicus",
+      "dutchName": "Baardman",
+      "englishName": "Bearded Reedling",
+      "family": "Panuridae",
+      "familyEnglish": "Reedling",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-7D59F91D",
+      "ebirdCode": "bearee1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7755,
+      "referenceURLs": [
+        "https://www.vorstman.com/vogelgids/en/species/bearded-reedling.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09521",
+      "birdnetID": "BN09521",
+      "scientificName": "Sporopipes squamifrons",
+      "dutchName": "Baardmanwever",
+      "englishName": "Scaly-feathered Weaver",
+      "family": "Ploceidae",
+      "familyEnglish": "Weavers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-49802951",
+      "ebirdCode": "scawea1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10271,
+      "referenceURLs": [
+        "https://thebdi.org/2026/03/18/scaly-feathered-finch-sporopipes-squamifrons/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10824",
+      "birdnetID": "BN10824",
+      "scientificName": "Yuhina flavicollis",
+      "dutchName": "Baardmeestimalia",
+      "englishName": "Whiskered Yuhina",
+      "family": "Zosteropidae",
+      "familyEnglish": "White-eyes, Yuhinas, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-68D50AEF",
+      "ebirdCode": "whiyuh1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11490,
+      "referenceURLs": [
+        "https://prakritinepal.com/whiskered-yuhina/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10801",
+      "birdnetID": "BN10801",
+      "scientificName": "Xiphocolaptes falcirostris",
+      "dutchName": "Baardmuisspecht",
+      "englishName": "Moustached Woodcreeper",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-02EC838A",
+      "ebirdCode": "mouwoo1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11447,
+      "referenceURLs": [
+        "https://doi.org/10.2305/IUCN.UK.2024-2.RLTS.T22703071A249794491.en"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03780",
+      "birdnetID": "BN03780",
+      "scientificName": "Eurostopodus mystacalis",
+      "dutchName": "Baardnachtzwaluw",
+      "englishName": "White-throated Nightjar",
+      "family": "Caprimulgidae",
+      "familyEnglish": "Nightjars and Nighthawks",
+      "order": "Caprimulgiformes",
+      "avibaseID": "avibase-8A6C3156",
+      "ebirdCode": "whtnig3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4187,
+      "referenceURLs": [
+        "https://www.mdahlem.net/birds/13/wtnightj.php"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07276",
+      "birdnetID": "BN07276",
+      "scientificName": "Perdix dauurica",
+      "dutchName": "Baardpatrijs",
+      "englishName": "Daurian Partridge",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-0923A272",
+      "ebirdCode": "daupar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7955,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Daurian_Partridge"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07250",
+      "birdnetID": "BN07250",
+      "scientificName": "Penelope barbata",
+      "dutchName": "Baardsjakohoen",
+      "englishName": "Bearded Guan",
+      "family": "Cracidae",
+      "familyEnglish": "Guans, Curassows, and Chachalacas",
+      "order": "Galliformes",
+      "avibaseID": "avibase-89605A18",
+      "ebirdCode": "beagua1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7930,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Bearded_Guan"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02009",
+      "birdnetID": "BN02009",
+      "scientificName": "Chloropicus namaquus",
+      "dutchName": "Baardspecht",
+      "englishName": "Bearded Woodpecker",
+      "family": "Picidae",
+      "familyEnglish": "Woodpeckers",
+      "order": "Piciformes",
+      "avibaseID": "avibase-77D82F60",
+      "ebirdCode": "beawoo1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2272,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Bearded_woodpecker"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08067",
+      "birdnetID": "BN08067",
+      "scientificName": "Polystictus pectoralis",
+      "dutchName": "Baardtiran",
+      "englishName": "Bearded Tachuri",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-5439BFE4",
+      "ebirdCode": "beatac1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8816,
+      "referenceURLs": [
+        "https://www.stabroeknews.com/2017/10/01/sunday/birdwatchers/bearded-tachuri/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04695",
+      "birdnetID": "BN04695",
+      "scientificName": "Houbaropsis bengalensis",
+      "dutchName": "Baardtrap",
+      "englishName": "Bengal Florican",
+      "family": "Otididae",
+      "familyEnglish": "Bustards",
+      "order": "Otidiformes",
+      "avibaseID": "avibase-4E2CA7F7",
+      "ebirdCode": "benflo2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5150,
+      "referenceURLs": [
+        "https://www.edgeofexistence.org/species/bengal-florican/"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN07087",
+      "Adult male nominate Panurus biarmicus Bearded Reedling. Small long-tailed reed bird, pale blue-GREY head, broad drooping BLACK moustachial patches from lores onto cheeks. Warm cinnamon-buff back flanks and long graduated tail, pinkish buff breast paler belly, BLACK undertail. Folded wings brown black white striped, short YELLOW bill, YELLOW iris and dark pupil, blackish feet. No black cap.",
+      "clinging naturally between two short reed stems with one small seedhead, long tail fully visible",
+      "https://www.vorstman.com/vogelgids/en/species/bearded-reedling.html"
+    ],
+    [
+      "BN09521",
+      "Adult nominate Sporopipes squamifrons Scaly-feathered Finch. Small grey-BROWN finch with black forehead crown and folded wing coverts tipped WHITE creating sharp scaly pattern. Pale grey face, whitish throat belly with two bold BLACK malar stripes and small black chin, brown back and tail. Short rose-PINK conical bill, dark brown eyes, grey-pink legs. No yellow body.",
+      "perched on short dry African thorn twig with tiny seedhead",
+      "https://thebdi.org/2026/03/18/scaly-feathered-finch-sporopipes-squamifrons/"
+    ],
+    [
+      "BN10824",
+      "Adult nominate Yuhina flavicollis Whiskered Yuhina. Small crested bird, grey-brown head with prominent dark brown swept crest, narrow WHITE eye ring and black moustachial stripe, rufous-BUFF nape collar. Olive-BROWN back folded wings and tail, grey-white to yellowish-white underparts and pale throat. Dark reddish-brown iris, short dark bill paler lower base, brownish legs. No red cap.",
+      "perched on short Himalayan broadleaf twig with two small berries",
+      "https://prakritinepal.com/whiskered-yuhina/"
+    ],
+    [
+      "BN10801",
+      "Adult nominate Xiphocolaptes falcirostris Moustached Woodcreeper. Large strong woodcreeper, dark rufous-BROWN crown faint pale streaking, cinnamon-ochre brown back and underparts with fine pale streaks crown nape breast. Rufous folded wings and stiff tail. Broad pale buff throat and moustachial stripe against darker cheek. Long powerful curved ivory-HORN bill, brown iris, dark grey feet. No red crest or black-white woodpecker wings.",
+      "climbing short naturally isolated caatinga trunk fragment, stiff tail braced and whole bird visible",
+      "https://doi.org/10.2305/IUCN.UK.2024-2.RLTS.T22703071A249794491.en"
+    ],
+    [
+      "BN03780",
+      "Adult Eurostopodus mystacalis White-throated Nightjar. Large long-winged cryptic nightjar, mottled GREY-BROWN black and rufous plumage with fine buff feather edges, distinctive WHITE throat patch, short black bill and broad gape, large dark eyes, very short grey feet. Long folded wings end near tail tip. No white wing or tail spots, no owl ear tufts.",
+      "resting lengthwise naturally on tiny isolated leaf-litter and bark patch",
+      "https://www.mdahlem.net/birds/13/wtnightj.php"
+    ],
+    [
+      "BN07276",
+      "Adult male nominate Perdix dauurica Daurian Partridge. Plump partridge, sandy ORANGE face throat and upper breast with short stiff beard feathers beneath bill. Grey finely barred neck sides, brown-grey cryptically patterned back folded wings, chestnut flank bars, bold BLACK patch on lower belly. Short grey horn bill, dark brown eyes, grey legs. No chukar black necklace or red bill.",
+      "standing naturally on tiny dry Asian steppe grass patch",
+      "https://www.birdforum.net/opus/Daurian_Partridge"
+    ],
+    [
+      "BN07250",
+      "Adult Penelope barbata Bearded Guan. Medium guan with long rounded tail, dark BROWN body folded wings and tail, grey-frosted head neck and throat, fine pale streaks on breast and mantle. Beardlike pale throat feathering and small RED throat wattle, bare facial area dusky, dark bill, brown iris, reddish legs. Not all-black curassow, no huge bill knob.",
+      "perched on short mossy Andean cloudforest branch with one small leaf",
+      "https://www.birdforum.net/opus/Bearded_Guan"
+    ],
+    [
+      "BN02009",
+      "Adult male nominate Chloropicus namaquus Bearded Woodpecker. Large woodpecker BLACK forecrown and RED hindcrown, bold WHITE eyebrow face chin throat contrasting broad BLACK eye stripe and BLACK moustachial beard. Brown-olive folded wings back barred white/buff, pale buff underparts densely barred dark brown. Strong straight grey-black chisel bill, dark red-brown eye, grey zygodactyl feet, stiff dark tail. No entirely red head.",
+      "climbing short naturally isolated savanna bark fragment, both wings folded",
+      "https://en.wikipedia.org/wiki/Bearded_woodpecker"
+    ],
+    [
+      "BN08067",
+      "Adult male nominate Polystictus pectoralis Bearded Tachuri. Tiny buff-brown flycatcher with blackish grey bushy flattened crown, short WHITE eyebrow, thin black eye line and black-white streaked chin and throat forming beard. Rufous rump, cinnamon-buff breast and flanks, paler belly, dusky folded wings edged cinnamon with two wing bars, short tail cinnamon-edged. Tiny black bill, dark brown eyes, brown feet.",
+      "perched atop short South American grass stem, natural compact pose",
+      "https://www.stabroeknews.com/2017/10/01/sunday/birdwatchers/bearded-tachuri/"
+    ],
+    [
+      "BN04695",
+      "Adult breeding male nominate Houbaropsis bengalensis Bengal Florican. Tall grassland bustard BLACK head neck breast and belly with modest head crest and elongated black breast feathers. Brown mottled mantle and rump, mostly WHITE folded wing coverts with black primary tips. Long pale yellow-green legs, straight dark grey horn bill, yellowish brown iris. No white throat collar or long ornamental wires behind head.",
+      "walking sedately on tiny low dry floodplain grass patch, both wings fully folded",
+      "https://www.edgeofexistence.org/species/bengal-florican/"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN07087",
+      "dutchName": "Baardman",
+      "scientificName": "Panurus biarmicus",
+      "role": "primary",
+      "file": "birdnet-v3-BN07087-primary.png",
+      "sha256": "d04629752f239fb9d24f4188b9bf497095968b135542351bddf920db9e983024",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        110,
+        300,
+        1145,
+        1052
+      ],
+      "rightMarginFraction": 0.0869,
+      "topMarginFraction": 0.2392,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07087",
+      "dutchName": "Baardman",
+      "scientificName": "Panurus biarmicus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07087-dynamic.png",
+      "sha256": "6da96f491aceb870c0352168ce49a63b2bd4a8d47484ded944979e223fd6b383",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        95,
+        321,
+        948,
+        1322
+      ],
+      "rightMarginFraction": 0.0742,
+      "topMarginFraction": 0.209,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09521",
+      "dutchName": "Baardmanwever",
+      "scientificName": "Sporopipes squamifrons",
+      "role": "primary",
+      "file": "birdnet-v3-BN09521-primary.png",
+      "sha256": "e6a0569531355692c95e9ccbc4ddaac8b365880845c0d6638ad802c37c3fc9c7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        101,
+        260,
+        1087,
+        1073
+      ],
+      "rightMarginFraction": 0.1332,
+      "topMarginFraction": 0.2073,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09521",
+      "dutchName": "Baardmanwever",
+      "scientificName": "Sporopipes squamifrons",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09521-dynamic.png",
+      "sha256": "f28d071e962e59c5dc1b440628704d5e3abbe9d39b222c28bd6848f2bae5fe8e",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        63,
+        352,
+        864,
+        1339
+      ],
+      "rightMarginFraction": 0.1562,
+      "topMarginFraction": 0.2292,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10824",
+      "dutchName": "Baardmeestimalia",
+      "scientificName": "Yuhina flavicollis",
+      "role": "primary",
+      "file": "birdnet-v3-BN10824-primary.png",
+      "sha256": "0ab49dabd4fd36a0895f2b016f268855e3de971a06df933fe99fd6b673441e14",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        77,
+        156,
+        1158,
+        1078
+      ],
+      "rightMarginFraction": 0.0766,
+      "topMarginFraction": 0.1244,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10824",
+      "dutchName": "Baardmeestimalia",
+      "scientificName": "Yuhina flavicollis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10824-dynamic.png",
+      "sha256": "5a54844d9aa893eadf549fa438e85a288329d76a601610edf865982e2eebea9d",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        100,
+        145,
+        1064,
+        1196
+      ],
+      "rightMarginFraction": 0.1126,
+      "topMarginFraction": 0.1105,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10801",
+      "dutchName": "Baardmuisspecht",
+      "scientificName": "Xiphocolaptes falcirostris",
+      "role": "primary",
+      "file": "birdnet-v3-BN10801-primary.png",
+      "sha256": "52e062c1243d9a42b8f3902e6099f64102fc75f4931a06ec1284ba0fffdfba2f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        132,
+        121,
+        1178,
+        1209
+      ],
+      "rightMarginFraction": 0.0606,
+      "topMarginFraction": 0.0965,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10801",
+      "dutchName": "Baardmuisspecht",
+      "scientificName": "Xiphocolaptes falcirostris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10801-dynamic.png",
+      "sha256": "19041004d7281374df69d4f536c9840d0277fd1f16f925feb4f7f30c775a8e3f",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        211,
+        156,
+        930,
+        1462
+      ],
+      "rightMarginFraction": 0.0918,
+      "topMarginFraction": 0.1016,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03780",
+      "dutchName": "Baardnachtzwaluw",
+      "scientificName": "Eurostopodus mystacalis",
+      "role": "primary",
+      "file": "birdnet-v3-BN03780-primary.png",
+      "sha256": "6ce31595f4b638bc17b9a781084f1b0f11290df7f3b86c741fb4798e6cc25598",
+      "width": 1262,
+      "height": 1246,
+      "alphaBoundsAt8": [
+        45,
+        341,
+        1182,
+        978
+      ],
+      "rightMarginFraction": 0.0634,
+      "topMarginFraction": 0.2737,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03780",
+      "dutchName": "Baardnachtzwaluw",
+      "scientificName": "Eurostopodus mystacalis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03780-dynamic.png",
+      "sha256": "7925d7bfb388c56790b215f6832944572185a152a37ccd189442906bb977e75c",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        35,
+        373,
+        1136,
+        1049
+      ],
+      "rightMarginFraction": 0.0525,
+      "topMarginFraction": 0.2843,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07276",
+      "dutchName": "Baardpatrijs",
+      "scientificName": "Perdix dauurica",
+      "role": "primary",
+      "file": "birdnet-v3-BN07276-primary.png",
+      "sha256": "50a209f5eea27a87efc9c1188f15a66f740a431d668b11e494502814e570def7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        120,
+        133,
+        1071,
+        1154
+      ],
+      "rightMarginFraction": 0.1459,
+      "topMarginFraction": 0.1061,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07276",
+      "dutchName": "Baardpatrijs",
+      "scientificName": "Perdix dauurica",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07276-dynamic.png",
+      "sha256": "b1ea33f25edf52a893a3933b9752bfc08caf7bf12c9ce500df9865f4a0f8cd11",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        105,
+        151,
+        994,
+        1217
+      ],
+      "rightMarginFraction": 0.171,
+      "topMarginFraction": 0.1151,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07250",
+      "dutchName": "Baardsjakohoen",
+      "scientificName": "Penelope barbata",
+      "role": "primary",
+      "file": "birdnet-v3-BN07250-primary.png",
+      "sha256": "3ca5e8c02a599a55476087d2eab551da3b974afed7cbe210546d9e2d3938962d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        82,
+        158,
+        1132,
+        1099
+      ],
+      "rightMarginFraction": 0.0973,
+      "topMarginFraction": 0.126,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07250",
+      "dutchName": "Baardsjakohoen",
+      "scientificName": "Penelope barbata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07250-dynamic.png",
+      "sha256": "d075ac427b5987cd99c814e7e506c325e909047f4e38cfc30ffb2a56b6c1c9ca",
+      "width": 1142,
+      "height": 1378,
+      "alphaBoundsAt8": [
+        91,
+        231,
+        986,
+        1289
+      ],
+      "rightMarginFraction": 0.1366,
+      "topMarginFraction": 0.1676,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02009",
+      "dutchName": "Baardspecht",
+      "scientificName": "Chloropicus namaquus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02009-primary.png",
+      "sha256": "e591f5adb60d86141b625c443a2542dc4fa37693b0b8fb35a65f2378bcb23ea2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        160,
+        96,
+        1105,
+        1192
+      ],
+      "rightMarginFraction": 0.1188,
+      "topMarginFraction": 0.0766,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02009",
+      "dutchName": "Baardspecht",
+      "scientificName": "Chloropicus namaquus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02009-dynamic.png",
+      "sha256": "c8614965ce2430f2b73f5d445afe4d08ebbe36e630bed380faaa02336883e736",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        206,
+        128,
+        829,
+        1446
+      ],
+      "rightMarginFraction": 0.1904,
+      "topMarginFraction": 0.0833,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08067",
+      "dutchName": "Baardtiran",
+      "scientificName": "Polystictus pectoralis",
+      "role": "primary",
+      "file": "birdnet-v3-BN08067-primary.png",
+      "sha256": "6b7163faf056daddd0cad1ef728e74cd677067972e9436df10c4f00c5ab65716",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        124,
+        185,
+        1114,
+        1098
+      ],
+      "rightMarginFraction": 0.1116,
+      "topMarginFraction": 0.1475,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08067",
+      "dutchName": "Baardtiran",
+      "scientificName": "Polystictus pectoralis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08067-dynamic.png",
+      "sha256": "0993c2c6fe78bce8021637bd2b93e067e5473988872cdd62cd7a10e86808eaae",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        151,
+        257,
+        900,
+        1367
+      ],
+      "rightMarginFraction": 0.1211,
+      "topMarginFraction": 0.1673,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04695",
+      "dutchName": "Baardtrap",
+      "scientificName": "Houbaropsis bengalensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN04695-primary.png",
+      "sha256": "98254e74c6447ce04b9c132328e78223e01f753e7838c7f11e5f3fdfd58e7375",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        161,
+        83,
+        995,
+        1174
+      ],
+      "rightMarginFraction": 0.2065,
+      "topMarginFraction": 0.0662,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04695",
+      "dutchName": "Baardtrap",
+      "scientificName": "Houbaropsis bengalensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04695-dynamic.png",
+      "sha256": "b9ebb48564a21c73334609d7d4f0ff4d9b9a8cca84287a2c58b50610134892ae",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        83,
+        206,
+        944,
+        1338
+      ],
+      "rightMarginFraction": 0.1308,
+      "topMarginFraction": 0.1423,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
