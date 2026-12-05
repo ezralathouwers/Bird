@@ -1,0 +1,706 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN09593",
+      "birdnetID": "BN09593",
+      "scientificName": "Stilpnia cyanicollis",
+      "dutchName": "Azuurkoptangare",
+      "englishName": "Blue-necked Tanager",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-98A16735",
+      "ebirdCode": "blntan1",
+      "aliases": [
+        "Tangara cyanicollis"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10348,
+      "referenceURLs": [
+        "https://www.peruaves.org/thraupidae/blue-necked-tanager-tangara-cyanicollis/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05227",
+      "birdnetID": "BN05227",
+      "scientificName": "Lepidothrix coeruleocapilla",
+      "dutchName": "Azuurkruinmanakin",
+      "englishName": "Cerulean-capped Manakin",
+      "family": "Pipridae",
+      "familyEnglish": "Manakins",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-F4236ACB",
+      "ebirdCode": "cecman1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5762,
+      "referenceURLs": [
+        "https://www.peruaves.org/pipridae/cerulean-capped-manakin-lepidothrix-coeruleocapilla/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02903",
+      "birdnetID": "BN02903",
+      "scientificName": "Cyanistes cyanus",
+      "dutchName": "Azuurmees",
+      "englishName": "Azure Tit",
+      "family": "Paridae",
+      "familyEnglish": "Tits, Chickadees, and Titmice",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-184A6A8E",
+      "ebirdCode": "azutit2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3202,
+      "referenceURLs": [
+        "https://www.aerien.ch/oiseaux/Cyanistes_cyanus.php"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02920",
+      "birdnetID": "BN02920",
+      "scientificName": "Cyanocorax heilprini",
+      "dutchName": "Azuurnekgaai",
+      "englishName": "Azure-naped Jay",
+      "family": "Corvidae",
+      "familyEnglish": "Crows, Jays, and Magpies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B2EDDFD5",
+      "ebirdCode": "aznjay1",
+      "aliases": [
+        "Cyanocorax hafferi"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3218,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Azure-naped_Jay"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03024",
+      "birdnetID": "BN03024",
+      "scientificName": "Cyornis unicolor",
+      "dutchName": "Azuurniltava",
+      "englishName": "Pale Blue Flycatcher",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-480F2C3C",
+      "ebirdCode": "pabfly2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3332,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Pale_Blue_Flycatcher"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07807",
+      "birdnetID": "BN07807",
+      "scientificName": "Pitta steerii",
+      "dutchName": "Azuurpitta",
+      "englishName": "Azure-breasted Pitta",
+      "family": "Pittidae",
+      "familyEnglish": "Pittas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-7B5AEE20",
+      "ebirdCode": "azbpit1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8525,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Azure-breasted_Pitta"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08114",
+      "birdnetID": "BN08114",
+      "scientificName": "Porphyrio flavirostris",
+      "dutchName": "Azuurpurperhoen",
+      "englishName": "Azure Gallinule",
+      "family": "Rallidae",
+      "familyEnglish": "Rails, Gallinules, and Coots",
+      "order": "Gruiformes",
+      "avibaseID": "avibase-1CE84B66",
+      "ebirdCode": "azugal1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8861,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Azure_Gallinule"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03788",
+      "birdnetID": "BN03788",
+      "scientificName": "Eurystomus azureus",
+      "dutchName": "Azuurscharrelaar",
+      "englishName": "Azure Dollarbird",
+      "family": "Coraciidae",
+      "familyEnglish": "Rollers",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-7852EFAE",
+      "ebirdCode": "purrol1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://doi.org/10.2305%2FIUCN.UK.2017-3.RLTS.T22682926A117000326.en"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10108",
+      "birdnetID": "BN10108",
+      "scientificName": "Thraupis cyanoptera",
+      "dutchName": "Azuurschoudertangare",
+      "englishName": "Azure-shouldered Tanager",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-AF14F9B4",
+      "ebirdCode": "azstan1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10820,
+      "referenceURLs": [
+        "https://www.pierrewildlife.com/searchspecies/192-2/passerine/tanagers-and-relatives/thraupiscyanoptera/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09919",
+      "birdnetID": "BN09919",
+      "scientificName": "Tanygnathus sumatranus",
+      "dutchName": "Azuurstuitpapegaai",
+      "englishName": "Azure-rumped Parrot",
+      "family": "Psittaculidae",
+      "familyEnglish": "Old World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-D0C378AB",
+      "ebirdCode": "azrpar9",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10623,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Azure-rumped_Parrot"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN09593",
+      "Adult nominate Stilpnia cyanicollis Blue-necked Tanager. Brilliant TURQUOISE blue entire head and neck, BLACK mantle breast belly vent. Folded wings black with metallic blue-green feather edges, lesser wing coverts golden-GREEN straw shoulder patch. Dark tail, short black bill and dark brown eyes, grey feet. No white belly or golden crown.",
+      "perched on short Andean fruiting twig with two small berries",
+      "https://www.peruaves.org/thraupidae/blue-necked-tanager-tangara-cyanicollis/"
+    ],
+    [
+      "BN05227",
+      "Adult male Lepidothrix coeruleocapilla Cerulean-capped Manakin. Tiny compact almost tailless manakin, velvety jet BLACK face nape throat belly back and folded wings. Brilliant light CERULEAN BLUE crown cap and rich BLUE rump; mantle/back remains black. Short dark bill, dark brown eyes, grey feet. Not blue all over.",
+      "perched quietly on short Peruvian cloudforest twig with one leaf",
+      "https://www.peruaves.org/pipridae/cerulean-capped-manakin-lepidothrix-coeruleocapilla/"
+    ],
+    [
+      "BN02903",
+      "Adult nominate Cyanistes cyanus Azure Tit. Fluffy small tit, WHITE crown head cheeks and underparts, narrow dark BLUE stripe through eye joining blue nape collar, grey-blue back, cobalt BLUE folded wings with broad WHITE wing panel and white fringes, longish blue tail white outer edges. Small black bill, dark eye, blue-grey feet. No yellow belly or blue cap.",
+      "perched on short willow twig with two buds",
+      "https://www.aerien.ch/oiseaux/Cyanistes_cyanus.php"
+    ],
+    [
+      "BN02920",
+      "Adult Cyanocorax heilprini Azure-naped Jay. Black forehead face throat with bristly slightly recurved frontal feathers, pale azure-blue rear crown/nape. Dark purplish BLUE body and folded wings, brighter blue graduated long tail with WHITE tips. One narrow cyan-blue MALAR patch at base lower mandible; no extra blue supra/subocular spots. Yellow iris, black bill feet.",
+      "perched on short Amazonian white-sand forest twig with one leaf, full tail visible",
+      "https://www.birdforum.net/opus/Azure-naped_Jay"
+    ],
+    [
+      "BN03024",
+      "Adult male nominate Cyornis unicolor Pale Blue Flycatcher. Soft pale powder BLUE head upperparts throat and breast, greyer paler belly and vent, darker slate-blue folded flight feathers with brighter blue fringes and blue-edged tail. Small pointed BLACK bill, dark brown eyes, dark grey legs. No orange breast or white eyebrow.",
+      "perched upright on short subtropical forest twig with a tiny leaf",
+      "https://www.birdforum.net/opus/Pale_Blue_Flycatcher"
+    ],
+    [
+      "BN07807",
+      "Adult nominate Pitta steerii Azure-breasted Pitta. Stocky long-legged almost tailless pitta, BLACK head and nape, WHITE throat, bright GREEN back, pale BLUE wing patch black-edged on naturally folded wings. Azure pale BLUE breast and flanks, BLACK centre belly, RED vent undertail. Black straight bill dark eyes, pinkish grey legs. No chestnut cap or yellow belly.",
+      "standing on tiny Philippine rainforest moss-and-leaf patch",
+      "https://www.birdforum.net/opus/Azure-breasted_Pitta"
+    ],
+    [
+      "BN08114",
+      "Adult Porphyrio flavirostris Azure Gallinule. Small slim rail, pale grey-blue head neck breast, WHITE throat lower belly undertail, olive-BROWN back tail and dark folded flight feathers, greenish BLUE wing coverts. Pale greenish YELLOW bill and frontal shield, yellow legs with exceptionally long slender toes, reddish brown iris. No red bill or red frontal shield.",
+      "stepping naturally across two small isolated floating marsh leaves, all toes inside",
+      "https://www.birdforum.net/opus/Azure_Gallinule"
+    ],
+    [
+      "BN03788",
+      "Adult Eurystomus azureus Azure Roller. Stout broad-headed roller, overall dark glossy PURPLE-blue, wings rump and belly deeper BLUE, silvery-blue patch on primaries only subtly visible in folded wing. Broad short stout scarlet RED bill, red feet, dark brown eyes. No greenish body or turquoise entire belly, no open wings.",
+      "perched on short Halmahera rainforest branch with one small leaf",
+      "https://doi.org/10.2305%2FIUCN.UK.2017-3.RLTS.T22682926A117000326.en"
+    ],
+    [
+      "BN10108",
+      "Adult Thraupis cyanoptera Azure-shouldered Tanager. Stocky large grey-blue tanager, dusky grey-BLUE crown back, paler blue face breast belly with subtle GREENISH flanks, deep AZURE shoulder patch, dark blue folded flight feathers and tail. Heavy conical bill blackish upper mandible blue-GREY lower, dark eyes and grey feet. No black cap, no yellow belly.",
+      "perched on short Brazilian Atlantic forest twig with two small fruits",
+      "https://www.pierrewildlife.com/searchspecies/192-2/passerine/tanagers-and-relatives/thraupiscyanoptera/"
+    ],
+    [
+      "BN09919",
+      "Adult male nominate Tanygnathus sumatranus Azure-rumped Parrot, Sulawesi taxon after split from everetti. Rich GREEN head and body, plain green back and turquoise-AZURE rump, folded wings blue at bends with yellow-edged green coverts. Large deep scarlet RED hooked bill, PALE YELLOW iris and grey bare orbital ring, grey feet, long green tail. Not red iris or royal-blue whole back of Philippine everetti.",
+      "perched on short Sulawesi rainforest branch with one leaf, full tail inside",
+      "https://www.birdforum.net/opus/Azure-rumped_Parrot"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN09593",
+      "dutchName": "Azuurkoptangare",
+      "scientificName": "Stilpnia cyanicollis",
+      "role": "primary",
+      "file": "birdnet-v3-BN09593-primary.png",
+      "sha256": "5ca4a5fdbfb685b4395bb52c21d52e1a6504144f2bcffc923408d97b6a9b3617",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        82,
+        247,
+        1032,
+        1062
+      ],
+      "rightMarginFraction": 0.177,
+      "topMarginFraction": 0.197,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09593",
+      "dutchName": "Azuurkoptangare",
+      "scientificName": "Stilpnia cyanicollis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09593-dynamic.png",
+      "sha256": "c05325a46ec8aa095dbf0e4356df1ec1e211d0789d79fe26ea97731755e1054c",
+      "width": 1173,
+      "height": 1341,
+      "alphaBoundsAt8": [
+        70,
+        132,
+        1043,
+        1276
+      ],
+      "rightMarginFraction": 0.1108,
+      "topMarginFraction": 0.0984,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05227",
+      "dutchName": "Azuurkruinmanakin",
+      "scientificName": "Lepidothrix coeruleocapilla",
+      "role": "primary",
+      "file": "birdnet-v3-BN05227-primary.png",
+      "sha256": "49256f5b7ecd2229122af4160b47ab5412454f954fcf32e4b7f669e4100dca9f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        185,
+        131,
+        1060,
+        1112
+      ],
+      "rightMarginFraction": 0.1547,
+      "topMarginFraction": 0.1045,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05227",
+      "dutchName": "Azuurkruinmanakin",
+      "scientificName": "Lepidothrix coeruleocapilla",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05227-dynamic.png",
+      "sha256": "2157e17761a73fa1807472e77e677f8930d8f8ee42a5b0442fa226f9d459d627",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        103,
+        274,
+        937,
+        1343
+      ],
+      "rightMarginFraction": 0.085,
+      "topMarginFraction": 0.1784,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02903",
+      "dutchName": "Azuurmees",
+      "scientificName": "Cyanistes cyanus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02903-primary.png",
+      "sha256": "5da8940501754715b6f147be017792145cfd492ac0bdff46c46d6b65a1007683",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        74,
+        217,
+        1081,
+        1100
+      ],
+      "rightMarginFraction": 0.138,
+      "topMarginFraction": 0.173,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02903",
+      "dutchName": "Azuurmees",
+      "scientificName": "Cyanistes cyanus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02903-dynamic.png",
+      "sha256": "b0cb2154b417f506cdfc15052e1ec6ac90d3f966ce7ab86cd660d4044e5c5100",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        51,
+        337,
+        946,
+        1339
+      ],
+      "rightMarginFraction": 0.0762,
+      "topMarginFraction": 0.2194,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02920",
+      "dutchName": "Azuurnekgaai",
+      "scientificName": "Cyanocorax heilprini",
+      "role": "primary",
+      "file": "birdnet-v3-BN02920-primary.png",
+      "sha256": "de4e397f3404c265606c65d31412868e5acd8c96b533c6418d8c0b216bc01632",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        106,
+        168,
+        1132,
+        1170
+      ],
+      "rightMarginFraction": 0.0973,
+      "topMarginFraction": 0.134,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02920",
+      "dutchName": "Azuurnekgaai",
+      "scientificName": "Cyanocorax heilprini",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02920-dynamic.png",
+      "sha256": "20f75e4cdac698b5205c1fbc4db8526f38d98b6e3e19629a6003f01cd933d7a6",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        58,
+        218,
+        874,
+        1435
+      ],
+      "rightMarginFraction": 0.1465,
+      "topMarginFraction": 0.1419,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03024",
+      "dutchName": "Azuurniltava",
+      "scientificName": "Cyornis unicolor",
+      "role": "primary",
+      "file": "birdnet-v3-BN03024-primary.png",
+      "sha256": "479bf93e51c1f304f93569f18daa7cd32b3e9a4f41ce17864119660f51c0221b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        91,
+        197,
+        1054,
+        1102
+      ],
+      "rightMarginFraction": 0.1595,
+      "topMarginFraction": 0.1571,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03024",
+      "dutchName": "Azuurniltava",
+      "scientificName": "Cyornis unicolor",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03024-dynamic.png",
+      "sha256": "062d032b6c8dcd7b82e74f2fa9165a8f74ccfac4b387269a90c8be58daf07b7d",
+      "width": 1089,
+      "height": 1444,
+      "alphaBoundsAt8": [
+        102,
+        171,
+        959,
+        1260
+      ],
+      "rightMarginFraction": 0.1194,
+      "topMarginFraction": 0.1184,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07807",
+      "dutchName": "Azuurpitta",
+      "scientificName": "Pitta steerii",
+      "role": "primary",
+      "file": "birdnet-v3-BN07807-primary.png",
+      "sha256": "ae7d1ff8f610647527b6e2dd86f96d033a28b2730c492de9866f514c848b1708",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        212,
+        130,
+        1020,
+        1166
+      ],
+      "rightMarginFraction": 0.1866,
+      "topMarginFraction": 0.1037,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07807",
+      "dutchName": "Azuurpitta",
+      "scientificName": "Pitta steerii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07807-dynamic.png",
+      "sha256": "0d31acb29e0c065d01b9ac68c8d5d577c3280d159cd23dfa6688a498b1769a96",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        87,
+        203,
+        886,
+        1363
+      ],
+      "rightMarginFraction": 0.1348,
+      "topMarginFraction": 0.1322,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08114",
+      "dutchName": "Azuurpurperhoen",
+      "scientificName": "Porphyrio flavirostris",
+      "role": "primary",
+      "file": "birdnet-v3-BN08114-primary.png",
+      "sha256": "69422efba810d7e50cd9ebe845c2e0fecc5647c10be39e731a14b3aa4648fdd4",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        83,
+        164,
+        1048,
+        1165
+      ],
+      "rightMarginFraction": 0.1643,
+      "topMarginFraction": 0.1308,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08114",
+      "dutchName": "Azuurpurperhoen",
+      "scientificName": "Porphyrio flavirostris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08114-dynamic.png",
+      "sha256": "5b6ea27a9bd9d21db9f11f33eeb001b3ea2dc46cedbeae01dd436f5797bac195",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        28,
+        269,
+        927,
+        1296
+      ],
+      "rightMarginFraction": 0.0947,
+      "topMarginFraction": 0.1751,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03788",
+      "dutchName": "Azuurscharrelaar",
+      "scientificName": "Eurystomus azureus",
+      "role": "primary",
+      "file": "birdnet-v3-BN03788-primary.png",
+      "sha256": "38d0e2cad338204d3270c82b4db39e7d215184563e7315ee06400d2645aa239f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        95,
+        194,
+        1082,
+        1104
+      ],
+      "rightMarginFraction": 0.1372,
+      "topMarginFraction": 0.1547,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03788",
+      "dutchName": "Azuurscharrelaar",
+      "scientificName": "Eurystomus azureus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03788-dynamic.png",
+      "sha256": "2545634a469e96226ca50aba47351aa5d1e92c53ba215582ce5729c88edb1b09",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        95,
+        205,
+        884,
+        1375
+      ],
+      "rightMarginFraction": 0.1367,
+      "topMarginFraction": 0.1335,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10108",
+      "dutchName": "Azuurschoudertangare",
+      "scientificName": "Thraupis cyanoptera",
+      "role": "primary",
+      "file": "birdnet-v3-BN10108-primary.png",
+      "sha256": "8fd2374025521603f1ab6fad9daab1d91af7f84028f3d2bb614f2b558910a4df",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        87,
+        212,
+        1131,
+        1069
+      ],
+      "rightMarginFraction": 0.0981,
+      "topMarginFraction": 0.1691,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10108",
+      "dutchName": "Azuurschoudertangare",
+      "scientificName": "Thraupis cyanoptera",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10108-dynamic.png",
+      "sha256": "fe94b2b262021e6cbd239b4ad06dd447dd81155c44b62055a2221979a65fb0d6",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        47,
+        220,
+        919,
+        1396
+      ],
+      "rightMarginFraction": 0.1025,
+      "topMarginFraction": 0.1432,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09919",
+      "dutchName": "Azuurstuitpapegaai",
+      "scientificName": "Tanygnathus sumatranus",
+      "role": "primary",
+      "file": "birdnet-v3-BN09919-primary.png",
+      "sha256": "9a947f1f36a5b4a3b701f791ef0bd0a1055426b6e0a28b9ca00abbb9ce45e056",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        110,
+        153,
+        1025,
+        1183
+      ],
+      "rightMarginFraction": 0.1826,
+      "topMarginFraction": 0.122,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09919",
+      "dutchName": "Azuurstuitpapegaai",
+      "scientificName": "Tanygnathus sumatranus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09919-dynamic.png",
+      "sha256": "83e81486867e68a544672775df2448293b05e7c8894e60ea2e474ea32beb1566",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        123,
+        203,
+        783,
+        1484
+      ],
+      "rightMarginFraction": 0.2354,
+      "topMarginFraction": 0.1322,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
