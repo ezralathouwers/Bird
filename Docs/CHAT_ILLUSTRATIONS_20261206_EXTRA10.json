@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN06849",
+      "birdnetID": "BN06849",
+      "scientificName": "Oriolus percivali",
+      "dutchName": "Bergwielewaal",
+      "englishName": "Mountain Oriole",
+      "family": "Oriolidae",
+      "familyEnglish": "Old World Orioles",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-95A2F6E7",
+      "ebirdCode": "bltori1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7529,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Mountain_Oriole"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10372",
+      "birdnetID": "BN10372",
+      "scientificName": "Troglodytes solstitialis",
+      "dutchName": "Bergwinterkoning",
+      "englishName": "Mountain Wren",
+      "family": "Troglodytidae",
+      "familyEnglish": "Wrens",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-A223AEB9",
+      "ebirdCode": "mouwre1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11079,
+      "referenceURLs": [
+        "https://birdforum.net/opus/Mountain_Wren"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05160",
+      "birdnetID": "BN05160",
+      "scientificName": "Larus glaucescens",
+      "dutchName": "Beringmeeuw",
+      "englishName": "Glaucous-winged Gull",
+      "family": "Laridae",
+      "familyEnglish": "Skimmers, Noddies, Terns, and Gulls",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-03AC32BA",
+      "ebirdCode": "glwgul",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5691,
+      "referenceURLs": [
+        "https://www.allaboutbirds.org/guide/Glaucous-winged_Gull/overview"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07846",
+      "birdnetID": "BN07846",
+      "scientificName": "Plectrophenax hyperboreus",
+      "dutchName": "Beringsneeuwgors",
+      "englishName": "McKay's Bunting",
+      "family": "Calcariidae",
+      "familyEnglish": "Longspurs and Snow Buntings",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-85BA79C0",
+      "ebirdCode": "mckbun",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8593,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/McKay%27s_bunting"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01419",
+      "birdnetID": "BN01419",
+      "scientificName": "Calidris ptilocnemis",
+      "dutchName": "Beringstrandloper",
+      "englishName": "Rock Sandpiper",
+      "family": "Scolopacidae",
+      "familyEnglish": "Sandpipers and allies",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-C5971E25",
+      "ebirdCode": "rocsan",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1662,
+      "referenceURLs": [
+        "https://wdfw.wa.gov/species-habitats/species/calidris-ptilocnemis"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03516",
+      "birdnetID": "BN03516",
+      "scientificName": "Empidonax flaviventris",
+      "dutchName": "Berkenfeetiran",
+      "englishName": "Yellow-bellied Flycatcher",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-7B0669CB",
+      "ebirdCode": "yebfly",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3898,
+      "referenceURLs": [
+        "https://www.allaboutbirds.org/guide/Yellow-bellied_Flycatcher/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00941",
+      "birdnetID": "BN00941",
+      "scientificName": "Asthenes berlepschi",
+      "dutchName": "Berlepschcanastero",
+      "englishName": "Berlepsch's Canastero",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-54444A9B",
+      "ebirdCode": "bercan1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1071,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Berlepsch%27s_canastero"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00230",
+      "birdnetID": "BN00230",
+      "scientificName": "Aglaiocercus berlepschi",
+      "dutchName": "Berlepschlangstaartnimf",
+      "englishName": "Venezuelan Sylph",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-0EDAC7F1",
+      "ebirdCode": "vensyl1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://doi.org/10.2305/IUCN.UK.2023-1.RLTS.T22733891A221845832.en"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07141",
+      "birdnetID": "BN07141",
+      "scientificName": "Parotia berlepschi",
+      "dutchName": "Berlepschparotia",
+      "englishName": "Bronze Parotia",
+      "family": "Paradisaeidae",
+      "familyEnglish": "Birds-of-paradise",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-60679E85",
+      "ebirdCode": "carpar3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7815,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Bronze_parotia"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02726",
+      "birdnetID": "BN02726",
+      "scientificName": "Cranioleuca berlepschi",
+      "dutchName": "Berlepschstekelkruin",
+      "englishName": "Russet-mantled Softtail",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-5E267CBD",
+      "ebirdCode": "rumsof1",
+      "aliases": [
+        "Thripophaga berlepschi"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3001,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Russet-mantled_softtail"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN06849",
+      "Oriolus percivali, Mountain Oriole, ADULT. Glossy BLACK whole head neck and upper breast, bright YELLOW mantle and lower breast belly, olive-green scapulars and back, olive-yellow rump. Mostly BLACK folded wings and central tail, yellow outer tail sides. Flesh RED slightly curved oriole bill, reddish brown iris and blue-grey feet. No orange plumage.",
+      "Perched on an isolated East African mountain forest twig with two small fruits.",
+      "https://www.birdforum.net/opus/Mountain_Oriole"
+    ],
+    [
+      "BN10372",
+      "Troglodytes solstitialis, Mountain Wren, ADULT. Small round warm RUFOUS BROWN wren with obvious PALE BUFF eyebrow, darker brown eye stripe and warm brown cheeks. Cinnamon brown back, fine dark bars on folded wings and short cocked tail; buff to tawny underparts, whitish buff throat, fine darker barring towards lower flanks and vent. Slender slightly curved dark bill with paler lower base, brown eye and pinkish brown feet. No white belly or bold black mask.",
+      "Standing on a small isolated moss branch with one fern leaflet, tail cocked naturally.",
+      "https://birdforum.net/opus/Mountain_Wren"
+    ],
+    [
+      "BN05160",
+      "Larus glaucescens, Glaucous-winged Gull, pure ADULT BREEDING. Large stocky gull with WHITE head neck belly and tail, pearly medium PALE GREY back and folded wings. WINGTIPS SAME PALE GREY as mantle, neat WHITE feather tips; absolutely NO BLACK in primaries. Heavy yellow bill with RED spot on gonys of lower mandible, dark brown eyes, pink webbed feet. White plumage opaque.",
+      "Standing on a small isolated coastal rock with two tiny mussels at its foot, no water background.",
+      "https://www.allaboutbirds.org/guide/Glaucous-winged_Gull/overview"
+    ],
+    [
+      "BN07846",
+      "Plectrophenax hyperboreus, McKay's Bunting, ADULT BREEDING MALE. Almost PURE SNOW WHITE small stocky bunting, white head neck back mantle breast belly rump and most of wings, only limited BLACK on outermost folded primary tips and some central tail feathers, outer tail WHITE. Short conical BLACK bill, dark eye, blackish feet. No orange or buff face, no black back of Snow Bunting. Fully opaque white feathers.",
+      "Standing on an isolated dark Arctic stone with a tiny low tundra flower clump.",
+      "https://en.wikipedia.org/wiki/McKay%27s_bunting"
+    ],
+    [
+      "BN01419",
+      "Calidris ptilocnemis, Rock Sandpiper, ADULT BREEDING. Chunky short-legged sandpiper with medium-length slightly DOWNCURVED bill dark at tip and yellowish base, yellowish legs. Warm rufous-edged BLACKISH back and scapular feathers, greyer folded wing, fine dark-streaked pale head neck and breast, obvious irregular BLACK breast/belly PATCH against white belly, white undertail and dark short tail. No long straight snipe bill.",
+      "Standing on a small isolated barnacle-covered coastal stone with one small seaweed tuft.",
+      "https://wdfw.wa.gov/species-habitats/species/calidris-ptilocnemis"
+    ],
+    [
+      "BN03516",
+      "Empidonax flaviventris, Yellow-bellied Flycatcher, ADULT. Small rounded-headed flycatcher with OLIVE GREEN crown back and rump, clear continuous pale YELLOW eye-ring, yellowish throat breast and bright yellow belly with olive wash on breast, dark brown folded wings with TWO cream-white bars and pale tertial edges, dark tail. Broad flat dark upper bill and PALE ORANGE lower mandible, brown eye and dark feet. No crest, no white throat.",
+      "Perched quietly on an isolated short conifer twig with a couple small needles.",
+      "https://www.allaboutbirds.org/guide/Yellow-bellied_Flycatcher/"
+    ],
+    [
+      "BN00941",
+      "Asthenes berlepschi, Berlepsch's Canastero, ADULT. Small slender long-tailed Bolivian ovenbird. Warm BROWN crown and duller paler brown back, RUFOUS rump and uppertail, blackish folded wings with dark rufous covert edges and tips, long blackish tail with RUFOUS outermost feathers. Inconspicuous GREY eyebrow, blackish lores and ear coverts; creamy WHITE throat breast and belly with only a tiny faint rufous throat centre and faint breast scaling, RUFOUS flanks and undertail. Fine dark upper and grey lower bill, brown iris, blue-grey feet.",
+      "Perched on a short isolated dry thorn scrub twig with one small seed head.",
+      "https://en.wikipedia.org/wiki/Berlepsch%27s_canastero"
+    ],
+    [
+      "BN00230",
+      "Aglaiocercus berlepschi, Venezuelan Sylph, ADULT MALE. Small hummingbird with shining GREEN back, darker glittering GREEN crown, bronze GREEN underparts and bright BLUE gorget. Short straight BLACK bill, dark eyes and tiny black feet. Extremely long BROAD paired OUTER tail streamers about twice body length, DEEP VIOLET at base shading BLUE at tips; short central tail feathers blue-green. Both wings FOLDED. Complete elegant long forked tail inside canvas.",
+      "Perched on an isolated short flowering twig with one small pink tubular flower, complete long tail descending freely.",
+      "https://doi.org/10.2305/IUCN.UK.2023-1.RLTS.T22733891A221845832.en"
+    ],
+    [
+      "BN07141",
+      "Parotia berlepschi, Bronze Parotia, ADULT MALE in relaxed upright pose, not display. Black body with oily BRONZE sheen and greener neck; mostly black frontal crest with a SMALL central white tip, thin orange orbital ring around pale blue-grey iris, grey-rusty chin whiskers. Subtle iridescent copper-green scaly breast shield, black and WHITE elongated flank plumes folded close to sides. EXACTLY SIX wire-like occipital head plumes, THREE each side, each ending in a tiny BLACK spatulate flag. SHORT black tail, robust hooked grey-black bill and dark feet. No large silver crown and no long tail.",
+      "Standing on an isolated mossy Foja forest root, all six fine head wires fully within canvas, both wings folded.",
+      "https://en.wikipedia.org/wiki/Bronze_parotia"
+    ],
+    [
+      "BN02726",
+      "Cranioleuca berlepschi, Russet-mantled Softtail, ADULT. Slender Peruvian ovenbird with fine PALE BLUE-GREY bill, chestnut reddish-brown iris and yellow-olive feet. WHITISH to pale grey-brown forecrown, dull BROWN crown, RUFOUS cheeks nape back folded wings and long graduated soft tail; tawny OLIVE rump and uppertail. OCHRE BUFF throat, RUFOUS breast, tawny OLIVE belly and tawny rufous vent. No white belly, no broad white eyebrow of juvenile.",
+      "Perched on an isolated short moss branch with a few narrow Andean bamboo leaves.",
+      "https://en.wikipedia.org/wiki/Russet-mantled_softtail"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN06849",
+      "dutchName": "Bergwielewaal",
+      "scientificName": "Oriolus percivali",
+      "role": "primary",
+      "file": "birdnet-v3-BN06849-primary.png",
+      "sha256": "52a45d389100a93ed872e9365d96de57a818a9de4fd79102dd85df812cbae242",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        125,
+        224,
+        1138,
+        1087
+      ],
+      "rightMarginFraction": 0.0925,
+      "topMarginFraction": 0.1786,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06849",
+      "dutchName": "Bergwielewaal",
+      "scientificName": "Oriolus percivali",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06849-dynamic.png",
+      "sha256": "02d96a93cafecbaa652455d1e23166ec26271005d7b0f20bfa5a68e2f28a88cf",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        49,
+        292,
+        962,
+        1406
+      ],
+      "rightMarginFraction": 0.0605,
+      "topMarginFraction": 0.1901,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10372",
+      "dutchName": "Bergwinterkoning",
+      "scientificName": "Troglodytes solstitialis",
+      "role": "primary",
+      "file": "birdnet-v3-BN10372-primary.png",
+      "sha256": "39554f62e73812bc9b52da93fc5954f7b4345dc92772f103e49b8d63cda7d3bd",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        115,
+        204,
+        1090,
+        1093
+      ],
+      "rightMarginFraction": 0.1308,
+      "topMarginFraction": 0.1627,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10372",
+      "dutchName": "Bergwinterkoning",
+      "scientificName": "Troglodytes solstitialis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10372-dynamic.png",
+      "sha256": "3dc6f1b94480f06dd832aec5fcdb184160d665bebe1c9b13f0f7a99921a3d9f0",
+      "width": 1195,
+      "height": 1316,
+      "alphaBoundsAt8": [
+        59,
+        222,
+        1067,
+        1231
+      ],
+      "rightMarginFraction": 0.1071,
+      "topMarginFraction": 0.1687,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05160",
+      "dutchName": "Beringmeeuw",
+      "scientificName": "Larus glaucescens",
+      "role": "primary",
+      "file": "birdnet-v3-BN05160-primary.png",
+      "sha256": "f94b7fbdf3f6a8b932500a867b7482b1fbb93d39427de9175dfea24e3fd17b89",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        80,
+        178,
+        1151,
+        1098
+      ],
+      "rightMarginFraction": 0.0821,
+      "topMarginFraction": 0.1419,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05160",
+      "dutchName": "Beringmeeuw",
+      "scientificName": "Larus glaucescens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05160-dynamic.png",
+      "sha256": "246dec095c362a0c929c3a86e180bd90d2a1e7441692bb0dced606050967a54f",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        41,
+        229,
+        1066,
+        1242
+      ],
+      "rightMarginFraction": 0.069,
+      "topMarginFraction": 0.1667,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07846",
+      "dutchName": "Beringsneeuwgors",
+      "scientificName": "Plectrophenax hyperboreus",
+      "role": "primary",
+      "file": "birdnet-v3-BN07846-primary.png",
+      "sha256": "688bc0af0578e7fdeead0ae0d6a263c9b512391651996295e96f2c7b4a57acb9",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        88,
+        227,
+        1094,
+        1070
+      ],
+      "rightMarginFraction": 0.1276,
+      "topMarginFraction": 0.181,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07846",
+      "dutchName": "Beringsneeuwgors",
+      "scientificName": "Plectrophenax hyperboreus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07846-dynamic.png",
+      "sha256": "7dbdd1d121b20a7b184e932ee47ca683f24aa90ac764608ee1ccac525766f8b2",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        57,
+        343,
+        910,
+        1316
+      ],
+      "rightMarginFraction": 0.1113,
+      "topMarginFraction": 0.2233,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01419",
+      "dutchName": "Beringstrandloper",
+      "scientificName": "Calidris ptilocnemis",
+      "role": "primary",
+      "file": "birdnet-v3-BN01419-primary.png",
+      "sha256": "3c70e7e9df5df79b5c93464cf20cb6409b3a23f5f42d48020ef3f45be4caea3b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        58,
+        196,
+        1169,
+        1104
+      ],
+      "rightMarginFraction": 0.0678,
+      "topMarginFraction": 0.1563,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01419",
+      "dutchName": "Beringstrandloper",
+      "scientificName": "Calidris ptilocnemis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01419-dynamic.png",
+      "sha256": "d7c1005e9a69c731d737ed3c70a3ebf6a716df77b158ca6ba2e1bcd81e644529",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        72,
+        163,
+        1046,
+        1236
+      ],
+      "rightMarginFraction": 0.1276,
+      "topMarginFraction": 0.1242,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03516",
+      "dutchName": "Berkenfeetiran",
+      "scientificName": "Empidonax flaviventris",
+      "role": "primary",
+      "file": "birdnet-v3-BN03516-primary.png",
+      "sha256": "eaffecec709a8cc840a76629e991a34d8ff6e819c9126ebec56fd4cf9b9ef131",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        124,
+        176,
+        1083,
+        1101
+      ],
+      "rightMarginFraction": 0.1364,
+      "topMarginFraction": 0.1404,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03516",
+      "dutchName": "Berkenfeetiran",
+      "scientificName": "Empidonax flaviventris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03516-dynamic.png",
+      "sha256": "63e0ca75d0a7248126e6a8ccdad57b44d4a31ca4b5471bd731643ef91a5c6dbf",
+      "width": 1136,
+      "height": 1385,
+      "alphaBoundsAt8": [
+        113,
+        163,
+        1007,
+        1277
+      ],
+      "rightMarginFraction": 0.1136,
+      "topMarginFraction": 0.1177,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00941",
+      "dutchName": "Berlepschcanastero",
+      "scientificName": "Asthenes berlepschi",
+      "role": "primary",
+      "file": "birdnet-v3-BN00941-primary.png",
+      "sha256": "c801c05c53a574103205d7a0cda08ff39cbd6da2360373ed77d7f4c6953108de",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        77,
+        241,
+        1140,
+        1023
+      ],
+      "rightMarginFraction": 0.0909,
+      "topMarginFraction": 0.1922,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00941",
+      "dutchName": "Berlepschcanastero",
+      "scientificName": "Asthenes berlepschi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00941-dynamic.png",
+      "sha256": "02609a07f6c6adc09c50f1ed092844739e3ff8ca5d8b4203effd03e1e670b56e",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        76,
+        188,
+        946,
+        1428
+      ],
+      "rightMarginFraction": 0.0762,
+      "topMarginFraction": 0.1224,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00230",
+      "dutchName": "Berlepschlangstaartnimf",
+      "scientificName": "Aglaiocercus berlepschi",
+      "role": "primary",
+      "file": "birdnet-v3-BN00230-primary.png",
+      "sha256": "34e08f3a7197ea4a45590b456e03decf11d7dfadaa2d0e9c869da324c4508868",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        76,
+        165,
+        1185,
+        1171
+      ],
+      "rightMarginFraction": 0.055,
+      "topMarginFraction": 0.1316,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00230",
+      "dutchName": "Berlepschlangstaartnimf",
+      "scientificName": "Aglaiocercus berlepschi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00230-dynamic.png",
+      "sha256": "adff1d00833785e33f3aec0b279a4110231f1f5aabe3f6673fd9f02527dbf04d",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        123,
+        147,
+        910,
+        1420
+      ],
+      "rightMarginFraction": 0.1113,
+      "topMarginFraction": 0.0957,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07141",
+      "dutchName": "Berlepschparotia",
+      "scientificName": "Parotia berlepschi",
+      "role": "primary",
+      "file": "birdnet-v3-BN07141-primary.png",
+      "sha256": "83f8ce7a42cc84cade87a7234064cc6d1e5c10c9e77ea740771d56e1d382c911",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        212,
+        68,
+        1042,
+        1202
+      ],
+      "rightMarginFraction": 0.1691,
+      "topMarginFraction": 0.0542,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07141",
+      "dutchName": "Berlepschparotia",
+      "scientificName": "Parotia berlepschi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07141-dynamic.png",
+      "sha256": "90e437314c2b2458452db3b9a1e3eb243dfee92bb92a6b06c55510bbe0ab8c13",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        18,
+        120,
+        946,
+        1496
+      ],
+      "rightMarginFraction": 0.0762,
+      "topMarginFraction": 0.0781,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02726",
+      "dutchName": "Berlepschstekelkruin",
+      "scientificName": "Cranioleuca berlepschi",
+      "role": "primary",
+      "file": "birdnet-v3-BN02726-primary.png",
+      "sha256": "8c2e1a9a515c58fa383e9cea448143c8a9fefdda21c329e6e8a0cd1063260719",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        96,
+        161,
+        1169,
+        1117
+      ],
+      "rightMarginFraction": 0.0678,
+      "topMarginFraction": 0.1284,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02726",
+      "dutchName": "Berlepschstekelkruin",
+      "scientificName": "Cranioleuca berlepschi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02726-dynamic.png",
+      "sha256": "39c4ff70d46632ff4be2997fb988c207f41ee95f68fb5593ea949469af4447a2",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        64,
+        322,
+        946,
+        1355
+      ],
+      "rightMarginFraction": 0.0762,
+      "topMarginFraction": 0.2096,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
