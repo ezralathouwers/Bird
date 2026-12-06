@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN03480",
+      "birdnetID": "BN03480",
+      "scientificName": "Elminia albonotata",
+      "dutchName": "Bergkuifvliegenvanger",
+      "englishName": "White-tailed Crested Flycatcher",
+      "family": "Stenostiridae",
+      "familyEnglish": "Fairy Flycatchers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-18ED7458",
+      "ebirdCode": "wtcfly1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3835,
+      "referenceURLs": [
+        "https://vorstman.com/vogelgids_zafr/en/species/white-tailed-crested-flycatcher.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06808",
+      "birdnetID": "BN06808",
+      "scientificName": "Oreortyx pictus",
+      "dutchName": "Bergkwartel",
+      "englishName": "Mountain Quail",
+      "family": "Odontophoridae",
+      "familyEnglish": "New World Quail",
+      "order": "Galliformes",
+      "avibaseID": "avibase-171E91FF",
+      "ebirdCode": "mouqua",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7491,
+      "referenceURLs": [
+        "https://www.allaboutbirds.org/guide/Mountain_Quail/id"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04178",
+      "birdnetID": "BN04178",
+      "scientificName": "Geotrygon montana",
+      "dutchName": "Bergkwartelduif",
+      "englishName": "Ruddy Quail-Dove",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-4817EC01",
+      "ebirdCode": "ruqdov",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4606,
+      "referenceURLs": [
+        "https://www.vorstman.com/vogelgids_meso/en/species/ruddy-quail-dove.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06137",
+      "birdnetID": "BN06137",
+      "scientificName": "Motacilla clara",
+      "dutchName": "Bergkwikstaart",
+      "englishName": "Mountain Wagtail",
+      "family": "Motacillidae",
+      "familyEnglish": "Wagtails and Pipits",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-747B3A52",
+      "ebirdCode": "mouwag1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6733,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Mountain_wagtail"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04903",
+      "birdnetID": "BN04903",
+      "scientificName": "Illadopsis pyrrhoptera",
+      "dutchName": "Berglijstertimalia",
+      "englishName": "Mountain Illadopsis",
+      "family": "Pellorneidae",
+      "familyEnglish": "Ground Babblers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-596BDE51",
+      "ebirdCode": "mouill1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5399,
+      "referenceURLs": [
+        "https://birdforum.net/opus/Mountain_Illadopsis"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07539",
+      "birdnetID": "BN07539",
+      "scientificName": "Phyllastrephus albigula",
+      "dutchName": "Bergloofbuulbuul",
+      "englishName": "Montane Tiny Greenbul",
+      "family": "Pycnonotidae",
+      "familyEnglish": "Bulbuls",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-CEE94E55",
+      "ebirdCode": "usabul1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8222,
+      "referenceURLs": [
+        "https://www.oiseaux.net/en/oiseaux/montane.tiny.greenbul.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06807",
+      "birdnetID": "BN06807",
+      "scientificName": "Oreopsittacus arfaki",
+      "dutchName": "Berglori",
+      "englishName": "Plum-faced Lorikeet",
+      "family": "Psittaculidae",
+      "familyEnglish": "Old World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-67482255",
+      "ebirdCode": "plflor1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7490,
+      "referenceURLs": [
+        "https://parrots.org/encyclopedia/whiskered-lorikeet/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07289",
+      "birdnetID": "BN07289",
+      "scientificName": "Pericrocotus miniatus",
+      "dutchName": "Bergmenievogel",
+      "englishName": "Sunda Minivet",
+      "family": "Campephagidae",
+      "familyEnglish": "Cuckooshrikes",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-5648364D",
+      "ebirdCode": "sunmin1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7967,
+      "referenceURLs": [
+        "https://baliwildlife.com/encyclopedia/animals/birds/sunda-minivet/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04308",
+      "birdnetID": "BN04308",
+      "scientificName": "Grallaria quitensis",
+      "dutchName": "Bergmierpitta",
+      "englishName": "Tawny Antpitta",
+      "family": "Grallariidae",
+      "familyEnglish": "Antpittas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-356BAAED",
+      "ebirdCode": "tawant3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4730,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Tawny_antpitta"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03901",
+      "birdnetID": "BN03901",
+      "scientificName": "Formicivora serrana",
+      "dutchName": "Bergmiersluiper",
+      "englishName": "Serra Antwren",
+      "family": "Thamnophilidae",
+      "familyEnglish": "Antbirds, Antshrikes, Antwrens, and Antvireos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-A6FD42C4",
+      "ebirdCode": "serant4",
+      "aliases": [
+        "Formicivora littoralis"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4310,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Serra_antwren"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN03480",
+      "White-tailed Crested Flycatcher, Elminia albonotata adult. Small delicate bird with raised short pointed dark crest, dark slate black head throat and breast, slate grey back, darker wings, contrasting WHITE belly. Long black tail edged with white outer feathers and white tips, partly fanned. Black bill and legs, dark iris. No blue plumage.",
+      "on a short mossy forest twig, both wings folded and tail slightly fanned",
+      "https://vorstman.com/vogelgids_zafr/en/species/white-tailed-crested-flycatcher.html"
+    ],
+    [
+      "BN06808",
+      "Mountain Quail, Oreortyx pictus adult male. Plump short-tailed quail with TWO adjacent long straight upright black head plumes forming narrow spike, grey blue head neck and breast, deep CHESTNUT throat edged WHITE, olive brown back, rusty chestnut flanks marked bold broad white vertical bars. Dark small bill, brown eye, pale brown legs. No curved California Quail topknot.",
+      "walking on a small contained patch of mountain leaf litter beside a low shrub sprig",
+      "https://www.allaboutbirds.org/guide/Mountain_Quail/id"
+    ],
+    [
+      "BN04178",
+      "Ruddy Quail-Dove, Geotrygon montana adult MALE. Compact ground dove, rich chestnut rufous upperparts with purple gloss on nape mantle, pinkish buff ochre underparts, pale cinnamon buff cheek stripe bordered below by dark chestnut, red bill with dark tip, reddish iris and bare eye skin, RED legs. Short rounded chestnut tail. No blue crown or white cheek stripe.",
+      "walking beside a few fallen forest leaves and a small root",
+      "https://www.vorstman.com/vogelgids_meso/en/species/ruddy-quail-dove.html"
+    ],
+    [
+      "BN06137",
+      "Mountain Wagtail, Motacilla clara adult. Very slender with exceptionally LONG black central tail and white outer tail feathers, light blue grey back and crown, white underside and narrow BLACK breast band, dark face broken by WHITE eyebrow and eyelid. Black wings with white edges and TWO white wingbars, fine black bill, dark eye, long dark legs. NO yellow plumage.",
+      "standing on a small stream rock beside tiny contained water ripple, tail fully clear",
+      "https://en.wikipedia.org/wiki/Mountain_wagtail"
+    ],
+    [
+      "BN04903",
+      "Mountain Illadopsis, Illadopsis pyrrhoptera adult. Small compact forest babbler with grey brown head blending gradually into rufous tinged olive brown mantle and folded wings, grey white chin and throat, pale grey buff underparts, warm brown flanks, short brown tail. Dark brown iris, fine dark grey bill, muted brown grey legs. Plain face, no black mask, no scales.",
+      "among a few fallen leaves beside one mossy stump fragment",
+      "https://birdforum.net/opus/Mountain_Illadopsis"
+    ],
+    [
+      "BN07539",
+      "Montane Tiny Greenbul, Phyllastrephus albigula adult. Very small slender olive green bulbul, dusky grey head and face, olive upperparts and wing edges, whitish grey throat, dull pale yellow olive belly. Striking pale grey WHITE iris around dark pupil, fine grey black bill, grey legs, dark olive tail. No red eye or crest. Based also on Kenny Well photo.",
+      "on a fine short bamboo twig with two small leaves",
+      "https://www.oiseaux.net/en/oiseaux/montane.tiny.greenbul.html"
+    ],
+    [
+      "BN06807",
+      "Plum-faced Lorikeet, Oreopsittacus arfaki arfaki adult MALE. Small slender GREEN parrot with red forecrown, deep plum purple lores and cheeks, TWO neat rows of WHITE whisker streaks beneath eye. Green chest, orange RED lower belly and lower flanks, green long pointed tail with rose red tips. Small black hooked bill, dark brown eyes, grey zygodactyl feet. No orange bill.",
+      "perched on a short flowering montane branch with two blossoms",
+      "https://parrots.org/encyclopedia/whiskered-lorikeet/"
+    ],
+    [
+      "BN07289",
+      "Sunda Minivet, Pericrocotus miniatus adult MALE. Slender long-tailed minivet, glossy BLACK crown face throat back, vivid orange SCARLET belly lower breast rump and broad wing panel. Black long graduated tail with red outer edges and feathers, small black bill, dark eyes and black legs. No yellow female plumage.",
+      "on a short leafy branch with one small moth held in bill",
+      "https://baliwildlife.com/encyclopedia/animals/birds/sunda-minivet/"
+    ],
+    [
+      "BN04308",
+      "Tawny Antpitta, Grallaria quitensis adult nominate. Plump almost tailless bird on LONG sturdy dark brown black legs. Plain olive brown crown back wings with slight grey wash, pale buff lores and whitish eye area, whitish chin throat, tawny brown breast and flanks with faint white mottling, paler white centre belly. Dark grey black bill, chestnut brown iris. No bold black facial stripes or long tail.",
+      "standing on a tiny mossy paramo tussock with two small alpine leaves",
+      "https://en.wikipedia.org/wiki/Tawny_antpitta"
+    ],
+    [
+      "BN03901",
+      "Serra Antwren, Formicivora serrana serrana adult MALE. Rufous brown crown and upperparts, long black tail with white tips increasing toward outer feathers. Black face throat breast belly, striking long WHITE supercilium extending down neck and side of breast to grey white flanks. Dark brown black folded wings with white covert tips, cinnamon tertial edges. Black bill, dark eye, grey black feet.",
+      "on a short scrub branch with three small leaves, long tail clear",
+      "https://en.wikipedia.org/wiki/Serra_antwren"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN03480",
+      "dutchName": "Bergkuifvliegenvanger",
+      "scientificName": "Elminia albonotata",
+      "role": "primary",
+      "file": "birdnet-v3-BN03480-primary.png",
+      "sha256": "2d884856036154679cc318a02122257b18b86be1ae8a9df0b69f91179067cfed",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        126,
+        162,
+        1088,
+        1097
+      ],
+      "rightMarginFraction": 0.1324,
+      "topMarginFraction": 0.1292,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03480",
+      "dutchName": "Bergkuifvliegenvanger",
+      "scientificName": "Elminia albonotata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03480-dynamic.png",
+      "sha256": "39c2498ca4c007536cf4c92b2597f4841ef4e4e578354b289f0a96c576f2b046",
+      "width": 1133,
+      "height": 1388,
+      "alphaBoundsAt8": [
+        108,
+        195,
+        1014,
+        1260
+      ],
+      "rightMarginFraction": 0.105,
+      "topMarginFraction": 0.1405,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06808",
+      "dutchName": "Bergkwartel",
+      "scientificName": "Oreortyx pictus",
+      "role": "primary",
+      "file": "birdnet-v3-BN06808-primary.png",
+      "sha256": "98e317efcaa2766568033b45511c47af04a5c8b8b476f378bc0f6a1f7d1fdd42",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        128,
+        27,
+        1051,
+        1203
+      ],
+      "rightMarginFraction": 0.1619,
+      "topMarginFraction": 0.0215,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06808",
+      "dutchName": "Bergkwartel",
+      "scientificName": "Oreortyx pictus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06808-dynamic.png",
+      "sha256": "1953f761118b61dab55629ba5aedd9fd78086499ab7787043ada19f7dfe16e3d",
+      "width": 1161,
+      "height": 1355,
+      "alphaBoundsAt8": [
+        61,
+        133,
+        1070,
+        1262
+      ],
+      "rightMarginFraction": 0.0784,
+      "topMarginFraction": 0.0982,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04178",
+      "dutchName": "Bergkwartelduif",
+      "scientificName": "Geotrygon montana",
+      "role": "primary",
+      "file": "birdnet-v3-BN04178-primary.png",
+      "sha256": "eb676111665776b9453427645cea0aaeb0dd3f9b27912f612c37741b86bd5e0d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        93,
+        228,
+        1109,
+        1106
+      ],
+      "rightMarginFraction": 0.1156,
+      "topMarginFraction": 0.1818,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04178",
+      "dutchName": "Bergkwartelduif",
+      "scientificName": "Geotrygon montana",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04178-dynamic.png",
+      "sha256": "eed25da984a59e360f5fafbb5b54dea3cf4923f6b5a628ce93d364e7cea58891",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        41,
+        391,
+        999,
+        1259
+      ],
+      "rightMarginFraction": 0.0801,
+      "topMarginFraction": 0.27,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06137",
+      "dutchName": "Bergkwikstaart",
+      "scientificName": "Motacilla clara",
+      "role": "primary",
+      "file": "birdnet-v3-BN06137-primary.png",
+      "sha256": "dfedcd15f6dac24a9442386b0bbdfe296d9fe832a489acb45cc7820a843f7ae6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        60,
+        266,
+        1198,
+        977
+      ],
+      "rightMarginFraction": 0.0447,
+      "topMarginFraction": 0.2121,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06137",
+      "dutchName": "Bergkwikstaart",
+      "scientificName": "Motacilla clara",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06137-dynamic.png",
+      "sha256": "b40e995bd726ec451f41b07e149f479955b24c050269fd66c26425500002826f",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        45,
+        322,
+        1145,
+        1214
+      ],
+      "rightMarginFraction": 0.045,
+      "topMarginFraction": 0.2454,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04903",
+      "dutchName": "Berglijstertimalia",
+      "scientificName": "Illadopsis pyrrhoptera",
+      "role": "primary",
+      "file": "birdnet-v3-BN04903-primary.png",
+      "sha256": "61929346595b9301d18df9ef58ea397a50c4233f995b78ecd4dc8ec105e6ab73",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        67,
+        228,
+        1153,
+        1083
+      ],
+      "rightMarginFraction": 0.0805,
+      "topMarginFraction": 0.1818,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04903",
+      "dutchName": "Berglijstertimalia",
+      "scientificName": "Illadopsis pyrrhoptera",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04903-dynamic.png",
+      "sha256": "ca9590fcec8df059e4369de8c3ecad12c8b61543c0ce8f89aaa090556216be62",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        32,
+        428,
+        992,
+        1301
+      ],
+      "rightMarginFraction": 0.0312,
+      "topMarginFraction": 0.2786,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07539",
+      "dutchName": "Bergloofbuulbuul",
+      "scientificName": "Phyllastrephus albigula",
+      "role": "primary",
+      "file": "birdnet-v3-BN07539-primary.png",
+      "sha256": "dd4e45f75a63655f8eefeb80ac9ad3aad232b135545c9f674e5c4757984b8d09",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        108,
+        229,
+        1128,
+        1063
+      ],
+      "rightMarginFraction": 0.1005,
+      "topMarginFraction": 0.1826,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07539",
+      "dutchName": "Bergloofbuulbuul",
+      "scientificName": "Phyllastrephus albigula",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07539-dynamic.png",
+      "sha256": "1489be3c991b89f01bf36d90620158c0f4d3820a01a64b97a7ac50f45ab84728",
+      "width": 1041,
+      "height": 1511,
+      "alphaBoundsAt8": [
+        79,
+        385,
+        971,
+        1358
+      ],
+      "rightMarginFraction": 0.0672,
+      "topMarginFraction": 0.2548,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06807",
+      "dutchName": "Berglori",
+      "scientificName": "Oreopsittacus arfaki",
+      "role": "primary",
+      "file": "birdnet-v3-BN06807-primary.png",
+      "sha256": "287fbb2c7e6c3fc43224bac972fb2d1ce88a20a22515b7f1423e6f64556534d6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        79,
+        160,
+        1142,
+        1120
+      ],
+      "rightMarginFraction": 0.0893,
+      "topMarginFraction": 0.1276,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06807",
+      "dutchName": "Berglori",
+      "scientificName": "Oreopsittacus arfaki",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06807-dynamic.png",
+      "sha256": "55aca2cda57ea542ff32d9673fb308136f68bb347967d3e2f3707421b36dd61c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        80,
+        237,
+        940,
+        1389
+      ],
+      "rightMarginFraction": 0.082,
+      "topMarginFraction": 0.1543,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07289",
+      "dutchName": "Bergmenievogel",
+      "scientificName": "Pericrocotus miniatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN07289-primary.png",
+      "sha256": "eb683c9248217780597d5e1ac20bfe1fba8d84ca097ea90661f2f5ffe22a96b2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        118,
+        163,
+        1164,
+        1182
+      ],
+      "rightMarginFraction": 0.0718,
+      "topMarginFraction": 0.13,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07289",
+      "dutchName": "Bergmenievogel",
+      "scientificName": "Pericrocotus miniatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07289-dynamic.png",
+      "sha256": "13d33d25ede60f557e32b6b4f3e3fcf9f862eeda6a36d10df3414b92034af278",
+      "width": 1055,
+      "height": 1491,
+      "alphaBoundsAt8": [
+        47,
+        223,
+        999,
+        1359
+      ],
+      "rightMarginFraction": 0.0531,
+      "topMarginFraction": 0.1496,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04308",
+      "dutchName": "Bergmierpitta",
+      "scientificName": "Grallaria quitensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN04308-primary.png",
+      "sha256": "6c22ec20c2403e03761f095178e3305ae16d7b7ba176160c09a6360c3bb51848",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        261,
+        68,
+        995,
+        1204
+      ],
+      "rightMarginFraction": 0.2065,
+      "topMarginFraction": 0.0542,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04308",
+      "dutchName": "Bergmierpitta",
+      "scientificName": "Grallaria quitensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04308-dynamic.png",
+      "sha256": "c04306b753554a89d8b5225eac554d9c2a9a5146e14febf023aa0ad089ecc960",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        109,
+        158,
+        908,
+        1431
+      ],
+      "rightMarginFraction": 0.1133,
+      "topMarginFraction": 0.1029,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03901",
+      "dutchName": "Bergmiersluiper",
+      "scientificName": "Formicivora serrana",
+      "role": "primary",
+      "file": "birdnet-v3-BN03901-primary.png",
+      "sha256": "adb7a9821b93bce581675f782b9bcd9be2a0a6460ec88c9937e0ff1716acd1a5",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        60,
+        246,
+        1151,
+        1039
+      ],
+      "rightMarginFraction": 0.0821,
+      "topMarginFraction": 0.1962,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03901",
+      "dutchName": "Bergmiersluiper",
+      "scientificName": "Formicivora serrana",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03901-dynamic.png",
+      "sha256": "18e054773e535c65d651d6eecfbaae590dff74f8c11ca28d7cff10a77fd319f6",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        68,
+        300,
+        956,
+        1322
+      ],
+      "rightMarginFraction": 0.0664,
+      "topMarginFraction": 0.1953,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
