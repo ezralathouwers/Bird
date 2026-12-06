@@ -1,0 +1,706 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN01355",
+      "birdnetID": "BN01355",
+      "scientificName": "Cacicus chrysonotus",
+      "dutchName": "Bergbuidelspreeuw",
+      "englishName": "Mountain Cacique",
+      "family": "Icteridae",
+      "familyEnglish": "New World Blackbirds, Troupials, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-4663E94B",
+      "ebirdCode": "moucac1",
+      "aliases": [
+        "Cacicus leucoramphus"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1584,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Mountain_cacique"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01308",
+      "birdnetID": "BN01308",
+      "scientificName": "Buteo oreophilus",
+      "dutchName": "Bergbuizerd",
+      "englishName": "Mountain Buzzard",
+      "family": "Accipitridae",
+      "familyEnglish": "Kites, Old World Vultures, Eagles, and Hawks",
+      "order": "Accipitriformes",
+      "avibaseID": "avibase-5BFEFD9A",
+      "ebirdCode": "moubuz2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1538,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Mountain_buzzard"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00867",
+      "birdnetID": "BN00867",
+      "scientificName": "Arizelocichla montana",
+      "dutchName": "Bergbuulbuul",
+      "englishName": "Cameroon Mountain Greenbul",
+      "family": "Pycnonotidae",
+      "familyEnglish": "Bulbuls",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-0802ADF1",
+      "ebirdCode": "camgre2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 988,
+      "referenceURLs": [
+        "https://forest4dev.org/wp-content/uploads/2024/05/Cameroon-mountain-greenbul.pdf"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01854",
+      "birdnetID": "BN01854",
+      "scientificName": "Chaetorhynchus papuensis",
+      "dutchName": "Bergdrongo",
+      "englishName": "Drongo Fantail",
+      "family": "Rhipiduridae",
+      "familyEnglish": "Fantails and Silktails",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-F2BE556C",
+      "ebirdCode": "papdro1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2118,
+      "referenceURLs": [
+        "https://birdforum.net/opus/Drongo_Fantail"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05741",
+      "birdnetID": "BN05741",
+      "scientificName": "Melaenornis fischeri",
+      "dutchName": "Bergdrongovliegenvanger",
+      "englishName": "White-eyed Slaty Flycatcher",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-3809131C",
+      "ebirdCode": "wheslf1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3601,
+      "referenceURLs": [
+        "https://tanzaniabirds.net/African_birds/flycatcher_white-eyed_slaty/wesf.htm"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01687",
+      "birdnetID": "BN01687",
+      "scientificName": "Catharus frantzii",
+      "dutchName": "Bergdwerglijster",
+      "englishName": "Ruddy-capped Nightingale-Thrush",
+      "family": "Turdidae",
+      "familyEnglish": "Thrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-AE3380AF",
+      "ebirdCode": "rcnthr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1947,
+      "referenceURLs": [
+        "https://fireflyforest.net/firefly/2007/06/13/ruddy-capped-nightingale-thrush/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00128",
+      "birdnetID": "BN00128",
+      "scientificName": "Aegotheles albertisi",
+      "dutchName": "Bergdwergnachtzwaluw",
+      "englishName": "Mountain Owlet-nightjar",
+      "family": "Aegothelidae",
+      "familyEnglish": "Owlet-nightjars",
+      "order": "Aegotheliformes",
+      "avibaseID": "avibase-EC8099E3",
+      "ebirdCode": "moonig1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 160,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Mountain_owlet-nightjar"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04228",
+      "birdnetID": "BN04228",
+      "scientificName": "Glaucidium gnoma",
+      "dutchName": "Bergdwerguil",
+      "englishName": "Northern Pygmy Owl",
+      "family": "Strigidae",
+      "familyEnglish": "Owls",
+      "order": "Strigiformes",
+      "avibaseID": "avibase-8D2303B0",
+      "ebirdCode": "nopowl",
+      "aliases": [
+        "Glaucidium californicum|Glaucidium cobanense|Glaucidium hoskinsii"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4650,
+      "referenceURLs": [
+        "https://www.allaboutbirds.org/guide/Northern_Pygmy-Owl/id"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03450",
+      "birdnetID": "BN03450",
+      "scientificName": "Elaenia frantzii",
+      "dutchName": "Bergelenia",
+      "englishName": "Mountain Elaenia",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-97AD0B38",
+      "ebirdCode": "mouela1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3783,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Mountain_elaenia"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05101",
+      "birdnetID": "BN05101",
+      "scientificName": "Laniarius poensis",
+      "dutchName": "Bergfiskaal",
+      "englishName": "Mountain Sooty Boubou",
+      "family": "Malaconotidae",
+      "familyEnglish": "Bushshrikes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-73E1A69A",
+      "ebirdCode": "mosbou1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5630,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Willard%27s_sooty_boubou"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN01355",
+      "Mountain Cacique, Cacicus chrysonotus leucoramphus, adult male golden-shouldered form. Glossy black plumage, bright YELLOW lower back/rump and yellow shoulders, entirely BLACK tail and undertail, pale BLUE iris, long pointed pale ivory yellow bill bluish grey at base, black feet. Not Yellow-rumped Cacique with yellow tail.",
+      "perched on a short leafy Andean branch beside a small pendent woven nest, all ends contained",
+      "https://en.wikipedia.org/wiki/Mountain_cacique"
+    ],
+    [
+      "BN01308",
+      "Mountain Buzzard, Buteo oreophilus, adult eastern African. Compact brown buzzard, brown upperparts, pale creamy underparts heavily blotched brown across breast belly and flanks, brown and rufous barring on thighs. Brown tail with fine dark bars and broader dark subterminal band. Yellow cere and legs, dark hooked bill and brown eyes. No white eagle head or red tail.",
+      "on a short mossy forest stump beside two small fern fronds",
+      "https://en.wikipedia.org/wiki/Mountain_buzzard"
+    ],
+    [
+      "BN00867",
+      "Cameroon Mountain Greenbul, Arizelocichla montana. Uniform yellow olive green bird with dull olive upperparts and slightly yellower lower body, reddish iris, dark grey black bill and grey feet, rounded olive head, no crest, no strong head stripes or white throat patch.",
+      "perched on a short small-fruited montane forest twig",
+      "https://forest4dev.org/wp-content/uploads/2024/05/Cameroon-mountain-greenbul.pdf"
+    ],
+    [
+      "BN01854",
+      "Drongo Fantail, Chaetorhynchus papuensis, adult New Guinea. Sooty glossy blue black plumage, small rounded crown crest, long conspicuous rictal bristles around black bill, brown iris, black feet, long slightly rounded square-ended tail NOT forked and without rackets. White inner wing spot stays CONCEALED under folded scapulars.",
+      "on a slender short rainforest branch, long tail hanging fully inside frame",
+      "https://birdforum.net/opus/Drongo_Fantail"
+    ],
+    [
+      "BN05741",
+      "White-eyed Slaty Flycatcher, Melaenornis fischeri fischeri NOMINATE adult. Slate grey upperparts head and breast, paler grey lower belly, conspicuous broad WHITE FEATHER EYE RING around dark brown iris. Short broad black flycatcher bill, black legs. White-eyed name refers to ring, not white iris.",
+      "perched on a short lichen-covered branch with two leaves",
+      "https://tanzaniabirds.net/African_birds/flycatcher_white-eyed_slaty/wesf.htm"
+    ],
+    [
+      "BN01687",
+      "Ruddy-capped Nightingale-Thrush, Catharus frantzii frantzii, adult. Rich rufous russet crown and nape contrasting grey face and olive brown back, deep rufous brown tail. Whitish lightly flecked throat, pale grey breast faint olive wash and sparse subtle flecks, white belly. Dark brown eyes with NO orange eye-ring, black upper mandible and pale orange lower mandible, brownish flesh legs not bright orange.",
+      "standing among a few fallen leaves beside one small mossy root",
+      "https://fireflyforest.net/firefly/2007/06/13/ruddy-capped-nightingale-thrush/"
+    ],
+    [
+      "BN00128",
+      "Mountain Owlet-nightjar, Aegotheles albertisi, adult brown morph. Small upright nocturnal bird with broad tiny black bill and whisker-like rictal bristles, large DARK eyes, no ear tufts. Brown upperparts speckled grey-white, buff lateral crown stripes and tawny patch behind eye, narrow pale buff hindneck collar, pale buff whitish underparts blotched brown forming irregular V-shaped breast marks.",
+      "resting on a short mossy branch with a little fern, no background",
+      "https://en.wikipedia.org/wiki/Mountain_owlet-nightjar"
+    ],
+    [
+      "BN04228",
+      "Northern Pygmy Owl, Glaucidium gnoma, adult brown morph. Tiny round-headed owl without ear tufts, bright YELLOW irides, pale yellow small hooked bill. Brown head finely white spotted, brown back with small white spots, white underparts with strong vertical brown streaks. Relatively long brown tail with narrow pale bars, feathered feet. Head turned slightly right.",
+      "on a small short conifer branch with one cone, tail completely visible",
+      "https://www.allaboutbirds.org/guide/Northern_Pygmy-Owl/id"
+    ],
+    [
+      "BN03450",
+      "Mountain Elaenia, Elaenia frantzii frantzii, adult. Small rounded low crest, brown olive head with lighter cheeks and thin pale olive eye-ring, concealed white crown patch not showing. Grey olive back, dusky wings with TWO muted yellow olive wingbars and olive feather edges, pale yellow olive throat and breast, straw yellow belly, grey brown tail, brown iris, dark upper bill orange lower bill with dark tip, dark brown feet.",
+      "on a small leafy montane twig, alert posture",
+      "https://en.wikipedia.org/wiki/Mountain_elaenia"
+    ],
+    [
+      "BN05101",
+      "Mountain Sooty Boubou, Laniarius poensis, adult. Entire sooty black to deep slate black plumage with subtle glossy upperparts, rounded head, robust black slightly hooked bill, dark reddish brown almost black eye, black legs, medium rounded black tail. No white wingbar, no red breast, no pale blue iris.",
+      "on a short dense forest twig with three leaves",
+      "https://en.wikipedia.org/wiki/Willard%27s_sooty_boubou"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN01355",
+      "dutchName": "Bergbuidelspreeuw",
+      "scientificName": "Cacicus chrysonotus",
+      "role": "primary",
+      "file": "birdnet-v3-BN01355-primary.png",
+      "sha256": "f5ab645a6cb8f958c2c2ddf2c46638b793fc60adcffd505ac14fa0d0b2b3f621",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        97,
+        208,
+        1174,
+        1062
+      ],
+      "rightMarginFraction": 0.0638,
+      "topMarginFraction": 0.1659,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01355",
+      "dutchName": "Bergbuidelspreeuw",
+      "scientificName": "Cacicus chrysonotus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01355-dynamic.png",
+      "sha256": "f7da2918868789cd2febff2c21170cb9b5268c4c0fc9bde28c053ff0f392d366",
+      "width": 1070,
+      "height": 1470,
+      "alphaBoundsAt8": [
+        78,
+        274,
+        906,
+        1363
+      ],
+      "rightMarginFraction": 0.1533,
+      "topMarginFraction": 0.1864,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01308",
+      "dutchName": "Bergbuizerd",
+      "scientificName": "Buteo oreophilus",
+      "role": "primary",
+      "file": "birdnet-v3-BN01308-primary.png",
+      "sha256": "286f302341dba1d312e2a35cbb44f7a1b0606ef7bd281a12b2b681e739af273b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        180,
+        142,
+        1024,
+        1139
+      ],
+      "rightMarginFraction": 0.1834,
+      "topMarginFraction": 0.1132,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01308",
+      "dutchName": "Bergbuizerd",
+      "scientificName": "Buteo oreophilus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01308-dynamic.png",
+      "sha256": "3baefda82e283cb7e5411c6c4613c81b548ed85a75cba942d1f43db68d1b9afe",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        123,
+        208,
+        845,
+        1419
+      ],
+      "rightMarginFraction": 0.1748,
+      "topMarginFraction": 0.1354,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00867",
+      "dutchName": "Bergbuulbuul",
+      "scientificName": "Arizelocichla montana",
+      "role": "primary",
+      "file": "birdnet-v3-BN00867-primary.png",
+      "sha256": "d7eaa178a59329b96058e60f2382936a5c60c7153572a6f2526e6274fb5171ca",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        81,
+        205,
+        1161,
+        1051
+      ],
+      "rightMarginFraction": 0.0742,
+      "topMarginFraction": 0.1635,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00867",
+      "dutchName": "Bergbuulbuul",
+      "scientificName": "Arizelocichla montana",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00867-dynamic.png",
+      "sha256": "e3aeda9d6bb38b3b5d7250a075c91d372a88f8e0a214726b16bd884ccfa32917",
+      "width": 1130,
+      "height": 1392,
+      "alphaBoundsAt8": [
+        134,
+        298,
+        975,
+        1338
+      ],
+      "rightMarginFraction": 0.1372,
+      "topMarginFraction": 0.2141,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01854",
+      "dutchName": "Bergdrongo",
+      "scientificName": "Chaetorhynchus papuensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN01854-primary.png",
+      "sha256": "400a163064c6a62cfb6e04eb5fa5406daf0cca3ce1210f56371f758e33396c39",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        119,
+        154,
+        1152,
+        1142
+      ],
+      "rightMarginFraction": 0.0813,
+      "topMarginFraction": 0.1228,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01854",
+      "dutchName": "Bergdrongo",
+      "scientificName": "Chaetorhynchus papuensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01854-dynamic.png",
+      "sha256": "d3fa8620a409364555336a873f4bb4262462af8b80d06fdd6e8c341a4aa19e50",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        25,
+        135,
+        992,
+        1489
+      ],
+      "rightMarginFraction": 0.0312,
+      "topMarginFraction": 0.0879,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05741",
+      "dutchName": "Bergdrongovliegenvanger",
+      "scientificName": "Melaenornis fischeri",
+      "role": "primary",
+      "file": "birdnet-v3-BN05741-primary.png",
+      "sha256": "bb53f2914faa2397e80147fd515c87faf1cebe9c83f8ec2a0126279c907e23bd",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        148,
+        219,
+        1088,
+        1093
+      ],
+      "rightMarginFraction": 0.1324,
+      "topMarginFraction": 0.1746,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05741",
+      "dutchName": "Bergdrongovliegenvanger",
+      "scientificName": "Melaenornis fischeri",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05741-dynamic.png",
+      "sha256": "f6c9716beaaf2bfb28bb63075b0e437b276bc0f673ed48d15c8efddc6c8167b1",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        69,
+        281,
+        895,
+        1320
+      ],
+      "rightMarginFraction": 0.126,
+      "topMarginFraction": 0.1829,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01687",
+      "dutchName": "Bergdwerglijster",
+      "scientificName": "Catharus frantzii",
+      "role": "primary",
+      "file": "birdnet-v3-BN01687-primary.png",
+      "sha256": "76bedc025b4b978e757287b9dc30620e185ff60b3f03bc89a79a6f9876b07663",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        99,
+        183,
+        1084,
+        1086
+      ],
+      "rightMarginFraction": 0.1356,
+      "topMarginFraction": 0.1459,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01687",
+      "dutchName": "Bergdwerglijster",
+      "scientificName": "Catharus frantzii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01687-dynamic.png",
+      "sha256": "585b6792eb6678d407a7efbaacfda05aad927b716eae39071a78ce6a03e57ff3",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        82,
+        359,
+        995,
+        1259
+      ],
+      "rightMarginFraction": 0.0838,
+      "topMarginFraction": 0.2479,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00128",
+      "dutchName": "Bergdwergnachtzwaluw",
+      "scientificName": "Aegotheles albertisi",
+      "role": "primary",
+      "file": "birdnet-v3-BN00128-primary.png",
+      "sha256": "e5a79094ccf309f29b9869f78080b58d4b7c654034293eed9c2729c1b3634d0e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        127,
+        172,
+        1075,
+        1114
+      ],
+      "rightMarginFraction": 0.1427,
+      "topMarginFraction": 0.1372,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00128",
+      "dutchName": "Bergdwergnachtzwaluw",
+      "scientificName": "Aegotheles albertisi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00128-dynamic.png",
+      "sha256": "4a18bd460e54e2223b7da01a129c3cdc55aaf79d598ea47316dc3990856cbb9c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        43,
+        211,
+        947,
+        1418
+      ],
+      "rightMarginFraction": 0.0752,
+      "topMarginFraction": 0.1374,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04228",
+      "dutchName": "Bergdwerguil",
+      "scientificName": "Glaucidium gnoma",
+      "role": "primary",
+      "file": "birdnet-v3-BN04228-primary.png",
+      "sha256": "58540389e852f5f15ae0c1796ed2a3dde5cc35ae61bdff06d90c83963c5637db",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        169,
+        131,
+        1025,
+        1127
+      ],
+      "rightMarginFraction": 0.1826,
+      "topMarginFraction": 0.1045,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04228",
+      "dutchName": "Bergdwerguil",
+      "scientificName": "Glaucidium gnoma",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04228-dynamic.png",
+      "sha256": "208fab851c3d317a42b1b6a66b6afcfe5f52d4d112cb1790ad57c078aad6afff",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        143,
+        246,
+        915,
+        1335
+      ],
+      "rightMarginFraction": 0.1064,
+      "topMarginFraction": 0.1602,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03450",
+      "dutchName": "Bergelenia",
+      "scientificName": "Elaenia frantzii",
+      "role": "primary",
+      "file": "birdnet-v3-BN03450-primary.png",
+      "sha256": "b2ecb1c1c13e3083871e80485857b7b4ce7c494334dde6a52ec7db745fb44db7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        101,
+        207,
+        1098,
+        1080
+      ],
+      "rightMarginFraction": 0.1244,
+      "topMarginFraction": 0.1651,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03450",
+      "dutchName": "Bergelenia",
+      "scientificName": "Elaenia frantzii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03450-dynamic.png",
+      "sha256": "317ce8b8c84b7989176e4b70beddfe0d4c7dfa16965c1de43d1ba11f8c6f32fe",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        55,
+        259,
+        964,
+        1380
+      ],
+      "rightMarginFraction": 0.0586,
+      "topMarginFraction": 0.1686,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05101",
+      "dutchName": "Bergfiskaal",
+      "scientificName": "Laniarius poensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN05101-primary.png",
+      "sha256": "bfc5dfe57084da55531f4cc86940536c8896e08299a131bb767c431defdb9b2c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        74,
+        177,
+        1188,
+        1112
+      ],
+      "rightMarginFraction": 0.0526,
+      "topMarginFraction": 0.1411,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05101",
+      "dutchName": "Bergfiskaal",
+      "scientificName": "Laniarius poensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05101-dynamic.png",
+      "sha256": "f17dd29c35fc84e3cbe1e3660cf0200964c986383d17e23ef3b0d2d34569b1d5",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        85,
+        276,
+        984,
+        1415
+      ],
+      "rightMarginFraction": 0.0391,
+      "topMarginFraction": 0.1797,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
