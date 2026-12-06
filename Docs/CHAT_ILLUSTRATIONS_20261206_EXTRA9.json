@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN00767",
+      "birdnetID": "BN00767",
+      "scientificName": "Arachnothera juliae",
+      "dutchName": "Bergspinnenjager",
+      "englishName": "Whitehead's Spiderhunter",
+      "family": "Nectariniidae",
+      "familyEnglish": "Spiderhunters and Sunbirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-F316501A",
+      "ebirdCode": "whispi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 875,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Whitehead%27s_spiderhunter"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06809",
+      "birdnetID": "BN06809",
+      "scientificName": "Oreoscoptes montanus",
+      "dutchName": "Bergspotlijster",
+      "englishName": "Sage Thrasher",
+      "family": "Mimidae",
+      "familyEnglish": "Mockingbirds and Thrashers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-F6DF700B",
+      "ebirdCode": "sagthr",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7492,
+      "referenceURLs": [
+        "https://www.birds.cornell.edu/landtrust/sage-thrasher-sath/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06823",
+      "birdnetID": "BN06823",
+      "scientificName": "Origma robusta",
+      "dutchName": "Bergstruiksluiper",
+      "englishName": "Mountain Mouse-warbler",
+      "family": "Acanthizidae",
+      "familyEnglish": "Gerygones, Thornbills, Scrubwrens, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-34819139",
+      "ebirdCode": "momwar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3020,
+      "referenceURLs": [
+        "https://birdforum.net/opus/Mountain_Mouse-Warbler"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04690",
+      "birdnetID": "BN04690",
+      "scientificName": "Horornis fortipes",
+      "dutchName": "Bergstruikzanger",
+      "englishName": "Brown-flanked Bush Warbler",
+      "family": "Cettiidae",
+      "familyEnglish": "Bush Warblers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-16508376",
+      "ebirdCode": "bfbwar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5145,
+      "referenceURLs": [
+        "https://avifauna.hkbws.org.hk/species/0310/037300"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06337",
+      "birdnetID": "BN06337",
+      "scientificName": "Myrmecocichla monticola",
+      "dutchName": "Bergtapuit",
+      "englishName": "Mountain Chat",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-3B26A7B2",
+      "ebirdCode": "mouwhe1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6944,
+      "referenceURLs": [
+        "https://vorstman.com/vogelgids_zafr/en/species/mountain-chat.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06637",
+      "birdnetID": "BN06637",
+      "scientificName": "Nothocercus bonapartei",
+      "dutchName": "Bergtinamoe",
+      "englishName": "Highland Tinamou",
+      "family": "Tinamidae",
+      "familyEnglish": "Tinamous",
+      "order": "Tinamiformes",
+      "avibaseID": "avibase-66C31E09",
+      "ebirdCode": "higtin1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7240,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Highland_Tinamou"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07648",
+      "birdnetID": "BN07648",
+      "scientificName": "Phylloscopus sindianus",
+      "dutchName": "Bergtjiftjaf",
+      "englishName": "Mountain Chiffchaff",
+      "family": "Phylloscopidae",
+      "familyEnglish": "Leaf Warblers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-F05BA180",
+      "ebirdCode": "mouchi2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8344,
+      "referenceURLs": [
+        "https://www.shanghaibirding.com/birds-of-china/mountain-chiffchaff/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05557",
+      "birdnetID": "BN05557",
+      "scientificName": "Macroagelaius subalaris",
+      "dutchName": "Bergtroepiaal",
+      "englishName": "Colombian Mountain Grackle",
+      "family": "Icteridae",
+      "familyEnglish": "New World Blackbirds, Troupials, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-7290E17C",
+      "ebirdCode": "mougra1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6137,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Colombian_mountain_grackle"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08163",
+      "birdnetID": "BN08163",
+      "scientificName": "Prioniturus montanus",
+      "dutchName": "Bergvlagstaartpapegaai",
+      "englishName": "Montane Racket-tail",
+      "family": "Psittaculidae",
+      "familyEnglish": "Old World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-1EA06986",
+      "ebirdCode": "luzrat1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://planetofbirds.com/psittaciformes-psittacidae-montane-racket-tail-prioniturus-montanus/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04021",
+      "birdnetID": "BN04021",
+      "scientificName": "Gallinago andina",
+      "dutchName": "Bergwatersnip",
+      "englishName": "Puna Snipe",
+      "family": "Scolopacidae",
+      "familyEnglish": "Sandpipers and allies",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-F9BBBC1F",
+      "ebirdCode": "punsni1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4419,
+      "referenceURLs": [
+        "https://theworldbirds.org/HTML/Charadriiformes_Scolopacidae_LG.htm"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN00767",
+      "Arachnothera juliae, Whitehead's Spiderhunter, ADULT. Large brown spiderhunter with very long fine down-curved BLACK nectar bill. Dark BROWN head upperparts wings and underparts richly covered in fine WHITISH longitudinal streaks; bright YELLOW rump, uppertail coverts and vent, darker brown tail. Brown iris, dark grey feet. Not a green or yellow-bodied sunbird.",
+      "Perched along an isolated flowering montane forest twig with two small tubular flowers.",
+      "https://en.wikipedia.org/wiki/Whitehead%27s_spiderhunter"
+    ],
+    [
+      "BN06809",
+      "Oreoscoptes montanus, Sage Thrasher, ADULT. Compact thrasher with comparatively short narrow almost straight dark bill; dusty GREY-BROWN crown and mantle, faint brow, YELLOW iris, creamy off-white throat breast and belly heavily dotted and streaked brown; darker brown wings with two narrow WHITE bars, dark tail with white tips on outer feathers, dusky brown feet. No long curved mockingbird beak.",
+      "Standing on a small desert stone beside a short isolated sagebrush sprig.",
+      "https://www.birds.cornell.edu/landtrust/sage-thrasher-sath/"
+    ],
+    [
+      "BN06823",
+      "Origma robusta robusta, Mountain Mouse-warbler, ADULT MALE nominate white-throated form. Small chunky mouse-like skulking bird with extremely SHORT tail, plain DARK BROWN crown back and folded wings, slightly RUFOUS uppertail coverts, WHITE chin and throat separated from GREYISH WHITE belly by a broad GREY-BROWN breast band and brown flanks. Dark eye, fine dark horn bill, brown legs. No rufous underparts of western sanfordi form.",
+      "Standing on a small isolated moss root with two tiny fallen brown leaves.",
+      "https://birdforum.net/opus/Mountain_Mouse-Warbler"
+    ],
+    [
+      "BN04690",
+      "Horornis fortipes, Brown-flanked Bush Warbler, ADULT nominate. Small rounded plain dark warm BROWN warbler, slightly warmer brown wings and rounded tail held a little raised; subtle PALE BUFF eyebrow clearest ahead of eye, diffuse dark brown eye-stripe, paler brown cheek; whitish-brown throat and pale grey-brown central belly bordered by WARM BROWN flanks. Fine dark bill, brown iris and sturdy brown legs. No yellow belly, no extremely short stubtail.",
+      "Standing on a low twig inside a small isolated clump of thin montane shrub leaves.",
+      "https://avifauna.hkbws.org.hk/species/0310/037300"
+    ],
+    [
+      "BN06337",
+      "Myrmecocichla monticola, Mountain Chat, ADULT MALE BLACK MORPH with WHITE CROWN. Glossy blue-black face throat breast belly and mantle, WHITE to pale silver crown, WHITE shoulder patch on otherwise black folded wings, WHITE rump and white sides of tail contrasting with black central tail and black terminal tail band, short straight black bill and black legs. Confident upright ground-chat stance.",
+      "Standing on an isolated dry rocky outcrop with a tiny succulent at its base.",
+      "https://vorstman.com/vogelgids_zafr/en/species/mountain-chat.html"
+    ],
+    [
+      "BN06637",
+      "Nothocercus bonapartei, Highland Tinamou, ADULT. Large rotund almost TAILLESS ground bird, small BLACKISH crown and dark GREY cheeks, rufous nape and TAWNY RUFOUS throat. Dark warm BROWN upperparts finely vermiculated BLACK, buff-spotted folded wings and rump; cinnamon underparts with wavy fine blackish bars heaviest on flanks and pale-spotted belly. Short dark bill with paler lower base, sturdy slate GREY legs. Not a crested quail.",
+      "Walking beside one isolated fallen cloud forest leaf and a small moss tuft.",
+      "https://www.birdforum.net/opus/Highland_Tinamou"
+    ],
+    [
+      "BN07648",
+      "Phylloscopus sindianus, Mountain Chiffchaff, ADULT nominate. Tiny plain chiffchaff with BROWN to grey-brown crown back wings and tail, clear buff-white supercilium and darker brown eye stripe and ear coverts; off-white throat and belly with warm BUFF breast and flanks. Very fine dark bill, blackish legs, dark eye. Almost NO green or yellow in plumage; especially no olive fringes to wings or tail.",
+      "Perched on a short isolated willow twig bearing a few small leaves.",
+      "https://www.shanghaibirding.com/birds-of-china/mountain-chiffchaff/"
+    ],
+    [
+      "BN05557",
+      "Macroagelaius subalaris, Colombian Mountain Grackle, ADULT. Entirely BLACK long-tailed icterid with subtle BLUE gloss on crown mantle and breast, narrow elongated pointed BLACK bill, DARK BROWN iris, black feet. Chestnut axillaries and underwing coverts are CONCEALED because BOTH wings are folded naturally; no visible bright shoulder patch or chestnut belly. Long rounded dark tail.",
+      "Perched on an isolated Colombian oak branch with two small oak leaves.",
+      "https://en.wikipedia.org/wiki/Colombian_mountain_grackle"
+    ],
+    [
+      "BN08163",
+      "Prioniturus montanus, Montane Racket-tail, ADULT MALE. Medium green Philippine parrot, turquoise BLUE face and crown surrounding a distinct RED central crown patch, green nape and back, OLIVE BROWN rump, yellowish green belly, green folded wings with darker flights, pale horn-grey hooked bill and grey zygodactyl feet, dark brown eyes. Exactly TWO elongated central tail feathers with thin bare dark shafts ending in dark spoon-shaped racket tips, plus normal short green tail. Both racket tips fully visible inside canvas.",
+      "Perched on a short isolated Luzon mountain forest twig with a couple small leaves, complete long racket tail below.",
+      "https://planetofbirds.com/psittaciformes-psittacidae-montane-racket-tail-prioniturus-montanus/"
+    ],
+    [
+      "BN04021",
+      "Gallinago andina, Puna Snipe, ADULT. Stocky small Andean snipe with very long straight dark bill, high-set dark eyes, dark brown head with strong BUFF central crown stripe and buff eyebrow, brown face stripe, warm brown-black mottled back with GOLD BUFF longitudinal scapular stripes, buff-brown streaked breast, WHITE belly and dark brown barred flanks. Relatively short YELLOW legs, short rounded tail.",
+      "Standing beside an isolated puna bog sedge tuft and a small rounded wet stone.",
+      "https://theworldbirds.org/HTML/Charadriiformes_Scolopacidae_LG.htm"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN00767",
+      "dutchName": "Bergspinnenjager",
+      "scientificName": "Arachnothera juliae",
+      "role": "primary",
+      "file": "birdnet-v3-BN00767-primary.png",
+      "sha256": "c787e6a02132924a66a73806a2b0add3e03d82c222c00dda22a4b33143b8904c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        74,
+        243,
+        1189,
+        1085
+      ],
+      "rightMarginFraction": 0.0518,
+      "topMarginFraction": 0.1938,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00767",
+      "dutchName": "Bergspinnenjager",
+      "scientificName": "Arachnothera juliae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00767-dynamic.png",
+      "sha256": "b5666018be26ff7e7faf2d19e540d980b64d263947dc8c49b77859ceee944f2b",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        98,
+        209,
+        1030,
+        1280
+      ],
+      "rightMarginFraction": 0.1004,
+      "topMarginFraction": 0.1521,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06809",
+      "dutchName": "Bergspotlijster",
+      "scientificName": "Oreoscoptes montanus",
+      "role": "primary",
+      "file": "birdnet-v3-BN06809-primary.png",
+      "sha256": "16ce27a7186619f2af2c2002c5a1dca84ebc1c1f0b19ba641d005d6504c7329c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        90,
+        188,
+        1150,
+        1070
+      ],
+      "rightMarginFraction": 0.0829,
+      "topMarginFraction": 0.1499,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06809",
+      "dutchName": "Bergspotlijster",
+      "scientificName": "Oreoscoptes montanus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06809-dynamic.png",
+      "sha256": "a12939e97c9cce09453a4d3564c2a3e12cbfb1edaa7959a4436345b14a2b8834",
+      "width": 1196,
+      "height": 1315,
+      "alphaBoundsAt8": [
+        77,
+        178,
+        1123,
+        1206
+      ],
+      "rightMarginFraction": 0.061,
+      "topMarginFraction": 0.1354,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06823",
+      "dutchName": "Bergstruiksluiper",
+      "scientificName": "Origma robusta",
+      "role": "primary",
+      "file": "birdnet-v3-BN06823-primary.png",
+      "sha256": "12ee32d6a5eb3b76a3f493004900ef8d2adef2e18ba41e80f727625e2aeac3f2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        115,
+        187,
+        1107,
+        1091
+      ],
+      "rightMarginFraction": 0.1172,
+      "topMarginFraction": 0.1491,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06823",
+      "dutchName": "Bergstruiksluiper",
+      "scientificName": "Origma robusta",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06823-dynamic.png",
+      "sha256": "d3a45581b08ae0340ce720b4f949eb78289d76bb440fc03218ed00d8af35993c",
+      "width": 1190,
+      "height": 1322,
+      "alphaBoundsAt8": [
+        109,
+        164,
+        1024,
+        1239
+      ],
+      "rightMarginFraction": 0.1395,
+      "topMarginFraction": 0.1241,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04690",
+      "dutchName": "Bergstruikzanger",
+      "scientificName": "Horornis fortipes",
+      "role": "primary",
+      "file": "birdnet-v3-BN04690-primary.png",
+      "sha256": "f3b822755ea784d22475a683c7501d3dc0e00b5ce881869f85b05d25cf5915cc",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        53,
+        252,
+        1139,
+        1076
+      ],
+      "rightMarginFraction": 0.0917,
+      "topMarginFraction": 0.201,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04690",
+      "dutchName": "Bergstruikzanger",
+      "scientificName": "Horornis fortipes",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04690-dynamic.png",
+      "sha256": "ebce6d338f4625a333f7c3756a5090206f2832022f50109c69cd3ca8a19f3c35",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        35,
+        345,
+        1039,
+        1265
+      ],
+      "rightMarginFraction": 0.0433,
+      "topMarginFraction": 0.2383,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06337",
+      "dutchName": "Bergtapuit",
+      "scientificName": "Myrmecocichla monticola",
+      "role": "primary",
+      "file": "birdnet-v3-BN06337-primary.png",
+      "sha256": "61741c58356b83fa963f51d6f1e06fc9615914be0dfdf5038732a48d12acefd6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        147,
+        131,
+        1078,
+        1134
+      ],
+      "rightMarginFraction": 0.1404,
+      "topMarginFraction": 0.1045,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06337",
+      "dutchName": "Bergtapuit",
+      "scientificName": "Myrmecocichla monticola",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06337-dynamic.png",
+      "sha256": "2440371bc52cde125f53a4486c69be1861633d6563e38fac19cc78629836f3b4",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        77,
+        207,
+        916,
+        1434
+      ],
+      "rightMarginFraction": 0.1055,
+      "topMarginFraction": 0.1348,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06637",
+      "dutchName": "Bergtinamoe",
+      "scientificName": "Nothocercus bonapartei",
+      "role": "primary",
+      "file": "birdnet-v3-BN06637-primary.png",
+      "sha256": "66a491909d4a9ef1210e0bd7dd35e1aba23ba8ab2036e7bbf4b2b5d7ce991c8a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        144,
+        129,
+        1058,
+        1162
+      ],
+      "rightMarginFraction": 0.1563,
+      "topMarginFraction": 0.1029,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06637",
+      "dutchName": "Bergtinamoe",
+      "scientificName": "Nothocercus bonapartei",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06637-dynamic.png",
+      "sha256": "7b1f847fb278e33e4fe06768b23c5abc4878589e8763524c4e2cfdb3d721e858",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        81,
+        133,
+        1033,
+        1243
+      ],
+      "rightMarginFraction": 0.1384,
+      "topMarginFraction": 0.1014,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07648",
+      "dutchName": "Bergtjiftjaf",
+      "scientificName": "Phylloscopus sindianus",
+      "role": "primary",
+      "file": "birdnet-v3-BN07648-primary.png",
+      "sha256": "2317158973d9157dd2028c3657b20d7bdfd44cdca4b17f996a7cbcec6953914d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        64,
+        260,
+        1126,
+        1043
+      ],
+      "rightMarginFraction": 0.1021,
+      "topMarginFraction": 0.2073,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07648",
+      "dutchName": "Bergtjiftjaf",
+      "scientificName": "Phylloscopus sindianus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07648-dynamic.png",
+      "sha256": "b573a336c95287fcc4770fe8e053d70225e4353fc0ab2babaa253e03f2e8abde",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        62,
+        300,
+        954,
+        1322
+      ],
+      "rightMarginFraction": 0.0684,
+      "topMarginFraction": 0.1953,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05557",
+      "dutchName": "Bergtroepiaal",
+      "scientificName": "Macroagelaius subalaris",
+      "role": "primary",
+      "file": "birdnet-v3-BN05557-primary.png",
+      "sha256": "0b7f987dc837c3728bf0653c029c0f5b4e097b9d849727d7da0cc07824636d22",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        64,
+        163,
+        1218,
+        1131
+      ],
+      "rightMarginFraction": 0.0287,
+      "topMarginFraction": 0.13,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05557",
+      "dutchName": "Bergtroepiaal",
+      "scientificName": "Macroagelaius subalaris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05557-dynamic.png",
+      "sha256": "727af15406dbbe2a4249d82123f6844e3c07881077eb434f27be156cb0d669e1",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        73,
+        202,
+        951,
+        1466
+      ],
+      "rightMarginFraction": 0.0713,
+      "topMarginFraction": 0.1315,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08163",
+      "dutchName": "Bergvlagstaartpapegaai",
+      "scientificName": "Prioniturus montanus",
+      "role": "primary",
+      "file": "birdnet-v3-BN08163-primary.png",
+      "sha256": "8ae4ccedbd95ed6085168115f14bff5c5ef9fa45739cd69a68aa4eb0e1ea7450",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        81,
+        183,
+        1122,
+        1156
+      ],
+      "rightMarginFraction": 0.1053,
+      "topMarginFraction": 0.1459,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08163",
+      "dutchName": "Bergvlagstaartpapegaai",
+      "scientificName": "Prioniturus montanus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08163-dynamic.png",
+      "sha256": "9df5ce7910d271207f8b559f6e39641c1dc14bbb479d0a74ab6aa06bbb47bdc3",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        168,
+        161,
+        821,
+        1416
+      ],
+      "rightMarginFraction": 0.1982,
+      "topMarginFraction": 0.1048,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04021",
+      "dutchName": "Bergwatersnip",
+      "scientificName": "Gallinago andina",
+      "role": "primary",
+      "file": "birdnet-v3-BN04021-primary.png",
+      "sha256": "c8d3853f6b08cc3e5a8553f06c4b46891e90bee916994df1cce064af703af2a3",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        55,
+        171,
+        1168,
+        1092
+      ],
+      "rightMarginFraction": 0.0686,
+      "topMarginFraction": 0.1364,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04021",
+      "dutchName": "Bergwatersnip",
+      "scientificName": "Gallinago andina",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04021-dynamic.png",
+      "sha256": "60258fc8c4f463798c5f2d6b900bc571831429b18f215a220fa0190e07e13538",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        80,
+        222,
+        1062,
+        1189
+      ],
+      "rightMarginFraction": 0.1143,
+      "topMarginFraction": 0.1692,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
