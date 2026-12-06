@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN01638",
+      "birdnetID": "BN01638",
+      "scientificName": "Carpodacus puniceus",
+      "dutchName": "Bergroodmus",
+      "englishName": "Red-fronted Rosefinch",
+      "family": "Fringillidae",
+      "familyEnglish": "Finches, Euphonias, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-261F5C16",
+      "ebirdCode": "refros1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1899,
+      "referenceURLs": [
+        "https://www.birdsofgilgit.com/birds/Red%20fronted%20Rosefinch.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06110",
+      "birdnetID": "BN06110",
+      "scientificName": "Monticola cinclorhyncha",
+      "dutchName": "Bergrotslijster",
+      "englishName": "Blue-capped Rock Thrush",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-A84C5E18",
+      "ebirdCode": "bcrthr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6708,
+      "referenceURLs": [
+        "https://www.birdsofgilgit.com/birds/Blue%20capped%20Rock%20Thrush.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03414",
+      "birdnetID": "BN03414",
+      "scientificName": "Edolisoma montanum",
+      "dutchName": "Bergrupsvogel",
+      "englishName": "Black-bellied Cuckooshrike",
+      "family": "Campephagidae",
+      "familyEnglish": "Cuckooshrikes",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-419003AD",
+      "ebirdCode": "bkbcus2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2858,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Black-bellied_Cicadabird"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00147",
+      "birdnetID": "BN00147",
+      "scientificName": "Aerodramus hirundinaceus",
+      "dutchName": "Bergsalangaan",
+      "englishName": "Mountain Swiftlet",
+      "family": "Apodidae",
+      "familyEnglish": "Swifts",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-942DE41C",
+      "ebirdCode": "mouswi2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 174,
+      "referenceURLs": [
+        "https://birdforum.net/opus/Mountain_Swiftlet"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09419",
+      "birdnetID": "BN09419",
+      "scientificName": "Sphyrapicus thyroideus",
+      "dutchName": "Bergsapspecht",
+      "englishName": "Williamson's Sapsucker",
+      "family": "Picidae",
+      "familyEnglish": "Woodpeckers",
+      "order": "Piciformes",
+      "avibaseID": "avibase-28A4DA76",
+      "ebirdCode": "wilsap",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10177,
+      "referenceURLs": [
+        "https://www.allaboutbirds.org/guide/Williamsons_Sapsucker/id"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09298",
+      "birdnetID": "BN09298",
+      "scientificName": "Sialia currucoides",
+      "dutchName": "Bergsialia",
+      "englishName": "Mountain Bluebird",
+      "family": "Turdidae",
+      "familyEnglish": "Thrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-97B870B4",
+      "ebirdCode": "moublu",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10052,
+      "referenceURLs": [
+        "https://www.allaboutbirds.org/guide/Mountain_Bluebird/id"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04410",
+      "birdnetID": "BN04410",
+      "scientificName": "Gypsophila crassa",
+      "dutchName": "Bergsluiptimalia",
+      "englishName": "Mountain Wren-Babbler",
+      "family": "Pellorneidae",
+      "familyEnglish": "Ground Babblers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-15B3568A",
+      "ebirdCode": "mowbab1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4848,
+      "referenceURLs": [
+        "https://birdforum.net/opus/Mountain_Wren-Babbler"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07558",
+      "birdnetID": "BN07558",
+      "scientificName": "Phyllergates cucullatus",
+      "dutchName": "Bergsnijdervogel",
+      "englishName": "Mountain Tailorbird",
+      "family": "Cettiidae",
+      "familyEnglish": "Bush Warblers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-39C48CCA",
+      "ebirdCode": "moutai2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8238,
+      "referenceURLs": [
+        "https://avifauna.hkbws.org.hk/species/0310/037100"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04035",
+      "birdnetID": "BN04035",
+      "scientificName": "Gallinago solitaria",
+      "dutchName": "Bergsnip",
+      "englishName": "Solitary Snipe",
+      "family": "Scolopacidae",
+      "familyEnglish": "Sandpipers and allies",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-F6B72EAF",
+      "ebirdCode": "solsni1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4433,
+      "referenceURLs": [
+        "https://www.oiseaux-birds.com/card-solitary-snipe.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06194",
+      "birdnetID": "BN06194",
+      "scientificName": "Myadestes townsendi",
+      "dutchName": "Bergsolitaire",
+      "englishName": "Townsend's Solitaire",
+      "family": "Turdidae",
+      "familyEnglish": "Thrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-5459228D",
+      "ebirdCode": "towsol",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6787,
+      "referenceURLs": [
+        "https://www.allaboutbirds.org/guide/townsends_solitaire/id"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN01638",
+      "Carpodacus puniceus, Red-fronted Rosefinch, ADULT MALE. Large stocky alpine finch with thick elongated horn-grey seed bill, curved culmen. Crimson-red forehead, brow, cheeks, chin, throat and upper breast contrasting with dark BROWN crown and narrow brown eye-stripe; brown-grey dark-streaked back, brown wings and notched tail; paler grey-buff lower belly and flanks dark-streaked with reddish wash. Strong dark grey feet. Not an entirely red-headed common rosefinch.",
+      "Standing on a small scree stone with a low creeping juniper sprig, entire vignette isolated.",
+      "https://www.birdsofgilgit.com/birds/Red%20fronted%20Rosefinch.html"
+    ],
+    [
+      "BN06110",
+      "Monticola cinclorhyncha, Blue-capped Rock Thrush, breeding ADULT MALE. Brilliant BLUE crown, chin and THROAT; black face mask, black mantle/back and folded wings with a distinct WHITE wing mirror; rich chestnut ORANGE rump and underparts below blue throat; dark blue-black tail, black bill and dark feet. Absolutely NO white throat.",
+      "Perched on a small lichen covered rock with one alpine fern.",
+      "https://www.birdsofgilgit.com/birds/Blue%20capped%20Rock%20Thrush.html"
+    ],
+    [
+      "BN03414",
+      "Edolisoma montanum, Black-bellied Cuckooshrike, ADULT MALE nominate. Blue slate GREY crown, nape, back and lesser upper wing coverts, contrasting BLACK forehead, facial area and entire throat breast belly and vent; black greater coverts and flight feathers, long blackish tail; small black slightly hooked bill, dark eye, black feet. No orange, no pale belly, no bars.",
+      "Standing on a small New Guinea montane forest branch with a few small leaves.",
+      "https://www.birdforum.net/opus/Black-bellied_Cicadabird"
+    ],
+    [
+      "BN00147",
+      "Aerodramus hirundinaceus, Mountain Swiftlet, ADULT. Tiny compact swift, uniformly very dark BROWN upperparts including rump, pale GREY throat and underparts, dark wings and moderately forked dark tail. Tiny dark slightly decurved bill and dark eye, extremely short feathered tarsi and tiny clinging feet. Both exceptionally long pointed wings FOLDED along the sides reaching near tail. No white rump or white tail tips.",
+      "Natural vertical clinging pose on a small isolated dark cave rock fragment, folded wings, no cave background.",
+      "https://birdforum.net/opus/Mountain_Swiftlet"
+    ],
+    [
+      "BN09419",
+      "Sphyrapicus thyroideus, Williamson's Sapsucker, ADULT MALE. Glossy BLACK crown, upperparts and breast, narrow WHITE line behind eye and white malar stripe, small RED chin and throat patch, bright YELLOW belly, white rump and a bold WHITE panel on folded black wing; dark barred flanks. Straight dark chisel bill, dark eye, grey zygodactyl feet, stiff dark tail. Male has unbarred black back, not the brown-headed barred female.",
+      "Clinging to a short isolated conifer trunk fragment with a small row of sap wells, trunk ends naturally within image.",
+      "https://www.allaboutbirds.org/guide/Williamsons_Sapsucker/id"
+    ],
+    [
+      "BN09298",
+      "Sialia currucoides, Mountain Bluebird, ADULT MALE. Clean luminous SKY BLUE crown face back and breast, slightly deeper blue wings and tail, progressively PALE BLUE belly with WHITE undertail. Slender pointed black bill, dark brown eyes and black feet. No orange or rusty breast anywhere. Slender bluebird with fairly long tail.",
+      "Perched on a short weathered wooden branch with a few tiny alpine flowers at its base.",
+      "https://www.allaboutbirds.org/guide/Mountain_Bluebird/id"
+    ],
+    [
+      "BN04410",
+      "Gypsophila crassa, Mountain Wren-Babbler, ADULT. Compact chunky short-tailed Bornean forest babbler. Dark brown to blackish crown and mantle with fine PALE BUFF shaft streaks and warm ochre feather edges, dark brown folded wings and short tail; faint whitish-grey brow and lores, small darker spot ahead of eye; WHITISH chin throat and upper breast, pale grey lower breast shading to warm brown belly and darker brown vent. Fine faint malar line, dark slender bill and brown feet. No broad black breast streaks or long tail.",
+      "Standing on a small moss covered forest floor root with two dead leaves and one small fern.",
+      "https://birdforum.net/opus/Mountain_Wren-Babbler"
+    ],
+    [
+      "BN07558",
+      "Phyllergates cucullatus, Mountain Tailorbird, ADULT. Very small long-tailed and long-billed bird with RUFOUS ORANGE forecrown and crown, olive-green nape back folded wings and tail. Pale whitish-yellow short supercilium above a narrow BLACK eye-stripe, GREY cheeks throat and upper breast, bright YELLOW lower breast belly flanks and vent. Fine long dark bill with paler lower base, pink-brown legs. No all-yellow throat.",
+      "Perched alert on a slender shrub twig with a few small fresh green leaves, tail slightly cocked.",
+      "https://avifauna.hkbws.org.hk/species/0310/037100"
+    ],
+    [
+      "BN04035",
+      "Gallinago solitaria, Solitary Snipe, ADULT. Large stocky snipe with extremely LONG STRAIGHT dark bill, high-set dark eyes, comparatively PALE GREYISH WHITE face with dark rufous brown crown, lores and cheek stripe. Brown and black patterned back with narrow white-buff scapular and mantle stripes, ginger brown breast with obvious WHITE feather spots, paler white belly and finely dark-barred flanks. Short tail, stout grey-green legs. Cold muted colours, not bright golden common-snipe face.",
+      "Standing at a tiny isolated mountain stream margin with two rounded pebbles and a tuft of sedge, no water background.",
+      "https://www.oiseaux-birds.com/card-solitary-snipe.html"
+    ],
+    [
+      "BN06194",
+      "Myadestes townsendi, Townsend's Solitaire, ADULT. Elegant long-tailed thrush uniformly smooth medium GREY above, slightly paler grey underparts, conspicuous thin complete WHITE eye-ring, small straight black bill and black feet, dark folded wings with subtle PEACH BUFF patch at primary bases; long dark grey tail with WHITE OUTER feathers. Adult unspotted, no blue plumage, no rusty breast.",
+      "Perched upright on an isolated juniper twig bearing a few blue juniper berries.",
+      "https://www.allaboutbirds.org/guide/townsends_solitaire/id"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN01638",
+      "dutchName": "Bergroodmus",
+      "scientificName": "Carpodacus puniceus",
+      "role": "primary",
+      "file": "birdnet-v3-BN01638-primary.png",
+      "sha256": "ca9d1e7ffb46ba0a0bc97d296986c43bd05579d9caffca7929d64f90db623993",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        72,
+        188,
+        1108,
+        1119
+      ],
+      "rightMarginFraction": 0.1164,
+      "topMarginFraction": 0.1499,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01638",
+      "dutchName": "Bergroodmus",
+      "scientificName": "Carpodacus puniceus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01638-dynamic.png",
+      "sha256": "42e35892881930ea15d7ae257a5ff216cb5c4f6f2473e6e452ecdbe0bbba0663",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        66,
+        127,
+        1083,
+        1250
+      ],
+      "rightMarginFraction": 0.0967,
+      "topMarginFraction": 0.0968,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06110",
+      "dutchName": "Bergrotslijster",
+      "scientificName": "Monticola cinclorhyncha",
+      "role": "primary",
+      "file": "birdnet-v3-BN06110-primary.png",
+      "sha256": "98aecd1816500d81706a38f64ec0da10bd370d7dcd046754f84adfff250a5770",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        92,
+        199,
+        1113,
+        1047
+      ],
+      "rightMarginFraction": 0.1124,
+      "topMarginFraction": 0.1587,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06110",
+      "dutchName": "Bergrotslijster",
+      "scientificName": "Monticola cinclorhyncha",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06110-dynamic.png",
+      "sha256": "140010e18a31df7381739112b2997bdb7c167906396bfacbdd05ceed71dcd0e4",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        89,
+        287,
+        949,
+        1359
+      ],
+      "rightMarginFraction": 0.0732,
+      "topMarginFraction": 0.1868,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03414",
+      "dutchName": "Bergrupsvogel",
+      "scientificName": "Edolisoma montanum",
+      "role": "primary",
+      "file": "birdnet-v3-BN03414-primary.png",
+      "sha256": "687ec632aa84a033e8dd05ebbc9276b2b9eef37817bc018f80e6208ea8573914",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        93,
+        228,
+        1141,
+        1076
+      ],
+      "rightMarginFraction": 0.0901,
+      "topMarginFraction": 0.1818,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03414",
+      "dutchName": "Bergrupsvogel",
+      "scientificName": "Edolisoma montanum",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03414-dynamic.png",
+      "sha256": "ac9f46b79a45ce6f6613795c0beab98fb177c80df764bf0cbca37ba6f5e340e4",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        67,
+        242,
+        958,
+        1355
+      ],
+      "rightMarginFraction": 0.0645,
+      "topMarginFraction": 0.1576,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00147",
+      "dutchName": "Bergsalangaan",
+      "scientificName": "Aerodramus hirundinaceus",
+      "role": "primary",
+      "file": "birdnet-v3-BN00147-primary.png",
+      "sha256": "2cb1b1d5a539f6cd1af8147c19d1d2af600b35766c52d5dd1ad9022132012ea5",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        69,
+        393,
+        1190,
+        953
+      ],
+      "rightMarginFraction": 0.051,
+      "topMarginFraction": 0.3134,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00147",
+      "dutchName": "Bergsalangaan",
+      "scientificName": "Aerodramus hirundinaceus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00147-dynamic.png",
+      "sha256": "1d8c207e34afdbafc5ce6752aa8eb832e9a10ed4e4b52fd9e281b7a192656e49",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        161,
+        232,
+        795,
+        1396
+      ],
+      "rightMarginFraction": 0.2236,
+      "topMarginFraction": 0.151,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09419",
+      "dutchName": "Bergsapspecht",
+      "scientificName": "Sphyrapicus thyroideus",
+      "role": "primary",
+      "file": "birdnet-v3-BN09419-primary.png",
+      "sha256": "0859ccd1c4e455ff7ed22f2269fa8772a51a9414cebf491f0103c6faf24383c4",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        109,
+        164,
+        1168,
+        1157
+      ],
+      "rightMarginFraction": 0.0686,
+      "topMarginFraction": 0.1308,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09419",
+      "dutchName": "Bergsapspecht",
+      "scientificName": "Sphyrapicus thyroideus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09419-dynamic.png",
+      "sha256": "a874d2a1ca4d87585ea22f3f56e1b9c333e1158cdc54b1e5b800d74bf794b3b4",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        107,
+        161,
+        890,
+        1473
+      ],
+      "rightMarginFraction": 0.1309,
+      "topMarginFraction": 0.1048,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09298",
+      "dutchName": "Bergsialia",
+      "scientificName": "Sialia currucoides",
+      "role": "primary",
+      "file": "birdnet-v3-BN09298-primary.png",
+      "sha256": "44c47cfd731cf552d58d08eee4b5bcf93a360552013c879cb658961a1d09f21b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        62,
+        192,
+        1109,
+        1088
+      ],
+      "rightMarginFraction": 0.1156,
+      "topMarginFraction": 0.1531,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09298",
+      "dutchName": "Bergsialia",
+      "scientificName": "Sialia currucoides",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09298-dynamic.png",
+      "sha256": "c901a8f6961b1337289496cf4cad3796eadc22011f5d34cd64db170686a89fb4",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        81,
+        253,
+        912,
+        1387
+      ],
+      "rightMarginFraction": 0.1094,
+      "topMarginFraction": 0.1647,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04410",
+      "dutchName": "Bergsluiptimalia",
+      "scientificName": "Gypsophila crassa",
+      "role": "primary",
+      "file": "birdnet-v3-BN04410-primary.png",
+      "sha256": "aa61df8ca7454e9c7920552a346cf0b7b3f28b8c7f7a5e1401eea94d26535433",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        105,
+        174,
+        1113,
+        1157
+      ],
+      "rightMarginFraction": 0.1124,
+      "topMarginFraction": 0.1388,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04410",
+      "dutchName": "Bergsluiptimalia",
+      "scientificName": "Gypsophila crassa",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04410-dynamic.png",
+      "sha256": "16322a5e8da41b1f754f6e186783980e1d343ef2026581aef5102cacfbcc6f43",
+      "width": 1165,
+      "height": 1350,
+      "alphaBoundsAt8": [
+        70,
+        254,
+        1052,
+        1297
+      ],
+      "rightMarginFraction": 0.097,
+      "topMarginFraction": 0.1881,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07558",
+      "dutchName": "Bergsnijdervogel",
+      "scientificName": "Phyllergates cucullatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN07558-primary.png",
+      "sha256": "458fdf9f622b0c038a20e2c959c8b12ef534f6280c7503cb3dcbd3bb138bde93",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        83,
+        244,
+        1195,
+        1018
+      ],
+      "rightMarginFraction": 0.047,
+      "topMarginFraction": 0.1946,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07558",
+      "dutchName": "Bergsnijdervogel",
+      "scientificName": "Phyllergates cucullatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07558-dynamic.png",
+      "sha256": "5f7cb18032f8d9a3bb255e5349a32ed1bb4fa66438a0b4f3c845c626315fda3a",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        54,
+        244,
+        1070,
+        1256
+      ],
+      "rightMarginFraction": 0.1076,
+      "topMarginFraction": 0.186,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04035",
+      "dutchName": "Bergsnip",
+      "scientificName": "Gallinago solitaria",
+      "role": "primary",
+      "file": "birdnet-v3-BN04035-primary.png",
+      "sha256": "11073ad5f6419c24ef7735dc10500cdfd56a75aee84894926f1305dfafb47637",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        65,
+        205,
+        1186,
+        1124
+      ],
+      "rightMarginFraction": 0.0542,
+      "topMarginFraction": 0.1635,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04035",
+      "dutchName": "Bergsnip",
+      "scientificName": "Gallinago solitaria",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04035-dynamic.png",
+      "sha256": "785b5b054e6b45e10fa0aa2bcd0b5f3aec1c3b0f59d4518e3fe08daac14036ad",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        74,
+        218,
+        1129,
+        1231
+      ],
+      "rightMarginFraction": 0.0584,
+      "topMarginFraction": 0.1662,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06194",
+      "dutchName": "Bergsolitaire",
+      "scientificName": "Myadestes townsendi",
+      "role": "primary",
+      "file": "birdnet-v3-BN06194-primary.png",
+      "sha256": "95d5e9e965d3373089b9619a8a3340050b6d7a4bd693d596697d1fe88bb79caa",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        116,
+        217,
+        1120,
+        1130
+      ],
+      "rightMarginFraction": 0.1069,
+      "topMarginFraction": 0.173,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06194",
+      "dutchName": "Bergsolitaire",
+      "scientificName": "Myadestes townsendi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06194-dynamic.png",
+      "sha256": "46ec8dc0c408d8f7be0b63304a6383cb0d042c5c6fba6d75813cbcb6b2a6ce1f",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        82,
+        144,
+        991,
+        1422
+      ],
+      "rightMarginFraction": 0.0322,
+      "topMarginFraction": 0.0938,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
