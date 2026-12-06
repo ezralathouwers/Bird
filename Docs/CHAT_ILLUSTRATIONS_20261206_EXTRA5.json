@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN07587",
+      "birdnetID": "BN07587",
+      "scientificName": "Phylloscopus bonelli",
+      "dutchName": "Bergfluiter",
+      "englishName": "Western Bonelli's Warbler",
+      "family": "Phylloscopidae",
+      "familyEnglish": "Leaf Warblers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C00674ED",
+      "ebirdCode": "webwar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8285,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Western_Bonelli%27s_warbler"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09726",
+      "birdnetID": "BN09726",
+      "scientificName": "Syma megarhyncha",
+      "dutchName": "Berggeelsnavelijsvogel",
+      "englishName": "Mountain Kingfisher",
+      "family": "Alcedinidae",
+      "familyEnglish": "Kingfishers",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-A61FDDF3",
+      "ebirdCode": "moukin1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10465,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Mountain_kingfisher"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00166",
+      "birdnetID": "BN00166",
+      "scientificName": "Aeronautes montivagus",
+      "dutchName": "Berggierzwaluw",
+      "englishName": "White-tipped Swift",
+      "family": "Apodidae",
+      "familyEnglish": "Swifts",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-A3093269",
+      "ebirdCode": "whtswi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 181,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/White-tipped_swift"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07269",
+      "birdnetID": "BN07269",
+      "scientificName": "Penelopina nigra",
+      "dutchName": "Berggoean",
+      "englishName": "Highland Guan",
+      "family": "Cracidae",
+      "familyEnglish": "Guans, Curassows, and Chachalacas",
+      "order": "Galliformes",
+      "avibaseID": "avibase-E627D25F",
+      "ebirdCode": "higgua1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7949,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Highland_guan"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08223",
+      "birdnetID": "BN08223",
+      "scientificName": "Prunella montanella",
+      "dutchName": "Bergheggenmus",
+      "englishName": "Siberian Accentor",
+      "family": "Prunellidae",
+      "familyEnglish": "Accentors",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-D3220040",
+      "ebirdCode": "sibacc",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8982,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Siberian_accentor"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02202",
+      "birdnetID": "BN02202",
+      "scientificName": "Cinnyris ludovicensis",
+      "dutchName": "Berghoningzuiger",
+      "englishName": "Ludwig's Double-collared Sunbird",
+      "family": "Nectariniidae",
+      "familyEnglish": "Spiderhunters and Sunbirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-2CD990E7",
+      "ebirdCode": null,
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://vorstman.com/vogelgids_zafr/en/species/ludwigs-double-collared-sunbird.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08564",
+      "birdnetID": "BN08564",
+      "scientificName": "Ptilorrhoa leucosticta",
+      "dutchName": "Bergjuweelbabbelaar",
+      "englishName": "Spotted Jewel-babbler",
+      "family": "Cinclosomatidae",
+      "familyEnglish": "Jewel-babblers and Quail-thrushes",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-219E9D2D",
+      "ebirdCode": "spjbab1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9307,
+      "referenceURLs": [
+        "https://pnglng.com/media/PNG-LNG-Media/Files/Environment/Identification-Guide-to-Flora-and-Fauna-of-Hides-Ridge_FINAL.pdf"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05798",
+      "birdnetID": "BN05798",
+      "scientificName": "Melanocorypha bimaculata",
+      "dutchName": "Bergkalanderleeuwerik",
+      "englishName": "Bimaculated Lark",
+      "family": "Alaudidae",
+      "familyEnglish": "Larks",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-36780791",
+      "ebirdCode": "bimlar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6393,
+      "referenceURLs": [
+        "https://www.birdsofgilgit.com/birds/Bimaculated%20Lark.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02770",
+      "birdnetID": "BN02770",
+      "scientificName": "Crithagra burtoni",
+      "dutchName": "Bergkanarie",
+      "englishName": "Thick-billed Seedeater",
+      "family": "Fringillidae",
+      "familyEnglish": "Finches, Euphonias, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8E8B3DB9",
+      "ebirdCode": "thbsee1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3056,
+      "referenceURLs": [
+        "https://vorstman.com/vogelgids_zafr/en/species/thick-billed-seedeater.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06618",
+      "birdnetID": "BN06618",
+      "scientificName": "Nisaetus nipalensis",
+      "dutchName": "Bergkuifarend",
+      "englishName": "Mountain Hawk-Eagle",
+      "family": "Accipitridae",
+      "familyEnglish": "Kites, Old World Vultures, Eagles, and Hawks",
+      "order": "Accipitriformes",
+      "avibaseID": "avibase-9EA9701E",
+      "ebirdCode": "mouhae1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7220,
+      "referenceURLs": [
+        "https://avifauna.hkbws.org.hk/species/0180/024600"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN07587",
+      "Western Bonelli's Warbler, Phylloscopus bonelli adult. Plain grey brown green head and upper back, greener yellow olive rump wing and tail feather edges; clean whitish underparts, faint pale supercilium and eye ring, no prominent wingbars. Small pointed dark bill pale at lower base, brown legs, dark iris. Not yellow-bellied Wood Warbler.",
+      "on a short oak twig with two leaves",
+      "https://en.wikipedia.org/wiki/Western_Bonelli%27s_warbler"
+    ],
+    [
+      "BN09726",
+      "Mountain Kingfisher, Syma megarhyncha megarhyncha adult MALE. Rufous orange head and underparts, paler whitish chin throat, black loral and separate nape patches, greenish blue upperparts, black folded flight feathers with blue edges, dark blue short tail. Large bright yellow bill with DARK ridge along top culmen, dark brown eyes, dull yellow feet. No female black crown.",
+      "perched on a short mossy forest branch with one small beetle in bill",
+      "https://en.wikipedia.org/wiki/Mountain_kingfisher"
+    ],
+    [
+      "BN00166",
+      "White-tipped Swift, Aeronautes montivagus montivagus adult MALE. Sooty black brown upperparts, greyer face, white throat sides of neck and upper breast, dark lower breast and belly with white patches around legs. Long slightly notched black brown tail with BROAD WHITE feather tips. Long pointed wings both FOLDED along sides. Tiny dark bill, dark eye, very short clinging feet. No swallow perched on horizontal twig stance.",
+      "clinging upright to a small isolated rock face fragment, folded wings and tail entirely visible, all rock edges naturally contained",
+      "https://en.wikipedia.org/wiki/White-tipped_swift"
+    ],
+    [
+      "BN07269",
+      "Highland Guan, Penelopina nigra adult MALE. Glossy blue green BLACK upperparts, duller black underside, long black tail, modest short crest, reddish brown iris with purplish red bare skin around eye. Reddish orange bill, bare red throat and pendulous red wattle, reddish orange legs. No white breast streaks, no red horn.",
+      "standing on a broad short cloud forest branch beside two berries",
+      "https://en.wikipedia.org/wiki/Highland_guan"
+    ],
+    [
+      "BN08223",
+      "Siberian Accentor, Prunella montanella adult. Russet brown back strongly streaked black, dark brown black crown and broad black eye ear mask, striking buff YELLOW supercilium, buff yellow throat breast and underside with brown flank streaks. No white line below mask. Fine pointed dark bill pale at base, reddish brown eye, pink brown legs.",
+      "on a small willow twig above a little dry grass",
+      "https://en.wikipedia.org/wiki/Siberian_accentor"
+    ],
+    [
+      "BN02202",
+      "Ludwig's Double-collared Sunbird, Cinnyris ludovicensis adult MALE. Iridescent metallic green head throat and back, blue violet rump, narrow blue band beneath green throat above broad scarlet RED breast band. Grey olive belly, dark wings and medium black tail without long streamers. Fine downcurved black bill, dark eye and legs.",
+      "perched on a small flowering twig with two tubular flowers, bill just beside a blossom",
+      "https://vorstman.com/vogelgids_zafr/en/species/ludwigs-double-collared-sunbird.html"
+    ],
+    [
+      "BN08564",
+      "Spotted Jewel-babbler, Ptilorrhoa leucosticta loriae adult. Chestnut crown and nape, black face and chin with separate WHITE CHEEK patch, olive brown back, black folded wings with broad WHITE SPOTS in rows on shoulder/coverts, long black tail with white tips. Olive dark blue toned underparts, long BLACK legs, black bill and dark eye. No blue wings or broad white throat of Chestnut-backed Jewel-babbler.",
+      "walking on a small contained patch of leaf litter beside a mossy root",
+      "https://pnglng.com/media/PNG-LNG-Media/Files/Environment/Identification-Guide-to-Flora-and-Fauna-of-Hides-Ridge_FINAL.pdf"
+    ],
+    [
+      "BN05798",
+      "Bimaculated Lark, Melanocorypha bimaculata adult. Large chunky brown lark with heavy pale horn bill dark upper ridge, strong cream supercilium and pale eyering, brown upperparts densely dark streaked, buff white underparts, two distinct black patches on sides of lower neck upper breast, fine brown breast streaks, whitish tail tips without wide white outer feathers. Pink brown legs, dark eye.",
+      "standing on a small stony grassland patch with a few dry stems",
+      "https://www.birdsofgilgit.com/birds/Bimaculated%20Lark.html"
+    ],
+    [
+      "BN02770",
+      "Thick-billed Seedeater, Crithagra burtoni adult. Large dark olive brown African finch with faint dark dorsal streaking, brown underparts streaked dark on breast and flanks, paler belly, small whitish chin patch. Huge deep stout horn grey bill with paler lower mandible. Two narrow pale wingbars, dark brown eyes, brown legs. Not yellow canary or black Sporophila seed-finch.",
+      "on a short twig with a small cluster of seed heads",
+      "https://vorstman.com/vogelgids_zafr/en/species/thick-billed-seedeater.html"
+    ],
+    [
+      "BN06618",
+      "Mountain Hawk-Eagle, Nisaetus nipalensis adult nominate. Large brown hawk-eagle with long narrow dark rear crest, dark brown upperparts, tawny brown head with dark streaks and dark malar stripe, pale buff breast strongly vertically streaked brown, rusty buff belly flanks and fully feathered tarsi with bold horizontal dark brown barring, long barred tail. Yellow eye and cere, dark hooked bill, yellow strong toes black claws. No white juvenile head or bald legs.",
+      "perched on a short sturdy mossy mountain forest limb, all ends contained",
+      "https://avifauna.hkbws.org.hk/species/0180/024600"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN07587",
+      "dutchName": "Bergfluiter",
+      "scientificName": "Phylloscopus bonelli",
+      "role": "primary",
+      "file": "birdnet-v3-BN07587-primary.png",
+      "sha256": "0c35310f4ee91e62212a2b9c5c6484ad8ef7c929f2aec44a43bcefdb1caf04ce",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        64,
+        252,
+        1178,
+        1091
+      ],
+      "rightMarginFraction": 0.0606,
+      "topMarginFraction": 0.201,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07587",
+      "dutchName": "Bergfluiter",
+      "scientificName": "Phylloscopus bonelli",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07587-dynamic.png",
+      "sha256": "68d107c3da4c75890219853e4ac7f0aca3f55dc1ba6e68717ae49ac2d707fa59",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        48,
+        319,
+        957,
+        1282
+      ],
+      "rightMarginFraction": 0.0654,
+      "topMarginFraction": 0.2077,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09726",
+      "dutchName": "Berggeelsnavelijsvogel",
+      "scientificName": "Syma megarhyncha",
+      "role": "primary",
+      "file": "birdnet-v3-BN09726-primary.png",
+      "sha256": "1c25bbb6041f3c17b78523500379686447b35ff90a41553f4706a4cd1f86e215",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        122,
+        200,
+        1132,
+        1062
+      ],
+      "rightMarginFraction": 0.0973,
+      "topMarginFraction": 0.1595,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09726",
+      "dutchName": "Berggeelsnavelijsvogel",
+      "scientificName": "Syma megarhyncha",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09726-dynamic.png",
+      "sha256": "8b0bcdb47742b97919970557c81ee9c073304bd9e04352f359b648be5fa46d89",
+      "width": 1070,
+      "height": 1470,
+      "alphaBoundsAt8": [
+        65,
+        246,
+        998,
+        1376
+      ],
+      "rightMarginFraction": 0.0673,
+      "topMarginFraction": 0.1673,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00166",
+      "dutchName": "Berggierzwaluw",
+      "scientificName": "Aeronautes montivagus",
+      "role": "primary",
+      "file": "birdnet-v3-BN00166-primary.png",
+      "sha256": "b973e9e39937f9f4845a67b22a334dc2838863c5b5cd2e3fcac5f8611e9f250f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        82,
+        270,
+        1163,
+        1070
+      ],
+      "rightMarginFraction": 0.0726,
+      "topMarginFraction": 0.2153,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00166",
+      "dutchName": "Berggierzwaluw",
+      "scientificName": "Aeronautes montivagus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00166-dynamic.png",
+      "sha256": "d4702eabac38c45a4bd4a14bb05ed28162837fd3f025f182fc60c2ae8bf237b6",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        161,
+        150,
+        832,
+        1470
+      ],
+      "rightMarginFraction": 0.1875,
+      "topMarginFraction": 0.0977,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07269",
+      "dutchName": "Berggoean",
+      "scientificName": "Penelopina nigra",
+      "role": "primary",
+      "file": "birdnet-v3-BN07269-primary.png",
+      "sha256": "6865f40dd56492ef76955dc77dd2bae27554dd2b211ebefa0e2845e11cf99a9a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        59,
+        191,
+        1131,
+        1097
+      ],
+      "rightMarginFraction": 0.0981,
+      "topMarginFraction": 0.1523,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07269",
+      "dutchName": "Berggoean",
+      "scientificName": "Penelopina nigra",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07269-dynamic.png",
+      "sha256": "f9882eb505285af862785e35464b76a29f8ffe4f39c29a3453019209c06abfc9",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        30,
+        245,
+        989,
+        1360
+      ],
+      "rightMarginFraction": 0.0342,
+      "topMarginFraction": 0.1595,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08223",
+      "dutchName": "Bergheggenmus",
+      "scientificName": "Prunella montanella",
+      "role": "primary",
+      "file": "birdnet-v3-BN08223-primary.png",
+      "sha256": "cb5bb1066b5c739aedf5c94390073b88acc6db67f58af582eede04afbcba1f41",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        42,
+        212,
+        1167,
+        1086
+      ],
+      "rightMarginFraction": 0.0694,
+      "topMarginFraction": 0.1691,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08223",
+      "dutchName": "Bergheggenmus",
+      "scientificName": "Prunella montanella",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08223-dynamic.png",
+      "sha256": "14b5e33dca647322cd9f9c303dc2a378666924a6366a5a2414d8c89bbe70020a",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        62,
+        323,
+        965,
+        1416
+      ],
+      "rightMarginFraction": 0.0576,
+      "topMarginFraction": 0.2103,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02202",
+      "dutchName": "Berghoningzuiger",
+      "scientificName": "Cinnyris ludovicensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN02202-primary.png",
+      "sha256": "a6399aa5af54d29c9e61e76b56178fdcc6d51b1f96a9692c1abb74b0a945be33",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        100,
+        180,
+        1150,
+        1056
+      ],
+      "rightMarginFraction": 0.0829,
+      "topMarginFraction": 0.1435,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02202",
+      "dutchName": "Berghoningzuiger",
+      "scientificName": "Cinnyris ludovicensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02202-dynamic.png",
+      "sha256": "cce61509770b53b3aae2690ac4127a7314ef51a96369a0f72854f87048154771",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        68,
+        334,
+        960,
+        1308
+      ],
+      "rightMarginFraction": 0.0625,
+      "topMarginFraction": 0.2174,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08564",
+      "dutchName": "Bergjuweelbabbelaar",
+      "scientificName": "Ptilorrhoa leucosticta",
+      "role": "primary",
+      "file": "birdnet-v3-BN08564-primary.png",
+      "sha256": "57bfb48fcec535b11b1875a92e5929fef4ec4cfcfec5e0044a9c2b1cf82684ea",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        90,
+        226,
+        1200,
+        1091
+      ],
+      "rightMarginFraction": 0.0431,
+      "topMarginFraction": 0.1802,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08564",
+      "dutchName": "Bergjuweelbabbelaar",
+      "scientificName": "Ptilorrhoa leucosticta",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08564-dynamic.png",
+      "sha256": "3aa0bcae497b498077e9901d838270760a724e264e61ecb6b99e5568ca231a58",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        46,
+        353,
+        1028,
+        1228
+      ],
+      "rightMarginFraction": 0.0534,
+      "topMarginFraction": 0.2438,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05798",
+      "dutchName": "Bergkalanderleeuwerik",
+      "scientificName": "Melanocorypha bimaculata",
+      "role": "primary",
+      "file": "birdnet-v3-BN05798-primary.png",
+      "sha256": "7b72e8064ff9ddc8358c24692372f311c8cad5b8ae47432f0266ced74979a37d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        116,
+        153,
+        1132,
+        1122
+      ],
+      "rightMarginFraction": 0.0973,
+      "topMarginFraction": 0.122,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05798",
+      "dutchName": "Bergkalanderleeuwerik",
+      "scientificName": "Melanocorypha bimaculata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05798-dynamic.png",
+      "sha256": "368c883164b240f1815a347b94c5cd20b6115000d0b0ae26c0265de4cf10ec1c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        57,
+        333,
+        928,
+        1358
+      ],
+      "rightMarginFraction": 0.0938,
+      "topMarginFraction": 0.2168,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02770",
+      "dutchName": "Bergkanarie",
+      "scientificName": "Crithagra burtoni",
+      "role": "primary",
+      "file": "birdnet-v3-BN02770-primary.png",
+      "sha256": "5f3e136350763ec73d2b120cd3a8274186020616e62536c952ae8725da76001e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        84,
+        179,
+        1159,
+        1104
+      ],
+      "rightMarginFraction": 0.0758,
+      "topMarginFraction": 0.1427,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02770",
+      "dutchName": "Bergkanarie",
+      "scientificName": "Crithagra burtoni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02770-dynamic.png",
+      "sha256": "d364856cff5f789cf960c6a8e474591e2be8a01b7711994a99f827eacbbbeefb",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        64,
+        270,
+        973,
+        1375
+      ],
+      "rightMarginFraction": 0.0498,
+      "topMarginFraction": 0.1758,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06618",
+      "dutchName": "Bergkuifarend",
+      "scientificName": "Nisaetus nipalensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN06618-primary.png",
+      "sha256": "bd09abce368c34032f30d4dfc718e40dcb79b58a7a910371e3cb4c35c554e6f5",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        99,
+        106,
+        1017,
+        1183
+      ],
+      "rightMarginFraction": 0.189,
+      "topMarginFraction": 0.0845,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06618",
+      "dutchName": "Bergkuifarend",
+      "scientificName": "Nisaetus nipalensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06618-dynamic.png",
+      "sha256": "51e865ea80fdb2ec817cfb5356783951e855aa69bf07f5932069c16863641d80",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        68,
+        197,
+        940,
+        1468
+      ],
+      "rightMarginFraction": 0.082,
+      "topMarginFraction": 0.1283,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
