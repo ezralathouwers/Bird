@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN05222",
+      "birdnetID": "BN05222",
+      "scientificName": "Lepidocolaptes lacrymiger",
+      "dutchName": "Bergmuisspecht",
+      "englishName": "Montane Woodcreeper",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-D6EF464B",
+      "ebirdCode": "monwoo1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5758,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Montane_woodcreeper"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01602",
+      "birdnetID": "BN01602",
+      "scientificName": "Caprimulgus poliocephalus",
+      "dutchName": "Bergnachtzwaluw",
+      "englishName": "Montane Nightjar",
+      "family": "Caprimulgidae",
+      "familyEnglish": "Nightjars and Nighthawks",
+      "order": "Caprimulgiformes",
+      "avibaseID": "avibase-FB96690D",
+      "ebirdCode": "monnig1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1859,
+      "referenceURLs": [
+        "https://vorstman.com/vogelgids_zafr/en/species/montane-nightjar.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03025",
+      "birdnetID": "BN03025",
+      "scientificName": "Cyornis whitei",
+      "dutchName": "Bergniltava",
+      "englishName": "Hill Blue Flycatcher",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-869DE48B",
+      "ebirdCode": "hibfly1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3333,
+      "referenceURLs": [
+        "https://avifauna.hkbws.org.hk/species/0400/048100"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00283",
+      "birdnetID": "BN00283",
+      "scientificName": "Alcippe peracensis",
+      "dutchName": "Bergnontimalia",
+      "englishName": "Mountain Fulvetta",
+      "family": "Leiothrichidae",
+      "familyEnglish": "Laughingthrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-493A2E85",
+      "ebirdCode": "mouful1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 299,
+      "referenceURLs": [
+        "https://www.flickr.com/photos/65586506%40N04/18642794409/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07247",
+      "birdnetID": "BN07247",
+      "scientificName": "Peltops montanus",
+      "dutchName": "Bergpeltops",
+      "englishName": "Mountain Peltops",
+      "family": "Artamidae",
+      "familyEnglish": "Woodswallows, Bellmagpies, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-E9C26F0E",
+      "ebirdCode": "moupel1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7927,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Mountain_Peltops"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00601",
+      "birdnetID": "BN00601",
+      "scientificName": "Anthus hoeschi",
+      "dutchName": "Bergpieper",
+      "englishName": "Mountain Pipit",
+      "family": "Motacillidae",
+      "familyEnglish": "Wagtails and Pipits",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B855F1E4",
+      "ebirdCode": "moupip1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 711,
+      "referenceURLs": [
+        "https://www.birdlife.org.za/red-data-book/red-list/mountain-pipit/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07788",
+      "birdnetID": "BN07788",
+      "scientificName": "Pitohui dichrous",
+      "dutchName": "Bergpitohui",
+      "englishName": "Hooded Pitohui",
+      "family": "Oriolidae",
+      "familyEnglish": "Old World Orioles",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-0D6D5373",
+      "ebirdCode": "hoopit1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8507,
+      "referenceURLs": [
+        "https://www.aquariumofpacific.org/onlinelearningcenter/species/hooded_pitohui"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08134",
+      "birdnetID": "BN08134",
+      "scientificName": "Prinia crinigera",
+      "dutchName": "Bergprinia",
+      "englishName": "Himalayan Prinia",
+      "family": "Cisticolidae",
+      "familyEnglish": "Cisticolas and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-FD81168B",
+      "ebirdCode": "strpri2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8895,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Himalayan_prinia"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00710",
+      "birdnetID": "BN00710",
+      "scientificName": "Aplonis santovestris",
+      "dutchName": "Bergpurperspreeuw",
+      "englishName": "Mountain Starling",
+      "family": "Sturnidae",
+      "familyEnglish": "Rhabdornises, Starlings, and Mynas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-0A6E49EB",
+      "ebirdCode": "mousta1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux-birds.com/card-mountain-starling.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05413",
+      "birdnetID": "BN05413",
+      "scientificName": "Lonchura monticola",
+      "dutchName": "Bergrietvink",
+      "englishName": "Eastern Alpine Mannikin",
+      "family": "Estrildidae",
+      "familyEnglish": "Munias, Parrotfinches, Waxbills, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-21E64EAC",
+      "ebirdCode": "alpmun1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://clever-geek.imtqy.com/articles/2162053/index.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN05222",
+      "Montane Woodcreeper, Lepidocolaptes lacrymiger lacrymiger adult. Slim slightly downcurved long bill dark grey above pale whitish below. Dusky brown crown with conspicuous buff white spots black-tipped, nape streaked, broken white supercilium and strongly streaked face. Rufous brown back, chestnut rump wings and stiff tail, olive brown underside with wide long buff streaks edged and tipped BLACK. Dark brown eye, grey horn feet.",
+      "clinging to a short mossy trunk fragment ending naturally inside frame, bill pointed right slightly upward",
+      "https://en.wikipedia.org/wiki/Montane_woodcreeper"
+    ],
+    [
+      "BN01602",
+      "Montane Nightjar, Caprimulgus poliocephalus adult MALE. Dark grey brown heavily speckled and spotted nightjar, subtle rufous hindcollar, dark breast with fine pale flecks, white patch on EACH side of throat. White primary spots partly visible on folded wings, extensive white outer tail feathers. Large dark eyes, very small black bill with long fine rictal bristles, short grey brown legs. Low horizontal roosting posture, no owl ear tufts.",
+      "resting lengthwise on a short thick forest branch, all ends contained",
+      "https://vorstman.com/vogelgids_zafr/en/species/montane-nightjar.html"
+    ],
+    [
+      "BN03025",
+      "Hill Blue Flycatcher, Cyornis whitei adult MALE. Rich BLUE head back and folded wings with brighter blue forehead and shoulder, black lores and tiny black uppermost chin, broad rich orange throat extending to chin and whole breast flanks, small white patch in LOWER centre belly and white undertail. Short black bill, nearly black brown eye, dark pink grey legs. Not narrow pale orange throat or blue throat.",
+      "on a short leafy forest twig with one small insect in bill",
+      "https://avifauna.hkbws.org.hk/species/0400/048100"
+    ],
+    [
+      "BN00283",
+      "Mountain Fulvetta, Alcippe peracensis peracensis adult Malay Peninsula form. Small brown bird, warm olive brown back wings and tail, ash grey head and nape with bold narrow BLACK lateral crown stripe above eye, distinct complete WHITE eye-ring, creamy whitish throat breast belly and light buff flanks. Short pointed slate black bill paler lower base, brown eyes, muted grey pink feet.",
+      "on a short mossy mountain twig with two small leaves",
+      "https://www.flickr.com/photos/65586506%40N04/18642794409/"
+    ],
+    [
+      "BN07247",
+      "Mountain Peltops, Peltops montanus adult. Mainly glossy blue BLACK body, black crown throat and breast, conspicuous WHITE ear cheek patch and pale whitish patch on upper back behind nape. Scarlet red rump upper and undertail coverts lower abdomen and thighs. Medium black tail, hooked broad black bill with rictal bristles, dark red brown eye and black legs. Upright stocky flycatcher stance.",
+      "on a short forest branch with a small cluster of leaves",
+      "https://www.birdforum.net/opus/Mountain_Peltops"
+    ],
+    [
+      "BN00601",
+      "Mountain Pipit, Anthus hoeschi adult. Robust dark buff brown pipit with heavy dark streaks on crown mantle and breast, buff eyebrow, strong dark malar stripe, deep buff underside paler belly, smoky BUFF outer tail edges not white. Fine dark bill with PINKISH flesh base on lower mandible not yellow, dark brown eyes and brown pink legs, long hind claw.",
+      "standing on a little alpine grassland stone with a few short grasses",
+      "https://www.birdlife.org.za/red-data-book/red-list/mountain-pipit/"
+    ],
+    [
+      "BN07788",
+      "Hooded Pitohui, Pitohui dichrous adult. Rich orange CHESTNUT back rump and belly, jet BLACK complete head chin throat upper breast, black folded wings and tail. Robust black bill, dark brown eyes and dark grey black legs. No orange crown or white patches, two naturally folded wings.",
+      "on a short New Guinea forest branch holding a small beetle in bill",
+      "https://www.aquariumofpacific.org/onlinelearningcenter/species/hooded_pitohui"
+    ],
+    [
+      "BN08134",
+      "Himalayan Prinia, Prinia crinigera crinigera adult breeding MALE. Long broad graduated dusky brown tail lightly barred and held partly cocked, blackish brown crown and face, streaked brown mantle, strongly mottled dark sides of upper breast, pale whitish throat and centre belly, warm buff flanks. Fine blackish bill, reddish brown eyes, pink brown legs. No blue feathers or black breast bib.",
+      "gripping a short grass stem beside a few small leaves, complete long tail clear of edges",
+      "https://en.wikipedia.org/wiki/Himalayan_prinia"
+    ],
+    [
+      "BN00710",
+      "Mountain Starling, Aplonis santovestris adult MALE Espiritu Santo. Dark brown forehead and crown with subtle gloss, rusty dark brown mantle back and folded wing coverts, brighter rusty rump. Brown flight feathers and short square tail with rusty outer edges. Chestnut brown underparts with browner throat and slightly paler belly. WHITISH iris around dark pupil, brown black bill paler tip, pale brown flesh legs. Not black metallic glossy starling.",
+      "on a short mossy cloud forest twig with a few small fruits",
+      "https://www.oiseaux-birds.com/card-mountain-starling.html"
+    ],
+    [
+      "BN05413",
+      "Eastern Alpine Mannikin, Lonchura monticola adult myolae-type. Black forehead face throat, crown blending brown black to dark chestnut brown nape and back. White upper breast, distinct BLACK transverse lower breast band, WHITE belly with strong black flank bars and stripe, black vent and thighs. Yellow green rump and upper tail with yellow feather edges, stout blue grey conical bill, brown eyes, blue grey feet. No scaly breast or all black underside.",
+      "perched on a short alpine grass seedhead with two dry stems",
+      "https://clever-geek.imtqy.com/articles/2162053/index.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN05222",
+      "dutchName": "Bergmuisspecht",
+      "scientificName": "Lepidocolaptes lacrymiger",
+      "role": "primary",
+      "file": "birdnet-v3-BN05222-primary.png",
+      "sha256": "18be04dab0457a34c680c27ceaa1913ca328bb13b77fa867aae46aed7c0b7485",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        131,
+        151,
+        1104,
+        1187
+      ],
+      "rightMarginFraction": 0.1196,
+      "topMarginFraction": 0.1204,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05222",
+      "dutchName": "Bergmuisspecht",
+      "scientificName": "Lepidocolaptes lacrymiger",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05222-dynamic.png",
+      "sha256": "198b4b154cb5c25689f2b8e1b1923efa7ef0d88c650cc3ac1dff996afdda1b55",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        165,
+        206,
+        850,
+        1463
+      ],
+      "rightMarginFraction": 0.1699,
+      "topMarginFraction": 0.1341,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01602",
+      "dutchName": "Bergnachtzwaluw",
+      "scientificName": "Caprimulgus poliocephalus",
+      "role": "primary",
+      "file": "birdnet-v3-BN01602-primary.png",
+      "sha256": "d8a57d500cde441dc6ae2d71b4d58f84ce8fc9443bd26f2b03115f44acecc040",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        58,
+        380,
+        1200,
+        929
+      ],
+      "rightMarginFraction": 0.0431,
+      "topMarginFraction": 0.303,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01602",
+      "dutchName": "Bergnachtzwaluw",
+      "scientificName": "Caprimulgus poliocephalus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01602-dynamic.png",
+      "sha256": "0f9e1e95e02e673a235a7149df50a4767fa2ed309354c142428f24f7c9d983c0",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        28,
+        243,
+        1058,
+        1322
+      ],
+      "rightMarginFraction": 0.0258,
+      "topMarginFraction": 0.1678,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03025",
+      "dutchName": "Bergniltava",
+      "scientificName": "Cyornis whitei",
+      "role": "primary",
+      "file": "birdnet-v3-BN03025-primary.png",
+      "sha256": "bf1c619753162e467579d59491e41dd8c93cd7e337546a8d8f0efc0fec4a273c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        103,
+        183,
+        1080,
+        1070
+      ],
+      "rightMarginFraction": 0.1388,
+      "topMarginFraction": 0.1459,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03025",
+      "dutchName": "Bergniltava",
+      "scientificName": "Cyornis whitei",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03025-dynamic.png",
+      "sha256": "9526d32756f11475278f06719160b80cde75af155f1b23ce3223017a5c04e9bb",
+      "width": 1165,
+      "height": 1350,
+      "alphaBoundsAt8": [
+        89,
+        130,
+        1131,
+        1283
+      ],
+      "rightMarginFraction": 0.0292,
+      "topMarginFraction": 0.0963,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00283",
+      "dutchName": "Bergnontimalia",
+      "scientificName": "Alcippe peracensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN00283-primary.png",
+      "sha256": "5053426834200482c960432504f3f6a336c8134091b7c27a5a31d9f565571389",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        82,
+        232,
+        1149,
+        1072
+      ],
+      "rightMarginFraction": 0.0837,
+      "topMarginFraction": 0.185,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00283",
+      "dutchName": "Bergnontimalia",
+      "scientificName": "Alcippe peracensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00283-dynamic.png",
+      "sha256": "596e5bda87f04b9c1a8d9dcc73b4defb6366a4a212dc79811e4c76f446f87ce1",
+      "width": 1101,
+      "height": 1428,
+      "alphaBoundsAt8": [
+        46,
+        276,
+        1028,
+        1277
+      ],
+      "rightMarginFraction": 0.0663,
+      "topMarginFraction": 0.1933,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07247",
+      "dutchName": "Bergpeltops",
+      "scientificName": "Peltops montanus",
+      "role": "primary",
+      "file": "birdnet-v3-BN07247-primary.png",
+      "sha256": "c06f02237ae24fa1802c86d659f812aaa0f961cf9ee5096ebd1e14beeec25b6a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        152,
+        179,
+        1054,
+        1126
+      ],
+      "rightMarginFraction": 0.1595,
+      "topMarginFraction": 0.1427,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07247",
+      "dutchName": "Bergpeltops",
+      "scientificName": "Peltops montanus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07247-dynamic.png",
+      "sha256": "ab6c24e8aa353c9751e02865923025cd854ea487ab41e885967cf63a8984e824",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        124,
+        217,
+        976,
+        1339
+      ],
+      "rightMarginFraction": 0.1013,
+      "topMarginFraction": 0.1499,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00601",
+      "dutchName": "Bergpieper",
+      "scientificName": "Anthus hoeschi",
+      "role": "primary",
+      "file": "birdnet-v3-BN00601-primary.png",
+      "sha256": "9c434e190f9c985b9585c1ac589f002a36321199f06c6605427b2055ff2b2dcb",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        70,
+        145,
+        1165,
+        1114
+      ],
+      "rightMarginFraction": 0.071,
+      "topMarginFraction": 0.1156,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00601",
+      "dutchName": "Bergpieper",
+      "scientificName": "Anthus hoeschi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00601-dynamic.png",
+      "sha256": "b8ce70729a76439199afa49f90e4af9a32e001a0c5978894a438d11b37cbe1a1",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        85,
+        224,
+        1036,
+        1241
+      ],
+      "rightMarginFraction": 0.1359,
+      "topMarginFraction": 0.1707,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07788",
+      "dutchName": "Bergpitohui",
+      "scientificName": "Pitohui dichrous",
+      "role": "primary",
+      "file": "birdnet-v3-BN07788-primary.png",
+      "sha256": "2f18037b84ee8c0951bf426237895d3c780593b9d87cf797734733fd8c4397ca",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        97,
+        193,
+        1166,
+        1091
+      ],
+      "rightMarginFraction": 0.0702,
+      "topMarginFraction": 0.1539,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07788",
+      "dutchName": "Bergpitohui",
+      "scientificName": "Pitohui dichrous",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07788-dynamic.png",
+      "sha256": "14895441366076843ccaeac17c233364de14f276acb4a7d996198a6e88415051",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        66,
+        290,
+        979,
+        1417
+      ],
+      "rightMarginFraction": 0.0439,
+      "topMarginFraction": 0.1888,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08134",
+      "dutchName": "Bergprinia",
+      "scientificName": "Prinia crinigera",
+      "role": "primary",
+      "file": "birdnet-v3-BN08134-primary.png",
+      "sha256": "a57942e9f032408f73558f689d13f1fbb575c67a0a9c50a0896248a58618c2c7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        58,
+        205,
+        1191,
+        1097
+      ],
+      "rightMarginFraction": 0.0502,
+      "topMarginFraction": 0.1635,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08134",
+      "dutchName": "Bergprinia",
+      "scientificName": "Prinia crinigera",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08134-dynamic.png",
+      "sha256": "3c35c8be8eb396ae7ee1880feaa59a7115ccbb82f4ee684df58776bce050117b",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        13,
+        211,
+        931,
+        1432
+      ],
+      "rightMarginFraction": 0.0908,
+      "topMarginFraction": 0.1374,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00710",
+      "dutchName": "Bergpurperspreeuw",
+      "scientificName": "Aplonis santovestris",
+      "role": "primary",
+      "file": "birdnet-v3-BN00710-primary.png",
+      "sha256": "824b035f7139facde1f88331173ba8958a80b8a784523f439ed321b80584f694",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        115,
+        193,
+        1109,
+        1077
+      ],
+      "rightMarginFraction": 0.1156,
+      "topMarginFraction": 0.1539,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00710",
+      "dutchName": "Bergpurperspreeuw",
+      "scientificName": "Aplonis santovestris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00710-dynamic.png",
+      "sha256": "43b2154ffbcf2371fd28223379d9e97d12adc9935b53cffbf3705ac9e3858161",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        52,
+        309,
+        912,
+        1360
+      ],
+      "rightMarginFraction": 0.1094,
+      "topMarginFraction": 0.2012,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05413",
+      "dutchName": "Bergrietvink",
+      "scientificName": "Lonchura monticola",
+      "role": "primary",
+      "file": "birdnet-v3-BN05413-primary.png",
+      "sha256": "332ed291e4f8fb1c23d7dac5380f6ad2f2e790e794b317d1f168fd6e41256c86",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        83,
+        190,
+        1145,
+        1067
+      ],
+      "rightMarginFraction": 0.0869,
+      "topMarginFraction": 0.1515,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05413",
+      "dutchName": "Bergrietvink",
+      "scientificName": "Lonchura monticola",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05413-dynamic.png",
+      "sha256": "958a81ef1443676b95f349c4aaea29f47fb181ff027d1819d08f53e5c0619643",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        93,
+        244,
+        908,
+        1425
+      ],
+      "rightMarginFraction": 0.1133,
+      "topMarginFraction": 0.1589,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
