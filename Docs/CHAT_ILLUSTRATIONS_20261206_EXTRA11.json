@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN02830",
+      "birdnetID": "BN02830",
+      "scientificName": "Crypturellus berlepschi",
+      "dutchName": "Berlepschtinamoe",
+      "englishName": "Berlepsch's Tinamou",
+      "family": "Tinamidae",
+      "familyEnglish": "Tinamous",
+      "order": "Tinamiformes",
+      "avibaseID": "avibase-9B036853",
+      "ebirdCode": "bertin1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3121,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Berlepsch%27s_tinamou"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05002",
+      "birdnetID": "BN05002",
+      "scientificName": "Knipolegus cabanisi",
+      "dutchName": "Berliozmoortiran",
+      "englishName": "Plumbeous Tyrant",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-2E2543B4",
+      "ebirdCode": "andtyr2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5540,
+      "referenceURLs": [
+        "https://www.peruaves.org/tyrannidae/plumbeous-black-tyrant-knipolegus-cabanisi/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08420",
+      "birdnetID": "BN08420",
+      "scientificName": "Pterodroma cahow",
+      "dutchName": "Bermudastormvogel",
+      "englishName": "Bermuda Petrel",
+      "family": "Procellariidae",
+      "familyEnglish": "Petrels, Shearwaters, and Diving Petrels",
+      "order": "Procellariiformes",
+      "avibaseID": "avibase-F6533C4B",
+      "ebirdCode": "berpet",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9188,
+      "referenceURLs": [
+        "https://www.fws.gov/species/bermuda-petrel-pterodroma-cahow"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01735",
+      "birdnetID": "BN01735",
+      "scientificName": "Centropus bernsteini",
+      "dutchName": "Bernsteinspoorkoekoek",
+      "englishName": "Black-billed Coucal",
+      "family": "Cuculidae",
+      "familyEnglish": "Cuckoos",
+      "order": "Cuculiformes",
+      "avibaseID": "avibase-D4162FE4",
+      "ebirdCode": "lebcou1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1999,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Lesser_Black_Coucal"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00583",
+      "birdnetID": "BN00583",
+      "scientificName": "Anthus berthelotii",
+      "dutchName": "Berthelots pieper",
+      "englishName": "Berthelot's Pipit",
+      "family": "Motacillidae",
+      "familyEnglish": "Wagtails and Pipits",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B17CFF22",
+      "ebirdCode": "berpip1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 692,
+      "referenceURLs": [
+        "https://mdahlem.net/dbirds/24/bertpipt.php"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03309",
+      "birdnetID": "BN03309",
+      "scientificName": "Drymophila rubricollis",
+      "dutchName": "Bertonimiervogel",
+      "englishName": "Bertoni's Antbird",
+      "family": "Thamnophilidae",
+      "familyEnglish": "Antbirds, Antshrikes, Antwrens, and Antvireos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-65F875D0",
+      "ebirdCode": "berant1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3644,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Bertoni%27s_antbird"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07872",
+      "birdnetID": "BN07872",
+      "scientificName": "Ploceus bertrandi",
+      "dutchName": "Bertramwever",
+      "englishName": "Bertram's Weaver",
+      "family": "Ploceidae",
+      "familyEnglish": "Weavers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-42F3647E",
+      "ebirdCode": "berwea2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://birdforum.net/opus/Bertram%27s_Weaver"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09042",
+      "birdnetID": "BN09042",
+      "scientificName": "Saucerottia beryllina",
+      "dutchName": "Berylamazilia",
+      "englishName": "Berylline Hummingbird",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-EDCAC4EA",
+      "ebirdCode": "berhum",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9780,
+      "referenceURLs": [
+        "https://www.audubon.org/field-guide/bird/berylline-hummingbird"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09872",
+      "birdnetID": "BN09872",
+      "scientificName": "Tachyspiza virgata",
+      "dutchName": "Besrasperwer",
+      "englishName": "Besra",
+      "family": "Accipitridae",
+      "familyEnglish": "Kites, Old World Vultures, Eagles, and Hawks",
+      "order": "Accipitriformes",
+      "avibaseID": "avibase-A59A2D4D",
+      "ebirdCode": "besra1",
+      "aliases": [
+        "Accipiter virgatus"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 59,
+      "referenceURLs": [
+        "https://planetofbirds.com/accipitriformes-accipitridae-besra-accipiter-virgatus/"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04748",
+      "birdnetID": "BN04748",
+      "scientificName": "Hylocitrea bonensis",
+      "dutchName": "Bessendikkop",
+      "englishName": "Hylocitrea",
+      "family": "Hylocitreidae",
+      "familyEnglish": "Hylocitrea",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-25C6B5F3",
+      "ebirdCode": "olfwhi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5226,
+      "referenceURLs": [
+        "https://www.birdforum.net/opus/Hylocitrea"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN02830",
+      "Crypturellus berlepschi, Berlepsch's Tinamou, ADULT. Compact plump near-tailless terrestrial tinamou with UNIFORMLY dark SOOTY BLACK-BROWN plumage, slightly blacker head, very subtle rufous brown tint beneath; NO barring, spots, white brow or throat patch. Fine medium-length slightly curved bill BLACK upper mandible and PINKISH lower mandible; brown reddish eye and pinkish reddish-brown legs. Small head and gently curved neck.",
+      "Walking beside one isolated dark fallen tropical leaf and a tiny moss tuft.",
+      "https://en.wikipedia.org/wiki/Berlepsch%27s_tinamou"
+    ],
+    [
+      "BN05002",
+      "Knipolegus cabanisi, Plumbeous Tyrant, ADULT MALE. Upright flycatcher uniformly dark SLATE GREY head and body, slightly paler grey lower belly, darker blackish folded wings and tail, clear reddish iris and BLUE-GREY bill with dark tip, dark feet. No wing bars, no rufous feather edges of female, no white wing patch.",
+      "Perched on an isolated small Andean forest twig with two small oval leaves.",
+      "https://www.peruaves.org/tyrannidae/plumbeous-black-tyrant-knipolegus-cabanisi/"
+    ],
+    [
+      "BN08420",
+      "Pterodroma cahow, Bermuda Petrel, ADULT at rest with BOTH wings FOLDED. Medium gadfly petrel with greyish BLACK crown, dark cheek and side-neck cowl leaving WHITE throat and central breast; grey back, darker grey long folded wings and tail, small WHITE upper-tail covert patch, pure WHITE underside. Short hooked BLACK tubenose bill, dark eye, pale pinkish webbed feet with dark outer toes and tips. No gull beak and no full black breastband.",
+      "Resting on a small isolated limestone rock with one tiny coastal grass tuft, no sea or sky.",
+      "https://www.fws.gov/species/bermuda-petrel-pterodroma-cahow"
+    ],
+    [
+      "BN01735",
+      "Centropus bernsteini, Black-billed Coucal or Lesser Black Coucal, ADULT breeding plumage. All BLACK coucal with subtle GREEN gloss above and duller black underparts, long broad graduated black tail, fairly stout curved BLACK bill, DARK BROWN eye and blackish feet with long hind claws. Both wings folded and black, absolutely no chestnut wing panels and no ivory bill.",
+      "Perched low on an isolated reed-like shrub stem with a couple small green leaves, long tail fully visible.",
+      "https://www.birdforum.net/opus/Lesser_Black_Coucal"
+    ],
+    [
+      "BN00583",
+      "Anthus berthelotii, Berthelot's Pipit, ADULT. Small slim greyish brown island pipit, pale GREY-BROWN crown and mantle with fine dark streaks, conspicuous WHITE eyebrow and pale eye-ring, lightly streaked whitish throat breast and white belly; grey-brown folded wings with pale feather edges and two subtle bars, brown tail with white outer feathers. Fine dark grey upper bill, horn pale lower bill with dark tip, dark brown eyes and pinkish brown legs. No yellow or rich orange underparts.",
+      "Standing on a small isolated volcanic pebble beside one tiny dry island grass tuft.",
+      "https://mdahlem.net/dbirds/24/bertpipt.php"
+    ],
+    [
+      "BN03309",
+      "Drymophila rubricollis, Bertoni's Antbird, ADULT MALE. BLACK crown, broad WHITE eyebrow, wide BLACK eye-band, white cheeks and chin finely speckled black. Upperparts warm reddish yellow-brown, rufous rump. Dark folded wings with wide WHITE covert tips forming bars, long dark brown-black tail with broad WHITE tips. Throat below chin and all breast belly RUFOUS. Fine blackish bill, brown eye and grey feet. No rufous crown of female.",
+      "Perched on an isolated small bamboo stem with a few narrow leaves.",
+      "https://en.wikipedia.org/wiki/Bertoni%27s_antbird"
+    ],
+    [
+      "BN07872",
+      "Ploceus bertrandi, Bertram's Weaver, ADULT MALE. Stout yellow weaver with ORANGE-CHESTNUT crown, contrasting BLACK nape and hindcrown patch, black facial mask chin and throat, yellow neck sides breast and belly, olive yellow back dark-streaked, folded dark brown wings with yellow edges, olive yellow tail. Short strong BLACK conical bill, pale eye, pink-brown feet. Not all-black crown of female.",
+      "Perched on a short isolated twig with two green leaves and a loose grass strand held in bill, no full nest.",
+      "https://birdforum.net/opus/Bertram%27s_Weaver"
+    ],
+    [
+      "BN09042",
+      "Saucerottia beryllina, Berylline Hummingbird, ADULT. Apple GREEN shining head throat and breast, bronze-green back, greyish buff lower belly; dark folded wings with distinct RUFOUS CHESTNUT patch at bases of flight feathers, coppery RUFOUS to violet-brown rump and short square slightly notched tail. Straight dark upper bill, reddish lower mandible with dark tip, dark eyes and tiny black feet. No blue gorget, no long streamers.",
+      "Perched on an isolated short flowering twig with one small orange tubular flower.",
+      "https://www.audubon.org/field-guide/bird/berylline-hummingbird"
+    ],
+    [
+      "BN09872",
+      "Tachyspiza virgata, Besra, ADULT MALE. Small forest sparrowhawk with dark BLUE SLATE GREY crown back and folded wings, grey cheek, strong BLACK central throat stripe on pale throat. White underparts with broad RUFOUS CHESTNUT horizontal bars and upper breast streaks; long grey-brown tail with broad DARK bands and pale tip. REDDISH iris, yellow cere and yellow long slender legs with black talons, small hooked dark bill. No plain orange unbarred breast.",
+      "Perched alert on an isolated short forest branch with a couple small leaves, complete long banded tail.",
+      "https://planetofbirds.com/accipitriformes-accipitridae-besra-accipiter-virgatus/"
+    ],
+    [
+      "BN04748",
+      "Hylocitrea bonensis bonensis, Hylocitrea, ADULT MALE. Compact Sulawesi songbird with greenish OLIVE head, darker olive-brown crown, brighter olive ear coverts and dusky lores; brownish SLATE GREY back and underparts slightly paler below, olive washed folded wings, grey-brown tail, muted olive flanks and cinnamon-brown undertail. Short stout BLACK bill, RED iris and dark grey feet. No yellow belly and no female cinnamon throat streaks.",
+      "Perched on an isolated small montane forest twig bearing a few dark berries.",
+      "https://www.birdforum.net/opus/Hylocitrea"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN02830",
+      "dutchName": "Berlepschtinamoe",
+      "scientificName": "Crypturellus berlepschi",
+      "role": "primary",
+      "file": "birdnet-v3-BN02830-primary.png",
+      "sha256": "136efd6c5101cf8ba34fa5fd526fa67c647981a26db482aa3651bae16422fa4f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        133,
+        169,
+        1139,
+        1137
+      ],
+      "rightMarginFraction": 0.0917,
+      "topMarginFraction": 0.1348,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02830",
+      "dutchName": "Berlepschtinamoe",
+      "scientificName": "Crypturellus berlepschi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02830-dynamic.png",
+      "sha256": "5f7620c6036d7cb2dcfb6b235484be86544c1fe9433388036a310f865fbe446c",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        76,
+        274,
+        987,
+        1264
+      ],
+      "rightMarginFraction": 0.0912,
+      "topMarginFraction": 0.1892,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05002",
+      "dutchName": "Berliozmoortiran",
+      "scientificName": "Knipolegus cabanisi",
+      "role": "primary",
+      "file": "birdnet-v3-BN05002-primary.png",
+      "sha256": "3eccfcb226cc9abf4cfc5865f190c74af8e548bf13dc202605768317489fb37d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        94,
+        162,
+        988,
+        1107
+      ],
+      "rightMarginFraction": 0.2121,
+      "topMarginFraction": 0.1292,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05002",
+      "dutchName": "Berliozmoortiran",
+      "scientificName": "Knipolegus cabanisi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05002-dynamic.png",
+      "sha256": "ec0b22447f0863cc3d8891af63450b37b80b33af227053b95fb741b3059d9b4b",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        119,
+        186,
+        996,
+        1341
+      ],
+      "rightMarginFraction": 0.0829,
+      "topMarginFraction": 0.1285,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08420",
+      "dutchName": "Bermudastormvogel",
+      "scientificName": "Pterodroma cahow",
+      "role": "primary",
+      "file": "birdnet-v3-BN08420-primary.png",
+      "sha256": "3dc7461404947c76d9f5128ce2a952cc8567e2fa2ced7a431eda7f6b78532884",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        50,
+        244,
+        1172,
+        1066
+      ],
+      "rightMarginFraction": 0.0654,
+      "topMarginFraction": 0.1946,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08420",
+      "dutchName": "Bermudastormvogel",
+      "scientificName": "Pterodroma cahow",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08420-dynamic.png",
+      "sha256": "ecb130e0ded3777fa0bd29be4f672f896e0749653539c528390825871cc7c5e1",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        45,
+        174,
+        1137,
+        1212
+      ],
+      "rightMarginFraction": 0.0517,
+      "topMarginFraction": 0.1326,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01735",
+      "dutchName": "Bernsteinspoorkoekoek",
+      "scientificName": "Centropus bernsteini",
+      "role": "primary",
+      "file": "birdnet-v3-BN01735-primary.png",
+      "sha256": "3ded6c2f864573676ee8ff08b0df7ab5006e7a2f6ad098115d3e2f3512d756ee",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        45,
+        224,
+        1218,
+        1046
+      ],
+      "rightMarginFraction": 0.0287,
+      "topMarginFraction": 0.1786,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01735",
+      "dutchName": "Bernsteinspoorkoekoek",
+      "scientificName": "Centropus bernsteini",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01735-dynamic.png",
+      "sha256": "80a71a26fbc5ef0eaf29bb6730c3ef29e34a9b3aa21ca213c5f5d5d064412de8",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        70,
+        246,
+        906,
+        1386
+      ],
+      "rightMarginFraction": 0.1152,
+      "topMarginFraction": 0.1602,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00583",
+      "dutchName": "Berthelots pieper",
+      "scientificName": "Anthus berthelotii",
+      "role": "primary",
+      "file": "birdnet-v3-BN00583-primary.png",
+      "sha256": "1db5e2dcd9074a973ff959113117700670d9051564e40a25dd9cf04432d02219",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        95,
+        206,
+        1179,
+        1061
+      ],
+      "rightMarginFraction": 0.0598,
+      "topMarginFraction": 0.1643,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00583",
+      "dutchName": "Berthelots pieper",
+      "scientificName": "Anthus berthelotii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00583-dynamic.png",
+      "sha256": "dffcb5fb902a3c621e589cfb554705e99aa0ed6bb3feb75a6f582d80e7c5699c",
+      "width": 1122,
+      "height": 1402,
+      "alphaBoundsAt8": [
+        85,
+        195,
+        1008,
+        1270
+      ],
+      "rightMarginFraction": 0.1016,
+      "topMarginFraction": 0.1391,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03309",
+      "dutchName": "Bertonimiervogel",
+      "scientificName": "Drymophila rubricollis",
+      "role": "primary",
+      "file": "birdnet-v3-BN03309-primary.png",
+      "sha256": "53a0e0c2b59124b2354d6dd51545d6c9cd6c8c4de4e45b6d39124001f9f70e61",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        79,
+        186,
+        1174,
+        1062
+      ],
+      "rightMarginFraction": 0.0638,
+      "topMarginFraction": 0.1483,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03309",
+      "dutchName": "Bertonimiervogel",
+      "scientificName": "Drymophila rubricollis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03309-dynamic.png",
+      "sha256": "6ad1e40ef48434ec146ad1c78bd15cba089ffe935f447c8b7977d07d5ab47df0",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        79,
+        268,
+        967,
+        1402
+      ],
+      "rightMarginFraction": 0.0557,
+      "topMarginFraction": 0.1745,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07872",
+      "dutchName": "Bertramwever",
+      "scientificName": "Ploceus bertrandi",
+      "role": "primary",
+      "file": "birdnet-v3-BN07872-primary.png",
+      "sha256": "e751810121ea468dbeb0dfe79462b7cd64920c4f88c5e676df13ec61debd2d32",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        114,
+        202,
+        1111,
+        1074
+      ],
+      "rightMarginFraction": 0.114,
+      "topMarginFraction": 0.1611,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07872",
+      "dutchName": "Bertramwever",
+      "scientificName": "Ploceus bertrandi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07872-dynamic.png",
+      "sha256": "52f7dd792cc2bacf5c8ff43d57e241f3a5019b09154a289cb8be1ce13a482ab3",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        57,
+        258,
+        919,
+        1414
+      ],
+      "rightMarginFraction": 0.1025,
+      "topMarginFraction": 0.168,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09042",
+      "dutchName": "Berylamazilia",
+      "scientificName": "Saucerottia beryllina",
+      "role": "primary",
+      "file": "birdnet-v3-BN09042-primary.png",
+      "sha256": "edeb356225dc2e81eb4eb0998642e682cabbb43fad518bb6886396df60040491",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        151,
+        210,
+        1170,
+        1057
+      ],
+      "rightMarginFraction": 0.067,
+      "topMarginFraction": 0.1675,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09042",
+      "dutchName": "Berylamazilia",
+      "scientificName": "Saucerottia beryllina",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09042-dynamic.png",
+      "sha256": "e83c40e2db0f7dc46d11c6e5a3250421bf3d9992b626024be8bfa26920097d53",
+      "width": 1102,
+      "height": 1427,
+      "alphaBoundsAt8": [
+        117,
+        276,
+        983,
+        1266
+      ],
+      "rightMarginFraction": 0.108,
+      "topMarginFraction": 0.1934,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09872",
+      "dutchName": "Besrasperwer",
+      "scientificName": "Tachyspiza virgata",
+      "role": "primary",
+      "file": "birdnet-v3-BN09872-primary.png",
+      "sha256": "e8a65dc3ffebbbb5a1fd1716b94dd54e8d2b2330b21fecf6f60ec584c831415d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        93,
+        159,
+        1115,
+        1133
+      ],
+      "rightMarginFraction": 0.1108,
+      "topMarginFraction": 0.1268,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09872",
+      "dutchName": "Besrasperwer",
+      "scientificName": "Tachyspiza virgata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09872-dynamic.png",
+      "sha256": "1a63a36944eb5297c65cff2d41c231810ade5467a8eb0bc4e65df672a3d8ce23",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        160,
+        164,
+        927,
+        1446
+      ],
+      "rightMarginFraction": 0.0947,
+      "topMarginFraction": 0.1068,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04748",
+      "dutchName": "Bessendikkop",
+      "scientificName": "Hylocitrea bonensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN04748-primary.png",
+      "sha256": "a4fd0594e1a3fc65a0490011675abc0e313992c31c12178513378dd2e91149e2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        76,
+        152,
+        1192,
+        1088
+      ],
+      "rightMarginFraction": 0.0494,
+      "topMarginFraction": 0.1212,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04748",
+      "dutchName": "Bessendikkop",
+      "scientificName": "Hylocitrea bonensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04748-dynamic.png",
+      "sha256": "1f691063ae205c4e8df080e96601b1440f4efed020c1febc8cc7ee2c77712b1d",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        37,
+        234,
+        1026,
+        1344
+      ],
+      "rightMarginFraction": 0.0552,
+      "topMarginFraction": 0.1616,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
