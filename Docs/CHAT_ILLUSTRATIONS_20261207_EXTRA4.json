@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN01845",
+      "birdnetID": "BN01845",
+      "scientificName": "Ceyx websteri",
+      "dutchName": "Bismarckijsvogel",
+      "englishName": "Bismarck Kingfisher",
+      "family": "Alcedinidae",
+      "familyEnglish": "Kingfishers",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-8ADDDF42",
+      "ebirdCode": "biskin1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://ebird.org/species/biskin1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02630",
+      "birdnetID": "BN02630",
+      "scientificName": "Corvus insularis",
+      "dutchName": "Bismarckkraai",
+      "englishName": "Bismarck Crow",
+      "family": "Corvidae",
+      "familyEnglish": "Crows, Jays, and Magpies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-30485389",
+      "ebirdCode": "torcro3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2909,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/bismarck.crow.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08802",
+      "birdnetID": "BN08802",
+      "scientificName": "Reinwardtoena browni",
+      "dutchName": "Bismarcklangstaartduif",
+      "englishName": "Pied Cuckoo-Dove",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-567966D3",
+      "ebirdCode": "picdov1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9532,
+      "referenceURLs": [
+        "https://ebird.org/species/picdov1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07461",
+      "birdnetID": "BN07461",
+      "scientificName": "Philemon cockerelli",
+      "dutchName": "Bismarcklederkop",
+      "englishName": "New Britain Friarbird",
+      "family": "Meliphagidae",
+      "familyEnglish": "Honeyeaters",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8B30AF0C",
+      "ebirdCode": "nebfri1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8130,
+      "referenceURLs": [
+        "https://ebird.org/species/nebfri1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06043",
+      "birdnetID": "BN06043",
+      "scientificName": "Mino kreffti",
+      "dutchName": "Bismarckmaina",
+      "englishName": "Long-tailed Myna",
+      "family": "Sturnidae",
+      "familyEnglish": "Rhabdornises, Starlings, and Mynas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-2F1EB496",
+      "ebirdCode": "lotmyn1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6625,
+      "referenceURLs": [
+        "https://ebird.org/species/lotmyn1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10462",
+      "birdnetID": "BN10462",
+      "scientificName": "Turdus heinrothi",
+      "dutchName": "Bismarckmerel",
+      "englishName": "Bismarck Island Thrush",
+      "family": "Turdidae",
+      "familyEnglish": "Thrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-20ED5C7F",
+      "ebirdCode": "bisist1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://ebird.org/species/bisist1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03376",
+      "birdnetID": "BN03376",
+      "scientificName": "Ducula subflavescens",
+      "dutchName": "Bismarckmuskaatduif",
+      "englishName": "Yellowish Imperial Pigeon",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-E3B13C16",
+      "ebirdCode": "torimp2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/yellowish.imperial.pigeon.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03624",
+      "birdnetID": "BN03624",
+      "scientificName": "Erythropitta novaehibernicae",
+      "dutchName": "Bismarckpitta",
+      "englishName": "Bismarck Pitta",
+      "family": "Pittidae",
+      "familyEnglish": "Pittas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-D5EA9F63",
+      "ebirdCode": "bispit1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4021,
+      "referenceURLs": [
+        "https://ebird.org/species/bispit1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05410",
+      "birdnetID": "BN05410",
+      "scientificName": "Lonchura melaena",
+      "dutchName": "Bismarckrietvink",
+      "englishName": "Buff-bellied Mannikin",
+      "family": "Estrildidae",
+      "familyEnglish": "Munias, Parrotfinches, Waxbills, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-922C2DF2",
+      "ebirdCode": "bismun1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://ebird.org/species/bismun1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03420",
+      "birdnetID": "BN03420",
+      "scientificName": "Edolisoma remotum",
+      "dutchName": "Bismarckrupsvogel",
+      "englishName": "Bismarck Cicadabird",
+      "family": "Campephagidae",
+      "familyEnglish": "Cuckooshrikes",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-78D4B5A2",
+      "ebirdCode": "comcic6",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2868,
+      "referenceURLs": [
+        "https://ebird.org/species/comcic6"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN01845",
+      "Bismarckijsvogel, Ceyx websteri, adult male Bismarck Kingfisher. Medium-sized heavy-billed blue-white kingfisher, plain dark bluish-green crown head hindneck back and folded wings without white flecking, brighter BLUE rump and tail. Creamy WHITE throat and belly, white neck-side patch and a contrasting BLUE-GREEN chest band. Big long heavy straight BLACK bill, dark eye, small orange-red feet. No orange breast, no black mask, no complete white nape collar.",
+      "Perched on a short mossy low riverside branch with one small leaf, both wings folded and entire tail inside frame, no water background",
+      "https://ebird.org/species/biskin1"
+    ],
+    [
+      "BN02630",
+      "Bismarckkraai, Corvus insularis, adult Bismarck Crow. Medium crow entirely glossy BLACK with subtle purplish blue sheen, large strong slightly arched black bill with a small paler worn tip, pale icy BLUE iris, black legs and feet. Plain black naturally folded wings and fairly long rounded black tail. No grey neck, no white body patches, no red iris, no bare facial skin.",
+      "Perched on a short sturdy tropical branch with two small leaves, whole rounded tail visible and both wings naturally closed",
+      "https://www.oiseaux.net/birds/bismarck.crow.html"
+    ],
+    [
+      "BN08802",
+      "Bismarcklangstaartduif, Reinwardtoena browni, adult Pied Cuckoo-Dove. Large robust very long-tailed dove, head neck chest belly and undertail pale SILVER GREY, strongly contrasting much darker SLATE GREY back and folded wings and very long graduated slate tail. Fine small dark horn bill, reddish brown iris with subtly reddish orbital skin, reddish purple legs. No cinnamon body or spotted collar. Long graduated tail fits in full.",
+      "Perched on a short complete rainforest branch with two small leaves, body upright and very long tail hanging fully visible below, both wings folded",
+      "https://ebird.org/species/picdov1"
+    ],
+    [
+      "BN07461",
+      "Bismarcklederkop, Philemon cockerelli, adult New Britain Friarbird. Large BROWN honeyeater with long gently downcurved dagger-like BLACK bill, dark brown partly bare head with distinct dark naked facial skin around eye and lores, contrasting pale grey-brown neck and pale buff-grey breast and belly with fine dusky feather shafts. Dark olive-brown folded wings and long brown tail. Brown iris and dark grey legs, no pale eyering, no large casque or bulbous knob on bill.",
+      "Perched upright on a short rainforest branch with two leaves and a small cluster of flowers, both wings folded and long tail complete",
+      "https://ebird.org/species/nebfri1"
+    ],
+    [
+      "BN06043",
+      "Bismarckmaina, Mino kreffti, adult Long-tailed Myna. Very large striking starling, glossy PURPLISH BLACK head neck body folded wings and relatively long black tail, very large bright golden YELLOW-orange bare facial skin surrounding eye and extending onto forehead, stout orange-yellow bill. Pure WHITE rump and distinct WHITE folded-wing patch, small yellowish undertail area, orange yellow legs, dark iris. No crest or horn, no third wing.",
+      "Perched on a short sturdy tropical fruiting branch with two small leaves and one fig, both wings fully folded and entire long tail visible",
+      "https://ebird.org/species/lotmyn1"
+    ],
+    [
+      "BN10462",
+      "Bismarckmerel, Turdus heinrothi, adult male nominate Bismarck Island Thrush. Typical compact mountain Turdus thrush, uniformly dark chocolate-BROWN to blackish grey-brown crown back folded wings and tail, slightly paler dark grey-brown breast and belly, no strong spots or white wingbars. Orange yellow straight thrush bill, narrow ORANGE eye-ring, brown iris, ORANGE legs and feet. Adult plain somber brown bird, no white head, no orange breast.",
+      "Standing on a tiny complete mossy stone beside one small montane fern, alert thrush pose and both wings naturally folded",
+      "https://ebird.org/species/bisist1"
+    ],
+    [
+      "BN03376",
+      "Bismarckmuskaatduif, Ducula subflavescens, adult Yellowish Imperial Pigeon. Large plump pigeon, entire head neck mantle wing coverts throat chest belly and undertail pale creamy YELLOWISH WHITE with delicate golden buff tint. Folded primary and secondary flight feathers BLACK, black terminal tail band, remaining tail cream-yellow. Stout pale blue-grey pigeon bill, dark reddish brown iris and blue-grey orbital skin, grey pink feet. No green iridescence, no brown head, no grey body; black-and-cream yellowish pied pigeon.",
+      "Perched with both wings completely FOLDED on a short sturdy tropical branch with two small leaves, whole tail visible, relaxed side-on pose",
+      "https://www.oiseaux.net/birds/yellowish.imperial.pigeon.html"
+    ],
+    [
+      "BN03624",
+      "Bismarckpitta, Erythropitta novaehibernicae, adult Bismarck Pitta. Plump short-tailed long-legged forest ground bird. DARK reddish chestnut CROWN, brownish face and lores with dark eye, bright RED collar on nape, greenish mantle and back, dark BLUE folded wings with a small pale blue-white wing flash. Light cobalt BLUE upper chest and breast band, vivid RED lower belly and vent. Short dark blue tail, strong pointed black bill and pale pink grey legs. No yellow belly, no long tail, no all-black hood.",
+      "Standing on a tiny complete mossy forest stone with one small fern leaf, alert side-on pose, both wings naturally folded",
+      "https://ebird.org/species/bispit1"
+    ],
+    [
+      "BN05410",
+      "Bismarckrietvink, Lonchura melaena, adult Buff-bellied Mannikin. Small stocky finch with glossy BLACK head throat and entire upper chest, rich HAZELNUT BROWN back and folded wings. Bright cream-WHITE to pale buff central belly patch, flanks strongly SCALED black-and-white, jet BLACK undertail coverts, warm golden ORANGE rump and tail. Thick short PALE BLUE GREY conical bill, dark eyes and grey legs. No red bill, no white throat.",
+      "Perched on a short arching tropical grass stem with two dry seedheads, both wings folded and whole orange tail visible",
+      "https://ebird.org/species/bismun1"
+    ],
+    [
+      "BN03420",
+      "Bismarckrupsvogel, Edolisoma remotum, adult MALE Bismarck Cicadabird. Small slender cuckooshrike, predominantly uniform SLATE GREY crown nape back breast belly and flanks, BLACK lores and face around eye, blackish folded flight feathers and blackish tail with subtle grey feather edges. Fairly stout pointed BLACK bill, dark eye, dark grey legs. Adult male has no rufous underparts, no belly barring and no white wing patch.",
+      "Perched alert on a short tropical canopy twig with two small leaves, both wings folded, entire tail visible",
+      "https://ebird.org/species/comcic6"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN01845",
+      "dutchName": "Bismarckijsvogel",
+      "scientificName": "Ceyx websteri",
+      "role": "primary",
+      "file": "birdnet-v3-BN01845-primary.png",
+      "sha256": "ef745436ddaab993915c01bf73ebe702b696199ee3a13310f57158401994b2fa",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        100,
+        201,
+        1175,
+        1079
+      ],
+      "rightMarginFraction": 0.063,
+      "topMarginFraction": 0.1603,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01845",
+      "dutchName": "Bismarckijsvogel",
+      "scientificName": "Ceyx websteri",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01845-dynamic.png",
+      "sha256": "6201fe4aef91dcfc2ef9f5e8d637e8bd87bc5cce37b0a8f2807708f329e40ba3",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        88,
+        222,
+        1004,
+        1336
+      ],
+      "rightMarginFraction": 0.0755,
+      "topMarginFraction": 0.1533,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02630",
+      "dutchName": "Bismarckkraai",
+      "scientificName": "Corvus insularis",
+      "role": "primary",
+      "file": "birdnet-v3-BN02630-primary.png",
+      "sha256": "8f143ca68baa4452da54b36f8692023344ec07cab6fb477ee5a2c4b47dc75427",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        58,
+        175,
+        1204,
+        1125
+      ],
+      "rightMarginFraction": 0.0399,
+      "topMarginFraction": 0.1396,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02630",
+      "dutchName": "Bismarckkraai",
+      "scientificName": "Corvus insularis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02630-dynamic.png",
+      "sha256": "845d00dc8c40acd5460a27da53ee75b88bccf629f8d13079828a96f148bfb42b",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        92,
+        172,
+        1051,
+        1250
+      ],
+      "rightMarginFraction": 0.0821,
+      "topMarginFraction": 0.1252,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08802",
+      "dutchName": "Bismarcklangstaartduif",
+      "scientificName": "Reinwardtoena browni",
+      "role": "primary",
+      "file": "birdnet-v3-BN08802-primary.png",
+      "sha256": "4619e59494352e27e17b6c1e7a6184bebb57a78317211eb6658b0544ef642500",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        61,
+        216,
+        1174,
+        1148
+      ],
+      "rightMarginFraction": 0.0638,
+      "topMarginFraction": 0.1722,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08802",
+      "dutchName": "Bismarcklangstaartduif",
+      "scientificName": "Reinwardtoena browni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08802-dynamic.png",
+      "sha256": "eb91c2376dbd144df3393d87e48477824076e3014deefb0c541015b6ef4b4754",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        75,
+        110,
+        805,
+        1487
+      ],
+      "rightMarginFraction": 0.2139,
+      "topMarginFraction": 0.0716,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07461",
+      "dutchName": "Bismarcklederkop",
+      "scientificName": "Philemon cockerelli",
+      "role": "primary",
+      "file": "birdnet-v3-BN07461-primary.png",
+      "sha256": "02cf72ae46248d67757ec1e65b5c758df432e130ef22e28051e3ae1e9aaabca7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        116,
+        138,
+        1174,
+        1139
+      ],
+      "rightMarginFraction": 0.0638,
+      "topMarginFraction": 0.11,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07461",
+      "dutchName": "Bismarcklederkop",
+      "scientificName": "Philemon cockerelli",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07461-dynamic.png",
+      "sha256": "1bffce1f5a51bed5f5f760b869eaf5fbf6bb106b62a7ea0c829e5e01e21fbafd",
+      "width": 1102,
+      "height": 1428,
+      "alphaBoundsAt8": [
+        57,
+        115,
+        987,
+        1337
+      ],
+      "rightMarginFraction": 0.1044,
+      "topMarginFraction": 0.0805,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06043",
+      "dutchName": "Bismarckmaina",
+      "scientificName": "Mino kreffti",
+      "role": "primary",
+      "file": "birdnet-v3-BN06043-primary.png",
+      "sha256": "f96c1dfb331ffb020e018735269ed5135ddd23ab033cba223f7b1f69b180703c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        101,
+        185,
+        1163,
+        1101
+      ],
+      "rightMarginFraction": 0.0726,
+      "topMarginFraction": 0.1475,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06043",
+      "dutchName": "Bismarckmaina",
+      "scientificName": "Mino kreffti",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06043-dynamic.png",
+      "sha256": "41e9830122468008a956e2461ec51d8261230a921e5e59cd77e689eda5f47bf3",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        57,
+        219,
+        953,
+        1402
+      ],
+      "rightMarginFraction": 0.0693,
+      "topMarginFraction": 0.1426,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10462",
+      "dutchName": "Bismarckmerel",
+      "scientificName": "Turdus heinrothi",
+      "role": "primary",
+      "file": "birdnet-v3-BN10462-primary.png",
+      "sha256": "cea33037ddab8d648ae15c5367a934019b7e750aee1791e95a5c6a14a70419b1",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        71,
+        153,
+        1182,
+        1119
+      ],
+      "rightMarginFraction": 0.0574,
+      "topMarginFraction": 0.122,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10462",
+      "dutchName": "Bismarckmerel",
+      "scientificName": "Turdus heinrothi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10462-dynamic.png",
+      "sha256": "84e93b8f4b38b375b31927cb44085b5c9c4f75b8d0850a3664fdfa2f11254249",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        90,
+        184,
+        1074,
+        1218
+      ],
+      "rightMarginFraction": 0.1043,
+      "topMarginFraction": 0.1402,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03376",
+      "dutchName": "Bismarckmuskaatduif",
+      "scientificName": "Ducula subflavescens",
+      "role": "primary",
+      "file": "birdnet-v3-BN03376-primary.png",
+      "sha256": "ebe2d8c79893aad3bf82c3210776318fa105f7527aaa5be710dd903db0709efa",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        57,
+        140,
+        1132,
+        1149
+      ],
+      "rightMarginFraction": 0.0973,
+      "topMarginFraction": 0.1116,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03376",
+      "dutchName": "Bismarckmuskaatduif",
+      "scientificName": "Ducula subflavescens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03376-dynamic.png",
+      "sha256": "8595c3cb41a1a73df7a5f83e12fc3ee048a5415a8d25ef27f2594ea08fab5fa7",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        70,
+        195,
+        1017,
+        1285
+      ],
+      "rightMarginFraction": 0.0635,
+      "topMarginFraction": 0.1347,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03624",
+      "dutchName": "Bismarckpitta",
+      "scientificName": "Erythropitta novaehibernicae",
+      "role": "primary",
+      "file": "birdnet-v3-BN03624-primary.png",
+      "sha256": "9f2425c5189951ecaddf53334a1abac94431fd97b588570411448943b3adff59",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        180,
+        83,
+        1100,
+        1182
+      ],
+      "rightMarginFraction": 0.1228,
+      "topMarginFraction": 0.0662,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03624",
+      "dutchName": "Bismarckpitta",
+      "scientificName": "Erythropitta novaehibernicae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03624-dynamic.png",
+      "sha256": "bab0349a6938db429cb81485ae74cb21c117b155e68dc2a17d87cc71ece09824",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        109,
+        181,
+        953,
+        1416
+      ],
+      "rightMarginFraction": 0.0693,
+      "topMarginFraction": 0.1178,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05410",
+      "dutchName": "Bismarckrietvink",
+      "scientificName": "Lonchura melaena",
+      "role": "primary",
+      "file": "birdnet-v3-BN05410-primary.png",
+      "sha256": "6135b437925a4a545f8066466337a4ac82b2fd72054990a4baf0538689de04e6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        92,
+        246,
+        1121,
+        1114
+      ],
+      "rightMarginFraction": 0.1061,
+      "topMarginFraction": 0.1962,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05410",
+      "dutchName": "Bismarckrietvink",
+      "scientificName": "Lonchura melaena",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05410-dynamic.png",
+      "sha256": "0749c502a98f26ba050955cef028e2b0188d5de680d82327472543a105d9cd75",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        94,
+        257,
+        924,
+        1313
+      ],
+      "rightMarginFraction": 0.0977,
+      "topMarginFraction": 0.1673,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03420",
+      "dutchName": "Bismarckrupsvogel",
+      "scientificName": "Edolisoma remotum",
+      "role": "primary",
+      "file": "birdnet-v3-BN03420-primary.png",
+      "sha256": "916328863e4d2e0a395aa9fdfad9c76589d581cc81fcf827948ca96bf9d125cd",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        90,
+        211,
+        1153,
+        1096
+      ],
+      "rightMarginFraction": 0.0805,
+      "topMarginFraction": 0.1683,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03420",
+      "dutchName": "Bismarckrupsvogel",
+      "scientificName": "Edolisoma remotum",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03420-dynamic.png",
+      "sha256": "7da4f1a24bd1c7ecaf002dbc87158827a07d66cb8355e5e22e6530546a1afbe6",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        112,
+        284,
+        910,
+        1291
+      ],
+      "rightMarginFraction": 0.1113,
+      "topMarginFraction": 0.1849,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
