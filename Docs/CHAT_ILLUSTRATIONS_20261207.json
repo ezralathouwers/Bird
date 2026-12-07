@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN03522",
+      "birdnetID": "BN03522",
+      "scientificName": "Empidonax virescens",
+      "dutchName": "Beukenfeetiran",
+      "englishName": "Acadian Flycatcher",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-2778A3F4",
+      "ebirdCode": "acafly",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3904,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Acadian_flycatcher"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10134",
+      "birdnetID": "BN10134",
+      "scientificName": "Thryomanes bewickii",
+      "dutchName": "Bewickwinterkoning",
+      "englishName": "Bewick's Wren",
+      "family": "Troglodytidae",
+      "familyEnglish": "Wrens",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-603194D3",
+      "ebirdCode": "bewwre",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10843,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Bewick%27s_wren"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10342",
+      "birdnetID": "BN10342",
+      "scientificName": "Trochalopteron imbricatum",
+      "dutchName": "Bhutaanse lijstergaai",
+      "englishName": "Bhutan Laughingthrush",
+      "family": "Leiothrichidae",
+      "familyEnglish": "Laughingthrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-CE76873B",
+      "ebirdCode": "bhulau1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11048,
+      "referenceURLs": [
+        "https://www.oiseaux.net/en/oiseaux/bhutan.laughingthrush.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07624",
+      "birdnetID": "BN07624",
+      "scientificName": "Phylloscopus misoriensis",
+      "dutchName": "Biakboszanger",
+      "englishName": "Biak Leaf Warbler",
+      "family": "Phylloscopidae",
+      "familyEnglish": "Leaf Warblers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-0BD8476A",
+      "ebirdCode": "isllew10",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/en/oiseaux/biak.leaf.warbler.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10980",
+      "birdnetID": "BN10980",
+      "scientificName": "Zosterops mysorensis",
+      "dutchName": "Biakbrilvogel",
+      "englishName": "Biak White-eye",
+      "family": "Zosteropidae",
+      "familyEnglish": "White-eyes, Yuhinas, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-AABD6DAF",
+      "ebirdCode": "biweye1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11610,
+      "referenceURLs": [
+        "https://www.oiseaux.net/en/oiseaux/biak.white-eye.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06431",
+      "birdnetID": "BN06431",
+      "scientificName": "Myzomela rubrobrunnea",
+      "dutchName": "Biakdwerghoningeter",
+      "englishName": "Biak Myzomela",
+      "family": "Meliphagidae",
+      "familyEnglish": "Honeyeaters",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-5E3027B3",
+      "ebirdCode": "dusmyz2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Biak_myzomela"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06914",
+      "birdnetID": "BN06914",
+      "scientificName": "Otus beccarii",
+      "dutchName": "Biakdwergooruil",
+      "englishName": "Biak Scops Owl",
+      "family": "Strigidae",
+      "familyEnglish": "Owls",
+      "order": "Strigiformes",
+      "avibaseID": "avibase-BE2C3A1F",
+      "ebirdCode": "biasco1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7611,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Biak_scops_owl"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07000",
+      "birdnetID": "BN07000",
+      "scientificName": "Pachycephala melanorhyncha",
+      "dutchName": "Biakfluiter",
+      "englishName": "Biak Whistler",
+      "family": "Pachycephalidae",
+      "familyEnglish": "Whistlers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-A0C15697",
+      "ebirdCode": "biawhi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2699,
+      "referenceURLs": [
+        "https://www.oiseaux.net/en/oiseaux/biak.whistler.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04197",
+      "birdnetID": "BN04197",
+      "scientificName": "Gerygone hypoxantha",
+      "dutchName": "Biakmangrovezanger",
+      "englishName": "Biak Gerygone",
+      "family": "Acanthizidae",
+      "familyEnglish": "Gerygones, Thornbills, Scrubwrens, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-0FB52CEA",
+      "ebirdCode": "biager1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/en/oiseaux/biak.gerygone.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07805",
+      "birdnetID": "BN07805",
+      "scientificName": "Pitta rosenbergii",
+      "dutchName": "Biakpitta",
+      "englishName": "Biak Hooded Pitta",
+      "family": "Pittidae",
+      "familyEnglish": "Pittas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-9699DD8E",
+      "ebirdCode": "hoopit11",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8523,
+      "referenceURLs": [
+        "https://www.oiseaux.net/en/oiseaux/biak.hooded.pitta.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN03522",
+      "Empidonax virescens, Acadian Flycatcher, ADULT. Small flycatcher with OLIVE GREEN crown back and rump, dark brown folded wings and tail, TWO crisp pale cream-white wing bars and pale tertial edges, complete thin WHITE eye-ring, clean WHITISH throat and belly with olive wash across breast and only a faint pale yellow wash low on belly. Broad flat bill dark above and YELLOWISH below, dark eye and dark grey feet. Long primary projection, no crest, not the all-yellow Yellow-bellied Flycatcher.",
+      "Perched on an isolated beech twig with two small beech leaves, holding a tiny insect.",
+      "https://en.wikipedia.org/wiki/Acadian_flycatcher"
+    ],
+    [
+      "BN10134",
+      "Thryomanes bewickii, Bewick's Wren, ADULT. Small slender grey-brown wren with long bold WHITE supercilium, plain BROWN crown and mantle, WHITISH to light GREY throat breast and belly, brown wings finely barred darker, LONG brown tail with BLACK bars and WHITE corners/tips, tail cocked naturally. Long fine slightly downcurved dark bill with paler lower base, brown eyes, pinkish brown feet. No orange underparts of Carolina Wren.",
+      "Standing on a small isolated weathered branch with a few dry chaparral leaves.",
+      "https://en.wikipedia.org/wiki/Bewick%27s_wren"
+    ],
+    [
+      "BN10342",
+      "Trochalopteron imbricatum, Bhutan Laughingthrush, ADULT. Medium plump Himalayan laughingthrush with warm BROWN crown back and long dark brown graduated tail, rich brown folded wings with subtle olive feather edges, pale buff-grey face and throat with fine WHITISH shaft streaks, fine pale streaks and subtle scaling on brown upper breast, warmer cinnamon brown lower belly and flanks. No bold white eyebrow or black face mask; dark iris, short stout slightly curved dark horn bill, grey-brown feet.",
+      "Perched on an isolated small Himalayan shrub twig with a few small leaves.",
+      "https://www.oiseaux.net/en/oiseaux/bhutan.laughingthrush.html"
+    ],
+    [
+      "BN07624",
+      "Phylloscopus misoriensis, Biak Leaf Warbler, ADULT, match species photo. Plain GREYISH OLIVE head and back, grey face with faint pale eyebrow and dark lores; pale creamy YELLOW throat and upper breast fading to pale greyish yellow belly, darker plain olive folded wings WITHOUT bold wing bars, short olive tail. Relatively LONG slender bill predominantly ORANGE yellow below and along cutting edges with darker upper ridge and tip, ORANGE PINK legs, dark eyes. No bold black crown stripes and no black legs.",
+      "Standing on a small isolated tropical twig with two fresh leaves.",
+      "https://www.oiseaux.net/en/oiseaux/biak.leaf.warbler.html"
+    ],
+    [
+      "BN10980",
+      "Zosterops mysorensis, Biak White-eye, ADULT. Small olive and grey bird with OLIVE GREEN crown mantle rump and folded wing edgings, dark grey face and lores, GREY throat breast and belly with paler grey center; muted olive flanks and yellowish vent. Dark eye with only extremely faint tiny pale orbital edge, absolutely NO conspicuous white spectacle ring. Short stout BLACK bill, dark slate grey feet, short dark olive tail.",
+      "Perched on an isolated short grey twig with two tiny dark berries.",
+      "https://www.oiseaux.net/en/oiseaux/biak.white-eye.html"
+    ],
+    [
+      "BN06431",
+      "Myzomela rubrobrunnea, Biak Myzomela, ADULT, brown-red form in Joseph Smit original species plate. Small slender honeyeater with dusky DARK BROWN head face throat and underparts, warmer reddish RUST BROWN mantle rump tail and edges of folded dark brown wing feathers. Colour is subdued dark red-brown, no bright scarlet cap or throat bib. Fine long gently downcurved BLACK bill, dark brown eyes and grey-brown feet. No pale white belly.",
+      "Perched on an isolated flowering twig with two tiny cream blossoms.",
+      "https://en.wikipedia.org/wiki/Biak_myzomela"
+    ],
+    [
+      "BN06914",
+      "Otus beccarii, Biak Scops Owl, ADULT DARK BROWN MORPH. Small upright owl with long narrow ear-tufts, large YELLOW eyes and dark hooked bill, pale WHITISH BROWN facial disc bordered darker brown, dark brown overall densely mottled and finely vermiculated pale buff and rufous, subtle white-buff scapular spots, streaked mottled breast and belly, brown banded short tail. Feathered tarsi and grey-pink toes with black claws. One head, face turned slightly right.",
+      "Perched on an isolated short moss branch with one small leaf, both wings folded.",
+      "https://en.wikipedia.org/wiki/Biak_scops_owl"
+    ],
+    [
+      "BN07000",
+      "Pachycephala melanorhyncha, Biak Whistler, ADULT. Plain warm BROWN crown mantle back folded wings and tail, large dark chestnut-brown eyes, greyish brown cheek and lores, paler buff throat and warm OCHRE BUFF to light cinnamon underparts. Relatively large head and thick BLACKISH stout bill with slightly paler horn lower base; pinkish brown feet. No black cap, no white bib or bright yellow collar of golden whistlers.",
+      "Perched on an isolated short tropical forest twig bearing a couple broad small leaves.",
+      "https://www.oiseaux.net/en/oiseaux/biak.whistler.html"
+    ],
+    [
+      "BN04197",
+      "Gerygone hypoxantha, Biak Gerygone, ADULT. Tiny forest warbler with greyish BROWN head and brown upperparts, plain darker brown folded wings and slim brown tail with small pale tips; pale grey-buff cheeks and throat, muted olive-YELLOW breast and belly, REDDISH iris with fine pale orbital ring, dark lores and relatively broad BLACK pointed bill, dark slate feet. No bold supercilium and no wingbars.",
+      "Perched on an isolated slender twig with two tiny tropical leaves.",
+      "https://www.oiseaux.net/en/oiseaux/biak.gerygone.html"
+    ],
+    [
+      "BN07805",
+      "Pitta rosenbergii, Biak Hooded Pitta, ADULT as in Biak species photos. Compact round short-tailed terrestrial pitta with completely BLACK crown face throat and nape, NO chestnut crown. Rich GREEN back and upper breast sides, broad conspicuous WHITE shoulder/wing patch on folded wings with dark flights, dark NAVY BLUE lower breast and belly, bright RED vent and undertail, tiny dark blue-black tail. Dark eyes, strong BLACK bill and grey pink long legs. Exactly two folded wings.",
+      "Standing on an isolated little forest floor root with two dry leaves and a small fern, whole bird visible.",
+      "https://www.oiseaux.net/en/oiseaux/biak.hooded.pitta.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN03522",
+      "dutchName": "Beukenfeetiran",
+      "scientificName": "Empidonax virescens",
+      "role": "primary",
+      "file": "birdnet-v3-BN03522-primary.png",
+      "sha256": "ba9e0b6b64cf2b5a5871c4b9fa6b450fefc5a472ec32117593be47254656656f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        134,
+        174,
+        1058,
+        1098
+      ],
+      "rightMarginFraction": 0.1563,
+      "topMarginFraction": 0.1388,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03522",
+      "dutchName": "Beukenfeetiran",
+      "scientificName": "Empidonax virescens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03522-dynamic.png",
+      "sha256": "a6609e26749d530dfcf33da5ebc879db37a5b147f3af09df6bae99262e5f0d77",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        79,
+        183,
+        1007,
+        1236
+      ],
+      "rightMarginFraction": 0.1205,
+      "topMarginFraction": 0.1332,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10134",
+      "dutchName": "Bewickwinterkoning",
+      "scientificName": "Thryomanes bewickii",
+      "role": "primary",
+      "file": "birdnet-v3-BN10134-primary.png",
+      "sha256": "9a62503c243dbca45307fcedb3c1ae28905d600987b08fa246e9821545d36577",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        50,
+        197,
+        1179,
+        1065
+      ],
+      "rightMarginFraction": 0.0598,
+      "topMarginFraction": 0.1571,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10134",
+      "dutchName": "Bewickwinterkoning",
+      "scientificName": "Thryomanes bewickii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10134-dynamic.png",
+      "sha256": "5094b6a81dc114bfb78961d50dc06f5f43d4f64a17e44316a3958c2c49fd1241",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        26,
+        271,
+        971,
+        1382
+      ],
+      "rightMarginFraction": 0.0518,
+      "topMarginFraction": 0.1764,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10342",
+      "dutchName": "Bhutaanse lijstergaai",
+      "scientificName": "Trochalopteron imbricatum",
+      "role": "primary",
+      "file": "birdnet-v3-BN10342-primary.png",
+      "sha256": "c4fbc79223a74f5fb44e16eb155db32d40d70aa6b3999361b3afc73ebca6f64f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        64,
+        195,
+        1155,
+        1102
+      ],
+      "rightMarginFraction": 0.0789,
+      "topMarginFraction": 0.1555,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10342",
+      "dutchName": "Bhutaanse lijstergaai",
+      "scientificName": "Trochalopteron imbricatum",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10342-dynamic.png",
+      "sha256": "61b92db3ccb2dbc1173e459c0d341df2cb49f1d4059d19d226f7807494023c07",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        53,
+        272,
+        966,
+        1384
+      ],
+      "rightMarginFraction": 0.0566,
+      "topMarginFraction": 0.1771,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07624",
+      "dutchName": "Biakboszanger",
+      "scientificName": "Phylloscopus misoriensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN07624-primary.png",
+      "sha256": "b0af1b96d68ecd59df41214ff59541db1372da2a13431fb8befbdd0bbfdc03f2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        96,
+        257,
+        1179,
+        1098
+      ],
+      "rightMarginFraction": 0.0598,
+      "topMarginFraction": 0.2049,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07624",
+      "dutchName": "Biakboszanger",
+      "scientificName": "Phylloscopus misoriensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07624-dynamic.png",
+      "sha256": "269f555544d07f6f06aa0b5e87a4ba48ab53002f49657a2193f2c74d3a7844ad",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        49,
+        350,
+        945,
+        1289
+      ],
+      "rightMarginFraction": 0.0771,
+      "topMarginFraction": 0.2279,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10980",
+      "dutchName": "Biakbrilvogel",
+      "scientificName": "Zosterops mysorensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN10980-primary.png",
+      "sha256": "dc8732f5d3812b553b0014166c36348d7857b88c88626d91e05e4a2ff3366320",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        117,
+        213,
+        1175,
+        1069
+      ],
+      "rightMarginFraction": 0.063,
+      "topMarginFraction": 0.1699,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10980",
+      "dutchName": "Biakbrilvogel",
+      "scientificName": "Zosterops mysorensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10980-dynamic.png",
+      "sha256": "2f087d365a10bbf7b8b5c4c16bdfa58ee0a922f2a3d5589152d0d900d75cf4ea",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        82,
+        268,
+        979,
+        1273
+      ],
+      "rightMarginFraction": 0.0985,
+      "topMarginFraction": 0.1851,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06431",
+      "dutchName": "Biakdwerghoningeter",
+      "scientificName": "Myzomela rubrobrunnea",
+      "role": "primary",
+      "file": "birdnet-v3-BN06431-primary.png",
+      "sha256": "04e5002fa1d315e01a895ea479d71479b7cb9c99f0cd87d41e7b2e735ea87f85",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        121,
+        237,
+        1162,
+        1044
+      ],
+      "rightMarginFraction": 0.0734,
+      "topMarginFraction": 0.189,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06431",
+      "dutchName": "Biakdwerghoningeter",
+      "scientificName": "Myzomela rubrobrunnea",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06431-dynamic.png",
+      "sha256": "8007c1df0def1b01593a602cfebf08dd9587751d2ae1799e9ec7b7931ccfa106",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        87,
+        293,
+        989,
+        1302
+      ],
+      "rightMarginFraction": 0.0342,
+      "topMarginFraction": 0.1908,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06914",
+      "dutchName": "Biakdwergooruil",
+      "scientificName": "Otus beccarii",
+      "role": "primary",
+      "file": "birdnet-v3-BN06914-primary.png",
+      "sha256": "0b75376d9ca8355d3d1e6992b110375ba1315ec7b03e1ff5ccd364691e34f119",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        277,
+        74,
+        898,
+        1165
+      ],
+      "rightMarginFraction": 0.2839,
+      "topMarginFraction": 0.059,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06914",
+      "dutchName": "Biakdwergooruil",
+      "scientificName": "Otus beccarii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06914-dynamic.png",
+      "sha256": "7652f59c4326411643849506e45ee1e141b21621f547b725907416ebe0f3cee4",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        138,
+        67,
+        857,
+        1456
+      ],
+      "rightMarginFraction": 0.1631,
+      "topMarginFraction": 0.0436,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07000",
+      "dutchName": "Biakfluiter",
+      "scientificName": "Pachycephala melanorhyncha",
+      "role": "primary",
+      "file": "birdnet-v3-BN07000-primary.png",
+      "sha256": "27110797eb773cc6859c9a978d33b66f48b80b6f77faaa438a085604cf64f187",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        82,
+        163,
+        1129,
+        1108
+      ],
+      "rightMarginFraction": 0.0997,
+      "topMarginFraction": 0.13,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07000",
+      "dutchName": "Biakfluiter",
+      "scientificName": "Pachycephala melanorhyncha",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07000-dynamic.png",
+      "sha256": "128261b6c1d872b75399e2c73a2daaa126db1080fc41e5533ecdaf20871d9d84",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        63,
+        260,
+        952,
+        1390
+      ],
+      "rightMarginFraction": 0.0703,
+      "topMarginFraction": 0.1693,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04197",
+      "dutchName": "Biakmangrovezanger",
+      "scientificName": "Gerygone hypoxantha",
+      "role": "primary",
+      "file": "birdnet-v3-BN04197-primary.png",
+      "sha256": "f8a51f511ff011b1a3928a237f89152305a1becfa7fd81fbb01024bcd932d6bc",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        63,
+        257,
+        1167,
+        1054
+      ],
+      "rightMarginFraction": 0.0694,
+      "topMarginFraction": 0.2049,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04197",
+      "dutchName": "Biakmangrovezanger",
+      "scientificName": "Gerygone hypoxantha",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04197-dynamic.png",
+      "sha256": "ae3834b52f1554305e1db3ef345d166c44fbb10480dc92278bb082adb9ed4abb",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        64,
+        367,
+        908,
+        1311
+      ],
+      "rightMarginFraction": 0.1133,
+      "topMarginFraction": 0.2389,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07805",
+      "dutchName": "Biakpitta",
+      "scientificName": "Pitta rosenbergii",
+      "role": "primary",
+      "file": "birdnet-v3-BN07805-primary.png",
+      "sha256": "3df3b81864d0306911da8520c918e64b1612ffe28ecb83f78a83dfd6bb5e9147",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        157,
+        125,
+        1063,
+        1176
+      ],
+      "rightMarginFraction": 0.1523,
+      "topMarginFraction": 0.0997,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07805",
+      "dutchName": "Biakpitta",
+      "scientificName": "Pitta rosenbergii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07805-dynamic.png",
+      "sha256": "2acd446f112e51cef86a0113a8be5474908a23fad92c2ec5733d5d0a9ccaf159",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        98,
+        173,
+        927,
+        1287
+      ],
+      "rightMarginFraction": 0.1904,
+      "topMarginFraction": 0.1259,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
