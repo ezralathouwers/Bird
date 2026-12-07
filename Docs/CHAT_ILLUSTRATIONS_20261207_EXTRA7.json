@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN08643",
+      "birdnetID": "BN08643",
+      "scientificName": "Pygochelidon cyanoleuca",
+      "dutchName": "Blauw-witte zwaluw",
+      "englishName": "Blue-and-white Swallow",
+      "family": "Hirundinidae",
+      "familyEnglish": "Swallows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-DFFD116E",
+      "ebirdCode": "bawswa1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7254,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-and-white.swallow.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10189",
+      "birdnetID": "BN10189",
+      "scientificName": "Todiramphus nigrocyaneus",
+      "dutchName": "Blauw-zwarte ijsvogel",
+      "englishName": "Blue-black Kingfisher",
+      "family": "Alcedinidae",
+      "familyEnglish": "Kingfishers",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-67C46F57",
+      "ebirdCode": "blbkin3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10903,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-black.kingfisher.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08233",
+      "birdnetID": "BN08233",
+      "scientificName": "Psalidoprocne pristoptera",
+      "dutchName": "Blauw-zwarte kamzwaluw",
+      "englishName": "Black Saw-wing",
+      "family": "Hirundinidae",
+      "familyEnglish": "Swallows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-4AC57370",
+      "ebirdCode": "blksaw1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8988,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/black.saw-wing.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09912",
+      "birdnetID": "BN09912",
+      "scientificName": "Tangara vassorii",
+      "dutchName": "Blauw-zwarte tangare",
+      "englishName": "Blue-and-black Tanager",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-26BE0F1E",
+      "ebirdCode": "babtan1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10609,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-and-black.tanager.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09049",
+      "birdnetID": "BN09049",
+      "scientificName": "Saucerottia hoffmanni",
+      "dutchName": "Blauwaarsamazilia",
+      "englishName": "Blue-vented Hummingbird",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-0595E528",
+      "ebirdCode": "buvhum1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9786,
+      "referenceURLs": [
+        "https://ebird.org/species/buvhum1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00354",
+      "birdnetID": "BN00354",
+      "scientificName": "Amazona festiva",
+      "dutchName": "Blauwbaardamazone",
+      "englishName": "Festive Amazon",
+      "family": "Psittacidae",
+      "familyEnglish": "African and New World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-428D51E8",
+      "ebirdCode": "fespar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 403,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/festive.amazon.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06687",
+      "birdnetID": "BN06687",
+      "scientificName": "Nyctyornis athertoni",
+      "dutchName": "Blauwbaardbijeneter",
+      "englishName": "Blue-bearded Bee-eater",
+      "family": "Meropidae",
+      "familyEnglish": "Bee-eaters",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-5C15B5FC",
+      "ebirdCode": "bbbeat1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7298,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-bearded.bee-eater.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02016",
+      "birdnetID": "BN02016",
+      "scientificName": "Chloropsis cyanopogon",
+      "dutchName": "Blauwbaardbladvogel",
+      "englishName": "Lesser Green Leafbird",
+      "family": "Chloropseidae",
+      "familyEnglish": "Leafbirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-3EB2B90E",
+      "ebirdCode": "leglea1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2279,
+      "referenceURLs": [
+        "https://ebird.org/species/leglea1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06965",
+      "birdnetID": "BN06965",
+      "scientificName": "Oxypogon cyanolaemus",
+      "dutchName": "Blauwbaardhelmkolibrie",
+      "englishName": "Blue-bearded Helmetcrest",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-2B7764F8",
+      "ebirdCode": "bubhel1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7658,
+      "referenceURLs": [
+        "https://ebird.org/species/bubhel1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09903",
+      "birdnetID": "BN09903",
+      "scientificName": "Tangara johannae",
+      "dutchName": "Blauwbaardtangare",
+      "englishName": "Blue-whiskered Tanager",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-FB061C9B",
+      "ebirdCode": "blwtan1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10601,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-whiskered.tanager.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN08643",
+      "Blauw-witte zwaluw, Pygochelidon cyanoleuca, adult Blue-and-white Swallow. Small compact swallow, glossy dark cobalt BLUE crown nape back and rump, dark brown-black long pointed wings FOLDED naturally at both flanks, WHITE throat breast belly and flanks, sharply BLACK undertail coverts contrasting with white belly. Short notched dark tail, tiny BLACK triangular bill, dark eye and tiny black feet. No long barn-swallow streamers, no red forehead.",
+      "Perched quietly on a short bare slender twig, both wings fully folded at the SIDES of body, tips neat behind tail base, whole bird complete",
+      "https://www.oiseaux.net/birds/blue-and-white.swallow.html"
+    ],
+    [
+      "BN10189",
+      "Blauw-zwarte ijsvogel, Todiramphus nigrocyaneus, adult MALE nominate Blue-black Kingfisher, dark-bellied form. Vivid cobalt BLUE crown rump tail and folded wing shoulder panels, BLACK face nape mantle breast and belly, bright WHITE throat patch, small white crescent on neck sides. Dark blue folded flight feathers, strong long BLACK dagger bill, dark iris and reddish dark feet. Dark belly explicitly, no entirely white belly of female and no orange azure-kingfisher body.",
+      "Perched on a short mossy mangrove branch with one small leaf, both wings folded and entire tail visible",
+      "https://www.oiseaux.net/birds/blue-black.kingfisher.html"
+    ],
+    [
+      "BN08233",
+      "Blauw-zwarte kamzwaluw, Psalidoprocne pristoptera, adult Black Saw-wing. Small slim swallow entirely BLACK with subtle blue-green glossy sheen on head back and naturally folded wings, dark sooty black throat breast belly and undertail, relatively long deeply FORKED black tail with slender outer feathers. Tiny black triangular bill, dark eyes and small dark feet. No white belly, no white forehead, no third wing.",
+      "Perched quietly side-on on a short dead woodland twig, both long wings entirely FOLDED at the lateral SIDES, whole long forked tail visible",
+      "https://www.oiseaux.net/birds/black.saw-wing.html"
+    ],
+    [
+      "BN09912",
+      "Blauw-zwarte tangare, Tangara vassorii, adult Blue-and-black Tanager. Small compact tanager predominantly vivid AZURE BLUE crown head mantle back breast belly rump and tail edges. Small restricted BLACK mask around eye and lores, BLACK folded wings marked by a single bright BLUE wingbar and blue fine feather edges, dark tail. Short stout BLACK conical bill and blackish grey legs, dark iris. No hooked flowerpiercer bill, no yellow rump, no broad black throat bib.",
+      "Perched on a short high Andean cloud forest twig with two small leaves and a tiny berry, both wings folded",
+      "https://www.oiseaux.net/birds/blue-and-black.tanager.html"
+    ],
+    [
+      "BN09049",
+      "Blauwaarsamazilia, Saucerottia hoffmanni, adult Blue-vented Hummingbird. Fairly small dark hummingbird, shimmering EMERALD GREEN crown neck throat breast and belly, bronze COPPER rump and lower back, dark BLUE vent and blue-black tail. Dark brown naturally folded narrow wings WITHOUT rufous patch. Straight medium-length bill dark above and reddish at lower base with black tip, dark eyes and tiny grey-black feet. No white belly and no cinnamon belly, both wings folded.",
+      "Perched quietly on a short delicate twig beside two small tubular flowers, whole short dark blue tail visible and both wings closed",
+      "https://ebird.org/species/buvhum1"
+    ],
+    [
+      "BN00354",
+      "Blauwbaardamazone, Amazona festiva, adult nominate Festive Amazon. Medium chunky GREEN amazon parrot, thin RED forehead band above bill, BLUE forecrown and subtle blue cheeks and chin, green neck breast belly and back with delicate darker feather edging. Bright RED rump, green short rounded tail with blue edges, green folded wings with dark blue flight feather edges but NO orange shoulder patch. Black curved bill, orange-brown iris, grey zygodactyl feet. No broad blue forehead of Blue-cheeked Amazon, no yellow crown.",
+      "Perched on a short sturdy flooded-forest branch with two small leaves and one small fruit, both wings folded and whole tail visible",
+      "https://www.oiseaux.net/birds/festive.amazon.html"
+    ],
+    [
+      "BN06687",
+      "Blauwbaardbijeneter, Nyctyornis athertoni, adult Blue-bearded Bee-eater. Large stocky bee-eater, green crown nape back and naturally folded wings and long broad tail. Pale bluish-green forehead and cheeks, long vivid TURQUOISE BLUE beard streak down center of throat to upper breast. Dull yellow buff belly heavily streaked narrow green, no black throat band. Very long heavy gently downcurved dark horn BLACK bill, pale reddish brown iris, short grey brown feet. No long thin central tail streamers.",
+      "Perched side-on on a short forest branch with two small leaves, whole broad tail visible and wings both folded",
+      "https://www.oiseaux.net/birds/blue-bearded.bee-eater.html"
+    ],
+    [
+      "BN02016",
+      "Blauwbaardbladvogel, Chloropsis cyanopogon, adult MALE Lesser Green Leafbird. Small slender entirely bright leaf GREEN crown mantle back belly naturally folded wings and tail, a SMALL BLACK facial mask and throat bib with a narrow vivid BLUE moustachial stripe inside lower cheek. Very slight yellow forecrown fringe, no broad yellow collar, no blue wing panel or shoulder, wings plain green. Slender gently downcurved BLACK bill, dark eye and grey-blue legs. Smaller black mask than Greater Green Leafbird.",
+      "Perched on a short leafy tropical twig with two leaves and one tiny fruit, both wings closed and whole tail visible",
+      "https://ebird.org/species/leglea1"
+    ],
+    [
+      "BN06965",
+      "Blauwbaardhelmkolibrie, Oxypogon cyanolaemus, adult MALE Blue-bearded Helmetcrest from Santa Marta paramo. Small hummingbird with shaggy upright BLACK AND WHITE crest, black face bordered behind by a broad WHITE neck collar. Distinct narrow elongated beard of iridescent BLUE and GREEN throat feathers, brownish olive back, grey-buff underparts with pale fine streaks, dark brown naturally FOLDED wings. Dark tail with conspicuous white outer feather sections, very SHORT straight BLACK bill and tiny black feet. No long swordbill, no rainbow body. Both wings completely closed.",
+      "Perched on a short paramo shrub stem beside one small tubular flower, upright crest and blue-green beard fully visible, complete tail and generous clear top margin",
+      "https://ebird.org/species/bubhel1"
+    ],
+    [
+      "BN09903",
+      "Blauwbaardtangare, Tangara johannae, adult male Blue-whiskered Tanager. Small brilliant EMERALD GREEN tanager, green crown back nape belly and rump with delicate darker scale edges on mantle, BLACK face and throat BIB, narrow short bright BLUE moustachial stripes marking cheeks beside black throat. Black naturally folded wings edged bright green, dark green-black tail, short stout BLACK bill, dark iris and dark grey feet. No all-blue body, no red cap, black bib and BLUE whiskers are diagnostic.",
+      "Perched on a short Choco rainforest fruiting twig with two small leaves and a single berry, both wings folded and entire tail visible",
+      "https://www.oiseaux.net/birds/blue-whiskered.tanager.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN08643",
+      "dutchName": "Blauw-witte zwaluw",
+      "scientificName": "Pygochelidon cyanoleuca",
+      "role": "primary",
+      "file": "birdnet-v3-BN08643-primary.png",
+      "sha256": "24026f8d2b932227b82f0cc8d21d65cb2377be0ccf768ad9cd9a21b3153a2122",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        95,
+        238,
+        1138,
+        1036
+      ],
+      "rightMarginFraction": 0.0925,
+      "topMarginFraction": 0.1898,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08643",
+      "dutchName": "Blauw-witte zwaluw",
+      "scientificName": "Pygochelidon cyanoleuca",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08643-dynamic.png",
+      "sha256": "4d60e4fb7057bb35b9c0aa8634d8a55113f4282f13c4802f2f1e425cfc67b3eb",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        90,
+        319,
+        903,
+        1387
+      ],
+      "rightMarginFraction": 0.1182,
+      "topMarginFraction": 0.2077,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10189",
+      "dutchName": "Blauw-zwarte ijsvogel",
+      "scientificName": "Todiramphus nigrocyaneus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10189-primary.png",
+      "sha256": "7c69b477f7270841f9c3b7da5422155ce0c6940435a38ab5fd79f572bd76abc5",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        106,
+        199,
+        1147,
+        1091
+      ],
+      "rightMarginFraction": 0.0853,
+      "topMarginFraction": 0.1587,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10189",
+      "dutchName": "Blauw-zwarte ijsvogel",
+      "scientificName": "Todiramphus nigrocyaneus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10189-dynamic.png",
+      "sha256": "8cf60b24574c69e7b07de8d7b90942d95d7880f8193e4d94a9c1eec5e98c773d",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        78,
+        295,
+        921,
+        1394
+      ],
+      "rightMarginFraction": 0.1006,
+      "topMarginFraction": 0.1921,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08233",
+      "dutchName": "Blauw-zwarte kamzwaluw",
+      "scientificName": "Psalidoprocne pristoptera",
+      "role": "primary",
+      "file": "birdnet-v3-BN08233-primary.png",
+      "sha256": "c6fae52a8643170e7be112b6fd84d0c8c466c442b36c316d9676e814f42027ac",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        50,
+        302,
+        1218,
+        1043
+      ],
+      "rightMarginFraction": 0.0287,
+      "topMarginFraction": 0.2408,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08233",
+      "dutchName": "Blauw-zwarte kamzwaluw",
+      "scientificName": "Psalidoprocne pristoptera",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08233-dynamic.png",
+      "sha256": "917fb90f3d346e4d66efc1477ec773480df7e3682eafa88834318fe016ab734d",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        73,
+        297,
+        875,
+        1411
+      ],
+      "rightMarginFraction": 0.1455,
+      "topMarginFraction": 0.1934,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09912",
+      "dutchName": "Blauw-zwarte tangare",
+      "scientificName": "Tangara vassorii",
+      "role": "primary",
+      "file": "birdnet-v3-BN09912-primary.png",
+      "sha256": "be471f3edaa0e30c63b5ae58a95d121e52058e8f60d530e75897804645a1a242",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        87,
+        239,
+        1121,
+        1067
+      ],
+      "rightMarginFraction": 0.1061,
+      "topMarginFraction": 0.1906,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09912",
+      "dutchName": "Blauw-zwarte tangare",
+      "scientificName": "Tangara vassorii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09912-dynamic.png",
+      "sha256": "772219b68745983a6e894899ccb08ccf195385149ea4fb1d244e14e6fb29c18d",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        61,
+        276,
+        989,
+        1358
+      ],
+      "rightMarginFraction": 0.0342,
+      "topMarginFraction": 0.1797,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09049",
+      "dutchName": "Blauwaarsamazilia",
+      "scientificName": "Saucerottia hoffmanni",
+      "role": "primary",
+      "file": "birdnet-v3-BN09049-primary.png",
+      "sha256": "87bb255f6d5fe87d079a0188cb17f9a19495733f581feb7b562e3cb17e836f4c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        182,
+        210,
+        1154,
+        1084
+      ],
+      "rightMarginFraction": 0.0797,
+      "topMarginFraction": 0.1675,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09049",
+      "dutchName": "Blauwaarsamazilia",
+      "scientificName": "Saucerottia hoffmanni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09049-dynamic.png",
+      "sha256": "566963cb3773b8bfb9438fc0a93880ab5c5f66c9ecbbe49acb1652484dbc3f9e",
+      "width": 1195,
+      "height": 1316,
+      "alphaBoundsAt8": [
+        82,
+        214,
+        1037,
+        1233
+      ],
+      "rightMarginFraction": 0.1322,
+      "topMarginFraction": 0.1626,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00354",
+      "dutchName": "Blauwbaardamazone",
+      "scientificName": "Amazona festiva",
+      "role": "primary",
+      "file": "birdnet-v3-BN00354-primary.png",
+      "sha256": "d1e13a514caec73adc507f6c8ad5423020f4703232b6ffa16c818a4e602864a5",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        118,
+        127,
+        1073,
+        1112
+      ],
+      "rightMarginFraction": 0.1443,
+      "topMarginFraction": 0.1013,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00354",
+      "dutchName": "Blauwbaardamazone",
+      "scientificName": "Amazona festiva",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00354-dynamic.png",
+      "sha256": "49e48bbac4deb8f912d52b614f15db7739798a87399a30aff594e4fd0c626551",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        131,
+        148,
+        984,
+        1297
+      ],
+      "rightMarginFraction": 0.0939,
+      "topMarginFraction": 0.1022,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06687",
+      "dutchName": "Blauwbaardbijeneter",
+      "scientificName": "Nyctyornis athertoni",
+      "role": "primary",
+      "file": "birdnet-v3-BN06687-primary.png",
+      "sha256": "980743056fa24815d8ae09187ea0dc01f36bab3a9b8cb3baec2e66af0a87ca66",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        169,
+        122,
+        1147,
+        1176
+      ],
+      "rightMarginFraction": 0.0853,
+      "topMarginFraction": 0.0973,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06687",
+      "dutchName": "Blauwbaardbijeneter",
+      "scientificName": "Nyctyornis athertoni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06687-dynamic.png",
+      "sha256": "70ddba3a0d1002b0c99ada9d3558ac84a9ed90a23812b224d6fa82a745be07c4",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        124,
+        129,
+        899,
+        1448
+      ],
+      "rightMarginFraction": 0.1221,
+      "topMarginFraction": 0.084,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02016",
+      "dutchName": "Blauwbaardbladvogel",
+      "scientificName": "Chloropsis cyanopogon",
+      "role": "primary",
+      "file": "birdnet-v3-BN02016-primary.png",
+      "sha256": "d3b86c008abdc984ebac7a57d323684d5345f5fe1eb123e0c3109f54c01fb5fb",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        127,
+        201,
+        1147,
+        1069
+      ],
+      "rightMarginFraction": 0.0853,
+      "topMarginFraction": 0.1603,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02016",
+      "dutchName": "Blauwbaardbladvogel",
+      "scientificName": "Chloropsis cyanopogon",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02016-dynamic.png",
+      "sha256": "c1c9def68a0e38a38a973b61dd32266421f55fcf687189fc35f0adcf2595260c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        80,
+        280,
+        961,
+        1407
+      ],
+      "rightMarginFraction": 0.0615,
+      "topMarginFraction": 0.1823,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06965",
+      "dutchName": "Blauwbaardhelmkolibrie",
+      "scientificName": "Oxypogon cyanolaemus",
+      "role": "primary",
+      "file": "birdnet-v3-BN06965-primary.png",
+      "sha256": "d9940559a8ea777fe963a99bec41d75b6090cb9776b70cc2d2140b756a76bc85",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        108,
+        78,
+        1020,
+        1142
+      ],
+      "rightMarginFraction": 0.1866,
+      "topMarginFraction": 0.0622,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06965",
+      "dutchName": "Blauwbaardhelmkolibrie",
+      "scientificName": "Oxypogon cyanolaemus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06965-dynamic.png",
+      "sha256": "07df140b4275bfa673bb5509192d48043bd7dd92b8ee73382881580b95080630",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        44,
+        134,
+        945,
+        1507
+      ],
+      "rightMarginFraction": 0.0771,
+      "topMarginFraction": 0.0872,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09903",
+      "dutchName": "Blauwbaardtangare",
+      "scientificName": "Tangara johannae",
+      "role": "primary",
+      "file": "birdnet-v3-BN09903-primary.png",
+      "sha256": "fd694c247c9510deddaf352a6da14d9173bba9106aaac550a21c378404c72b81",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        51,
+        232,
+        1196,
+        1053
+      ],
+      "rightMarginFraction": 0.0463,
+      "topMarginFraction": 0.185,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09903",
+      "dutchName": "Blauwbaardtangare",
+      "scientificName": "Tangara johannae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09903-dynamic.png",
+      "sha256": "ed36bad4c8a37e3600a27fbe9414528377f832ab4b2da7fa587bbb983b28da5f",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        70,
+        319,
+        946,
+        1316
+      ],
+      "rightMarginFraction": 0.0762,
+      "topMarginFraction": 0.2077,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
