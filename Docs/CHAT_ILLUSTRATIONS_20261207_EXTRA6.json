@@ -1,0 +1,706 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN01386",
+      "birdnetID": "BN01386",
+      "scientificName": "Calandrella blanfordi",
+      "dutchName": "Blanfordleeuwerik",
+      "englishName": "Blanford's Lark",
+      "family": "Alaudidae",
+      "familyEnglish": "Larks",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-7F3B3206",
+      "ebirdCode": "blalar2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1630,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blanford.s.lark.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00233",
+      "birdnetID": "BN00233",
+      "scientificName": "Agraphospiza rubescens",
+      "dutchName": "Blanfordroodmus",
+      "englishName": "Blanford's Rosefinch",
+      "family": "Fringillidae",
+      "familyEnglish": "Finches, Euphonias, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-A8EC7456",
+      "ebirdCode": "blaros1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 246,
+      "referenceURLs": [
+        "https://ebird.org/species/blaros1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08651",
+      "birdnetID": "BN08651",
+      "scientificName": "Pyrgilauda blanfordi",
+      "dutchName": "Blanfordsneeuwvink",
+      "englishName": "Blanford's Snowfinch",
+      "family": "Passeridae",
+      "familyEnglish": "Snowfinches and Old World Sparrows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-5DE8CA02",
+      "ebirdCode": "blasno1",
+      "aliases": [
+        "Montifringilla blanfordi"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6719,
+      "referenceURLs": [
+        "https://ebird.org/species/blasno1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03090",
+      "birdnetID": "BN03090",
+      "scientificName": "Dendragapus obscurus",
+      "dutchName": "Blauw sneeuwhoen",
+      "englishName": "Dusky Grouse",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-A55D83A9",
+      "ebirdCode": "dusgro",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3404,
+      "referenceURLs": [
+        "https://ebird.org/species/dusgro"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00752",
+      "birdnetID": "BN00752",
+      "scientificName": "Ara ararauna",
+      "dutchName": "Blauw-gele ara",
+      "englishName": "Blue-and-yellow Macaw",
+      "family": "Psittacidae",
+      "familyEnglish": "African and New World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-18AEC353",
+      "ebirdCode": "baymac",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 860,
+      "referenceURLs": [
+        "https://ebird.org/species/baymac"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08792",
+      "birdnetID": "BN08792",
+      "scientificName": "Rauenia bonariensis",
+      "dutchName": "Blauw-gele tangare",
+      "englishName": "Blue-and-yellow Tanager",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-A27159CD",
+      "ebirdCode": "baytan3",
+      "aliases": [
+        "Pipraeidea bonariensis|Thraupis bonariensis"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9522,
+      "referenceURLs": [
+        "https://ebird.org/species/baytan3"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01095",
+      "birdnetID": "BN01095",
+      "scientificName": "Bangsia arcaei",
+      "dutchName": "Blauw-gouden tangare",
+      "englishName": "Blue-and-gold Tanager",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B005C25F",
+      "ebirdCode": "bagtan1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1249,
+      "referenceURLs": [
+        "https://ebird.org/species/bagtan1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01627",
+      "birdnetID": "BN01627",
+      "scientificName": "Caridonax fulgidus",
+      "dutchName": "Blauw-witte ijsvogel",
+      "englishName": "White-rumped Kingfisher",
+      "family": "Alcedinidae",
+      "familyEnglish": "Kingfishers",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-E96B0BA9",
+      "ebirdCode": "whrkin1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1888,
+      "referenceURLs": [
+        "https://ebird.org/species/whrkin1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05822",
+      "birdnetID": "BN05822",
+      "scientificName": "Melanotis hypoleucus",
+      "dutchName": "Blauw-witte spotlijster",
+      "englishName": "Blue-and-white Mockingbird",
+      "family": "Mimidae",
+      "familyEnglish": "Mockingbirds and Thrashers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-67BFEEF0",
+      "ebirdCode": "bawmoc1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6418,
+      "referenceURLs": [
+        "https://ebird.org/species/bawmoc1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02963",
+      "birdnetID": "BN02963",
+      "scientificName": "Cyanoptila cyanomelana",
+      "dutchName": "Blauw-witte vliegenvanger",
+      "englishName": "Blue-and-white Flycatcher",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B7679B3F",
+      "ebirdCode": "bawfly2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3257,
+      "referenceURLs": [
+        "https://ebird.org/species/bawfly2"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN01386",
+      "Blanfordleeuwerik, Calandrella blanfordi, adult highland Blanford's Lark. Medium long-tailed lark, distinctive RUFous RED cap, pale buff eyebrow, dark loral/eye stripe and small dark patch at side of neck/upperbreast. Warm sandy brown back densely dark streaked, buff-white throat and belly, upper breast buff with small dark spots, brown folded wings edged cream and rufous, long brown tail with pale outer feathers. Stout pale horn bill with dark upper ridge, dark eye, pink-brown legs. No huge pointed crest.",
+      "Standing on a tiny complete dry stony grass tuft with two seed stems, both wings folded",
+      "https://www.oiseaux.net/birds/blanford.s.lark.html"
+    ],
+    [
+      "BN00233",
+      "Blanfordroodmus, Agraphospiza rubescens, adult MALE Blanford's Rosefinch. Medium plain raspberry PINK-RED finch, head neck throat breast back and rump pinkish crimson, darker dusky red-brown naturally folded wings and tail, lower belly and vent WHITE. Subtle dark lores and dark eye, no bold eyebrow, breast plain without heavy streaking. Short stout conical pale horn bill with dark upper ridge, pink grey legs. Not brown female, no yellow rump.",
+      "Perched on a short subalpine conifer twig with a few needles and one tiny cone, wings closed and whole tail visible",
+      "https://ebird.org/species/blaros1"
+    ],
+    [
+      "BN08651",
+      "Blanfordsneeuwvink, Pyrgilauda blanfordi, adult male Blanford's Snowfinch. Stocky small pale high plateau finch, pale grey-white head, BLACK crescent curving around the FRONT of face from forehead through lores around cheek, contrasting pale ORANGE-BUFF crescent curving behind cheek toward nape. White throat and belly with pale buff breast sides, sandy BROWN mantle finely dark streaked, dark folded wings with broad WHITE panels, brown-black tail with white outer feathers. Stout short BLACK conical bill and blackish legs, dark eyes. No yellow bill.",
+      "Standing on a tiny complete dry Tibetan plateau stone beside two short grass blades, wings closed, whole bird visible",
+      "https://ebird.org/species/blasno1"
+    ],
+    [
+      "BN03090",
+      "Blauw sneeuwhoen, Dendragapus obscurus, adult MALE Dusky Grouse in calm nondisplay posture. Large stocky forest grouse with dark slate GREY head neck breast and belly, finely mottled brown-grey back and naturally folded wings, relatively LONG rounded dark tail with a subtle light grey terminal edge. Small yellow-orange eyebrow comb above brown eye, short curved dark horn bill, feathered grey legs and pale grey toes. Neck feathers relaxed, no exposed inflated purple throat sacs and no fanned tail. Not blue snowcock, no white ptarmigan plumage.",
+      "Standing on a small complete conifer forest mossy stone with one short pine sprig, wings both folded and long tail resting naturally",
+      "https://ebird.org/species/dusgro"
+    ],
+    [
+      "BN00752",
+      "Blauw-gele ara, Ara ararauna, adult wild-type Blue-and-yellow Macaw. Huge long-tailed parrot, emerald green forehead grading to turquoise BLUE crown nape back and folded wings, golden YELLOW cheeks lower neck chest belly and undertail, BLACK throat bib below bill. Large bare WHITE facial patch with neat very fine BLACK feather lines around pale yellow iris. Huge strongly hooked BLACK bill and grey zygodactyl feet. Extremely long graduated blue upper tail with golden undersides, all feather tips visible. Both wings completely folded.",
+      "Perched upright on a short sturdy tropical branch with two small leaves, complete long blue-gold tail hangs freely with generous bottom margin",
+      "https://ebird.org/species/baymac"
+    ],
+    [
+      "BN08792",
+      "Blauw-gele tangare, Rauenia bonariensis, adult MALE EASTERN nominate Blue-and-yellow Tanager. Bright BLUE head cheeks and upper throat, dark lores and eye mask, BLACK mantle back and folded wings with blue feather edges, vivid YELLOW-orange breast and belly and bright yellow rump, long blue-black tail. Short stout dark grey bill, dark eye and grey legs. Choose eastern lowland form with BLACK back, not Andean green-backed form.",
+      "Perched on a short lightly wooded scrub twig with two small leaves and one seedhead, wings naturally folded",
+      "https://ebird.org/species/baytan3"
+    ],
+    [
+      "BN01095",
+      "Blauw-gouden tangare, Bangsia arcaei, adult Blue-and-gold Tanager. Chunky stout-billed short-tailed tanager, deep dark SLATE BLUE head crown throat back folded wings and short tail, rich GOLDEN YELLOW breast belly and flanks contrasting sharply with dark blue throat, red iris, large stout black bill and dark grey legs. No blue-and-yellow macaw pattern, no yellow crown, no white wingbars.",
+      "Perched on a short humid forest fruiting twig with two small leaves and one berry, both wings folded and entire short tail visible",
+      "https://ebird.org/species/bagtan1"
+    ],
+    [
+      "BN01627",
+      "Blauw-witte ijsvogel, Caridonax fulgidus, adult White-rumped Kingfisher. Large distinctive forest kingfisher, entire crown head cheeks nape back and naturally folded wings deep dark glossy PURPLISH BLUE, sharply WHITE rump and WHITE throat chest belly and vent. Large vivid ORANGE-RED heavy straight bill, orange-red iris and orange feet. Short dark purplish tail. No blue-green chest band, no orange belly, no white neck collar.",
+      "Perched on a short mossy forest branch with one small leaf, both wings folded and whole tail visible",
+      "https://ebird.org/species/whrkin1"
+    ],
+    [
+      "BN05822",
+      "Blauw-witte spotlijster, Melanotis hypoleucus, adult Blue-and-white Mockingbird. Fairly large long-tailed songbird, denim slate BLUE crown nape back naturally folded wings and long rounded tail, small BLACK mask around eye and lores, clean WHITE throat breast belly and undertail. Rather long gently downcurved dark bill, reddish brown iris and black legs. No wingbars, no yellow belly, no grey catbird cap.",
+      "Standing on a tiny complete mossy root beside one small woodland leaf, both wings folded and long tail fully visible",
+      "https://ebird.org/species/bawmoc1"
+    ],
+    [
+      "BN02963",
+      "Blauw-witte vliegenvanger, Cyanoptila cyanomelana, adult MALE Blue-and-white Flycatcher. Royal cobalt BLUE crown nape back rump and folded wing coverts, BLACK face lores throat and entire upper BREAST, clean WHITE lower breast belly and undertail, dark blue-black flight feathers and tail. Fine small BLACK bill, dark eye, thin black legs. Black breast patch distinct and essential, not Zappey's Flycatcher, no orange underparts.",
+      "Perched alert on a slender short shaded woodland twig with two small leaves, both wings naturally folded, full tail visible",
+      "https://ebird.org/species/bawfly2"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN01386",
+      "dutchName": "Blanfordleeuwerik",
+      "scientificName": "Calandrella blanfordi",
+      "role": "primary",
+      "file": "birdnet-v3-BN01386-primary.png",
+      "sha256": "b70246c9d78f7bb1c140cf0abf1874072dd9c5ca650be350b61563a85fedcc5d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        94,
+        178,
+        1177,
+        1099
+      ],
+      "rightMarginFraction": 0.0614,
+      "topMarginFraction": 0.1419,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01386",
+      "dutchName": "Blanfordleeuwerik",
+      "scientificName": "Calandrella blanfordi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01386-dynamic.png",
+      "sha256": "3957170a60eecbf55b96bff5731912d6d169f3fd47af082a7b1b28087de3130a",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        38,
+        211,
+        987,
+        1266
+      ],
+      "rightMarginFraction": 0.0912,
+      "topMarginFraction": 0.1457,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00233",
+      "dutchName": "Blanfordroodmus",
+      "scientificName": "Agraphospiza rubescens",
+      "role": "primary",
+      "file": "birdnet-v3-BN00233-primary.png",
+      "sha256": "2e80c2dda14dec8fbcb0b51dc1cf0782d7bbc3335c8072476a8a6f872f4299f3",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        79,
+        147,
+        1142,
+        1135
+      ],
+      "rightMarginFraction": 0.0893,
+      "topMarginFraction": 0.1172,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00233",
+      "dutchName": "Blanfordroodmus",
+      "scientificName": "Agraphospiza rubescens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00233-dynamic.png",
+      "sha256": "ebb48c4de33e5f82f340282d173efa44c95944b6ffd772cdf9a09659fc6386be",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        65,
+        309,
+        931,
+        1324
+      ],
+      "rightMarginFraction": 0.0908,
+      "topMarginFraction": 0.2012,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08651",
+      "dutchName": "Blanfordsneeuwvink",
+      "scientificName": "Pyrgilauda blanfordi",
+      "role": "primary",
+      "file": "birdnet-v3-BN08651-primary.png",
+      "sha256": "450615986aebb26d9c3f8fbe3fe5b6de8df5044040ecc5601922d2c4efd3d91b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        40,
+        159,
+        1177,
+        1108
+      ],
+      "rightMarginFraction": 0.0614,
+      "topMarginFraction": 0.1268,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08651",
+      "dutchName": "Blanfordsneeuwvink",
+      "scientificName": "Pyrgilauda blanfordi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08651-dynamic.png",
+      "sha256": "ef4d125abd7e5ed28e9a39fe7f4244e1146ecb5c481135b358a115301c83d09c",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        113,
+        238,
+        1031,
+        1194
+      ],
+      "rightMarginFraction": 0.1401,
+      "topMarginFraction": 0.1814,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03090",
+      "dutchName": "Blauw sneeuwhoen",
+      "scientificName": "Dendragapus obscurus",
+      "role": "primary",
+      "file": "birdnet-v3-BN03090-primary.png",
+      "sha256": "a4ee0a0f776d7f9cb90de8863f376593e1759da1b7843aa1ffb94dfb0fa721dc",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        79,
+        186,
+        1116,
+        1099
+      ],
+      "rightMarginFraction": 0.11,
+      "topMarginFraction": 0.1483,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03090",
+      "dutchName": "Blauw sneeuwhoen",
+      "scientificName": "Dendragapus obscurus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03090-dynamic.png",
+      "sha256": "a4c8d16ff17da40a2ac2d3f62f44a8da1eb34b7e6e17662c1b396126d402c811",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        92,
+        156,
+        1084,
+        1216
+      ],
+      "rightMarginFraction": 0.0959,
+      "topMarginFraction": 0.1189,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00752",
+      "dutchName": "Blauw-gele ara",
+      "scientificName": "Ara ararauna",
+      "role": "primary",
+      "file": "birdnet-v3-BN00752-primary.png",
+      "sha256": "92abf8bab1ec2c9c5841850525b66e2bc4352647542e1e581ccc0dd063b74757",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        39,
+        158,
+        1177,
+        1182
+      ],
+      "rightMarginFraction": 0.0614,
+      "topMarginFraction": 0.126,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00752",
+      "dutchName": "Blauw-gele ara",
+      "scientificName": "Ara ararauna",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00752-dynamic.png",
+      "sha256": "83c9e39b51e12b416c286fb54ffda569cfd4d4a9c44b18fdadaf268fb6eb5afc",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        207,
+        101,
+        844,
+        1498
+      ],
+      "rightMarginFraction": 0.1758,
+      "topMarginFraction": 0.0658,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08792",
+      "dutchName": "Blauw-gele tangare",
+      "scientificName": "Rauenia bonariensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN08792-primary.png",
+      "sha256": "b2352b8169538aeac64e866dc9eefae4187f66aefe9904c039d7410eb0739e81",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        82,
+        253,
+        1150,
+        1041
+      ],
+      "rightMarginFraction": 0.0829,
+      "topMarginFraction": 0.2018,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08792",
+      "dutchName": "Blauw-gele tangare",
+      "scientificName": "Rauenia bonariensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08792-dynamic.png",
+      "sha256": "81c9c6c8680b22b837236cc19ae121f2bb414b94627052b92d033ca2f28a45e2",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        64,
+        364,
+        908,
+        1343
+      ],
+      "rightMarginFraction": 0.1133,
+      "topMarginFraction": 0.237,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01095",
+      "dutchName": "Blauw-gouden tangare",
+      "scientificName": "Bangsia arcaei",
+      "role": "primary",
+      "file": "birdnet-v3-BN01095-primary.png",
+      "sha256": "924458000ff3c04d5f1262a097b9d316decbb05c3145eeda3de88e705293a652",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        89,
+        119,
+        1161,
+        1178
+      ],
+      "rightMarginFraction": 0.0742,
+      "topMarginFraction": 0.0949,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01095",
+      "dutchName": "Blauw-gouden tangare",
+      "scientificName": "Bangsia arcaei",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01095-dynamic.png",
+      "sha256": "c8c8bc214c91c6a7f321a84b3f6fdb07f54f32c953820c1038962f875ee8806c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        67,
+        270,
+        958,
+        1305
+      ],
+      "rightMarginFraction": 0.0645,
+      "topMarginFraction": 0.1758,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01627",
+      "dutchName": "Blauw-witte ijsvogel",
+      "scientificName": "Caridonax fulgidus",
+      "role": "primary",
+      "file": "birdnet-v3-BN01627-primary.png",
+      "sha256": "bea1a97674641e2ef89681ffe5f42d548a8b97d1f4a8e241fa361334666b6288",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        95,
+        93,
+        1185,
+        1140
+      ],
+      "rightMarginFraction": 0.055,
+      "topMarginFraction": 0.0742,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01627",
+      "dutchName": "Blauw-witte ijsvogel",
+      "scientificName": "Caridonax fulgidus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01627-dynamic.png",
+      "sha256": "64d76ecfa37fa7369b16fe65009250b3ce069a331bb15db3bd35b9ecfbe98c58",
+      "width": 1132,
+      "height": 1390,
+      "alphaBoundsAt8": [
+        64,
+        309,
+        1023,
+        1342
+      ],
+      "rightMarginFraction": 0.0963,
+      "topMarginFraction": 0.2223,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05822",
+      "dutchName": "Blauw-witte spotlijster",
+      "scientificName": "Melanotis hypoleucus",
+      "role": "primary",
+      "file": "birdnet-v3-BN05822-primary.png",
+      "sha256": "7e83b19de6a4f13e0f8195d98aa9bb7369871804345e1408851d54519bda7ff2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        60,
+        239,
+        1182,
+        1088
+      ],
+      "rightMarginFraction": 0.0574,
+      "topMarginFraction": 0.1906,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05822",
+      "dutchName": "Blauw-witte spotlijster",
+      "scientificName": "Melanotis hypoleucus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05822-dynamic.png",
+      "sha256": "3f7aa6402d85015b3288f2d1db68b4a44ad252384c794ac3691e19fdf1a62315",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        53,
+        298,
+        930,
+        1302
+      ],
+      "rightMarginFraction": 0.0918,
+      "topMarginFraction": 0.194,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02963",
+      "dutchName": "Blauw-witte vliegenvanger",
+      "scientificName": "Cyanoptila cyanomelana",
+      "role": "primary",
+      "file": "birdnet-v3-BN02963-primary.png",
+      "sha256": "873dbe7e2e5ab23671f8a073a7aaaa2e3796778715921fa2d5305988d3e4378e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        113,
+        194,
+        1062,
+        1055
+      ],
+      "rightMarginFraction": 0.1531,
+      "topMarginFraction": 0.1547,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02963",
+      "dutchName": "Blauw-witte vliegenvanger",
+      "scientificName": "Cyanoptila cyanomelana",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02963-dynamic.png",
+      "sha256": "547c3d9e4dd0553942f224b44d5d51eb6e67ae20d1f201da24c09710542c77c0",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        84,
+        289,
+        929,
+        1349
+      ],
+      "rightMarginFraction": 0.0928,
+      "topMarginFraction": 0.1882,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
