@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN00036",
+      "birdnetID": "BN00036",
+      "scientificName": "Acridotheres burmannicus",
+      "dutchName": "Birmese maina",
+      "englishName": "Burmese Myna",
+      "family": "Sturnidae",
+      "familyEnglish": "Rhabdornises, Starlings, and Mynas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-A0FB9485",
+      "ebirdCode": "vibsta1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 65,
+      "referenceURLs": [
+        "https://ebird.org/species/vibsta1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10826",
+      "birdnetID": "BN10826",
+      "scientificName": "Yuhina humilis",
+      "dutchName": "Birmese meestimalia",
+      "englishName": "Burmese Yuhina",
+      "family": "Zosteropidae",
+      "familyEnglish": "White-eyes, Yuhinas, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-16E99455",
+      "ebirdCode": "buryuh1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://ebird.org/species/buryuh1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07279",
+      "birdnetID": "BN07279",
+      "scientificName": "Pericrocotus albifrons",
+      "dutchName": "Birmese menievogel",
+      "englishName": "Jerdon's Minivet",
+      "family": "Campephagidae",
+      "familyEnglish": "Cuckooshrikes",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B94D96D9",
+      "ebirdCode": "whbmin2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7958,
+      "referenceURLs": [
+        "https://ebird.org/species/whbmin2"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08133",
+      "birdnetID": "BN08133",
+      "scientificName": "Prinia cooki",
+      "dutchName": "Birmese prinia",
+      "englishName": "Burmese Prinia",
+      "family": "Cisticolidae",
+      "familyEnglish": "Cisticolas and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-DCC58CA1",
+      "ebirdCode": "brnpri2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8893,
+      "referenceURLs": [
+        "https://ebird.org/species/brnpri2"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07723",
+      "birdnetID": "BN07723",
+      "scientificName": "Picus viridanus",
+      "dutchName": "Birmese schubbuikspecht",
+      "englishName": "Streak-breasted Woodpecker",
+      "family": "Picidae",
+      "familyEnglish": "Woodpeckers",
+      "order": "Piciformes",
+      "avibaseID": "avibase-FDE08471",
+      "ebirdCode": "stbwoo3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8432,
+      "referenceURLs": [
+        "https://ebird.org/species/stbwoo3"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09635",
+      "birdnetID": "BN09635",
+      "scientificName": "Streptopelia xanthocycla",
+      "dutchName": "Birmese tortel",
+      "englishName": "Burmese Collared Dove",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-4B62C0C3",
+      "ebirdCode": "eurcod2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Burmese_collared_dove"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10950",
+      "birdnetID": "BN10950",
+      "scientificName": "Zosterops hypoxanthus",
+      "dutchName": "Bismarckbrilvogel",
+      "englishName": "Bismarck White-eye",
+      "family": "Zosteropidae",
+      "familyEnglish": "White-eyes, Yuhinas, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B1F46366",
+      "ebirdCode": "bhweye1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Bismarck_white-eye"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06984",
+      "birdnetID": "BN06984",
+      "scientificName": "Pachycephala citreogaster",
+      "dutchName": "Bismarckfluiter",
+      "englishName": "Bismarck Whistler",
+      "family": "Pachycephalidae",
+      "familyEnglish": "Whistlers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-13B1CB11",
+      "ebirdCode": "biswhi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7673,
+      "referenceURLs": [
+        "https://ebird.org/species/biswhi1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10911",
+      "birdnetID": "BN10911",
+      "scientificName": "Zoothera talaseae",
+      "dutchName": "Bismarckgoudlijster",
+      "englishName": "New Britain Thrush",
+      "family": "Turdidae",
+      "familyEnglish": "Thrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-10891EF5",
+      "ebirdCode": "nebthr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://ebird.org/species/nebthr1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03173",
+      "birdnetID": "BN03173",
+      "scientificName": "Dicaeum eximium",
+      "dutchName": "Bismarckhoningvogel",
+      "englishName": "Red-banded Flowerpecker",
+      "family": "Dicaeidae",
+      "familyEnglish": "Flowerpeckers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-5D552978",
+      "ebirdCode": "rebflo1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://ebird.org/species/rebflo1"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN00036",
+      "Birmese maina, Acridotheres burmannicus, adult Burmese Myna. Medium starling with pale cream-grey head and nape, THIN BLACK bandit eye mask, medium grey back, grey-pink or faint vinous chest and buff grey underparts. Dark grey folded wings with a distinct WHITE wing panel, pale grey rump, dark tail broadly tipped WHITE. Bicolored orange-red bill with black base/mark, dark iris and orange-yellow legs. No all-black head, no brown common-myna body, no large bare yellow eye patch.",
+      "Standing on a tiny complete grassy tuft beside one dry seed stem, alert side-on pose and wings folded",
+      "https://ebird.org/species/vibsta1"
+    ],
+    [
+      "BN10826",
+      "Birmese meestimalia, Yuhina humilis, adult Burmese Yuhina. Small plump crested songbird. Uniform grey-BROWN pointed bushy crest and brown ear coverts, broken delicate WHITE eyering, short BLACK moustache line beside throat, silvery pale grey nape collar. Whitish lightly fine-streaked throat and breast, plain grey flanks and pale grey-white belly. Plain brown folded wings and brown tail. Fine pointed dark horn bill, dark eye, orange pink legs. No warm rufous nape and no strongly contrasting black crest.",
+      "Perched on a short mountain-forest twig with two small leaves, slight natural upright crest and both wings folded",
+      "https://ebird.org/species/buryuh1"
+    ],
+    [
+      "BN07279",
+      "Birmese menievogel, Pericrocotus albifrons, adult MALE Jerdon's Minivet. Dainty long-tailed minivet, black crown and nape with broad WHITE forehead and eyebrow above dark eye, dark face, pure WHITE throat belly and flanks, sharply defined ORANGE patch/band on upper breast only. Black back and folded wings with large WHITE wing patches, white rump with a small central pale orange patch, long black tail with pale outer feathers. Fine BLACK bill and black feet. No red belly, no all-orange wing panels.",
+      "Perched on a short dry open woodland branch with two fine small leaves, whole long tail complete, both wings folded",
+      "https://ebird.org/species/whbmin2"
+    ],
+    [
+      "BN08133",
+      "Birmese prinia, Prinia cooki, adult nonbreeding Burmese Prinia. Plain dull warm LIGHT BROWN crown back and long graduated brown tail, faint narrow dusky streaks on crown and upperback. Pale grey-buff throat and belly with only a little diffuse dusky smudging along breast sides. Weak indistinct pale eyebrow, no strong head stripe, no strong eyering. Rather stout pointed horn-brown bill darker above, dark iris, pink grey legs. Very long narrow graduated tail with fine dark subterminal markings and pale feather tips, quiet slightly raised tail, both small wings FOLDED.",
+      "Perched on a short upright dry grass stem with two seed clusters, entire long graduated tail freely visible without crop",
+      "https://ebird.org/species/brnpri2"
+    ],
+    [
+      "BN07723",
+      "Birmese schubbuikspecht, Picus viridanus, adult MALE Streak-breasted Woodpecker. Medium Asian green woodpecker, RED crown from forehead to nape, pale grey-yellow face with a patchy dark moustache stripe, plain unpatterned pale YELLOW throat. Olive green mantle back and folded wings, dark olive primaries with pale spots, yellow-green rump, olive-buff breast and belly covered in delicate dark scale-like streaked pattern. Stiff dark olive tail, long straight pale horn bill with dark ridge, pale iris, grey zygodactyl feet. No red wing patch, no heavily streaked throat; exactly two folded wings.",
+      "Clinging side-on to a short naturally ended rough bark trunk segment with a little moss, whole stiff tail and all feet visible",
+      "https://ebird.org/species/stbwoo3"
+    ],
+    [
+      "BN09635",
+      "Birmese tortel, Streptopelia xanthocycla, adult Burmese Collared Dove. Large pale dove, pale grey head, pinkish-grey chest, slightly darker grey-brown mantle and folded wings, grey belly. Narrow sharply BLACK crescent collar on back of neck only, conspicuous bright PALE YELLOW orbital ring around reddish dark eye. Slender dark grey bill, pink-red feet, fairly long grey tail with distinct WHITE corners. No spotted neck collar, no pure white domesticated dove, diagnostic yellow eye-ring essential.",
+      "Perched calmly on a short dry branch beside two small leaves, full tail and both naturally folded wings visible",
+      "https://en.wikipedia.org/wiki/Burmese_collared_dove"
+    ],
+    [
+      "BN10950",
+      "Bismarckbrilvogel, Zosterops hypoxanthus, adult Bismarck White-eye. Small compact yellow songbird with BLACK crown and face, bright banana-YELLOW throat breast belly and vent, dark olive neck back and folded wings, olive rump, black tail and dark flight feather edges. Bold WHITE eyering narrowly broken at FRONT by black lores. Fine dark pointed bill and grey-black legs, dark iris. No grey belly and no yellow crown, accurate black-headed white-eye.",
+      "Perched on a short tropical twig with one small leaf and two tiny figs, wings entirely closed",
+      "https://en.wikipedia.org/wiki/Bismarck_white-eye"
+    ],
+    [
+      "BN06984",
+      "Bismarckfluiter, Pachycephala citreogaster, adult MALE Bismarck Whistler. Bright golden YELLOW belly and undertail, BLACK head and facial mask, large clean WHITE throat patch sharply bordered below by broad BLACK upper breast band. Olive green back and naturally folded wings and tail, golden yellow nape collar. Stout broad BLACK bill, dark eye, dark grey legs. White throat essential, not yellow-throated oriole whistler.",
+      "Perched upright on a short sturdy tropical twig with two small leaves, full tail visible, both wings closed",
+      "https://ebird.org/species/biswhi1"
+    ],
+    [
+      "BN10911",
+      "Bismarckgoudlijster, Zoothera talaseae, adult New Britain Thrush. Distinctive PIED ground thrush, BLACK crown mantle back tail and naturally folded wings, TWO neat WHITE wingbars. White throat breast belly and vent with very fine faint dark scaling, mottled black-and-white face with a small WHITE ear spot and thin white orbital eyering. Medium straight dark horn bill with slightly paler lower base, dark iris and pale pinkish grey legs. NO brown upperparts, NO orange belly; exact black-backed white-bellied New Britain species, not Bougainville or Scaly Thrush.",
+      "Standing on a tiny complete mossy stone with one small fern frond, calm ground-thrush side pose, both wings folded",
+      "https://ebird.org/species/nebthr1"
+    ],
+    [
+      "BN03173",
+      "Bismarckhoningvogel, Dicaeum eximium, adult Red-banded Flowerpecker. Tiny compact short-tailed flowerpecker, greyish-BROWN head and back and folded wings, WHITE throat, bright RED horizontal upper chest band, grey sides of breast, WHITE belly with narrow BLACK central longitudinal stripe, warm buff cinnamon flanks, CRIMSON rump. Short thick pointed BLACK bill, dark eye and dark grey feet. No long curved sunbird bill, no all-red head or black upper body.",
+      "Perched on a short mistletoe twig with two tiny leaves and one berry, both wings folded and entire short tail visible",
+      "https://ebird.org/species/rebflo1"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN00036",
+      "dutchName": "Birmese maina",
+      "scientificName": "Acridotheres burmannicus",
+      "role": "primary",
+      "file": "birdnet-v3-BN00036-primary.png",
+      "sha256": "46a812df5c4d2e3e04a067852c6a1d2c095da176a418b9bdb36491bffbac9886",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        141,
+        140,
+        1086,
+        1124
+      ],
+      "rightMarginFraction": 0.134,
+      "topMarginFraction": 0.1116,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00036",
+      "dutchName": "Birmese maina",
+      "scientificName": "Acridotheres burmannicus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00036-dynamic.png",
+      "sha256": "86040a76042e475e96030283b53a5a1a38840c37e8cb14d8724911b195c4836a",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        116,
+        134,
+        1060,
+        1202
+      ],
+      "rightMarginFraction": 0.1159,
+      "topMarginFraction": 0.1021,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10826",
+      "dutchName": "Birmese meestimalia",
+      "scientificName": "Yuhina humilis",
+      "role": "primary",
+      "file": "birdnet-v3-BN10826-primary.png",
+      "sha256": "8b680aa964550e7930689ee35f634315870a16420661fc804dfe7caffe23815d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        81,
+        143,
+        1132,
+        1109
+      ],
+      "rightMarginFraction": 0.0973,
+      "topMarginFraction": 0.114,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10826",
+      "dutchName": "Birmese meestimalia",
+      "scientificName": "Yuhina humilis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10826-dynamic.png",
+      "sha256": "4977895382d121b73976dc0d1b4738c04974a82f66653db13fb054cda5e4de04",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        105,
+        170,
+        1003,
+        1249
+      ],
+      "rightMarginFraction": 0.124,
+      "topMarginFraction": 0.1237,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07279",
+      "dutchName": "Birmese menievogel",
+      "scientificName": "Pericrocotus albifrons",
+      "role": "primary",
+      "file": "birdnet-v3-BN07279-primary.png",
+      "sha256": "1ef722e1ecd460aaf0023aa401983dab7aa8591c54b4cdc636469c6d4afa1a37",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        76,
+        195,
+        1164,
+        1125
+      ],
+      "rightMarginFraction": 0.0718,
+      "topMarginFraction": 0.1555,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07279",
+      "dutchName": "Birmese menievogel",
+      "scientificName": "Pericrocotus albifrons",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07279-dynamic.png",
+      "sha256": "bea528f0dff8471c57d3a6a45bf39cbe8a1e903213e91d260711a27943c36c56",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        119,
+        187,
+        863,
+        1403
+      ],
+      "rightMarginFraction": 0.1572,
+      "topMarginFraction": 0.1217,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08133",
+      "dutchName": "Birmese prinia",
+      "scientificName": "Prinia cooki",
+      "role": "primary",
+      "file": "birdnet-v3-BN08133-primary.png",
+      "sha256": "88ef7c6a8ab4241210a694d7d49333c570215382833c96466fdd4909d7fd5115",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        34,
+        312,
+        1201,
+        1043
+      ],
+      "rightMarginFraction": 0.0423,
+      "topMarginFraction": 0.2488,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08133",
+      "dutchName": "Birmese prinia",
+      "scientificName": "Prinia cooki",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08133-dynamic.png",
+      "sha256": "ab15a92f06c2f8f0e58dc4ebde2f4f6e786c1672d48219f66f0ef79de2d8e01a",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        67,
+        180,
+        943,
+        1421
+      ],
+      "rightMarginFraction": 0.0791,
+      "topMarginFraction": 0.1172,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07723",
+      "dutchName": "Birmese schubbuikspecht",
+      "scientificName": "Picus viridanus",
+      "role": "primary",
+      "file": "birdnet-v3-BN07723-primary.png",
+      "sha256": "a2520cd1aaf5288b9e3623ff209b632c4b559dd82a4e758ebca382ef5f83c187",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        148,
+        166,
+        1102,
+        1146
+      ],
+      "rightMarginFraction": 0.1212,
+      "topMarginFraction": 0.1324,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07723",
+      "dutchName": "Birmese schubbuikspecht",
+      "scientificName": "Picus viridanus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07723-dynamic.png",
+      "sha256": "37bb5783640dc82118feab18d94904ecb319a65a657c3e09ce749409245faafc",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        203,
+        194,
+        880,
+        1426
+      ],
+      "rightMarginFraction": 0.1406,
+      "topMarginFraction": 0.1263,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09635",
+      "dutchName": "Birmese tortel",
+      "scientificName": "Streptopelia xanthocycla",
+      "role": "primary",
+      "file": "birdnet-v3-BN09635-primary.png",
+      "sha256": "cfaf5d5a8f5a45aa70933e676367e8581ee310089148ddbeb232a6d983f4ed4e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        60,
+        186,
+        1178,
+        1090
+      ],
+      "rightMarginFraction": 0.0606,
+      "topMarginFraction": 0.1483,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09635",
+      "dutchName": "Birmese tortel",
+      "scientificName": "Streptopelia xanthocycla",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09635-dynamic.png",
+      "sha256": "46d42e78751707cc36e7f538cd99ff45b3420fc6e091d8183ccc2980865503c2",
+      "width": 1106,
+      "height": 1422,
+      "alphaBoundsAt8": [
+        57,
+        190,
+        986,
+        1288
+      ],
+      "rightMarginFraction": 0.1085,
+      "topMarginFraction": 0.1336,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10950",
+      "dutchName": "Bismarckbrilvogel",
+      "scientificName": "Zosterops hypoxanthus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10950-primary.png",
+      "sha256": "754602e248fba9409d7539a8af7e18adfaf98105fcb4b6850e72bfffc6f970eb",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        90,
+        237,
+        1163,
+        1074
+      ],
+      "rightMarginFraction": 0.0726,
+      "topMarginFraction": 0.189,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10950",
+      "dutchName": "Bismarckbrilvogel",
+      "scientificName": "Zosterops hypoxanthus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10950-dynamic.png",
+      "sha256": "0ca054c7363c1614fdc90d16016acf605191759815e91e8c854bf965ae2edd3b",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        103,
+        251,
+        1074,
+        1159
+      ],
+      "rightMarginFraction": 0.1043,
+      "topMarginFraction": 0.1913,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06984",
+      "dutchName": "Bismarckfluiter",
+      "scientificName": "Pachycephala citreogaster",
+      "role": "primary",
+      "file": "birdnet-v3-BN06984-primary.png",
+      "sha256": "8a2f551bf66de6bc02901629ee05a46d89055192d6d1ef9157d5e1185b3c50a6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        90,
+        179,
+        1161,
+        1129
+      ],
+      "rightMarginFraction": 0.0742,
+      "topMarginFraction": 0.1427,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06984",
+      "dutchName": "Bismarckfluiter",
+      "scientificName": "Pachycephala citreogaster",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06984-dynamic.png",
+      "sha256": "25766d5f98882bfff6f46c00bd8a6189480d594d39d1cf56eb88968d14f3b599",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        77,
+        227,
+        960,
+        1390
+      ],
+      "rightMarginFraction": 0.0625,
+      "topMarginFraction": 0.1478,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10911",
+      "dutchName": "Bismarckgoudlijster",
+      "scientificName": "Zoothera talaseae",
+      "role": "primary",
+      "file": "birdnet-v3-BN10911-primary.png",
+      "sha256": "7fc161c21667111fc4c0d23dcc796a17ee08f31c490c920aaa851d3c8ccf9d3c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        70,
+        138,
+        1182,
+        1127
+      ],
+      "rightMarginFraction": 0.0574,
+      "topMarginFraction": 0.11,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10911",
+      "dutchName": "Bismarckgoudlijster",
+      "scientificName": "Zoothera talaseae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10911-dynamic.png",
+      "sha256": "1bfa66d24f45d3ad01b6d188f544a4c0fb4d0bf731708f088cb3340dff337755",
+      "width": 1147,
+      "height": 1372,
+      "alphaBoundsAt8": [
+        86,
+        208,
+        1003,
+        1291
+      ],
+      "rightMarginFraction": 0.1255,
+      "topMarginFraction": 0.1516,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03173",
+      "dutchName": "Bismarckhoningvogel",
+      "scientificName": "Dicaeum eximium",
+      "role": "primary",
+      "file": "birdnet-v3-BN03173-primary.png",
+      "sha256": "ab9a89ed89398791718791890ef174480ba303312349792317f758ca42a4afd7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        137,
+        189,
+        1026,
+        1121
+      ],
+      "rightMarginFraction": 0.1818,
+      "topMarginFraction": 0.1507,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03173",
+      "dutchName": "Bismarckhoningvogel",
+      "scientificName": "Dicaeum eximium",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03173-dynamic.png",
+      "sha256": "e81122e727001309533470ca205840054248917bf19a1b7e51b6dc7fdf1d2da4",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        90,
+        142,
+        924,
+        1402
+      ],
+      "rightMarginFraction": 0.0977,
+      "topMarginFraction": 0.0924,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
