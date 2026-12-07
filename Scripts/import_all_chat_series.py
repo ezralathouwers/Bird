@@ -135,7 +135,7 @@ def manifest_row(row):
                 reviewStatus='Owner requested bulk installation; individual expert review pending')
 
 
-def install(project, source, rows=None, after_swap=None):
+def install(project, source, rows=None, after_swap=None, record_factory=None):
     rows = inventory() if rows is None else rows
     project = Path(project).resolve()
     res = local.resources(project)
@@ -162,7 +162,7 @@ def install(project, source, rows=None, after_swap=None):
             data = image_bytes(selected[row['file']])
             if not verify_image(data, row):
                 raise ValueError('Bron veranderde tijdens controle: ' + row['file'])
-            record = manifest_row(row)
+            record = (record_factory or manifest_row)(row)
             folder = payload / 'Assets.xcassets' / (record['asset'] + '.imageset')
             folder.mkdir(parents=True)
             (folder / row['file']).write_bytes(data)
