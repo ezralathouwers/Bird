@@ -87,13 +87,11 @@ struct SessionsView: View {
                         Button { showLive = true } label: {
                             HStack {
                                 SessionCountryTitle(session: active); Text("Livesessie").font(FieldGuideTheme.sans(12)); Spacer()
-                                if let scene = SessionHabitatProjection.scene(session: active, logs: store.observations(in: active)) {
-                                    SessionHabitatArtwork(scene: scene).frame(width: 80, height: 60)
-                                }
                                 FineControlIcon(symbol: "play", size: 18)
                             }.frame(maxWidth: .infinity, minHeight: 52, alignment: .leading)
                         }.buttonStyle(.plain).padding(.horizontal, 20).padding(.vertical, 12)
-                        .background(FieldGuideTheme.khaki.opacity(0.15), in: RoundedRectangle(cornerRadius: 12)).padding(.horizontal, 20).padding(.bottom, 16)
+                        .background(FieldGuideTheme.khaki.opacity(0.15), in: RoundedRectangle(cornerRadius: 12))
+                        .padding(.horizontal, 20).padding(.top, 28).padding(.bottom, -12)
                     }
                     if store.completedSessions.isEmpty, store.loadError == nil { Text("Nog geen afgeronde sessies.") }
                     if !search.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty && filteredSessions.isEmpty && visibleActive == nil { Text("Geen sessies gevonden.") }
