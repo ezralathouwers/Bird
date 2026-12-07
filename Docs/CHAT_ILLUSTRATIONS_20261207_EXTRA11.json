@@ -1,0 +1,339 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN02806",
+      "birdnetID": "BN02806",
+      "scientificName": "Crossoptilon auritum",
+      "dutchName": "Blauwe oorfazant",
+      "englishName": "Blue Eared Pheasant",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-B3777B6C",
+      "ebirdCode": "blephe1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3088,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue.eared.pheasant.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09996",
+      "birdnetID": "BN09996",
+      "scientificName": "Terpsiphone cyanescens",
+      "dutchName": "Blauwe paradijsmonarch",
+      "englishName": "Blue Paradise Flycatcher",
+      "family": "Monarchidae",
+      "familyEnglish": "Monarch Flycatchers, Paradise Flycatchers, and Shrikebills",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8BEC2BCA",
+      "ebirdCode": "blpfly1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10697,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue.paradise.flycatcher.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07103",
+      "birdnetID": "BN07103",
+      "scientificName": "Paradisornis rudolphi",
+      "dutchName": "Blauwe paradijsvogel",
+      "englishName": "Blue Bird-of-paradise",
+      "family": "Paradisaeidae",
+      "familyEnglish": "Birds-of-paradise",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-4EF0FE4A",
+      "ebirdCode": "bbopar1",
+      "aliases": [
+        "Paradisaea rudolphi"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7772,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue.bird-of-paradise.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07210",
+      "birdnetID": "BN07210",
+      "scientificName": "Pavo cristatus",
+      "dutchName": "Blauwe pauw",
+      "englishName": "Indian Peafowl",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-A8C34DC9",
+      "ebirdCode": "compea",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7883,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/indian.peafowl.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03051",
+      "birdnetID": "BN03051",
+      "scientificName": "Dacnis cayana",
+      "dutchName": "Blauwe pitpit",
+      "englishName": "Blue Dacnis",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C72B6A62",
+      "ebirdCode": "bludac1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3363,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue.dacnis.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN02806",
+      "Crossoptilon auritum (Blue Eared Pheasant, Blauwe oorfazant). adult. Large uniformly SLATE-BLUE GREY pheasant, BLACK velvety crown, RED bare face around brown eye, WHITE throat and long elegant WHITE ear plumes sweeping backward/up beside crown, frilly DARK BLUE-GREY tail curving down, short pale horn bill, RED legs. No eye-spotted peacock tail.",
+      "standing on a small rounded subalpine root beside two short alpine grass tufts",
+      "https://www.oiseaux.net/birds/blue.eared.pheasant.html"
+    ],
+    [
+      "BN09996",
+      "Terpsiphone cyanescens (Blue Paradise Flycatcher, Blauwe paradijsmonarch). adult MALE. Palawan endemic paradise-flycatcher, blue head/chest/back/folded wings and LONG BLUE tail, slightly crested rear crown, bright BLUE bill and eye-ring, lower belly subdued pale grey-blue. No BLACK nape spot, no chestnut female plumage, no exaggerated African paradise streamers.",
+      "perched on a short leafy Palawan forest branch with entire long tail inside frame",
+      "https://www.oiseaux.net/birds/blue.paradise.flycatcher.html"
+    ],
+    [
+      "BN07103",
+      "Paradisornis rudolphi (Blue Bird-of-paradise, Blauwe paradijsvogel). adult MALE resting upright, NOT courtship display. Glossy BLACK head/mantle/chest, light BLUE folded wings and normal tail, dark blue-black belly, two silver-WHITE crescent eye markings around dark-red eye, pale GREY-WHITE crowlike bill, purple-grey feet. Fine AMBER flank plumes with pale BLUE below resting neatly along flanks, two VERY LONG thin blue-black central tail WIRES each ending in a small pale spatulate tip. Wires extend gracefully downward/left within canvas, not extra wings. All bird including wire ends fully visible with 15% margin; shrink subject enough.",
+      "perched upright with both wings folded on a short mossy New Guinea branch, tail wires fully visible down to their spatulate tips, minimal props",
+      "https://www.oiseaux.net/birds/blue.bird-of-paradise.html"
+    ],
+    [
+      "BN07210",
+      "Pavo cristatus (Indian Peafowl, Blauwe pauw). adult MALE Indian peacock. Metallic royal BLUE neck/breast/head, upright slender fan-tipped crest, WHITE face patches bordering dark eye, pale horn bill, grey sturdy legs. GREEN-GOLD finely scaled upper back, cream-and-black barred folded wing coverts. LONG green-bronze eye-spotted TRAIN held CLOSED and trailing gracefully diagonally LEFT/down; no raised fan. Both wings completely folded. Fit the ENTIRE long closed train and crest inside canvas, subject smaller if necessary.",
+      "standing with its closed train on a small rounded root with two sparse Indian woodland grass tufts, no sprawling ground scene",
+      "https://www.oiseaux.net/birds/indian.peafowl.html"
+    ],
+    [
+      "BN03051",
+      "Dacnis cayana (Blue Dacnis, Blauwe pitpit). adult MALE. Small sharply pointed-billed tanager, brilliant TURQUOISE-BLUE head/breast/belly, narrow BLACK eye mask, BLACK throat and upper back, BLACK folded wings and tail edged blue, RED iris, short fine BLACK bill and pinkish-grey legs. No golden head.",
+      "perched on a fine tropical twig with three small leaves and one small berry",
+      "https://www.oiseaux.net/birds/blue.dacnis.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN02806",
+      "dutchName": "Blauwe oorfazant",
+      "scientificName": "Crossoptilon auritum",
+      "role": "primary",
+      "file": "birdnet-v3-BN02806-primary.png",
+      "sha256": "b397cd277e6d3986836c96a843ae1ed1fee981b9d94626f2aa3e8b99c3289be5",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        74,
+        133,
+        1187,
+        1182
+      ],
+      "rightMarginFraction": 0.0534,
+      "topMarginFraction": 0.1061,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02806",
+      "dutchName": "Blauwe oorfazant",
+      "scientificName": "Crossoptilon auritum",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02806-dynamic.png",
+      "sha256": "c48685fb45d395204935b6f958a40ee0a979903446c32af167f08e79d0a46843",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        38,
+        242,
+        942,
+        1394
+      ],
+      "rightMarginFraction": 0.0801,
+      "topMarginFraction": 0.1576,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09996",
+      "dutchName": "Blauwe paradijsmonarch",
+      "scientificName": "Terpsiphone cyanescens",
+      "role": "primary",
+      "file": "birdnet-v3-BN09996-primary.png",
+      "sha256": "10e3723d4edaf3d4a4541cd2338a29e4e163476fa75d634428d020787011f530",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        60,
+        191,
+        1142,
+        1116
+      ],
+      "rightMarginFraction": 0.0893,
+      "topMarginFraction": 0.1523,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09996",
+      "dutchName": "Blauwe paradijsmonarch",
+      "scientificName": "Terpsiphone cyanescens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09996-dynamic.png",
+      "sha256": "b329adde3932dae9e8badbe9de480e49a8b0165d9fb329153b21f8cbbfc80741",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        71,
+        256,
+        889,
+        1443
+      ],
+      "rightMarginFraction": 0.1318,
+      "topMarginFraction": 0.1667,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07103",
+      "dutchName": "Blauwe paradijsvogel",
+      "scientificName": "Paradisornis rudolphi",
+      "role": "primary",
+      "file": "birdnet-v3-BN07103-primary.png",
+      "sha256": "981dcf4c08240d59150159556f78334f7364980f40fc76816d3343a6c1c0e27e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        116,
+        163,
+        1115,
+        1129
+      ],
+      "rightMarginFraction": 0.1108,
+      "topMarginFraction": 0.13,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07103",
+      "dutchName": "Blauwe paradijsvogel",
+      "scientificName": "Paradisornis rudolphi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07103-dynamic.png",
+      "sha256": "7eca8f2c2d035023fb6258bfcc4e10c407522ce7abca6b6f724d3332f1ea84de",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        77,
+        161,
+        933,
+        1446
+      ],
+      "rightMarginFraction": 0.0889,
+      "topMarginFraction": 0.1048,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07210",
+      "dutchName": "Blauwe pauw",
+      "scientificName": "Pavo cristatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN07210-primary.png",
+      "sha256": "8827a0d11fe5e9f5d9304f5c32a325639087637a2d2e31e31db4b49b86b3dbbb",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        29,
+        170,
+        1202,
+        1112
+      ],
+      "rightMarginFraction": 0.0415,
+      "topMarginFraction": 0.1356,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03051",
+      "dutchName": "Blauwe pitpit",
+      "scientificName": "Dacnis cayana",
+      "role": "primary",
+      "file": "birdnet-v3-BN03051-primary.png",
+      "sha256": "4a576cf397304fc80f3c6dfd5103a3134d43b89f8baf7680cd3c4504c06748a4",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        97,
+        273,
+        1132,
+        1017
+      ],
+      "rightMarginFraction": 0.0973,
+      "topMarginFraction": 0.2177,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03051",
+      "dutchName": "Blauwe pitpit",
+      "scientificName": "Dacnis cayana",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03051-dynamic.png",
+      "sha256": "a57ef7a6c6bcb2b8cf32b8007e7cd6a1855907737722142529626c1208eb4fab",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        120,
+        177,
+        1058,
+        1213
+      ],
+      "rightMarginFraction": 0.1176,
+      "topMarginFraction": 0.1349,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ],
+  "partial": true,
+  "pendingRoles": 11
+}

@@ -1,0 +1,131 @@
+{
+  "series": 80,
+  "status": "partial-image-generation-usage-limit-reached",
+  "generatedImages": 9,
+  "pendingImages": [
+    {
+      "speciesID": "birdnet-v3:BN07210",
+      "dutchName": "Blauwe pauw",
+      "role": "dynamic",
+      "directions": [
+        "BN07210",
+        "Pavo cristatus (Indian Peafowl, Blauwe pauw). adult MALE Indian peacock. Metallic royal BLUE neck/breast/head, upright slender fan-tipped crest, WHITE face patches bordering dark eye, pale horn bill, grey sturdy legs. GREEN-GOLD finely scaled upper back, cream-and-black barred folded wing coverts. LONG green-bronze eye-spotted TRAIN held CLOSED and trailing gracefully diagonally LEFT/down; no raised fan. Both wings completely folded. Fit the ENTIRE long closed train and crest inside canvas, subject smaller if necessary.",
+        "standing with its closed train on a small rounded root with two sparse Indian woodland grass tufts, no sprawling ground scene",
+        "https://www.oiseaux.net/birds/indian.peafowl.html"
+      ]
+    },
+    {
+      "speciesID": "birdnet-v3:BN04724",
+      "dutchName": "Blauwe pitta",
+      "role": "primary",
+      "directions": [
+        "BN04724",
+        "Hydrornis cyaneus (Blue Pitta, Blauwe pitta). adult MALE. Plump short-tailed pitta, BLUE back/folded wings and tail, light BLUE breast/belly with fine black polka-dot/scaly marks, pale buff-white face/throat, thin BLACK eye stripe, olive-grey crown with RUST-ORANGE hindcrown/nape, strong dark bill and long fleshy pink legs. No red belly or all-red crown.",
+        "standing naturally on a small mossy rounded forest root with two tiny fallen leaves",
+        "https://www.oiseaux.net/birds/blue.pitta.html"
+      ]
+    },
+    {
+      "speciesID": "birdnet-v3:BN04724",
+      "dutchName": "Blauwe pitta",
+      "role": "dynamic",
+      "directions": [
+        "BN04724",
+        "Hydrornis cyaneus (Blue Pitta, Blauwe pitta). adult MALE. Plump short-tailed pitta, BLUE back/folded wings and tail, light BLUE breast/belly with fine black polka-dot/scaly marks, pale buff-white face/throat, thin BLACK eye stripe, olive-grey crown with RUST-ORANGE hindcrown/nape, strong dark bill and long fleshy pink legs. No red belly or all-red crown.",
+        "standing naturally on a small mossy rounded forest root with two tiny fallen leaves",
+        "https://www.oiseaux.net/birds/blue.pitta.html"
+      ]
+    },
+    {
+      "speciesID": "birdnet-v3:BN06121",
+      "dutchName": "Blauwe rotslijster",
+      "role": "primary",
+      "directions": [
+        "BN06121",
+        "Monticola solitarius (Blue Rock Thrush, Blauwe rotslijster). adult MALE WESTERN nominate solitarius form. Entirely deep SLATE-BLUE head/body, darker charcoal-blue folded wings and tail with fine subdued feather edges, long slender BLACK bill, dark eye and dark grey-black legs. No orange belly (eastern form), no white throat.",
+        "standing on a small naturally rounded Mediterranean limestone rock with two short dry grass stems",
+        "https://www.oiseaux.net/birds/blue.rock.thrush.html"
+      ]
+    },
+    {
+      "speciesID": "birdnet-v3:BN06121",
+      "dutchName": "Blauwe rotslijster",
+      "role": "dynamic",
+      "directions": [
+        "BN06121",
+        "Monticola solitarius (Blue Rock Thrush, Blauwe rotslijster). adult MALE WESTERN nominate solitarius form. Entirely deep SLATE-BLUE head/body, darker charcoal-blue folded wings and tail with fine subdued feather edges, long slender BLACK bill, dark eye and dark grey-black legs. No orange belly (eastern form), no white throat.",
+        "standing on a small naturally rounded Mediterranean limestone rock with two short dry grass stems",
+        "https://www.oiseaux.net/birds/blue.rock.thrush.html"
+      ]
+    },
+    {
+      "speciesID": "birdnet-v3:BN02935",
+      "dutchName": "Blauwe rupsvogel",
+      "role": "primary",
+      "directions": [
+        "BN02935",
+        "Cyanograucalus azureus (Blue Cuckooshrike, Blauwe rupsvogel). adult MALE. Entirely rich BLUE thrush-like cuckooshrike, slightly darker blackish-blue face around RED iris, stout BLACK bill, relatively short black legs, medium blue tail and dark blue folded wings. No white wingbars or orange belly.",
+        "perched close along a short West African rainforest branch with two small leaves",
+        "https://www.oiseaux.net/birds/blue.cuckooshrike.html"
+      ]
+    },
+    {
+      "speciesID": "birdnet-v3:BN02935",
+      "dutchName": "Blauwe rupsvogel",
+      "role": "dynamic",
+      "directions": [
+        "BN02935",
+        "Cyanograucalus azureus (Blue Cuckooshrike, Blauwe rupsvogel). adult MALE. Entirely rich BLUE thrush-like cuckooshrike, slightly darker blackish-blue face around RED iris, stout BLACK bill, relatively short black legs, medium blue tail and dark blue folded wings. No white wingbars or orange belly.",
+        "perched close along a short West African rainforest branch with two small leaves",
+        "https://www.oiseaux.net/birds/blue.cuckooshrike.html"
+      ]
+    },
+    {
+      "speciesID": "birdnet-v3:BN05821",
+      "dutchName": "Blauwe spotlijster",
+      "role": "primary",
+      "directions": [
+        "BN05821",
+        "Melanotis caerulescens (Blue Mockingbird, Blauwe spotlijster). adult. Medium-large Mexican mockingbird, rich slate BLUE body/head/long tail, BLACK eye mask, RED iris, fine darker blue streaking on breast/throat, blackish folded wing feathers edged blue. Strong slender slightly curved BLACK bill and dark legs. No white belly or wing patches.",
+        "standing on a small naturally rounded forest root near a short leafy twig",
+        "https://www.oiseaux.net/birds/blue.mockingbird.html"
+      ]
+    },
+    {
+      "speciesID": "birdnet-v3:BN05821",
+      "dutchName": "Blauwe spotlijster",
+      "role": "dynamic",
+      "directions": [
+        "BN05821",
+        "Melanotis caerulescens (Blue Mockingbird, Blauwe spotlijster). adult. Medium-large Mexican mockingbird, rich slate BLUE body/head/long tail, BLACK eye mask, RED iris, fine darker blue streaking on breast/throat, blackish folded wing feathers edged blue. Strong slender slightly curved BLACK bill and dark legs. No white belly or wing patches.",
+        "standing on a small naturally rounded forest root near a short leafy twig",
+        "https://www.oiseaux.net/birds/blue.mockingbird.html"
+      ]
+    },
+    {
+      "speciesID": "birdnet-v3:BN04451",
+      "dutchName": "Blauwe stormvogel",
+      "role": "primary",
+      "directions": [
+        "BN04451",
+        "Halobaena caerulea (Blue Petrel, Blauwe stormvogel). adult. Small subantarctic petrel with BLUE-GREY back/folded wings, BLACKISH cap, WHITE cheeks and underparts, dark neck-side patches forming incomplete half-collar. Slender BLACK hooked tubenose bill, pale blue-grey WEBBED FEET. Square blue-grey tail with bold WHITE terminal tip. Resting naturally with both wings folded, no M-shaped extra wing.",
+        "standing low on a small rounded coastal rock with tiny moss patch, no sea background",
+        "https://www.oiseaux.net/birds/blue.petrel.html"
+      ]
+    },
+    {
+      "speciesID": "birdnet-v3:BN04451",
+      "dutchName": "Blauwe stormvogel",
+      "role": "dynamic",
+      "directions": [
+        "BN04451",
+        "Halobaena caerulea (Blue Petrel, Blauwe stormvogel). adult. Small subantarctic petrel with BLUE-GREY back/folded wings, BLACKISH cap, WHITE cheeks and underparts, dark neck-side patches forming incomplete half-collar. Slender BLACK hooked tubenose bill, pale blue-grey WEBBED FEET. Square blue-grey tail with bold WHITE terminal tip. Resting naturally with both wings folded, no M-shaped extra wing.",
+        "standing low on a small rounded coastal rock with tiny moss patch, no sea background",
+        "https://www.oiseaux.net/birds/blue.petrel.html"
+      ]
+    }
+  ],
+  "error": "http 429 usage_limit_reached; Plus 1440-minute window",
+  "resetAtUTC": "2026-12-07T20:52:17+00:00",
+  "note": "Finish these exact 11 roles before selecting new species. Nine successful originals saved separately; no installation or approval."
+}
