@@ -1,0 +1,708 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN10305",
+      "birdnetID": "BN10305",
+      "scientificName": "Trichoglossus rosenbergii",
+      "dutchName": "Biakregenbooglori",
+      "englishName": "Biak Lorikeet",
+      "family": "Psittaculidae",
+      "familyEnglish": "Old World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-6B4D5B3C",
+      "ebirdCode": "railor6",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/oiseaux/loriquet.de.biak.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05999",
+      "birdnetID": "BN05999",
+      "scientificName": "Micropsitta geelvinkiana",
+      "dutchName": "Biakspechtpapegaai",
+      "englishName": "Geelvink Pygmy Parrot",
+      "family": "Psittaculidae",
+      "familyEnglish": "Old World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-418B7FF3",
+      "ebirdCode": "geppar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Geelvink_pygmy_parrot"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01738",
+      "birdnetID": "BN01738",
+      "scientificName": "Centropus chalybeus",
+      "dutchName": "Biakspoorkoekoek",
+      "englishName": "Biak Coucal",
+      "family": "Cuculidae",
+      "familyEnglish": "Cuckoos",
+      "order": "Cuculiformes",
+      "avibaseID": "avibase-2FC6E4CC",
+      "ebirdCode": "biacou1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2003,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/biak.coucal.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05035",
+      "birdnetID": "BN05035",
+      "scientificName": "Lalage leucoptera",
+      "dutchName": "Biaktriller",
+      "englishName": "Biak Triller",
+      "family": "Campephagidae",
+      "familyEnglish": "Cuckooshrikes",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-1EA7BE48",
+      "ebirdCode": "bkbtri2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/echenilleur.de.biak.1.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09931",
+      "birdnetID": "BN09931",
+      "scientificName": "Tanysiptera riedelii",
+      "dutchName": "Biakvlagstaartijsvogel",
+      "englishName": "Biak Paradise Kingfisher",
+      "family": "Alcedinidae",
+      "familyEnglish": "Kingfishers",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-90BFFCDA",
+      "ebirdCode": "bipkin1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10630,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Biak_paradise_kingfisher"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09611",
+      "birdnetID": "BN09611",
+      "scientificName": "Stizoptera bichenovii",
+      "dutchName": "Bichenowastrild",
+      "englishName": "Double-barred Finch",
+      "family": "Estrildidae",
+      "familyEnglish": "Munias, Parrotfinches, Waxbills, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-4DF9C4F6",
+      "ebirdCode": "dobfin1",
+      "aliases": [
+        "Taeniopygia bichenovii"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10364,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Double-barred_finch"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01685",
+      "birdnetID": "BN01685",
+      "scientificName": "Catharus bicknelli",
+      "dutchName": "Bicknelldwerglijster",
+      "englishName": "Bicknell's Thrush",
+      "family": "Turdidae",
+      "familyEnglish": "Thrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-5E1BED9D",
+      "ebirdCode": "bicthr",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1944,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Bicknell%27s_thrush"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03508",
+      "birdnetID": "BN03508",
+      "scientificName": "Emblema ruficauda",
+      "dutchName": "Biesastrild",
+      "englishName": "Star Finch",
+      "family": "Estrildidae",
+      "familyEnglish": "Munias, Parrotfinches, Waxbills, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-FC54497E",
+      "ebirdCode": "stafin1",
+      "aliases": [
+        "Bathilda ruficauda|Neochmia ruficauda"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3890,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Star_finch"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06448",
+      "birdnetID": "BN06448",
+      "scientificName": "Nannopterum brasilianum",
+      "dutchName": "Bigua-aalscholver",
+      "englishName": "Neotropic Cormorant",
+      "family": "Phalacrocoracidae",
+      "familyEnglish": "Cormorants and Shags",
+      "order": "Suliformes",
+      "avibaseID": "avibase-56036504",
+      "ebirdCode": "neocor",
+      "aliases": [
+        "Phalacrocorax brasilianus"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7016,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Neotropic_cormorant"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05913",
+      "birdnetID": "BN05913",
+      "scientificName": "Merops apiaster",
+      "dutchName": "Bijeneter",
+      "englishName": "European Bee-eater",
+      "family": "Meropidae",
+      "familyEnglish": "Bee-eaters",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-66AA3934",
+      "ebirdCode": "eubeat1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6489,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/European_bee-eater"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN10305",
+      "Biakregenbooglori, Trichoglossus rosenbergii, adult wild-type Biak Lorikeet. Deep violet-blue head and throat, very BROAD yellow-green nape collar with a narrow RED line immediately above it, scarlet-orange breast with very BROAD dark violet horizontal scalloped barring, a large dark navy-blue belly patch, green back and naturally folded wings, yellow-green thighs and long pointed green tail. Red-orange curved parrot bill and orange-red iris, grey zygodactyl feet. The distinguishing broad neck collar and red border are essential; not a generic rainbow lorikeet.",
+      "Perched upright on a short tropical fruit tree twig with two small leaves, complete long tail visible",
+      "https://www.oiseaux.net/oiseaux/loriquet.de.biak.html"
+    ],
+    [
+      "BN05999",
+      "Biakspechtpapegaai, Micropsitta geelvinkiana, adult male Geelvink Pygmy Parrot. Very tiny compact short-tailed parrot, brown forehead face and throat with subtle blue crown and blue-grey ear coverts, warm YELLOW upper breast and belly grading into green lower flanks, bright moss-green back and folded wings, short stiff blue tail. Small deep dark horn hooked bill, reddish brown eye, grey zygodactyl feet. Natural wild-type muted head, not a bright rainbow parrot, no long parakeet tail.",
+      "Clinging side-on to a short mossy broken-ended vertical twig with tiny lichen flakes; whole bird and entire short blue tail visible",
+      "https://en.wikipedia.org/wiki/Geelvink_pygmy_parrot"
+    ],
+    [
+      "BN01738",
+      "Biakspoorkoekoek, Centropus chalybeus, adult Biak Coucal. Large slender entirely glossy BLACK coucal with blue-green steely iridescence on crown neck upperparts and BOTH FOLDED BLACK WINGS; very long broad graduated black tail, strong arched BLACK bill, vivid pale YELLOW iris, black grey powerful legs and long curved hind claw. No chestnut wings and no white belly or neck. Quiet side-on pose, head slightly raised.",
+      "Perched on a short low tangled tropical branch with three small leaves, both wings closed against flanks, entire long graduated tail freely visible",
+      "https://www.oiseaux.net/birds/biak.coucal.html"
+    ],
+    [
+      "BN05035",
+      "Biaktriller, Lalage leucoptera, adult male Biak Triller of Biak island. Small slender black-and-white cuckooshrike. Black crown nape facial mask and upper back, pure WHITE throat breast belly and vent, black naturally folded wing with a broad conspicuous WHITE shoulder and wing panel, dark grey-black back and longish black tail with pale outer tips. Short fairly robust BLACK pointed bill and black legs, dark iris. No white eyebrow and no barred belly; photograph of Lalage leucoptera, not the white-browed Lalage nigra.",
+      "Perched on a slender grey tropical twig with one small green leaf, both wings folded",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/echenilleur.de.biak.1.html"
+    ],
+    [
+      "BN09931",
+      "Biakvlagstaartijsvogel, Tanysiptera riedelii, adult Biak Paradise Kingfisher. Turquoise-cyan blue crown nape sides of head upper back and folded wings with subtle darker blue edges; PURE WHITE throat breast belly and rump. Large long stout straight coral RED bill, dark eye, small reddish feet. Two VERY LONG thin white central tail streamers, sparse bare shafts ending in expanded spoon/racket shaped WHITE lobes, short lateral blue tail feathers. All tail tips fully visible with generous bottom margin. Not black-headed common paradise kingfisher, no orange underparts.",
+      "Perched on a short mossy tropical branch with a single small leaf; two long white racket-ended tail streamers hang freely below in full view, all ends inside frame",
+      "https://en.wikipedia.org/wiki/Biak_paradise_kingfisher"
+    ],
+    [
+      "BN09611",
+      "Bichenowastrild, Stizoptera bichenovii, adult nominate Double-barred Finch. Tiny plump finch with round WHITE face encircled by narrow BLACK border across forehead cheek sides and upper throat, buff-grey breast then second distinct BLACK horizontal band across lower breast, pale cream-white belly, finely vermiculated grey-brown crown back and scapulars. Black folded wings densely spotted small WHITE dots, white rump, black tail. Short chunky pale blue-grey conical bill, dark eyes and pinkish grey feet. Exactly two narrow dark bars, natural wild type.",
+      "Perched on a small arching seed grass stem with two dry seedheads, relaxed pose, closed wings",
+      "https://en.wikipedia.org/wiki/Double-barred_finch"
+    ],
+    [
+      "BN01685",
+      "Bicknelldwerglijster, Catharus bicknelli, adult Bicknell's Thrush. Olive brown crown back folded wings contrasting subtly warmer chestnut tinged tail, cool grey cheeks with faint grey eyering, off-white throat and belly, buff washed upper breast with distinct small DARK BROWN spots fading lower down, grey flanks. Slender dark upper bill, basal TWO THIRDS of lower mandible YELLOW with dark tip, slender PINK legs, dark eye. No bold buff spectacle, no orange breast.",
+      "Standing on a tiny complete mossy stone beside one short balsam fir sprig, inquisitive side-on pose with both wings closed",
+      "https://en.wikipedia.org/wiki/Bicknell%27s_thrush"
+    ],
+    [
+      "BN03508",
+      "Biesastrild, Emblema ruficauda synonym Neochmia ruficauda, adult male wild-type Star Finch. Scarlet RED forehead face cheeks and chin, red conical bill, olive green crown nape back and folded wings. Muted yellow-green breast and flanks neatly covered with small round WHITE dots, brighter yellow belly, scarlet rump and brown-crimson tail. Red-orange iris and pink feet. No captive yellow-faced mutation, no zebra finch orange cheeks or black bib.",
+      "Perched on a short curved green sedge stem with a modest seedhead and two slender leaves, whole bird visible and both wings folded",
+      "https://en.wikipedia.org/wiki/Star_finch"
+    ],
+    [
+      "BN06448",
+      "Bigua-aalscholver, Nannopterum brasilianum, adult breeding Neotropic Cormorant. Slender mainly BLACK body with olive-bronze sheen and grey-black finely scalloped folded wings, long slender black tail and S-curved neck. Small yellow-orange gular skin patch behind lower bill sharply outlined at rear by a thin WHITE V-shaped border, no orange bare area above eye. Slender grey bill with yellowish lower base and sharply hooked dark tip; turquoise green eye, black totipalmate webbed feet. Sparse tiny white filoplumes on cheek sides, no large crest. Both wings completely FOLDED.",
+      "Standing with BOTH wings folded on a small weathered riverside log with a single reed sprig; entire black tail and webbed feet visible, no water background",
+      "https://en.wikipedia.org/wiki/Neotropic_cormorant"
+    ],
+    [
+      "BN05913",
+      "Bijeneter, Merops apiaster, adult male breeding European Bee-eater. Chestnut crown nape and upper back, golden yellow scapulars, turquoise blue-green breast belly and tail, bright YELLOW throat bordered below by narrow BLACK gorget, broad black eye stripe from dark gently downcurved long bill through RED eye. Pale blue-white forehead and small pale cheek area below eye mask. Green-blue naturally folded wings with chestnut inner coverts, long green-blue tail and TWO narrow slightly elongated central tail feathers, grey brown short legs. Accurate multicolored European Bee-eater, not all-green Asian bee-eater.",
+      "Perched alert on a short curved dry branch with two tiny leaves, whole long tail visible, both wings folded naturally",
+      "https://en.wikipedia.org/wiki/European_bee-eater"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN10305",
+      "dutchName": "Biakregenbooglori",
+      "scientificName": "Trichoglossus rosenbergii",
+      "role": "primary",
+      "file": "birdnet-v3-BN10305-primary.png",
+      "sha256": "a393bfffac9f2e377361c1c3ae41aba64778fbfbe26e8a6f748597433baccb8c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        120,
+        131,
+        1125,
+        1167
+      ],
+      "rightMarginFraction": 0.1029,
+      "topMarginFraction": 0.1045,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10305",
+      "dutchName": "Biakregenbooglori",
+      "scientificName": "Trichoglossus rosenbergii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10305-dynamic.png",
+      "sha256": "b4cad410b10518384749e1909052999db9a85013885871177dc36e259bf347ed",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        76,
+        169,
+        896,
+        1457
+      ],
+      "rightMarginFraction": 0.125,
+      "topMarginFraction": 0.11,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05999",
+      "dutchName": "Biakspechtpapegaai",
+      "scientificName": "Micropsitta geelvinkiana",
+      "role": "primary",
+      "file": "birdnet-v3-BN05999-primary.png",
+      "sha256": "3d26b92ecce95f8e8b7b173a615fddea83c40b99642ca659be01acaa8730fcf7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        138,
+        122,
+        1062,
+        1137
+      ],
+      "rightMarginFraction": 0.1531,
+      "topMarginFraction": 0.0973,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05999",
+      "dutchName": "Biakspechtpapegaai",
+      "scientificName": "Micropsitta geelvinkiana",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05999-dynamic.png",
+      "sha256": "82ac578f786d1bc2f8893e5242902b775ec188983c913f2fa1f1d991cf04b208",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        224,
+        219,
+        816,
+        1427
+      ],
+      "rightMarginFraction": 0.2031,
+      "topMarginFraction": 0.1426,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01738",
+      "dutchName": "Biakspoorkoekoek",
+      "scientificName": "Centropus chalybeus",
+      "role": "primary",
+      "file": "birdnet-v3-BN01738-primary.png",
+      "sha256": "0b1899da964858c5f170ede21b74be18fad28c44643cbe58d5a8eaf8ac5413de",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        38,
+        210,
+        1213,
+        1089
+      ],
+      "rightMarginFraction": 0.0327,
+      "topMarginFraction": 0.1675,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01738",
+      "dutchName": "Biakspoorkoekoek",
+      "scientificName": "Centropus chalybeus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01738-dynamic.png",
+      "sha256": "dbb4e1c22fe4b90074ca010ef2ba27e0f918a7902e0c32317b26aa3e776a03a6",
+      "width": 1064,
+      "height": 1478,
+      "alphaBoundsAt8": [
+        91,
+        177,
+        979,
+        1378
+      ],
+      "rightMarginFraction": 0.0799,
+      "topMarginFraction": 0.1198,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05035",
+      "dutchName": "Biaktriller",
+      "scientificName": "Lalage leucoptera",
+      "role": "primary",
+      "file": "birdnet-v3-BN05035-primary.png",
+      "sha256": "ac8e42c025a4becb1d8b946c57f5a574f41859a4116aa48524143f8c54ddf5ab",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        85,
+        179,
+        1142,
+        1079
+      ],
+      "rightMarginFraction": 0.0893,
+      "topMarginFraction": 0.1427,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05035",
+      "dutchName": "Biaktriller",
+      "scientificName": "Lalage leucoptera",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05035-dynamic.png",
+      "sha256": "0187b069d0d494fc710900378dc5930df79808a2bda68686764f63bed9e5de66",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        69,
+        335,
+        974,
+        1338
+      ],
+      "rightMarginFraction": 0.0488,
+      "topMarginFraction": 0.2181,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09931",
+      "dutchName": "Biakvlagstaartijsvogel",
+      "scientificName": "Tanysiptera riedelii",
+      "role": "primary",
+      "file": "birdnet-v3-BN09931-primary.png",
+      "sha256": "6e7f3ece6445cf3378fcd7f228ef5009295ffe9882de26d456281a9d105e1876",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        348,
+        103,
+        1028,
+        1211
+      ],
+      "rightMarginFraction": 0.1802,
+      "topMarginFraction": 0.0821,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09931",
+      "dutchName": "Biakvlagstaartijsvogel",
+      "scientificName": "Tanysiptera riedelii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09931-dynamic.png",
+      "sha256": "58a3feb72365c36e57cac5a40ccea7dcb9e509162ee60fd047accc36962c62f4",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        97,
+        133,
+        861,
+        1403
+      ],
+      "rightMarginFraction": 0.1592,
+      "topMarginFraction": 0.0866,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09611",
+      "dutchName": "Bichenowastrild",
+      "scientificName": "Stizoptera bichenovii",
+      "role": "primary",
+      "file": "birdnet-v3-BN09611-primary.png",
+      "sha256": "82267cb6c585baac7cc2b32ec8b5ff7787bb5cdc7ccb38ca43677ef734f100a9",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        104,
+        227,
+        1116,
+        1095
+      ],
+      "rightMarginFraction": 0.11,
+      "topMarginFraction": 0.181,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09611",
+      "dutchName": "Bichenowastrild",
+      "scientificName": "Stizoptera bichenovii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09611-dynamic.png",
+      "sha256": "bad1a357604c78ecf9204d278fbb8fd38e908439e35b23096c4e539affec0b05",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        98,
+        298,
+        918,
+        1387
+      ],
+      "rightMarginFraction": 0.1035,
+      "topMarginFraction": 0.194,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01685",
+      "dutchName": "Bicknelldwerglijster",
+      "scientificName": "Catharus bicknelli",
+      "role": "primary",
+      "file": "birdnet-v3-BN01685-primary.png",
+      "sha256": "10ad154465f52a8a1bc254c62b64d480194727b9924889653d9b1b296bcb008b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        152,
+        185,
+        1109,
+        1114
+      ],
+      "rightMarginFraction": 0.1156,
+      "topMarginFraction": 0.1475,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01685",
+      "dutchName": "Bicknelldwerglijster",
+      "scientificName": "Catharus bicknelli",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01685-dynamic.png",
+      "sha256": "e6e79826e79e0e435771ebfd2b232a3e413a9612802af3b23aa74f328e14ee85",
+      "width": 1165,
+      "height": 1350,
+      "alphaBoundsAt8": [
+        93,
+        248,
+        1003,
+        1258
+      ],
+      "rightMarginFraction": 0.1391,
+      "topMarginFraction": 0.1837,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03508",
+      "dutchName": "Biesastrild",
+      "scientificName": "Emblema ruficauda",
+      "role": "primary",
+      "file": "birdnet-v3-BN03508-primary.png",
+      "sha256": "eb2ac5001da804a5cf0698eef8c02725af2c0957798bd651296f69bfb9aa5cec",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        104,
+        228,
+        1159,
+        1060
+      ],
+      "rightMarginFraction": 0.0758,
+      "topMarginFraction": 0.1818,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03508",
+      "dutchName": "Biesastrild",
+      "scientificName": "Emblema ruficauda",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03508-dynamic.png",
+      "sha256": "14b356326e602de706f5f0e99d66a3d7e71a1b91d029fb230cd1515a2d66dffe",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        80,
+        297,
+        933,
+        1395
+      ],
+      "rightMarginFraction": 0.0889,
+      "topMarginFraction": 0.1934,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06448",
+      "dutchName": "Bigua-aalscholver",
+      "scientificName": "Nannopterum brasilianum",
+      "role": "primary",
+      "file": "birdnet-v3-BN06448-primary.png",
+      "sha256": "7936890e04dc666a37e45bd98237364176ad5b57088c55b0cbac540958a6d632",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        76,
+        77,
+        1112,
+        1199
+      ],
+      "rightMarginFraction": 0.1132,
+      "topMarginFraction": 0.0614,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06448",
+      "dutchName": "Bigua-aalscholver",
+      "scientificName": "Nannopterum brasilianum",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06448-dynamic.png",
+      "sha256": "2b359d6fc877b2ea1c9120d2453e052bb5532b5f7641115ad09cb47de2106cc2",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        64,
+        155,
+        939,
+        1448
+      ],
+      "rightMarginFraction": 0.083,
+      "topMarginFraction": 0.1009,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05913",
+      "dutchName": "Bijeneter",
+      "scientificName": "Merops apiaster",
+      "role": "primary",
+      "file": "birdnet-v3-BN05913-primary.png",
+      "sha256": "c90eba5afa5ac9b6a90fa59bde1f2ebd1250f068570cecab88fe8636b6957580",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        64,
+        211,
+        1132,
+        1146
+      ],
+      "rightMarginFraction": 0.0973,
+      "topMarginFraction": 0.1683,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05913",
+      "dutchName": "Bijeneter",
+      "scientificName": "Merops apiaster",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05913-dynamic.png",
+      "sha256": "6b8c7ade38f795bb15529e46c2233251208a784dd0fd21910e533bc1a1bf12cb",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        76,
+        177,
+        925,
+        1404
+      ],
+      "rightMarginFraction": 0.0967,
+      "topMarginFraction": 0.1152,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
