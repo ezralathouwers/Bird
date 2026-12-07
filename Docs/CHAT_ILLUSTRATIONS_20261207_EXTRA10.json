@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN02394",
+      "birdnetID": "BN02394",
+      "scientificName": "Coeligena helianthea",
+      "dutchName": "Blauwe incakolibrie",
+      "englishName": "Blue-throated Starfrontlet",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-F9BD34D8",
+      "ebirdCode": "bltsta1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2657,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-throated.starfrontlet.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02245",
+      "birdnetID": "BN02245",
+      "scientificName": "Circus cyaneus",
+      "dutchName": "Blauwe kiekendief",
+      "englishName": "Hen Harrier",
+      "family": "Accipitridae",
+      "familyEnglish": "Kites, Old World Vultures, Eagles, and Hawks",
+      "order": "Accipitriformes",
+      "avibaseID": "avibase-F558C7F9",
+      "ebirdCode": "norhar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2523,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/hen.harrier.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10620",
+      "birdnetID": "BN10620",
+      "scientificName": "Urocissa ornata",
+      "dutchName": "Blauwe kitta",
+      "englishName": "Sri Lanka Blue Magpie",
+      "family": "Corvidae",
+      "familyEnglish": "Crows, Jays, and Magpies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-326EA4E0",
+      "ebirdCode": "ceymag1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11284,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/sri.lanka.blue.magpie.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09797",
+      "birdnetID": "BN09797",
+      "scientificName": "Synoicus adansonii",
+      "dutchName": "Blauwe kwartel",
+      "englishName": "Blue Quail",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-CAA45AC6",
+      "ebirdCode": "bluqua1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue.quail.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05078",
+      "birdnetID": "BN05078",
+      "scientificName": "Lamprotornis purpuroptera",
+      "dutchName": "Blauwe langstaartglansspreeuw",
+      "englishName": "Rüppell's Starling",
+      "family": "Sturnidae",
+      "familyEnglish": "Rhabdornises, Starlings, and Mynas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-3BB2565D",
+      "ebirdCode": "ruegls1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5612,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/ruppell.s.starling.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01821",
+      "birdnetID": "BN01821",
+      "scientificName": "Ceuthmochares aereus",
+      "dutchName": "Blauwe malkoha",
+      "englishName": "Blue Malkoha",
+      "family": "Cuculidae",
+      "familyEnglish": "Cuckoos",
+      "order": "Cuculiformes",
+      "avibaseID": "avibase-E0D521B7",
+      "ebirdCode": "yellow5",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2099,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue.malkoha.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10048",
+      "birdnetID": "BN10048",
+      "scientificName": "Thamnomanes schistogynus",
+      "dutchName": "Blauwe mierklauwier",
+      "englishName": "Bluish-slate Antshrike",
+      "family": "Thamnophilidae",
+      "familyEnglish": "Antbirds, Antshrikes, Antwrens, and Antvireos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-CB05DF07",
+      "ebirdCode": "blsant1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10760,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/bluish-slate.antshrike.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03902",
+      "birdnetID": "BN03902",
+      "scientificName": "Forpus coelestis",
+      "dutchName": "Blauwe muspapegaai",
+      "englishName": "Pacific Parrotlet",
+      "family": "Psittacidae",
+      "familyEnglish": "African and New World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-2A07367C",
+      "ebirdCode": "pacpar2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4313,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/pacific.parrotlet.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05175",
+      "birdnetID": "BN05175",
+      "scientificName": "Larvivora cyane",
+      "dutchName": "Blauwe nachtegaal",
+      "englishName": "Siberian Blue Robin",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-A8AA7E19",
+      "ebirdCode": "sibrob",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5705,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/siberian.blue.robin.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00520",
+      "birdnetID": "BN00520",
+      "scientificName": "Anous ceruleus",
+      "dutchName": "Blauwe noddy",
+      "englishName": "Blue Noddy",
+      "family": "Laridae",
+      "familyEnglish": "Skimmers, Noddies, Terns, and Gulls",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-D021AB6A",
+      "ebirdCode": "bugnod",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue.noddy.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN02394",
+      "Coeligena helianthea (Blue-throated Starfrontlet, Blauwe incakolibrie). adult MALE. Large Andean hummingbird. GREEN glittering forecrown, BLACKISH head/back/breast with bronze-green shoulders, small iridescent VIOLET-BLUE central throat patch, brilliant PURPLISH-PINK belly/rump, long dark slightly forked tail. LONG straight BLACK bill and tiny black feet. No entirely blue breast, no white belly.",
+      "perched quietly with both wings folded on a fine Andean flowering branch",
+      "https://www.oiseaux.net/birds/blue-throated.starfrontlet.html"
+    ],
+    [
+      "BN02245",
+      "Circus cyaneus (Hen Harrier, Blauwe kiekendief). adult MALE. Slender harrier, PALE BLUE-GREY head/back/upper breast, WHITE belly/vent, BLACK primary tips on long naturally folded wings, WHITE rump, long pale grey faintly barred tail. Yellow eye/cere/legs, short hooked dark bill. Stand naturally with exactly two wings folded, no flight pose.",
+      "standing on a small naturally rounded root beside two short moorland heather sprigs",
+      "https://www.oiseaux.net/birds/hen.harrier.html"
+    ],
+    [
+      "BN10620",
+      "Urocissa ornata (Sri Lanka Blue Magpie, Blauwe kitta). adult. Large Sri Lankan magpie. Rich CHESTNUT head/neck/upper breast and folded WING PANEL, bright BLUE body and very LONG graduated BLUE tail with broad WHITE tips. RED heavy bill, RED bare eye-ring and RED legs. No blue head or black bill.",
+      "perched on a short rainforest branch with three small leaves, whole long tail inside frame",
+      "https://www.oiseaux.net/birds/sri.lanka.blue.magpie.html"
+    ],
+    [
+      "BN09797",
+      "Synoicus adansonii (Blue Quail, Blauwe kwartel). adult MALE African Synoicus adansonii, NOT Asian King Quail. Tiny rounded quail with SHORT tail, brownish crown, SLATY-BLUE body, CHESTNUT/RUFOUS patches and mottling on folded wings/flanks, distinct WHITE throat patch edged BLACK, BLACK bill, RED iris and YELLOW legs.",
+      "standing on a small rounded grassland root with sparse short grass seedheads",
+      "https://www.oiseaux.net/birds/blue.quail.html"
+    ],
+    [
+      "BN05078",
+      "Lamprotornis purpuroptera (Rüppell's Starling, Blauwe langstaartglansspreeuw). adult. Large fairly long-tailed glossy starling. Glossy deep BLUE-PURPLE head/neck/back, GREEN iridescent folded wings, MAROON-PURPLE belly, long dark PURPLE-BLUE graduated tail, pale ivory-yellow iris, strong BLACK bill and black legs. No orange belly or white eye-ring.",
+      "standing on a short naturally rounded savanna root beside two grass tufts",
+      "https://www.oiseaux.net/birds/ruppell.s.starling.html"
+    ],
+    [
+      "BN01821",
+      "Ceuthmochares aereus (Blue Malkoha, Blauwe malkoha). adult nominate aereus. Long-tailed cuckoo with GREY head/throat/belly, BLUE-GREEN glossy back/folded wings and long graduated blue-green tail. Heavy bright YELLOW slightly curved bill, dark eye, grey-dark zygodactyl feet. No red cap, not all bright blue.",
+      "perched horizontally on a short vine-tangled forest branch with a few leaves",
+      "https://www.oiseaux.net/birds/blue.malkoha.html"
+    ],
+    [
+      "BN10048",
+      "Thamnomanes schistogynus (Bluish-slate Antshrike, Blauwe mierklauwier). adult MALE. Upright medium antshrike, clean plain SLATY-GREY all head/body/throat, darker grey folded wings and fairly long dark tail. Stout slightly hooked BLACK bill and grey-black legs, dark eye. No orange belly (female trait), no blue saturation or white wingbars.",
+      "perched upright on a short rainforest bamboo twig with two small leaves",
+      "https://www.oiseaux.net/birds/bluish-slate.antshrike.html"
+    ],
+    [
+      "BN03902",
+      "Forpus coelestis (Pacific Parrotlet, Blauwe muspapegaai). adult wild-type MALE. Tiny compact GREEN parrot, brighter yellow-green face, distinct BLUE streak behind eye, cobalt BLUE rump and BLUE folded wing-covert patch, short tapered GREEN tail. Pale horn-coloured stout parrot bill, pinkish-grey zygodactyl feet, dark iris. Not a captive all-blue colour mutation.",
+      "perched on a short dry woodland twig with two small leaves",
+      "https://www.oiseaux.net/birds/pacific.parrotlet.html"
+    ],
+    [
+      "BN05175",
+      "Larvivora cyane (Siberian Blue Robin, Blauwe nachtegaal). adult MALE. Rich BLUE upperparts/crown/tail, BLACK face and lateral neck/side stripe separating blue back from SNOW-WHITE throat/breast/belly, slender BLACK insectivore bill, long pale pinkish legs. No red breast or blue throat.",
+      "standing in a slightly crouched natural robin stance on a rounded mossy forest root with two small leaves",
+      "https://www.oiseaux.net/birds/siberian.blue.robin.html"
+    ],
+    [
+      "BN00520",
+      "Anous ceruleus (Blue Noddy, Blauwe noddy). adult. Small delicate tern/noddy, uniformly PALE BLUE-GREY body and folded wings, WHITISH head/forehead, large BLACK eyes, thin pointed BLACK bill and BLACK webbed feet, short subtly FORKED pale grey tail. No black cap, no red bill, no long swallow streamers.",
+      "standing on a small naturally rounded tropical sea-cliff rock, no background ocean",
+      "https://www.oiseaux.net/birds/blue.noddy.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN02394",
+      "dutchName": "Blauwe incakolibrie",
+      "scientificName": "Coeligena helianthea",
+      "role": "primary",
+      "file": "birdnet-v3-BN02394-primary.png",
+      "sha256": "7b5bef01bd0e400e2be7056df27763fc90ff272aa6dcbd9fdf63b8bc7d3212f1",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        145,
+        186,
+        1164,
+        1167
+      ],
+      "rightMarginFraction": 0.0718,
+      "topMarginFraction": 0.1483,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02394",
+      "dutchName": "Blauwe incakolibrie",
+      "scientificName": "Coeligena helianthea",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02394-dynamic.png",
+      "sha256": "f9af949fa30cfec9ece4ceaa239c2e2ccd6559c6be170fd3bbf6e68cfed4cf79",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        40,
+        266,
+        928,
+        1461
+      ],
+      "rightMarginFraction": 0.0938,
+      "topMarginFraction": 0.1732,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02245",
+      "dutchName": "Blauwe kiekendief",
+      "scientificName": "Circus cyaneus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02245-primary.png",
+      "sha256": "99e8799b1e54cb8faad0d3d1bc5b05cf4cb73dc0ac2646d34a39194a21cc904d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        49,
+        218,
+        1063,
+        1054
+      ],
+      "rightMarginFraction": 0.1523,
+      "topMarginFraction": 0.1738,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02245",
+      "dutchName": "Blauwe kiekendief",
+      "scientificName": "Circus cyaneus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02245-dynamic.png",
+      "sha256": "d72bf25c83859ed0405bd9c11b7fdc74cffc42c71023c068658beb8e0e92fd56",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        22,
+        319,
+        940,
+        1338
+      ],
+      "rightMarginFraction": 0.082,
+      "topMarginFraction": 0.2077,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10620",
+      "dutchName": "Blauwe kitta",
+      "scientificName": "Urocissa ornata",
+      "role": "primary",
+      "file": "birdnet-v3-BN10620-primary.png",
+      "sha256": "d08c77e93cd6d5d908e4532fa7bcb6181cc9e0541f8b7e9bdf9887e06b748d30",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        104,
+        114,
+        1174,
+        1186
+      ],
+      "rightMarginFraction": 0.0638,
+      "topMarginFraction": 0.0909,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10620",
+      "dutchName": "Blauwe kitta",
+      "scientificName": "Urocissa ornata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10620-dynamic.png",
+      "sha256": "561997850d6a546daf93c0a1c2d875f7b135b753e0652b3cc2ed3d6c106b4cfd",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        115,
+        126,
+        904,
+        1466
+      ],
+      "rightMarginFraction": 0.1172,
+      "topMarginFraction": 0.082,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09797",
+      "dutchName": "Blauwe kwartel",
+      "scientificName": "Synoicus adansonii",
+      "role": "primary",
+      "file": "birdnet-v3-BN09797-primary.png",
+      "sha256": "5390f2289498673b0ba3e6a6753bf240a7fd389d12c09d36f41f2c7ee58babc0",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        111,
+        167,
+        1068,
+        1164
+      ],
+      "rightMarginFraction": 0.1483,
+      "topMarginFraction": 0.1332,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09797",
+      "dutchName": "Blauwe kwartel",
+      "scientificName": "Synoicus adansonii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09797-dynamic.png",
+      "sha256": "0eab047cf6d8b112548f0368d978743f26eb5530efe5d22ce3e9cbdf6fd816bf",
+      "width": 1184,
+      "height": 1328,
+      "alphaBoundsAt8": [
+        39,
+        212,
+        1000,
+        1213
+      ],
+      "rightMarginFraction": 0.1554,
+      "topMarginFraction": 0.1596,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05078",
+      "dutchName": "Blauwe langstaartglansspreeuw",
+      "scientificName": "Lamprotornis purpuroptera",
+      "role": "primary",
+      "file": "birdnet-v3-BN05078-primary.png",
+      "sha256": "87d6da4414f77d4751304c39f39a252d51c49cf491c163ea5a466fbff51d0ccf",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        92,
+        171,
+        1188,
+        1152
+      ],
+      "rightMarginFraction": 0.0526,
+      "topMarginFraction": 0.1364,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05078",
+      "dutchName": "Blauwe langstaartglansspreeuw",
+      "scientificName": "Lamprotornis purpuroptera",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05078-dynamic.png",
+      "sha256": "9a4e43bb5471c327fd3a7d2c793d0f034882467aacbc6dc3781b5548b54fbf59",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        77,
+        194,
+        1087,
+        1184
+      ],
+      "rightMarginFraction": 0.0934,
+      "topMarginFraction": 0.1479,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01821",
+      "dutchName": "Blauwe malkoha",
+      "scientificName": "Ceuthmochares aereus",
+      "role": "primary",
+      "file": "birdnet-v3-BN01821-primary.png",
+      "sha256": "658f4e2262823116aecf0fd02719ffa10ab061c66204c58714c9b35fde5475d1",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        90,
+        194,
+        1209,
+        1155
+      ],
+      "rightMarginFraction": 0.0359,
+      "topMarginFraction": 0.1547,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01821",
+      "dutchName": "Blauwe malkoha",
+      "scientificName": "Ceuthmochares aereus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01821-dynamic.png",
+      "sha256": "816d0c2bccb977f943240c9acdd6b30c970c54292ddb94b5646aa03267ba883c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        63,
+        311,
+        928,
+        1343
+      ],
+      "rightMarginFraction": 0.0938,
+      "topMarginFraction": 0.2025,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10048",
+      "dutchName": "Blauwe mierklauwier",
+      "scientificName": "Thamnomanes schistogynus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10048-primary.png",
+      "sha256": "22cd7e9e5521642aed1ca08c5b07ac2e62aa54f5106f6be36eda5497395ed421",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        146,
+        183,
+        1127,
+        1105
+      ],
+      "rightMarginFraction": 0.1013,
+      "topMarginFraction": 0.1459,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10048",
+      "dutchName": "Blauwe mierklauwier",
+      "scientificName": "Thamnomanes schistogynus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10048-dynamic.png",
+      "sha256": "6210143d9ae80c893710c6c22fef4b7b073e284b048683b2b01792d27989985e",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        122,
+        242,
+        911,
+        1374
+      ],
+      "rightMarginFraction": 0.1104,
+      "topMarginFraction": 0.1576,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03902",
+      "dutchName": "Blauwe muspapegaai",
+      "scientificName": "Forpus coelestis",
+      "role": "primary",
+      "file": "birdnet-v3-BN03902-primary.png",
+      "sha256": "1092394bb547b62c15f528061e88e9f2e8d158d54f14851df6e9c68d8df5b07f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        177,
+        154,
+        1100,
+        1123
+      ],
+      "rightMarginFraction": 0.1228,
+      "topMarginFraction": 0.1228,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03902",
+      "dutchName": "Blauwe muspapegaai",
+      "scientificName": "Forpus coelestis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03902-dynamic.png",
+      "sha256": "ac8db018b89532b1076cb215b9da84ffe3205aaa76f1b8882dacd2d8325284ff",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        95,
+        285,
+        897,
+        1310
+      ],
+      "rightMarginFraction": 0.124,
+      "topMarginFraction": 0.1855,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05175",
+      "dutchName": "Blauwe nachtegaal",
+      "scientificName": "Larvivora cyane",
+      "role": "primary",
+      "file": "birdnet-v3-BN05175-primary.png",
+      "sha256": "428318f20f0d192b1cee1215e8a892ccab28003ea8377c58bc597df05cdf811d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        76,
+        194,
+        1123,
+        1115
+      ],
+      "rightMarginFraction": 0.1045,
+      "topMarginFraction": 0.1547,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05175",
+      "dutchName": "Blauwe nachtegaal",
+      "scientificName": "Larvivora cyane",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05175-dynamic.png",
+      "sha256": "1bebb4efd4f71104399a8dbd5b75a4d629a21d949046faddcef99e72bcf4a673",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        67,
+        348,
+        958,
+        1360
+      ],
+      "rightMarginFraction": 0.0645,
+      "topMarginFraction": 0.2266,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00520",
+      "dutchName": "Blauwe noddy",
+      "scientificName": "Anous ceruleus",
+      "role": "primary",
+      "file": "birdnet-v3-BN00520-primary.png",
+      "sha256": "a783a9e13c80971bdec5eb43d3cf0dba97eec10fba64a083be485c062887ad69",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        65,
+        247,
+        1183,
+        1073
+      ],
+      "rightMarginFraction": 0.0566,
+      "topMarginFraction": 0.197,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00520",
+      "dutchName": "Blauwe noddy",
+      "scientificName": "Anous ceruleus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00520-dynamic.png",
+      "sha256": "9bf59b44306df2fcfc2b6a482a3eba479ee94f39b4b28de7972f286c1a917d74",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        49,
+        283,
+        1029,
+        1382
+      ],
+      "rightMarginFraction": 0.0525,
+      "topMarginFraction": 0.1954,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
