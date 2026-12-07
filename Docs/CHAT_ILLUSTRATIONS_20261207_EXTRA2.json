@@ -1,0 +1,706 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN05873",
+      "birdnetID": "BN05873",
+      "scientificName": "Mellisuga helenae",
+      "dutchName": "Bijkolibrie",
+      "englishName": "Bee Hummingbird",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-2AA5F01C",
+      "ebirdCode": "beehum1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6455,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Bee_hummingbird"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04827",
+      "birdnetID": "BN04827",
+      "scientificName": "Hypsipetes thompsoni",
+      "dutchName": "Binghambuulbuul",
+      "englishName": "White-headed Bulbul",
+      "family": "Pycnonotidae",
+      "familyEnglish": "Bulbuls",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-A3E5953D",
+      "ebirdCode": "whhbul1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2028,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/White-headed_bulbul"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10921",
+      "birdnetID": "BN10921",
+      "scientificName": "Zosterops brunneus",
+      "dutchName": "Biokobrilvogel",
+      "englishName": "Fernando Po Speirops",
+      "family": "Zosteropidae",
+      "familyEnglish": "White-eyes, Yuhinas, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-5784EE2F",
+      "ebirdCode": "fepspe1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Fernando_Po_speirops"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02230",
+      "birdnetID": "BN02230",
+      "scientificName": "Cinnyris ursulae",
+      "dutchName": "Biokohoningzuiger",
+      "englishName": "Ursula's Sunbird",
+      "family": "Nectariniidae",
+      "familyEnglish": "Spiderhunters and Sunbirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-6781CD7F",
+      "ebirdCode": "urssun2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/nik.borrow/souimanga.d.ursula.1.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01140",
+      "birdnetID": "BN01140",
+      "scientificName": "Batis poensis",
+      "dutchName": "Biokovliegenvanger",
+      "englishName": "Fernando Po Batis",
+      "family": "Platysteiridae",
+      "familyEnglish": "Wattle-eyes and Batises",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-0718A157",
+      "ebirdCode": "fepbat1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Fernando_Po_batis"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09349",
+      "birdnetID": "BN09349",
+      "scientificName": "Sitta neglecta",
+      "dutchName": "Birmese boomklever",
+      "englishName": "Burmese Nuthatch",
+      "family": "Sittidae",
+      "familyEnglish": "Nuthatches",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-23F3AE9C",
+      "ebirdCode": "chbnut4",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10104,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/burmese.nuthatch.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04936",
+      "birdnetID": "BN04936",
+      "scientificName": "Iole viridescens",
+      "dutchName": "Birmese buulbuul",
+      "englishName": "Olive Bulbul",
+      "family": "Pycnonotidae",
+      "familyEnglish": "Bulbuls",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-804922A3",
+      "ebirdCode": "olibul1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5445,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/olive.bulbul.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06481",
+      "birdnetID": "BN06481",
+      "scientificName": "Neohierax insignis",
+      "dutchName": "Birmese dwergvalk",
+      "englishName": "White-rumped Falcon",
+      "family": "Falconidae",
+      "familyEnglish": "Falcons and Caracaras",
+      "order": "Falconiformes",
+      "avibaseID": "avibase-6C137D3A",
+      "ebirdCode": "whrfal1",
+      "aliases": [
+        "Polihierax insignis"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7075,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/White-rumped_falcon"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05122",
+      "birdnetID": "BN05122",
+      "scientificName": "Lanius collurioides",
+      "dutchName": "Birmese klauwier",
+      "englishName": "Burmese Shrike",
+      "family": "Laniidae",
+      "familyEnglish": "Shrikes",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-EA411063",
+      "ebirdCode": "burshr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5654,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/burmese.shrike.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07857",
+      "birdnetID": "BN07857",
+      "scientificName": "Plocealauda microptera",
+      "dutchName": "Birmese leeuwerik",
+      "englishName": "Burmese Bush Lark",
+      "family": "Alaudidae",
+      "familyEnglish": "Larks",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-CA5526E1",
+      "ebirdCode": "burbus1",
+      "aliases": [
+        "Mirafra microptera"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6645,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/burmese.bush.lark.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN05873",
+      "Bijkolibrie, Mellisuga helenae, adult male breeding Bee Hummingbird from Cuba, world's smallest bird, tiny rounded plump body. Iridescent rose-red crown and complete gorget with short elongated lateral throat plumes, emerald-blue to turquoise back and rump, dark brown naturally folded narrow wings, greyish WHITE breast belly and undertail, short dark blue-green rounded tail. Straight slim BLACK bill of moderate length, black eyes and very tiny dark feet. Both wings FOLDED against sides, not hovering; no forked long tail.",
+      "Perched quietly on a very slender short twig beside two tiny red tubular flowers, whole short tail and tiny feet visible, both wings closed",
+      "https://en.wikipedia.org/wiki/Bee_hummingbird"
+    ],
+    [
+      "BN04827",
+      "Binghambuulbuul, Hypsipetes thompsoni, adult White-headed Bulbul. Entire smoothly feathered snow-WHITE head and throat, very narrow black eyering, coral RED slender bill and legs. Smoky slate GREY body and breast with darker grey naturally folded wings and long grey tail, distinctly warm RUFOUS CHESTNUT vent and undertail coverts. No long crest and no yellow vent, grey body clearly lighter than black bulbul.",
+      "Perched upright on a short fruiting twig with two small mountain-forest leaves and a single dark cherry, long tail complete",
+      "https://en.wikipedia.org/wiki/White-headed_bulbul"
+    ],
+    [
+      "BN10921",
+      "Biokobrilvogel, Zosterops brunneus formerly Speirops brunneus, adult Fernando Po Speirops of Pico Basile Bioko. Small rather plump plain BROWN bird, dark olive-brown crown back and naturally folded wings, slightly lighter grey-brown face throat and underparts, plain brown tail. Dark round eye with NO conspicuous white eye-ring, short pointed pale grey-horn bill with darker upper ridge and tip, dark grey legs. No yellow belly, no bright green body, no white spectacles.",
+      "Perched on a short lichen-covered branch with two small montane heath leaves, side-on calm pose with both wings closed",
+      "https://en.wikipedia.org/wiki/Fernando_Po_speirops"
+    ],
+    [
+      "BN02230",
+      "Biokohoningzuiger, Cinnyris ursulae, adult male Ursula's Sunbird. Subdued plumage essential: grey-brown head and throat, olive-green back and folded wing edges, dark brown flight feathers and short dark olive tail, pale GREY breast and belly with a faint buff grey lower belly. Tiny orange-red pectoral tuft peeks beside the folded wing at upper breast side. Fine long gently downcurved BLACK bill, dark eye, dark grey feet. No glittering purple throat, no broad red breast band, no bright yellow belly; this species is mostly grey olive.",
+      "Perched with wings completely closed on a short mossy montane twig beside one small tubular flower, bill slightly raised, all elements fully within canvas",
+      "https://www.oiseaux.net/photos/nik.borrow/souimanga.d.ursula.1.html"
+    ],
+    [
+      "BN01140",
+      "Biokovliegenvanger, Batis poensis, adult MALE Fernando Po Batis of Bioko. Tiny compact flycatcher with glossy BLUE-BLACK crown face nape and mantle, tiny WHITE loral spot just before the eye but no broad eyebrow. Blackish grey back with a few small white rump spots, black folded wings with a distinct WHITE wing stripe, black tail with narrow white outer feather edges. Pure WHITE throat and belly separated by broad BLACK upper breast band, NOT female chestnut band. Short black broad pointed bill, yellow iris and dark legs.",
+      "Perched alert on a short tropical twig with one small leaf, both wings folded and entire tail visible",
+      "https://en.wikipedia.org/wiki/Fernando_Po_batis"
+    ],
+    [
+      "BN09349",
+      "Birmese boomklever, Sitta neglecta, adult male Burmese Nuthatch. Smooth blue-grey crown nape back and folded wings, broad BLACK stripe from lores through eye to rear neck, small WHITE cheek and throat. Rich chestnut orange-rufous breast belly and flanks, blue-grey short tail with dark outer feathers. Long straight pointed dark grey bill, dark eyes and strong grey feet with long curved claws. No white eyebrow and no white belly; short stocky nuthatch proportions.",
+      "Clinging in a horizontal head-right posture to a short naturally ended rough bark branch, all claws visible, entire bird complete and both wings naturally folded",
+      "https://www.oiseaux.net/birds/burmese.nuthatch.html"
+    ],
+    [
+      "BN04936",
+      "Birmese buulbuul, Iole viridescens, adult nominate Olive Bulbul. Plain muted olive-brown upperparts, slightly shaggy dark grey-olive crown without a prominent crest, grey-olive cheeks and throat with subtle pale feather shafts, olive-grey chest, paler grey-yellow washed belly and pale buff vent. Plain olive-brown folded wings and long dull brown-olive tail, rather long pointed GREY horn bill with paler lower base, pale grey-brown iris, pinkish grey feet. No eye-ring, bold eyebrow, red cheeks or yellow throat.",
+      "Perched quietly on a short tropical twig with two small green leaves and one berry, both wings closed",
+      "https://www.oiseaux.net/birds/olive.bulbul.html"
+    ],
+    [
+      "BN06481",
+      "Birmese dwergvalk, Neohierax insignis synonym Polihierax insignis, adult MALE White-rumped Falcon. Small long-tailed falcon with pale grey crown nape and upper mantle, grey-black folded wings and upperback, conspicuous WHITE rump, WHITE throat chest and belly with sparse fine black chest ticks. Rounded long BLACK tail crossed by narrow WHITE bars. Yellow cere and bare yellow orbital skin, dark eye, short hooked horn-grey bill with dark tip, bright YELLOW legs and grasping feet with black talons. Male has no rufous mantle, no black moustache; not African pygmy falcon.",
+      "Perched on a short dry open woodland branch with two small leaves, whole rounded barred tail visible, both wings folded",
+      "https://en.wikipedia.org/wiki/White-rumped_falcon"
+    ],
+    [
+      "BN05122",
+      "Birmese klauwier, Lanius collurioides, adult male Burmese Shrike. Crown nape and broad facial mask sooty BLACK, chestnut-brown mantle and back, black folded wings with a conspicuous small WHITE primary patch, long black graduated tail with narrow pale outer edges. Pure WHITE throat and belly, faint buff grey flanks, dark eye and stout black slightly hooked bill, dark grey feet. No grey crown, no red-backed shrike female barring, no orange underparts.",
+      "Perched upright on a short sparse thorny twig with a couple tiny leaves, whole long tail inside canvas and both wings naturally folded",
+      "https://www.oiseaux.net/birds/burmese.shrike.html"
+    ],
+    [
+      "BN07857",
+      "Birmese leeuwerik, Plocealauda microptera synonym Mirafra microptera, adult Burmese Bush Lark. Small stocky short-tailed lark with warm sandy-brown heavily dark-centred streaked crown mantle and back, slightly raised low rounded crown feathers NOT a long pointed crest. Pale buff eyebrow, brown cheek patch, buff-white throat and belly with dense dark triangular streaks concentrated on upper BREAST, buff flanks. Short rounded folded wings with chestnut-rufous edged coverts, brown tail with pale outer margins, stout pale horn conical bill with dark upper ridge, pink legs and long hind claw.",
+      "Standing on a tiny complete sandy mound with two short dry grass sprigs, bill slightly raised, wings folded and feet entirely visible",
+      "https://www.oiseaux.net/birds/burmese.bush.lark.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN05873",
+      "dutchName": "Bijkolibrie",
+      "scientificName": "Mellisuga helenae",
+      "role": "primary",
+      "file": "birdnet-v3-BN05873-primary.png",
+      "sha256": "94fd4da2acc13fee37dacf443af47c047be0a84441e18712ec44eb3e70e39058",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        149,
+        177,
+        1093,
+        1025
+      ],
+      "rightMarginFraction": 0.1284,
+      "topMarginFraction": 0.1411,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05873",
+      "dutchName": "Bijkolibrie",
+      "scientificName": "Mellisuga helenae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05873-dynamic.png",
+      "sha256": "464a36712202dcec78e7f8c66740ebe35b12773c82f3152aa8098741e5cb4516",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        67,
+        168,
+        1074,
+        1211
+      ],
+      "rightMarginFraction": 0.1043,
+      "topMarginFraction": 0.128,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04827",
+      "dutchName": "Binghambuulbuul",
+      "scientificName": "Hypsipetes thompsoni",
+      "role": "primary",
+      "file": "birdnet-v3-BN04827-primary.png",
+      "sha256": "55e3f037eadf17a1f00edf74449359f3c9bb94c1b2f352e723a8e882d835e14b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        117,
+        184,
+        1121,
+        1148
+      ],
+      "rightMarginFraction": 0.1061,
+      "topMarginFraction": 0.1467,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04827",
+      "dutchName": "Binghambuulbuul",
+      "scientificName": "Hypsipetes thompsoni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04827-dynamic.png",
+      "sha256": "f27a97838707ae1214a1f78f4e24b407f61f54de24f7ecae32186272859693f9",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        91,
+        223,
+        955,
+        1403
+      ],
+      "rightMarginFraction": 0.0674,
+      "topMarginFraction": 0.1452,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10921",
+      "dutchName": "Biokobrilvogel",
+      "scientificName": "Zosterops brunneus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10921-primary.png",
+      "sha256": "edcee3e54552788f068c0c94c08e3da8c82a18f6184c5b3002dd0c685302ef9a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        63,
+        251,
+        1163,
+        1075
+      ],
+      "rightMarginFraction": 0.0726,
+      "topMarginFraction": 0.2002,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10921",
+      "dutchName": "Biokobrilvogel",
+      "scientificName": "Zosterops brunneus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10921-dynamic.png",
+      "sha256": "7b9c5825b4dd4ca1d838e133b7e6b3a263678598eff2c869e2b92e0dc92792e4",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        37,
+        280,
+        963,
+        1377
+      ],
+      "rightMarginFraction": 0.0596,
+      "topMarginFraction": 0.1823,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02230",
+      "dutchName": "Biokohoningzuiger",
+      "scientificName": "Cinnyris ursulae",
+      "role": "primary",
+      "file": "birdnet-v3-BN02230-primary.png",
+      "sha256": "ec4f87056ac551628dcb0ffcad0ef1f7201c749d1df035fea98691cd08039afc",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        139,
+        223,
+        1197,
+        1088
+      ],
+      "rightMarginFraction": 0.0455,
+      "topMarginFraction": 0.1778,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02230",
+      "dutchName": "Biokohoningzuiger",
+      "scientificName": "Cinnyris ursulae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02230-dynamic.png",
+      "sha256": "5608cc6c0676ba19d294a3454daec57986df1393134b324637d7edc91b4619dc",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        95,
+        307,
+        937,
+        1435
+      ],
+      "rightMarginFraction": 0.085,
+      "topMarginFraction": 0.1999,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01140",
+      "dutchName": "Biokovliegenvanger",
+      "scientificName": "Batis poensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN01140-primary.png",
+      "sha256": "c9b8c736e959bc31e20184f9db60e1e13c33aae1d4224c602028cbff19835286",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        97,
+        220,
+        1160,
+        1094
+      ],
+      "rightMarginFraction": 0.075,
+      "topMarginFraction": 0.1754,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01140",
+      "dutchName": "Biokovliegenvanger",
+      "scientificName": "Batis poensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01140-dynamic.png",
+      "sha256": "628c72134671b30572f94b1545176b38db3b3ed391555b70e6b97f84afc1436a",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        68,
+        251,
+        893,
+        1406
+      ],
+      "rightMarginFraction": 0.1279,
+      "topMarginFraction": 0.1634,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09349",
+      "dutchName": "Birmese boomklever",
+      "scientificName": "Sitta neglecta",
+      "role": "primary",
+      "file": "birdnet-v3-BN09349-primary.png",
+      "sha256": "d56d92de09d172fb1e3ba3ba1e3a6dee03b725795280a8112314a74ec1d8e749",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        81,
+        270,
+        1163,
+        1046
+      ],
+      "rightMarginFraction": 0.0726,
+      "topMarginFraction": 0.2153,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09349",
+      "dutchName": "Birmese boomklever",
+      "scientificName": "Sitta neglecta",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09349-dynamic.png",
+      "sha256": "52571ee8b3ed9e84fd96e24f0678b65d157d21aa5a9405209c60b22f975a41c6",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        38,
+        253,
+        1045,
+        1313
+      ],
+      "rightMarginFraction": 0.0378,
+      "topMarginFraction": 0.1747,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04936",
+      "dutchName": "Birmese buulbuul",
+      "scientificName": "Iole viridescens",
+      "role": "primary",
+      "file": "birdnet-v3-BN04936-primary.png",
+      "sha256": "c2ce4df236b598352d030f1b3479bdd1ab0873f6b9add8d0fe826db1a121d87c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        64,
+        219,
+        1169,
+        1121
+      ],
+      "rightMarginFraction": 0.0678,
+      "topMarginFraction": 0.1746,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04936",
+      "dutchName": "Birmese buulbuul",
+      "scientificName": "Iole viridescens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04936-dynamic.png",
+      "sha256": "f1b2eb313654df0c77cbc63565b580a45e390dbd71afb085347c8359bfbb4115",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        66,
+        300,
+        942,
+        1298
+      ],
+      "rightMarginFraction": 0.0801,
+      "topMarginFraction": 0.1953,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06481",
+      "dutchName": "Birmese dwergvalk",
+      "scientificName": "Neohierax insignis",
+      "role": "primary",
+      "file": "birdnet-v3-BN06481-primary.png",
+      "sha256": "ccf37d68ec8e16b364532e3f913bbab5c4d118c265510b11495601258d664bfe",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        149,
+        151,
+        1017,
+        1176
+      ],
+      "rightMarginFraction": 0.189,
+      "topMarginFraction": 0.1204,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06481",
+      "dutchName": "Birmese dwergvalk",
+      "scientificName": "Neohierax insignis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06481-dynamic.png",
+      "sha256": "b0dd349488dd385a9f900120eafa6d582f75fa91ead929910d6b3c4a75ec0297",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        29,
+        139,
+        943,
+        1400
+      ],
+      "rightMarginFraction": 0.0791,
+      "topMarginFraction": 0.0905,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05122",
+      "dutchName": "Birmese klauwier",
+      "scientificName": "Lanius collurioides",
+      "role": "primary",
+      "file": "birdnet-v3-BN05122-primary.png",
+      "sha256": "575a957567f335598c8ea89a41b03f87dcfca545c6c03cb61a6661b3840e6411",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        77,
+        162,
+        1170,
+        1102
+      ],
+      "rightMarginFraction": 0.067,
+      "topMarginFraction": 0.1292,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05122",
+      "dutchName": "Birmese klauwier",
+      "scientificName": "Lanius collurioides",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05122-dynamic.png",
+      "sha256": "97783a6cc8835ca94fbf900b7f335639c033fd5d05caf4654f452927b20bf337",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        104,
+        194,
+        914,
+        1406
+      ],
+      "rightMarginFraction": 0.1074,
+      "topMarginFraction": 0.1263,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07857",
+      "dutchName": "Birmese leeuwerik",
+      "scientificName": "Plocealauda microptera",
+      "role": "primary",
+      "file": "birdnet-v3-BN07857-primary.png",
+      "sha256": "054e1d03a595874664ad7485ddd148c9f787d9b0d062d94c2a9e7c91eeb62262",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        94,
+        156,
+        1099,
+        1147
+      ],
+      "rightMarginFraction": 0.1236,
+      "topMarginFraction": 0.1244,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07857",
+      "dutchName": "Birmese leeuwerik",
+      "scientificName": "Plocealauda microptera",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07857-dynamic.png",
+      "sha256": "1bd9606d3a296bd87dc4e186bb55e60ef537462e19ebfbeac9bedc34a5ff250c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        64,
+        297,
+        928,
+        1311
+      ],
+      "rightMarginFraction": 0.0938,
+      "topMarginFraction": 0.1934,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
