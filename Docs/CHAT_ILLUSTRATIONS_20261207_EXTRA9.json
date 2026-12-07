@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN02564",
+      "birdnetID": "BN02564",
+      "scientificName": "Coracias cyanogaster",
+      "dutchName": "Blauwbuikscharrelaar",
+      "englishName": "Blue-bellied Roller",
+      "family": "Coraciidae",
+      "familyEnglish": "Rollers",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-306C892E",
+      "ebirdCode": "blbrol1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2831,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-bellied.roller.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01043",
+      "birdnetID": "BN01043",
+      "scientificName": "Augastes scutatus",
+      "dutchName": "Blauwbuikvizierkolibrie",
+      "englishName": "Hyacinth Visorbearer",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-443B3BC2",
+      "ebirdCode": "hyavis1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1183,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/hyacinth.visorbearer.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07181",
+      "birdnetID": "BN07181",
+      "scientificName": "Passerina caerulea",
+      "dutchName": "Blauwe bisschop",
+      "englishName": "Blue Grosbeak",
+      "family": "Cardinalidae",
+      "familyEnglish": "Cardinals and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-A7A75EA1",
+      "ebirdCode": "blugrb1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7852,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue.grosbeak.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02385",
+      "birdnetID": "BN02385",
+      "scientificName": "Cochoa azurea",
+      "dutchName": "Blauwe cochoa",
+      "englishName": "Javan Cochoa",
+      "family": "Turdidae",
+      "familyEnglish": "Thrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-031D861E",
+      "ebirdCode": "javcoc1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2650,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/javan.cochoa.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02707",
+      "birdnetID": "BN02707",
+      "scientificName": "Coua caerulea",
+      "dutchName": "Blauwe coua",
+      "englishName": "Blue Coua",
+      "family": "Cuculidae",
+      "familyEnglish": "Cuckoos",
+      "order": "Cuculiformes",
+      "avibaseID": "avibase-B569EDF7",
+      "ebirdCode": "blucou1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2985,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue.coua.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04773",
+      "birdnetID": "BN04773",
+      "scientificName": "Hymenolaimus malacorhynchos",
+      "dutchName": "Blauwe eend",
+      "englishName": "Blue Duck",
+      "family": "Anatidae",
+      "familyEnglish": "Ducks, Swans, and Geese",
+      "order": "Anseriformes",
+      "avibaseID": "avibase-C7FB4E76",
+      "ebirdCode": "bluduc1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5265,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue.duck.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02959",
+      "birdnetID": "BN02959",
+      "scientificName": "Cyanopica cooki",
+      "dutchName": "Blauwe ekster",
+      "englishName": "Iberian Magpie",
+      "family": "Corvidae",
+      "familyEnglish": "Crows, Jays, and Magpies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-D30A8AE1",
+      "ebirdCode": "azwmag3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3253,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/iberian.magpie.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02906",
+      "birdnetID": "BN02906",
+      "scientificName": "Cyanocitta cristata",
+      "dutchName": "Blauwe gaai",
+      "englishName": "Blue Jay",
+      "family": "Corvidae",
+      "familyEnglish": "Crows, Jays, and Magpies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-1DA430B8",
+      "ebirdCode": "blujay",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3205,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue.jay.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09097",
+      "birdnetID": "BN09097",
+      "scientificName": "Schoeniclus siemsseni",
+      "dutchName": "Blauwe gors",
+      "englishName": "Slaty Bunting",
+      "family": "Emberizidae",
+      "familyEnglish": "Old World Buntings",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-F87D05C8",
+      "ebirdCode": "slabun1",
+      "aliases": [
+        "Emberiza siemsseni"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3875,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/slaty.bunting.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02332",
+      "birdnetID": "BN02332",
+      "scientificName": "Claravis pretiosa",
+      "dutchName": "Blauwe grondduif",
+      "englishName": "Blue Ground Dove",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-C4C9F313",
+      "ebirdCode": "blgdov1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2596,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue.ground.dove.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN02564",
+      "Coracias cyanogaster (Blue-bellied Roller, Blauwbuikscharrelaar). adult. Pale warm CHALKY BUFF-GREY head/neck/upper breast, very DARK BROWN back/folded wing upper surface, deep BLUE belly/rump/tail, subtle pale blue wing areas. Two elongated OUTER TAIL STREAMERS. Strong slightly hooked BLACK bill, dark eye/dark grey feet. No green back or lilac breast.",
+      "perched on a short bare savanna branch with a few small leaves",
+      "https://www.oiseaux.net/birds/blue-bellied.roller.html"
+    ],
+    [
+      "BN01043",
+      "Augastes scutatus (Hyacinth Visorbearer, Blauwbuikvizierkolibrie). adult MALE nominate. Shiny GOLDEN-GREEN forehead/face/throat, BLACK edge to green throat, thin creamy WHITE breast band, deep BLUE belly, purple-blue neck-side ruff, bronze-GREEN back and tail. SHORT straight BLACK bill and tiny dark feet. No invented crest or long bill.",
+      "perched calmly with folded wings on a fine flowering campo-rupestre twig",
+      "https://www.oiseaux.net/birds/hyacinth.visorbearer.html"
+    ],
+    [
+      "BN07181",
+      "Passerina caerulea (Blue Grosbeak, Blauwe bisschop). adult MALE breeding. Deep COBALT BLUE all body/head, slightly crested crown, huge deep conical grey-silver bill with dark upper culmen, two RUST-CHESTNUT wingbars on dark blue folded wing, blue tail, dark grey legs. No red body or thin bill.",
+      "perched on a short hedgerow branch with a dried seedhead",
+      "https://www.oiseaux.net/birds/blue.grosbeak.html"
+    ],
+    [
+      "BN02385",
+      "Cochoa azurea (Javan Cochoa, Blauwe cochoa). adult MALE. Large chunky forest thrush with entirely deep DARK BLUE body, brighter light blue crown and brighter blue edges on folded wings/tail, dark eye, short stout BLACK bill, dark grey feet. No female brown body or white throat.",
+      "perched on a short mossy Javan forest branch bearing three small leaves",
+      "https://www.oiseaux.net/birds/javan.cochoa.html"
+    ],
+    [
+      "BN02707",
+      "Coua caerulea (Blue Coua, Blauwe coua). adult. Large elongated cuckoo, deep glossy INDIGO-COBALT BLUE all plumage including very long broad tail, conspicuous bare bright BLUE skin around eye outlined by dark feather mask, BLACK bill and dark feet with two toes forward/two back. No red cap/white belly.",
+      "perched along a short Malagasy rainforest branch with a few glossy leaves",
+      "https://www.oiseaux.net/birds/blue.coua.html"
+    ],
+    [
+      "BN04773",
+      "Hymenolaimus malacorhynchos (Blue Duck, Blauwe eend). adult MALE. Uniform SLATE BLUE-GREY duck, chestnut spotting on breast, yellow iris, PALE PINK broad soft-edged bill with BLACK terminal flap, grey-black WEBBED FEET. Only subtle green sheen on head/neck. No mallard pattern, no bright blue cartoon body.",
+      "standing on a small rounded wet river rock with a tiny fern beside it, no background water scene",
+      "https://www.oiseaux.net/birds/blue.duck.html"
+    ],
+    [
+      "BN02959",
+      "Cyanopica cooki (Iberian Magpie, Blauwe ekster). adult. BLACK cap/nape, white throat, sandy BUFF-BROWN body/back and pale buff-grey belly, BLUE folded wings and exceptionally LONG BLUE graduated tail. Slender BLACK bill and black legs. No crest, no blue head or white wing panel.",
+      "perched on a short oak twig with two small oak leaves, whole long tail inside canvas",
+      "https://www.oiseaux.net/birds/iberian.magpie.html"
+    ],
+    [
+      "BN02906",
+      "Cyanocitta cristata (Blue Jay, Blauwe gaai). adult. BLUE crested crown, WHITE cheek/face with BLACK eye-line, BLACK necklace around lower throat, grey-white belly, bright BLUE folded wings/tail with crisp BLACK bars and WHITE patches/tips. BLACK bill/legs. No uniformly blue face or unpatterned wing.",
+      "perched on a short eastern North American oak branch with two leaves and one acorn",
+      "https://www.oiseaux.net/birds/blue.jay.html"
+    ],
+    [
+      "BN09097",
+      "Schoeniclus siemsseni (Slaty Bunting, Blauwe gors). adult breeding MALE. SLATY BLUE-GREY head/back/breast and dark slate folded wings/tail, WHITE lower belly/vent with clean boundary, small DARK conical bill and pinkish-grey legs. No blue grosbeak wingbars or bright blue body.",
+      "perched on a short montane bamboo twig with two small narrow leaves",
+      "https://www.oiseaux.net/birds/slaty.bunting.html"
+    ],
+    [
+      "BN02332",
+      "Claravis pretiosa (Blue Ground Dove, Blauwe grondduif). adult MALE. Soft powder BLUE-GREY whole body, paler whitish-blue forehead/face, neat BLACK spots and short bars on folded wing, slate tail with pale outer feather tips, slender grey-black bill, pink legs. Small delicate dove. No female rusty brown plumage.",
+      "standing on a small naturally rounded forest-floor root with two tiny leaves",
+      "https://www.oiseaux.net/birds/blue.ground.dove.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN02564",
+      "dutchName": "Blauwbuikscharrelaar",
+      "scientificName": "Coracias cyanogaster",
+      "role": "primary",
+      "file": "birdnet-v3-BN02564-primary.png",
+      "sha256": "eacafce6219f1f983eaa4fa2e7998e6c3a537b4be4bcab8be57c702117e5ae0d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        59,
+        108,
+        1169,
+        1195
+      ],
+      "rightMarginFraction": 0.0678,
+      "topMarginFraction": 0.0861,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02564",
+      "dutchName": "Blauwbuikscharrelaar",
+      "scientificName": "Coracias cyanogaster",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02564-dynamic.png",
+      "sha256": "dd957b2e18826d3c99da402016ca1bb0f223f60a1503168796ffda8a8e02143b",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        84,
+        228,
+        927,
+        1421
+      ],
+      "rightMarginFraction": 0.0947,
+      "topMarginFraction": 0.1484,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01043",
+      "dutchName": "Blauwbuikvizierkolibrie",
+      "scientificName": "Augastes scutatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN01043-primary.png",
+      "sha256": "7c6d676752a0fdadf5f82cc82da89989bec2c70737d2e3cefb396ba7962a754b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        117,
+        173,
+        1098,
+        1072
+      ],
+      "rightMarginFraction": 0.1244,
+      "topMarginFraction": 0.138,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01043",
+      "dutchName": "Blauwbuikvizierkolibrie",
+      "scientificName": "Augastes scutatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01043-dynamic.png",
+      "sha256": "ded78313a9c91359e5635e876da316112978666cac5fdc7ad5568da5fc8b1426",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        45,
+        256,
+        924,
+        1480
+      ],
+      "rightMarginFraction": 0.0977,
+      "topMarginFraction": 0.1667,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07181",
+      "dutchName": "Blauwe bisschop",
+      "scientificName": "Passerina caerulea",
+      "role": "primary",
+      "file": "birdnet-v3-BN07181-primary.png",
+      "sha256": "c672e29cac8d21431c51fda11922901eb78488cf2e8f4ad1a4a1d4aaa517d72b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        117,
+        151,
+        1092,
+        1085
+      ],
+      "rightMarginFraction": 0.1292,
+      "topMarginFraction": 0.1204,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07181",
+      "dutchName": "Blauwe bisschop",
+      "scientificName": "Passerina caerulea",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07181-dynamic.png",
+      "sha256": "f1a0c4d1fafc1ac41bb84e1d4204c3013efe2cec8d52b685f41b3b201d940007",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        63,
+        248,
+        972,
+        1438
+      ],
+      "rightMarginFraction": 0.0508,
+      "topMarginFraction": 0.1615,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02385",
+      "dutchName": "Blauwe cochoa",
+      "scientificName": "Cochoa azurea",
+      "role": "primary",
+      "file": "birdnet-v3-BN02385-primary.png",
+      "sha256": "7660e1989e7f2c9dcb0a3f45fefd20acab3b403a29760cacbc139ef5ad98364f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        91,
+        196,
+        1099,
+        1123
+      ],
+      "rightMarginFraction": 0.1236,
+      "topMarginFraction": 0.1563,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02385",
+      "dutchName": "Blauwe cochoa",
+      "scientificName": "Cochoa azurea",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02385-dynamic.png",
+      "sha256": "48ef8e0cee9bfaf615efaa6dd46b5f0a40b15c69ceb605940bcdfa5eff8a8aed",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        77,
+        255,
+        960,
+        1358
+      ],
+      "rightMarginFraction": 0.0625,
+      "topMarginFraction": 0.166,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02707",
+      "dutchName": "Blauwe coua",
+      "scientificName": "Coua caerulea",
+      "role": "primary",
+      "file": "birdnet-v3-BN02707-primary.png",
+      "sha256": "82f7a8a26dda4698f101021e5b08876c0688ae6d69bd75a275a3033bfaf69174",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        59,
+        218,
+        1200,
+        1140
+      ],
+      "rightMarginFraction": 0.0431,
+      "topMarginFraction": 0.1738,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02707",
+      "dutchName": "Blauwe coua",
+      "scientificName": "Coua caerulea",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02707-dynamic.png",
+      "sha256": "f21a24d63b5ca12a51568ccea31dbc2b782f66859ad0b88cecc079041738be0c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        53,
+        206,
+        937,
+        1458
+      ],
+      "rightMarginFraction": 0.085,
+      "topMarginFraction": 0.1341,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04773",
+      "dutchName": "Blauwe eend",
+      "scientificName": "Hymenolaimus malacorhynchos",
+      "role": "primary",
+      "file": "birdnet-v3-BN04773-primary.png",
+      "sha256": "bc5aeeeba838418465fb9a7e72010c95b5c7c6876ae9d7ac76389e421265e37e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        46,
+        164,
+        1124,
+        1146
+      ],
+      "rightMarginFraction": 0.1037,
+      "topMarginFraction": 0.1308,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04773",
+      "dutchName": "Blauwe eend",
+      "scientificName": "Hymenolaimus malacorhynchos",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04773-dynamic.png",
+      "sha256": "f13fd366d2a890cfe888eb6f908e9a827b5b862ebcfe404029fae0ad6bdf7fd0",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        68,
+        208,
+        1068,
+        1226
+      ],
+      "rightMarginFraction": 0.1093,
+      "topMarginFraction": 0.1585,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02959",
+      "dutchName": "Blauwe ekster",
+      "scientificName": "Cyanopica cooki",
+      "role": "primary",
+      "file": "birdnet-v3-BN02959-primary.png",
+      "sha256": "acf63b69a9bc0018c14a44aa765ebf85b4f50b08a6b2d09b66b48726c9e04800",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        48,
+        262,
+        1186,
+        1047
+      ],
+      "rightMarginFraction": 0.0542,
+      "topMarginFraction": 0.2089,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02959",
+      "dutchName": "Blauwe ekster",
+      "scientificName": "Cyanopica cooki",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02959-dynamic.png",
+      "sha256": "697b30866153f2f7baaaa67ac2f2773efda10f51db22538ca1a44541a16d8ea2",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        58,
+        173,
+        905,
+        1440
+      ],
+      "rightMarginFraction": 0.1162,
+      "topMarginFraction": 0.1126,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02906",
+      "dutchName": "Blauwe gaai",
+      "scientificName": "Cyanocitta cristata",
+      "role": "primary",
+      "file": "birdnet-v3-BN02906-primary.png",
+      "sha256": "c45a41a3d5b0a754d0c1a38208effcffc1c65a3ace64b9cf426138f634dda9b2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        82,
+        166,
+        1171,
+        1104
+      ],
+      "rightMarginFraction": 0.0662,
+      "topMarginFraction": 0.1324,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02906",
+      "dutchName": "Blauwe gaai",
+      "scientificName": "Cyanocitta cristata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02906-dynamic.png",
+      "sha256": "1567638b8bae8a12242a154f100ad69d9bca98195aa29d20b628b3f18067c937",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        53,
+        195,
+        983,
+        1387
+      ],
+      "rightMarginFraction": 0.04,
+      "topMarginFraction": 0.127,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09097",
+      "dutchName": "Blauwe gors",
+      "scientificName": "Schoeniclus siemsseni",
+      "role": "primary",
+      "file": "birdnet-v3-BN09097-primary.png",
+      "sha256": "24c6229f9f5e8dd8d645bdf669969b91ad789a4d90077f141ca8b63ac47beaa2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        67,
+        255,
+        1079,
+        1097
+      ],
+      "rightMarginFraction": 0.1396,
+      "topMarginFraction": 0.2033,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09097",
+      "dutchName": "Blauwe gors",
+      "scientificName": "Schoeniclus siemsseni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09097-dynamic.png",
+      "sha256": "e9eda46ffd1084ff197b6f6217a28a31182ad3c42b337115b2c3918ce10e915c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        50,
+        272,
+        954,
+        1332
+      ],
+      "rightMarginFraction": 0.0684,
+      "topMarginFraction": 0.1771,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02332",
+      "dutchName": "Blauwe grondduif",
+      "scientificName": "Claravis pretiosa",
+      "role": "primary",
+      "file": "birdnet-v3-BN02332-primary.png",
+      "sha256": "ccd87e81e0df61d306f6a80b54efaf082697a6949e74f0a0581fc237d2a69787",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        69,
+        212,
+        1171,
+        1094
+      ],
+      "rightMarginFraction": 0.0662,
+      "topMarginFraction": 0.1691,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02332",
+      "dutchName": "Blauwe grondduif",
+      "scientificName": "Claravis pretiosa",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02332-dynamic.png",
+      "sha256": "0397ada987a72552e32ba4651688ea1ab8edef3c2412d2bdadb4d9491fab8814",
+      "width": 1140,
+      "height": 1380,
+      "alphaBoundsAt8": [
+        67,
+        353,
+        987,
+        1295
+      ],
+      "rightMarginFraction": 0.1342,
+      "topMarginFraction": 0.2558,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
