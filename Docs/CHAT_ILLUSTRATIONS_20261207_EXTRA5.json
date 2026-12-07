@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN00907",
+      "birdnetID": "BN00907",
+      "scientificName": "Artamus insignis",
+      "dutchName": "Bismarckspitsvogel",
+      "englishName": "White-backed Woodswallow",
+      "family": "Artamidae",
+      "familyEnglish": "Woodswallows, Bellmagpies, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-30822099",
+      "ebirdCode": "biswoo1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/white-backed.woodswallow.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01733",
+      "birdnetID": "BN01733",
+      "scientificName": "Centropus ateralbus",
+      "dutchName": "Bismarckspoorkoekoek",
+      "englishName": "White-necked Coucal",
+      "family": "Cuculidae",
+      "familyEnglish": "Cuckoos",
+      "order": "Cuculiformes",
+      "avibaseID": "avibase-AFAACBF6",
+      "ebirdCode": "piecou1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1997,
+      "referenceURLs": [
+        "https://ebird.org/species/piecou1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05494",
+      "birdnetID": "BN05494",
+      "scientificName": "Loriculus tener",
+      "dutchName": "Bismarckvleermuisparkiet",
+      "englishName": "Bismarck Hanging Parrot",
+      "family": "Psittaculidae",
+      "familyEnglish": "Old World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-CE21EA2E",
+      "ebirdCode": "gfhpar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://ebird.org/species/gfhpar1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02148",
+      "birdnetID": "BN02148",
+      "scientificName": "Cincloramphus rubiginosus",
+      "dutchName": "Bismarckzanger",
+      "englishName": "Rusty Thicketbird",
+      "family": "Locustellidae",
+      "familyEnglish": "Grasshopper Warblers, Grassbirds, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-AFE12556",
+      "ebirdCode": "rusthi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://ebird.org/species/rusthi1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04183",
+      "birdnetID": "BN04183",
+      "scientificName": "Geotrygon violacea",
+      "dutchName": "Bisschopskwartelduif",
+      "englishName": "Violaceous Quail-Dove",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-39197875",
+      "ebirdCode": "viqdov1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4611,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/violaceous.quail-dove.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02118",
+      "birdnetID": "BN02118",
+      "scientificName": "Ciconia episcopus",
+      "dutchName": "Bisschopsooievaar",
+      "englishName": "Asian Woolly-necked Stork",
+      "family": "Ciconiidae",
+      "familyEnglish": "Storks",
+      "order": "Ciconiiformes",
+      "avibaseID": "avibase-F76E7B80",
+      "ebirdCode": "wonsto1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2415,
+      "referenceURLs": [
+        "https://ebird.org/species/wonsto1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10109",
+      "birdnetID": "BN10109",
+      "scientificName": "Thraupis episcopus",
+      "dutchName": "Bisschopstangare",
+      "englishName": "Blue-grey Tanager",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-EFCDB0EC",
+      "ebirdCode": "bugtan",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10821,
+      "referenceURLs": [
+        "https://ebird.org/species/bugtan"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07614",
+      "birdnetID": "BN07614",
+      "scientificName": "Phylloscopus inornatus",
+      "dutchName": "Bladkoning",
+      "englishName": "Yellow-browed Warbler",
+      "family": "Phylloscopidae",
+      "familyEnglish": "Leaf Warblers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-0C120038",
+      "ebirdCode": "yebwar3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8312,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/yellow-browed.warbler.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06577",
+      "birdnetID": "BN06577",
+      "scientificName": "Ninox connivens",
+      "dutchName": "Blafuil",
+      "englishName": "Barking Owl",
+      "family": "Strigidae",
+      "familyEnglish": "Owls",
+      "order": "Strigiformes",
+      "avibaseID": "avibase-A2A65F42",
+      "ebirdCode": "barowl1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7185,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/barking.owl.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08610",
+      "birdnetID": "BN08610",
+      "scientificName": "Pycnonotus blanfordi",
+      "dutchName": "Blanfordbuulbuul",
+      "englishName": "Ayeyarwady Bulbul",
+      "family": "Pycnonotidae",
+      "familyEnglish": "Bulbuls",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-33C76559",
+      "ebirdCode": "ayebul1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9351,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/ayeyarwady.bulbul.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN00907",
+      "Bismarckspitsvogel, Artamus insignis, adult White-backed Woodswallow. Thick-bodied streamlined bird, sharply BLACK hood covering head neck and upper throat, WHITE mantle back rump breast belly and vent, black naturally folded long pointed wings and black medium tail. Obvious narrow PALE WHITE orbital eyering around dark eye. Short stout pale BLUE GREY bill with small black tip, dark grey legs. White back essential, no grey body, no white eyebrow.",
+      "Perched upright on a short open woodland twig with one small leaf, both wings folded smoothly and full tail visible",
+      "https://www.oiseaux.net/birds/white-backed.woodswallow.html"
+    ],
+    [
+      "BN01733",
+      "Bismarckspoorkoekoek, Centropus ateralbus, adult White-necked Coucal. Large thick-billed long-tailed coucal with CREAMY pale buff neck chest and sides of head, contrasting BLACK cap and facial mask through eye. Glossy dark navy BLUE-BLACK belly back and naturally folded wings, very long broad graduated blue-black tail. Heavy arched BLACK bill, reddish brown iris and dark grey powerful legs with long curved hindclaw. No chestnut wings, no third wing.",
+      "Perched side-on on a short low tangled tropical branch with two small leaves, whole long tail fully visible and BOTH wings completely folded",
+      "https://ebird.org/species/piecou1"
+    ],
+    [
+      "BN05494",
+      "Bismarckvleermuisparkiet, Loriculus tener, adult MALE Bismarck Hanging Parrot. Very small compact stub-tailed parrot, uniformly vibrant fresh GREEN crown head nape back belly and naturally folded wings, SMALL RED throat bib at upper throat only. Dark green flight feather edges and short green tail, tiny BLACK curved parrot bill, dark eye and greyish orange-pink zygodactyl feet. Male has NO blue cheek crescent, NO large red crown or yellow neck, both wings closed so blue underwings concealed.",
+      "Perched upright rather than hanging on a short delicate tropical flowering twig with two small leaves, whole stubby tail visible",
+      "https://ebird.org/species/gfhpar1"
+    ],
+    [
+      "BN02148",
+      "Bismarckzanger, Cincloramphus rubiginosus, adult Rusty Thicketbird. Thick-bodied long-tailed ground warbler, dark rusty BROWN crown back and long rounded graduated tail, paler cinnamon-rufous folded wings and rich orange-rufous breast belly throat and face. Thin dark eye stripe and slightly darker cheek patch, no pale strong eyebrow, dark eye. Fairly long straight pointed horn-brown bill with pale lower base, pale pink grey legs. No bold black-and-white pattern, no short wren tail.",
+      "Standing on a small complete mossy root with one short fern, low creeping pose with head right, both wings folded and entire long rounded tail visible",
+      "https://ebird.org/species/rusthi1"
+    ],
+    [
+      "BN04183",
+      "Bisschopskwartelduif, Geotrygon violacea, adult Violaceous Quail-Dove. Plump short-tailed ground dove, pale grey-lilac crown face and throat with plain unmarked face, pinkish lavender upper breast grading to pale grey-WHITE belly. Nape mantle and back shimmering VIOLET-purple, rich chestnut-rufous folded wings with subtle purple sheen, short rufous tail. Slender reddish bill, reddish iris and narrow red orbital skin, pink-red feet. No bold white face stripe, no orange underparts.",
+      "Standing on a tiny complete forest floor leaf-litter vignette with a single small green leaf, both wings closed and whole bird visible",
+      "https://www.oiseaux.net/birds/violaceous.quail-dove.html"
+    ],
+    [
+      "BN02118",
+      "Bisschopsooievaar, Ciconia episcopus, adult Asian Woolly-necked Stork. Tall dark stork with dark chocolate BLACK body and green-bronze purple iridescence on breast back and naturally folded wings. Distinct BLACK crown cap and silky creamy WHITE ruffled neck from below eye to chest, WHITE undertail and tail. Long straight dark grey dagger bill with salmon-red tip, dark eye, long slender pinkish red legs and spread walking toes. No white body and no grey heron neck. Two wings completely folded.",
+      "Standing on a small complete marshy grassy mound beside two short sedge leaves, full long legs bill and tail visible, no water background",
+      "https://ebird.org/species/wonsto1"
+    ],
+    [
+      "BN10109",
+      "Bisschopstangare, Thraupis episcopus, adult Blue-grey Tanager, western/Central American form without white shoulder patch. Smooth powder BLUE-GREY crown face neck breast and belly, brighter turquoise BLUE shoulders folded wing edges rump and tail, blue grey mantle. Dark beady eye, rather stout short dark grey conical bill with slightly paler lower base, grey-black feet. No red cap, no white wingbars, no yellow belly.",
+      "Perched side-on on a short tropical fruiting twig with two small leaves and one berry, both wings folded and full tail inside canvas",
+      "https://ebird.org/species/bugtan"
+    ],
+    [
+      "BN07614",
+      "Bladkoning, Phylloscopus inornatus, adult Yellow-browed Warbler. Tiny compact leaf warbler, olive GREEN crown back and folded wings, clean grey-white throat belly and undertail, subtle grey breast sides. Long striking pale YELLOW eyebrow extending well behind dark eye, dark eye stripe, TWO pale yellow-white wingbars, upper wingbar SHORTER and weaker. No pale central crown stripe and no bright yellow rump. Fine short blackish upper bill with pale orange lower base, dark brown eyes and orange-brown fine legs. Not Pallas or Hume's warbler.",
+      "Perched on a slender short leafy twig with two tiny leaves and one aphid near bill, wings closed, entire short tail visible",
+      "https://www.oiseaux.net/birds/yellow-browed.warbler.html"
+    ],
+    [
+      "BN06577",
+      "Blafuil, Ninox connivens, adult Barking Owl. Medium hawk-like owl with rounded head and NO ear tufts, muted grey-brown crown back and folded wings lightly white spotted, white throat and WHITE chest belly heavily marked with long vertical dark BROWN streaks, long brown-white barred tail. Very large bright lemon YELLOW iris around black pupils, small grey-green hooked bill with dark tip, pale feathered legs and greyish yellow toes with black claws. Minimal facial disc, no heart face, not barn owl.",
+      "Perched upright on a short sturdy eucalyptus branch with two small dull green leaves, both wings folded and entire long barred tail visible",
+      "https://www.oiseaux.net/birds/barking.owl.html"
+    ],
+    [
+      "BN08610",
+      "Blanfordbuulbuul, Pycnonotus blanfordi, adult Ayeyarwady Bulbul. Plain dull warm BROWN crown back and folded wings, slightly shaggy low crown feathers but no tall crest. Grey-brown throat breast and belly, paler buff undertail, cheek and ear coverts distinctly streaked fine pale cream and dark brown. Dull RED iris, pointed dark horn-grey bill with paler lower base and pink grey feet, long plain brown tail. No white spectacles, no yellow throat or yellow vent. Red eye diagnostic against Streak-eared Bulbul.",
+      "Perched on a short open scrub twig with two small leaves and a single flower bud, both wings folded and full tail visible",
+      "https://www.oiseaux.net/birds/ayeyarwady.bulbul.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN00907",
+      "dutchName": "Bismarckspitsvogel",
+      "scientificName": "Artamus insignis",
+      "role": "primary",
+      "file": "birdnet-v3-BN00907-primary.png",
+      "sha256": "710f22dc8b0637a061589317f23e53f5305d2c6973f27d2f88f60d1702b0d567",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        60,
+        220,
+        1138,
+        1066
+      ],
+      "rightMarginFraction": 0.0925,
+      "topMarginFraction": 0.1754,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00907",
+      "dutchName": "Bismarckspitsvogel",
+      "scientificName": "Artamus insignis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00907-dynamic.png",
+      "sha256": "77003d6278384140f27693091d0ddad7c33b317951f34d79d7185a3287a07ca1",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        73,
+        221,
+        893,
+        1410
+      ],
+      "rightMarginFraction": 0.1279,
+      "topMarginFraction": 0.1439,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01733",
+      "dutchName": "Bismarckspoorkoekoek",
+      "scientificName": "Centropus ateralbus",
+      "role": "primary",
+      "file": "birdnet-v3-BN01733-primary.png",
+      "sha256": "e78125100920ba947dd9de8ac737ff07ad513bfda3826a5a14627f3ba357ce45",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        41,
+        165,
+        1204,
+        1192
+      ],
+      "rightMarginFraction": 0.0399,
+      "topMarginFraction": 0.1316,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01733",
+      "dutchName": "Bismarckspoorkoekoek",
+      "scientificName": "Centropus ateralbus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01733-dynamic.png",
+      "sha256": "80a4039f6655b321ba543995af2859feab6e1a5f48d44bd4ab541f71ffd45351",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        55,
+        187,
+        917,
+        1470
+      ],
+      "rightMarginFraction": 0.1045,
+      "topMarginFraction": 0.1217,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05494",
+      "dutchName": "Bismarckvleermuisparkiet",
+      "scientificName": "Loriculus tener",
+      "role": "primary",
+      "file": "birdnet-v3-BN05494-primary.png",
+      "sha256": "b355eb04fcbd082a562916343db77c6808d30002d819fca55e53535bde207054",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        170,
+        144,
+        1066,
+        1157
+      ],
+      "rightMarginFraction": 0.1499,
+      "topMarginFraction": 0.1148,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05494",
+      "dutchName": "Bismarckvleermuisparkiet",
+      "scientificName": "Loriculus tener",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05494-dynamic.png",
+      "sha256": "f58a36e6d6bc595982cb3f6be0c57188f2b12af259e52e99ac97632fb31d5c4c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        127,
+        226,
+        910,
+        1326
+      ],
+      "rightMarginFraction": 0.1113,
+      "topMarginFraction": 0.1471,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02148",
+      "dutchName": "Bismarckzanger",
+      "scientificName": "Cincloramphus rubiginosus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02148-primary.png",
+      "sha256": "237995b3dece809bddcdc1726657f9f5f01d20ee6e71ab3181df0877f5af5653",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        69,
+        248,
+        1210,
+        1096
+      ],
+      "rightMarginFraction": 0.0351,
+      "topMarginFraction": 0.1978,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02148",
+      "dutchName": "Bismarckzanger",
+      "scientificName": "Cincloramphus rubiginosus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02148-dynamic.png",
+      "sha256": "b8aca3732bb7c44ae8db374e07c3c84e232e3a30df03a84439f6f0ac08063b2d",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        19,
+        376,
+        1062,
+        1199
+      ],
+      "rightMarginFraction": 0.0221,
+      "topMarginFraction": 0.2597,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04183",
+      "dutchName": "Bisschopskwartelduif",
+      "scientificName": "Geotrygon violacea",
+      "role": "primary",
+      "file": "birdnet-v3-BN04183-primary.png",
+      "sha256": "5a6f3157e236e28a032d8298d1b1a708bc6022a8749bfc65e3ac8009cd6e250a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        90,
+        203,
+        1149,
+        1130
+      ],
+      "rightMarginFraction": 0.0837,
+      "topMarginFraction": 0.1619,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04183",
+      "dutchName": "Bisschopskwartelduif",
+      "scientificName": "Geotrygon violacea",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04183-dynamic.png",
+      "sha256": "05cecff004b9c1161e2f318d8352f4e456bc1be1aeb096904fc78b95217abaa6",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        91,
+        400,
+        948,
+        1281
+      ],
+      "rightMarginFraction": 0.1271,
+      "topMarginFraction": 0.2762,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02118",
+      "dutchName": "Bisschopsooievaar",
+      "scientificName": "Ciconia episcopus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02118-primary.png",
+      "sha256": "24f478c954c1e46bee5c6c2272d11eed6a09082d95176bc77523622a1a06c5c7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        152,
+        51,
+        1028,
+        1212
+      ],
+      "rightMarginFraction": 0.1802,
+      "topMarginFraction": 0.0407,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02118",
+      "dutchName": "Bisschopsooievaar",
+      "scientificName": "Ciconia episcopus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02118-dynamic.png",
+      "sha256": "e6c4122e1bf74b54cf828b94dbdacfe743029e3d967104a36da8401f1b4855ce",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        112,
+        128,
+        930,
+        1445
+      ],
+      "rightMarginFraction": 0.0918,
+      "topMarginFraction": 0.0833,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10109",
+      "dutchName": "Bisschopstangare",
+      "scientificName": "Thraupis episcopus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10109-primary.png",
+      "sha256": "84a6735192b5b229b2a185cd9fded0614e04835cc1b0f6d5967c88ee891574d2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        116,
+        251,
+        1116,
+        1060
+      ],
+      "rightMarginFraction": 0.11,
+      "topMarginFraction": 0.2002,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10109",
+      "dutchName": "Bisschopstangare",
+      "scientificName": "Thraupis episcopus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10109-dynamic.png",
+      "sha256": "800e2f0a3e2fa7aa1af4d4bbd907c72ba921f48e977e1910bc4570cc9f6083b6",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        85,
+        266,
+        1091,
+        1165
+      ],
+      "rightMarginFraction": 0.0901,
+      "topMarginFraction": 0.2027,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07614",
+      "dutchName": "Bladkoning",
+      "scientificName": "Phylloscopus inornatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN07614-primary.png",
+      "sha256": "57f92710d96eb278212b0eec4d6cbc679433ad276b06c1cec838b3e1a761257e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        59,
+        241,
+        1172,
+        1072
+      ],
+      "rightMarginFraction": 0.0654,
+      "topMarginFraction": 0.1922,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07614",
+      "dutchName": "Bladkoning",
+      "scientificName": "Phylloscopus inornatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07614-dynamic.png",
+      "sha256": "739ad8b814da96aabc9e8ab5e72299cdc8e08aad2965883e88945e741897664b",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        47,
+        431,
+        1001,
+        1240
+      ],
+      "rightMarginFraction": 0.0225,
+      "topMarginFraction": 0.2806,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06577",
+      "dutchName": "Blafuil",
+      "scientificName": "Ninox connivens",
+      "role": "primary",
+      "file": "birdnet-v3-BN06577-primary.png",
+      "sha256": "47fc74a13e859d7f8a30c45bf646b71df08f9cf2d9ba0cdf51b8d47618d4c21c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        187,
+        67,
+        950,
+        1188
+      ],
+      "rightMarginFraction": 0.2424,
+      "topMarginFraction": 0.0534,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06577",
+      "dutchName": "Blafuil",
+      "scientificName": "Ninox connivens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06577-dynamic.png",
+      "sha256": "54dacea5f7796777583803a52efb3c817e3c8cfe670e97c6d9eff369a6388c5d",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        97,
+        130,
+        912,
+        1450
+      ],
+      "rightMarginFraction": 0.1094,
+      "topMarginFraction": 0.0846,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08610",
+      "dutchName": "Blanfordbuulbuul",
+      "scientificName": "Pycnonotus blanfordi",
+      "role": "primary",
+      "file": "birdnet-v3-BN08610-primary.png",
+      "sha256": "f12fc7e4f7eedc9e3cb0782c66f40b9671a0ee5f76f2c6524fb424dae4062d8b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        52,
+        181,
+        1197,
+        1114
+      ],
+      "rightMarginFraction": 0.0455,
+      "topMarginFraction": 0.1443,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08610",
+      "dutchName": "Blanfordbuulbuul",
+      "scientificName": "Pycnonotus blanfordi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08610-dynamic.png",
+      "sha256": "9d8af5a55e788ef59e1f317a184ea5f0cb61f76c62b91000b4a6687b2399536d",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        82,
+        193,
+        1023,
+        1352
+      ],
+      "rightMarginFraction": 0.058,
+      "topMarginFraction": 0.1333,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
