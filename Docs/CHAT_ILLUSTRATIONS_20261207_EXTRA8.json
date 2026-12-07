@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN01045",
+      "birdnetID": "BN01045",
+      "scientificName": "Aulacorhynchus coeruleicinctis",
+      "dutchName": "Blauwbandarassari",
+      "englishName": "Blue-banded Toucanet",
+      "family": "Ramphastidae",
+      "familyEnglish": "Toucans",
+      "order": "Piciformes",
+      "avibaseID": "avibase-697EA51C",
+      "ebirdCode": "blbtou1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1185,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-banded.toucanet.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05524",
+      "birdnetID": "BN05524",
+      "scientificName": "Luscinia svecica",
+      "dutchName": "Blauwborst",
+      "englishName": "Bluethroat",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-AFD6FD81",
+      "ebirdCode": "blueth",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6086,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/bluethroat.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08054",
+      "birdnetID": "BN08054",
+      "scientificName": "Polyerata amabilis",
+      "dutchName": "Blauwborstamazilia",
+      "englishName": "Blue-chested Hummingbird",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-98B261C6",
+      "ebirdCode": "blchum1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8798,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-chested.hummingbird.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05936",
+      "birdnetID": "BN05936",
+      "scientificName": "Merops variegatus",
+      "dutchName": "Blauwborstbijeneter",
+      "englishName": "Blue-breasted Bee-eater",
+      "family": "Meropidae",
+      "familyEnglish": "Bee-eaters",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-A90C512F",
+      "ebirdCode": "bbbeat2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6510,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-breasted.bee-eater.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01827",
+      "birdnetID": "BN01827",
+      "scientificName": "Ceyx cyanopectus",
+      "dutchName": "Blauwborstdwergijsvogel",
+      "englishName": "Indigo-banded Kingfisher",
+      "family": "Alcedinidae",
+      "familyEnglish": "Kingfishers",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-F7975DF0",
+      "ebirdCode": "inbkin2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2102,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/indigo-banded.kingfisher.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05639",
+      "birdnetID": "BN05639",
+      "scientificName": "Malurus pulcherrimus",
+      "dutchName": "Blauwborstelfje",
+      "englishName": "Blue-breasted Fairywren",
+      "family": "Maluridae",
+      "familyEnglish": "Grasswrens, Fairywrens, and Emu-wrens",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-41FCF199",
+      "ebirdCode": "blbfai1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6224,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-breasted.fairywren.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09894",
+      "birdnetID": "BN09894",
+      "scientificName": "Tangara cyanoventris",
+      "dutchName": "Blauwborsttangare",
+      "englishName": "Gilt-edged Tanager",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-A3CC5604",
+      "ebirdCode": "gietan1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10593,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/gilt-edged.tanager.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09050",
+      "birdnetID": "BN09050",
+      "scientificName": "Saucerottia saucerottei",
+      "dutchName": "Blauwbuikamazilia",
+      "englishName": "Steely-vented Hummingbird",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-D51213D3",
+      "ebirdCode": "stvhum2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9787,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/steely-vented.hummingbird.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04341",
+      "birdnetID": "BN04341",
+      "scientificName": "Granatina ianthinogaster",
+      "dutchName": "Blauwbuikgranaatastrild",
+      "englishName": "Purple Grenadier",
+      "family": "Estrildidae",
+      "familyEnglish": "Munias, Parrotfinches, Waxbills, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-DE689967",
+      "ebirdCode": "purgre2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4760,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/purple.grenadier.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01521",
+      "birdnetID": "BN01521",
+      "scientificName": "Campylopterus falcatus",
+      "dutchName": "Blauwbuiksabelvleugel",
+      "englishName": "Lazuline Sabrewing",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-D6C1978F",
+      "ebirdCode": "lazsab1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1770,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/lazuline.sabrewing.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN01045",
+      "Aulacorhynchus coeruleicinctis (Blue-banded Toucanet, Blauwbandarassari). adult. Emerald-green toucanet, blue throat/upper breast forming distinct blue chest band, bluish face, large laterally deep GREY-BLACK bill with pale yellow-ivory tip and thin pale culmen, chestnut-red undertail and tail tip, dark grey zygodactyl feet. No huge multicolored toucan bill.",
+      "perched on a short mossy Andean cloud-forest branch with three small leaves",
+      "https://www.oiseaux.net/birds/blue-banded.toucanet.html"
+    ],
+    [
+      "BN05524",
+      "Luscinia svecica (Bluethroat, Blauwborst). adult breeding MALE white-spotted European form cyanecula. Brown-grey upperparts, strong ivory eyebrow, electric cobalt BLUE bib with small WHITE central spot, narrow BLACK border then narrow WHITE band above broad RUST-orange lower breast crescent, white belly, rust at tail base with dark tail tip. Thin black insectivore bill, slender dark legs.",
+      "standing on a small naturally rounded root beside three reed stems, all ends inside frame",
+      "https://www.oiseaux.net/birds/bluethroat.html"
+    ],
+    [
+      "BN08054",
+      "Polyerata amabilis (Blue-chested Hummingbird, Blauwborstamazilia). adult MALE. Glittering purple-blue throat and upper breast, emerald-green crown/back, greyish-white lower breast/belly with green flanks, dark short tail, dark folded wings. Straight slender black upper bill, PINK base to lower mandible with dark tip, tiny dark feet. Not wholly blue underneath.",
+      "perched with both wings folded on a fine tropical flowering twig",
+      "https://www.oiseaux.net/birds/blue-chested.hummingbird.html"
+    ],
+    [
+      "BN05936",
+      "Merops variegatus (Blue-breasted Bee-eater, Blauwborstbijeneter). adult blue-breast-band form. Green back/crown, BLACK eye stripe, white cheek patch above vivid YELLOW throat, deep BLUE breast band, warm buff-golden underparts, green tail with subtle dark terminal band, black slightly decurved bill and dark feet. No long central tail streamers.",
+      "perched on a short savanna twig with a few small leaves",
+      "https://www.oiseaux.net/birds/blue-breasted.bee-eater.html"
+    ],
+    [
+      "BN01827",
+      "Ceyx cyanopectus (Indigo-banded Kingfisher, Blauwborstdwergijsvogel). adult MALE northern nominate form. Deep INDIGO-blue upperparts with pale turquoise dorsal stripe and crown/wing speckles, WHITE cheek patches and WHITE throat, bright RUST-ORANGE lower chest/belly, strong indigo BLUE band across upper chest. BLACK upper bill and RED-ORANGE lower bill, orange-red feet. No orange cheek. Compact tiny kingfisher proportions.",
+      "perched on a short mossy root with two small streambank leaves",
+      "https://www.oiseaux.net/birds/indigo-banded.kingfisher.html"
+    ],
+    [
+      "BN05639",
+      "Malurus pulcherrimus (Blue-breasted Fairywren, Blauwborstelfje). adult BREEDING MALE. Bright BLUE helmet and cheek, BLACK face and bluish-black throat/breast bib, CHESTNUT shoulders, grey-brown folded wings and back with a blue mantle patch, pale grey belly, VERY LONG narrow blue-grey tail slightly cocked. Small BLACK bill, slender dark legs. Not all-blue Superb Fairywren.",
+      "standing on a short dry heath twig with small heather leaves, whole long tail inside canvas",
+      "https://www.oiseaux.net/birds/blue-breasted.fairywren.html"
+    ],
+    [
+      "BN09894",
+      "Tangara cyanoventris (Gilt-edged Tanager, Blauwborsttangare). adult. Rich GOLDEN-YELLOW crown and face, BLACK lores/chin and narrow dark throat, black back with fine yellow scalloping, black folded wings edged GREEN and yellow, TURQUOISE-BLUE breast/belly with GREEN lower flanks and yellow-green rump, dark green-edged short tail, short conical BLACK bill and grey-black legs.",
+      "perched on a small Atlantic-forest twig with two leaves and one tiny berry",
+      "https://www.oiseaux.net/birds/gilt-edged.tanager.html"
+    ],
+    [
+      "BN09050",
+      "Saucerottia saucerottei (Steely-vented Hummingbird, Blauwbuikamazilia). adult MALE nominate. Dark glittering GOLDEN-GREEN crown/back/throat/breast/belly, blue-black rump/uppertail and BLUE-BLACK tail, greenish STEEL-BLUE undertail coverts, dark folded wings. BLACK bill with pinkish-red base to LOWER mandible only, tiny dark feet. No white belly or copper-rufous rump.",
+      "perched with folded wings on a fine flowering scrub twig",
+      "https://www.oiseaux.net/birds/steely-vented.hummingbird.html"
+    ],
+    [
+      "BN04341",
+      "Granatina ianthinogaster (Purple Grenadier, Blauwbuikgranaatastrild). adult MALE. RUFOUS-CINNAMON head/neck, brilliant VIOLET-BLUE cheek patch surrounding RED eye-ring, brown upperparts/folded wings, deep VIOLET-BLUE breast/belly/vent and dark cobalt BLUE tail. Conical RED waxbill bill, small pale grey-pink legs. No all-blue head.",
+      "perched on a short dry grassland twig with a small grass seedhead",
+      "https://www.oiseaux.net/birds/purple.grenadier.html"
+    ],
+    [
+      "BN01521",
+      "Campylopterus falcatus (Lazuline Sabrewing, Blauwbuiksabelvleugel). adult MALE. Glittering GREEN upperparts and belly, blue-green crown, DARK VIOLET-BLUE throat and breast merging to brilliant BLUE then green belly, small WHITE postocular spot, CHESTNUT tail with bronze-green tips on central pair. Long BLACK slightly decurved bill, tiny dark feet, both wings folded. No white underside.",
+      "perched calmly with folded wings on a short montane flowering twig",
+      "https://www.oiseaux.net/birds/lazuline.sabrewing.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN01045",
+      "dutchName": "Blauwbandarassari",
+      "scientificName": "Aulacorhynchus coeruleicinctis",
+      "role": "primary",
+      "file": "birdnet-v3-BN01045-primary.png",
+      "sha256": "987015da48b0002aa1647967c3c6a9af5b5d8681d91ab8bbfb8419472b0947d1",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        163,
+        163,
+        1135,
+        1142
+      ],
+      "rightMarginFraction": 0.0949,
+      "topMarginFraction": 0.13,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01045",
+      "dutchName": "Blauwbandarassari",
+      "scientificName": "Aulacorhynchus coeruleicinctis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01045-dynamic.png",
+      "sha256": "0a03af23040ae58df0309b677126db37eb46dcc27659748662d4876a443272ec",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        146,
+        170,
+        1068,
+        1228
+      ],
+      "rightMarginFraction": 0.1093,
+      "topMarginFraction": 0.1296,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05524",
+      "dutchName": "Blauwborst",
+      "scientificName": "Luscinia svecica",
+      "role": "primary",
+      "file": "birdnet-v3-BN05524-primary.png",
+      "sha256": "d0c238b5796238900c6723bdf065042f2f9870ade54e554f050cfb62f08933a1",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        82,
+        191,
+        1082,
+        1109
+      ],
+      "rightMarginFraction": 0.1372,
+      "topMarginFraction": 0.1523,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05524",
+      "dutchName": "Blauwborst",
+      "scientificName": "Luscinia svecica",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05524-dynamic.png",
+      "sha256": "1fbf91d1aee31a58ba5f291ec6985c896ea4254f7e935e8f28b40f3cf00eab80",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        77,
+        36,
+        974,
+        1323
+      ],
+      "rightMarginFraction": 0.1031,
+      "topMarginFraction": 0.0249,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08054",
+      "dutchName": "Blauwborstamazilia",
+      "scientificName": "Polyerata amabilis",
+      "role": "primary",
+      "file": "birdnet-v3-BN08054-primary.png",
+      "sha256": "46261a637b36b5af70417e9fd87c2b7b462335aa0f21a367a4e4760687d93739",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        131,
+        225,
+        1139,
+        1042
+      ],
+      "rightMarginFraction": 0.0917,
+      "topMarginFraction": 0.1794,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08054",
+      "dutchName": "Blauwborstamazilia",
+      "scientificName": "Polyerata amabilis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08054-dynamic.png",
+      "sha256": "ca57ae368cccb25048b25ca6c6c84b4b6ac96c9f8a6ac0d9bccc47a58dde1685",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        67,
+        181,
+        1056,
+        1265
+      ],
+      "rightMarginFraction": 0.0777,
+      "topMarginFraction": 0.1317,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05936",
+      "dutchName": "Blauwborstbijeneter",
+      "scientificName": "Merops variegatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN05936-primary.png",
+      "sha256": "df9ef4b6ce559a5dccb787b047c175724c6d0efdb83fdfad59247356e55d2a9f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        118,
+        155,
+        1107,
+        1146
+      ],
+      "rightMarginFraction": 0.1172,
+      "topMarginFraction": 0.1236,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05936",
+      "dutchName": "Blauwborstbijeneter",
+      "scientificName": "Merops variegatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05936-dynamic.png",
+      "sha256": "7a2360133507fd393fef2e7e37130b68afac548662f9a943831d31949ecb74c0",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        56,
+        252,
+        925,
+        1323
+      ],
+      "rightMarginFraction": 0.0967,
+      "topMarginFraction": 0.1641,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01827",
+      "dutchName": "Blauwborstdwergijsvogel",
+      "scientificName": "Ceyx cyanopectus",
+      "role": "primary",
+      "file": "birdnet-v3-BN01827-primary.png",
+      "sha256": "425c19e4eefa2aac6a8d43e9fefbb653eb1fa0d30443ee1cb5e2fdd174b049eb",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        143,
+        196,
+        1142,
+        1112
+      ],
+      "rightMarginFraction": 0.0893,
+      "topMarginFraction": 0.1563,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01827",
+      "dutchName": "Blauwborstdwergijsvogel",
+      "scientificName": "Ceyx cyanopectus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01827-dynamic.png",
+      "sha256": "f0eeb351ecdabb43674048531160f0255aedd07e7fba6f74e22c7ca3bff50e60",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        57,
+        279,
+        927,
+        1297
+      ],
+      "rightMarginFraction": 0.0947,
+      "topMarginFraction": 0.1816,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05639",
+      "dutchName": "Blauwborstelfje",
+      "scientificName": "Malurus pulcherrimus",
+      "role": "primary",
+      "file": "birdnet-v3-BN05639-primary.png",
+      "sha256": "cffa1fe73f662e8ea1cf698aa17a64e1c8a353623000d6ef55063205b2e24a0a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        47,
+        129,
+        1128,
+        1127
+      ],
+      "rightMarginFraction": 0.1005,
+      "topMarginFraction": 0.1029,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05639",
+      "dutchName": "Blauwborstelfje",
+      "scientificName": "Malurus pulcherrimus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05639-dynamic.png",
+      "sha256": "1a552abcdbca282f1a5fc5c0edfeee7598b08622138348ff75bab667e110a7dc",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        34,
+        139,
+        1005,
+        1197
+      ],
+      "rightMarginFraction": 0.1618,
+      "topMarginFraction": 0.1059,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09894",
+      "dutchName": "Blauwborsttangare",
+      "scientificName": "Tangara cyanoventris",
+      "role": "primary",
+      "file": "birdnet-v3-BN09894-primary.png",
+      "sha256": "6d80533167e5243cae780c6d3d23f6472834fa39416b7408b762b7f1106c1dc4",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        91,
+        217,
+        1128,
+        1067
+      ],
+      "rightMarginFraction": 0.1005,
+      "topMarginFraction": 0.173,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09894",
+      "dutchName": "Blauwborsttangare",
+      "scientificName": "Tangara cyanoventris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09894-dynamic.png",
+      "sha256": "7ab44a4aa8960b02fa44eb34ff63fc5be105fb6b3fe094832813cfd4b0352733",
+      "width": 1122,
+      "height": 1402,
+      "alphaBoundsAt8": [
+        82,
+        235,
+        1023,
+        1308
+      ],
+      "rightMarginFraction": 0.0882,
+      "topMarginFraction": 0.1676,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09050",
+      "dutchName": "Blauwbuikamazilia",
+      "scientificName": "Saucerottia saucerottei",
+      "role": "primary",
+      "file": "birdnet-v3-BN09050-primary.png",
+      "sha256": "4dab6152e31caef028d83535bc0b850767d7e038ae9dd8b95532d65084ba45d1",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        118,
+        248,
+        1175,
+        1032
+      ],
+      "rightMarginFraction": 0.063,
+      "topMarginFraction": 0.1978,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09050",
+      "dutchName": "Blauwbuikamazilia",
+      "scientificName": "Saucerottia saucerottei",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09050-dynamic.png",
+      "sha256": "04ea3e4a6b01ea56923c85b46206278ddd9225483879d5c67e3801f756aa389f",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        32,
+        267,
+        924,
+        1358
+      ],
+      "rightMarginFraction": 0.0977,
+      "topMarginFraction": 0.1738,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04341",
+      "dutchName": "Blauwbuikgranaatastrild",
+      "scientificName": "Granatina ianthinogaster",
+      "role": "primary",
+      "file": "birdnet-v3-BN04341-primary.png",
+      "sha256": "8f554a5a82b48e8c393156c20931121fef93a954c915edfc59587fd10a0fc4a3",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        92,
+        274,
+        1197,
+        1076
+      ],
+      "rightMarginFraction": 0.0455,
+      "topMarginFraction": 0.2185,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04341",
+      "dutchName": "Blauwbuikgranaatastrild",
+      "scientificName": "Granatina ianthinogaster",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04341-dynamic.png",
+      "sha256": "f831b2d35b73d4fe4a00da1e9db64865528c31437879c1cab4b3d905be97f10f",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        82,
+        177,
+        1105,
+        1224
+      ],
+      "rightMarginFraction": 0.0784,
+      "topMarginFraction": 0.1349,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01521",
+      "dutchName": "Blauwbuiksabelvleugel",
+      "scientificName": "Campylopterus falcatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN01521-primary.png",
+      "sha256": "ff52679cb19db4fe1995de96a7a5e1bc36aab01b3aed26cec956d7363d0fe4c5",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        96,
+        220,
+        1158,
+        1048
+      ],
+      "rightMarginFraction": 0.0766,
+      "topMarginFraction": 0.1754,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01521",
+      "dutchName": "Blauwbuiksabelvleugel",
+      "scientificName": "Campylopterus falcatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01521-dynamic.png",
+      "sha256": "ba32aaf5296f5b66e9ff8d7315fb3d4861cd5970c9219cef083982a67c48cf70",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        67,
+        217,
+        939,
+        1406
+      ],
+      "rightMarginFraction": 0.083,
+      "topMarginFraction": 0.1413,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
