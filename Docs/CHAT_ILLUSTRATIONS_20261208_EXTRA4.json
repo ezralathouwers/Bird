@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN08689",
+      "birdnetID": "BN08689",
+      "scientificName": "Pyrrhura cruentata",
+      "dutchName": "Blauwkeelparkiet",
+      "englishName": "Ochre-marked Parakeet",
+      "family": "Psittacidae",
+      "familyEnglish": "African and New World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-9DA59151",
+      "ebirdCode": "bltpar2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9418,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/ochre-marked.parakeet.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01971",
+      "birdnetID": "BN01971",
+      "scientificName": "Chlorestes notata",
+      "dutchName": "Blauwkeelsaffierkolibrie",
+      "englishName": "Blue-chinned Sapphire",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-7849DFD9",
+      "ebirdCode": "bucsap1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2231,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-chinned.sapphire.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03790",
+      "birdnetID": "BN03790",
+      "scientificName": "Eurystomus gularis",
+      "dutchName": "Blauwkeelscharrelaar",
+      "englishName": "Blue-throated Roller",
+      "family": "Coraciidae",
+      "familyEnglish": "Rollers",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-8FFDE282",
+      "ebirdCode": "bltrol1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4195,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-throated.roller.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09299",
+      "birdnetID": "BN09299",
+      "scientificName": "Sialia mexicana",
+      "dutchName": "Blauwkeelsialia",
+      "englishName": "Western Bluebird",
+      "family": "Turdidae",
+      "familyEnglish": "Thrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-AC2B812A",
+      "ebirdCode": "wesblu",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10053,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/western.bluebird.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02743",
+      "birdnetID": "BN02743",
+      "scientificName": "Crax alberti",
+      "dutchName": "Blauwknobbelhokko",
+      "englishName": "Blue-billed Curassow",
+      "family": "Cracidae",
+      "familyEnglish": "Guans, Curassows, and Chachalacas",
+      "order": "Galliformes",
+      "avibaseID": "avibase-9260D3DD",
+      "ebirdCode": "bubcur1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3023,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-billed.curassow.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09045",
+      "birdnetID": "BN09045",
+      "scientificName": "Saucerottia cyanifrons",
+      "dutchName": "Blauwkopamazilia",
+      "englishName": "Indigo-capped Hummingbird",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-E9468157",
+      "ebirdCode": "inchum1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9782,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/indigo-capped.hummingbird.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08127",
+      "birdnetID": "BN08127",
+      "scientificName": "Primolius couloni",
+      "dutchName": "Blauwkopara",
+      "englishName": "Blue-headed Macaw",
+      "family": "Psittacidae",
+      "familyEnglish": "African and New World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-5162EBDF",
+      "ebirdCode": "buhmac1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8886,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-headed.macaw.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10084",
+      "birdnetID": "BN10084",
+      "scientificName": "Thectocercus acuticaudatus",
+      "dutchName": "Blauwkoparatinga",
+      "englishName": "Blue-crowned Parakeet",
+      "family": "Psittacidae",
+      "familyEnglish": "African and New World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-4BE8E5F1",
+      "ebirdCode": "bucpar",
+      "aliases": [
+        "Psittacara acuticaudatus"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 889,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-crowned.parakeet.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10607",
+      "birdnetID": "BN10607",
+      "scientificName": "Uraeginthus cyanocephalus",
+      "dutchName": "Blauwkopastrild",
+      "englishName": "Blue-capped Cordon-bleu",
+      "family": "Estrildidae",
+      "familyEnglish": "Munias, Parrotfinches, Waxbills, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-5CAE6778",
+      "ebirdCode": "blccor1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11273,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-capped.cordon-bleu.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05925",
+      "birdnetID": "BN05925",
+      "scientificName": "Merops muelleri",
+      "dutchName": "Blauwkopbijeneter",
+      "englishName": "Blue-headed Bee-eater",
+      "family": "Meropidae",
+      "familyEnglish": "Bee-eaters",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-72CAA64D",
+      "ebirdCode": "bhbeat2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6500,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-headed.bee-eater.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN08689",
+      "Pyrrhura cruentata (Ochre-marked Parakeet, Blauwkeelparkiet). adult. Predominantly GREEN parakeet, dark brown crown, RUST-BROWN cheeks, YELLOW ear patch, BLUE upper chest and lower throat, blotchy RED belly/shoulder/undertail. Long MAROON tail, grey BLACK hooked bill, pale eye-ring and dark eye, grey feet. No entirely blue head.",
+      "perched on a short leafy humid-forest twig, entire long tail visible",
+      "https://www.oiseaux.net/birds/ochre-marked.parakeet.html"
+    ],
+    [
+      "BN01971",
+      "Chlorestes notata (Blue-chinned Sapphire, Blauwkeelsaffierkolibrie). adult MALE. Glossy EMERALD-GREEN body and crown with strong dark BLUE sheen on chin/throat/upper breast, solid dark BLUE unforked tail, dark folded wings. Straight slender bill RED at base with BLACK tip, tiny dark feet. Not entirely blue head or white belly.",
+      "perched with BOTH WINGS FOLDED on a fine flowering riverside twig",
+      "https://www.oiseaux.net/birds/blue-chinned.sapphire.html"
+    ],
+    [
+      "BN03790",
+      "Eurystomus gularis (Blue-throated Roller, Blauwkeelscharrelaar). adult. Stocky forest roller, deep BRONZE-CHESTNUT body/head and upper wings, BLUE throat patch, blue folded flight feathers and tail, large broad YELLOW bill, dark eye, pinkish-grey feet. Not turquoise body or Lilac-breasted Roller.",
+      "perched on a stout short forest branch with two small leaves",
+      "https://www.oiseaux.net/birds/blue-throated.roller.html"
+    ],
+    [
+      "BN09299",
+      "Sialia mexicana (Western Bluebird, Blauwkeelsialia). adult MALE Western Bluebird. Deep BLUE head and throat, blue wings/tail, RUST-ORANGE breast and sides, grey-white belly, rust-orange shoulder/back patch with blue rump. Short straight BLACK bill and black legs. Throat BLUE, not orange Eastern Bluebird throat.",
+      "perched on a short weathered oak branch with two small leaves",
+      "https://www.oiseaux.net/birds/western.bluebird.html"
+    ],
+    [
+      "BN02743",
+      "Crax alberti (Blue-billed Curassow, Blauwknobbelhokko). adult MALE. Large glossy BLACK curassow with WHITE lower belly/vent and narrow WHITE terminal tail band. Curled BLACK shaggy crest, conspicuous powder BLUE cere and bulbous BLUE knob at base of short black bill. Long BLACK tail, pinkish-grey legs and dark eye. No yellow bill knob or chestnut female belly.",
+      "standing beside a small naturally ending forest-root vignette with two low leaves, no full scenery",
+      "https://www.oiseaux.net/birds/blue-billed.curassow.html"
+    ],
+    [
+      "BN09045",
+      "Saucerottia cyanifrons (Indigo-capped Hummingbird, Blauwkopamazilia). adult. EMERALD-GREEN hummingbird with contrasting INDIGO-BLUE crown/forehead, white thigh puffs, dark grey-brown folded wings and dark bronze tail. Straight bill BLACK above, RED lower mandible with dark tip, dark feet. Green throat/belly, no blue gorget.",
+      "perched with BOTH WINGS FOLDED on a short flowering Colombian forest twig",
+      "https://www.oiseaux.net/birds/indigo-capped.hummingbird.html"
+    ],
+    [
+      "BN08127",
+      "Primolius couloni (Blue-headed Macaw, Blauwkopara). adult. Small macaw with dusty BLUE entire head, GREEN body, BLUE flight feathers, long blue-green upper tail with reddish-maroon basal underside, mostly dark BLACK facial skin rather than white, pale yellow eye, dark horn bill with paler tip and grey zygodactyl feet. No red forehead or white face.",
+      "perched on a short leafy lowland rainforest branch, entire long tail visible",
+      "https://www.oiseaux.net/birds/blue-headed.macaw.html"
+    ],
+    [
+      "BN10084",
+      "Thectocercus acuticaudatus (Blue-crowned Parakeet, Blauwkoparatinga). adult. Bright GREEN parakeet, BLUE crown and face, bold WHITE bare eye-ring, pale orange iris, horn-coloured upper bill and darker lower bill, long tapering GREEN tail with reddish underside, grey feet. No red crown or orange belly.",
+      "perched on a short dry woodland branch with two small leaves, whole long tail inside",
+      "https://www.oiseaux.net/birds/blue-crowned.parakeet.html"
+    ],
+    [
+      "BN10607",
+      "Uraeginthus cyanocephalus (Blue-capped Cordon-bleu, Blauwkopastrild). adult MALE. Slim waxbill with complete sky BLUE head/face/throat/chest/flanks/tail, warm pale BROWN back/wings and buff belly centre/vent, bright PINK short conical bill and pinkish-grey feet, red-brown eye. No red cheek patch or brown crown of female.",
+      "perched on a fine savanna grass stem with one small seed head",
+      "https://www.oiseaux.net/birds/blue-capped.cordon-bleu.html"
+    ],
+    [
+      "BN05925",
+      "Merops muelleri (Blue-headed Bee-eater, Blauwkopbijeneter). adult nominate Merops muelleri. Forest bee-eater with BLUE-PURPLE head/belly/tail, pale AZURE forehead, dark purplish-black face without strong separate black eye-line, small RED-RUST throat patch and reddish-BROWN back/folded wings. Long slender slightly decurved BLACK bill, red-brown iris, short grey feet, long plain blue tail with no long naked streamers. Not green-bodied bee-eater.",
+      "perched on a short shaded forest twig with two small leaves, whole tail visible",
+      "https://www.oiseaux.net/birds/blue-headed.bee-eater.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN08689",
+      "dutchName": "Blauwkeelparkiet",
+      "scientificName": "Pyrrhura cruentata",
+      "role": "primary",
+      "file": "birdnet-v3-BN08689-primary.png",
+      "sha256": "e759dbd38243f03c4e7861ce268710e67a426ea67714adfb82d15a38c6ba83a3",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        55,
+        181,
+        1115,
+        1169
+      ],
+      "rightMarginFraction": 0.1108,
+      "topMarginFraction": 0.1443,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08689",
+      "dutchName": "Blauwkeelparkiet",
+      "scientificName": "Pyrrhura cruentata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08689-dynamic.png",
+      "sha256": "28e4a0f62d3eab34edd865a6b69269675a32f42f5d2784d8e645aa0f3e5d2025",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        81,
+        168,
+        927,
+        1433
+      ],
+      "rightMarginFraction": 0.0947,
+      "topMarginFraction": 0.1094,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01971",
+      "dutchName": "Blauwkeelsaffierkolibrie",
+      "scientificName": "Chlorestes notata",
+      "role": "primary",
+      "file": "birdnet-v3-BN01971-primary.png",
+      "sha256": "03b817a229aa2425873b80951bcc5729750e7e775ddcc7fffbc5570e4ad4dbc9",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        79,
+        214,
+        1182,
+        1070
+      ],
+      "rightMarginFraction": 0.0574,
+      "topMarginFraction": 0.1707,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01971",
+      "dutchName": "Blauwkeelsaffierkolibrie",
+      "scientificName": "Chlorestes notata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01971-dynamic.png",
+      "sha256": "87eb1f55151b3c36a0df3644a374b5c8d0d6c1c74ea0111184a37e8ee5db9f85",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        41,
+        134,
+        1074,
+        1261
+      ],
+      "rightMarginFraction": 0.1043,
+      "topMarginFraction": 0.1021,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03790",
+      "dutchName": "Blauwkeelscharrelaar",
+      "scientificName": "Eurystomus gularis",
+      "role": "primary",
+      "file": "birdnet-v3-BN03790-primary.png",
+      "sha256": "44459332dfcdcc5ade2aeb46f876cfcf8a265ebcb49ab050fb9d75b9a6a73eb9",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        112,
+        201,
+        1142,
+        1143
+      ],
+      "rightMarginFraction": 0.0893,
+      "topMarginFraction": 0.1603,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03790",
+      "dutchName": "Blauwkeelscharrelaar",
+      "scientificName": "Eurystomus gularis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03790-dynamic.png",
+      "sha256": "76624f1fb4e764b956a66ff315924a417d57bb656180f929f5cd071fabd3ca82",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        78,
+        252,
+        957,
+        1339
+      ],
+      "rightMarginFraction": 0.0654,
+      "topMarginFraction": 0.1641,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09299",
+      "dutchName": "Blauwkeelsialia",
+      "scientificName": "Sialia mexicana",
+      "role": "primary",
+      "file": "birdnet-v3-BN09299-primary.png",
+      "sha256": "34aa1eeac7a0c28d71940a1573238de167dd57c5b8c467e81d0d62198c774119",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        97,
+        137,
+        1115,
+        1087
+      ],
+      "rightMarginFraction": 0.1108,
+      "topMarginFraction": 0.1093,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09299",
+      "dutchName": "Blauwkeelsialia",
+      "scientificName": "Sialia mexicana",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09299-dynamic.png",
+      "sha256": "f7c449d631cd2fcd62f8498dcfb638eac002157f81adb08f814685d701f9a419",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        57,
+        357,
+        941,
+        1332
+      ],
+      "rightMarginFraction": 0.0811,
+      "topMarginFraction": 0.2324,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02743",
+      "dutchName": "Blauwknobbelhokko",
+      "scientificName": "Crax alberti",
+      "role": "primary",
+      "file": "birdnet-v3-BN02743-primary.png",
+      "sha256": "d3ea2077ee75142998c00df3dcc3f53430aacd10582e70cc32cd4fa5cdfb42f0",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        71,
+        141,
+        1116,
+        1154
+      ],
+      "rightMarginFraction": 0.11,
+      "topMarginFraction": 0.1124,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02743",
+      "dutchName": "Blauwknobbelhokko",
+      "scientificName": "Crax alberti",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02743-dynamic.png",
+      "sha256": "60361ac2aa5bcffeff12de68dd6321cfb777b311fc42f314094e59682369f7fa",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        76,
+        187,
+        1052,
+        1232
+      ],
+      "rightMarginFraction": 0.1226,
+      "topMarginFraction": 0.1425,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09045",
+      "dutchName": "Blauwkopamazilia",
+      "scientificName": "Saucerottia cyanifrons",
+      "role": "primary",
+      "file": "birdnet-v3-BN09045-primary.png",
+      "sha256": "f9989ffc63eb56e9d2d44aafb73c8e7929b0c6cfdf279f8141a26ad783aa1f5b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        103,
+        233,
+        1126,
+        1045
+      ],
+      "rightMarginFraction": 0.1021,
+      "topMarginFraction": 0.1858,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09045",
+      "dutchName": "Blauwkopamazilia",
+      "scientificName": "Saucerottia cyanifrons",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09045-dynamic.png",
+      "sha256": "8798e7e0baf1eb0375d37bc4fd94458e78372bf9ac84c66b1db8a36fa2339db9",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        88,
+        287,
+        895,
+        1325
+      ],
+      "rightMarginFraction": 0.126,
+      "topMarginFraction": 0.1868,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08127",
+      "dutchName": "Blauwkopara",
+      "scientificName": "Primolius couloni",
+      "role": "primary",
+      "file": "birdnet-v3-BN08127-primary.png",
+      "sha256": "de2a1cd47b012bb41108c3e4d8404e3264319f0488c63e70a377f38b2396eb11",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        86,
+        120,
+        1173,
+        1178
+      ],
+      "rightMarginFraction": 0.0646,
+      "topMarginFraction": 0.0957,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08127",
+      "dutchName": "Blauwkopara",
+      "scientificName": "Primolius couloni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08127-dynamic.png",
+      "sha256": "539c0a53409122f1d7013fb6a4f48a6e4cc1b898838d0a3ffc9348c268b09e31",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        36,
+        130,
+        935,
+        1453
+      ],
+      "rightMarginFraction": 0.0869,
+      "topMarginFraction": 0.0846,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10084",
+      "dutchName": "Blauwkoparatinga",
+      "scientificName": "Thectocercus acuticaudatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10084-primary.png",
+      "sha256": "8aa14586552899d8a2fd5c703e4c9fc4aba6663e84f5c6b1412435b23feb4bce",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        83,
+        177,
+        1141,
+        1146
+      ],
+      "rightMarginFraction": 0.0901,
+      "topMarginFraction": 0.1411,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10084",
+      "dutchName": "Blauwkoparatinga",
+      "scientificName": "Thectocercus acuticaudatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10084-dynamic.png",
+      "sha256": "4001d5bb0f3d2ebdb4e8d5c8ba7d8b63bf19ec0e25f9733ba2de90db39f6dde2",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        94,
+        248,
+        898,
+        1427
+      ],
+      "rightMarginFraction": 0.123,
+      "topMarginFraction": 0.1615,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10607",
+      "dutchName": "Blauwkopastrild",
+      "scientificName": "Uraeginthus cyanocephalus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10607-primary.png",
+      "sha256": "31792359ad3bd41440893377dad2070e1067fceff26a8d47853b2b11a97c18aa",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        74,
+        227,
+        1125,
+        1075
+      ],
+      "rightMarginFraction": 0.1029,
+      "topMarginFraction": 0.181,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10607",
+      "dutchName": "Blauwkopastrild",
+      "scientificName": "Uraeginthus cyanocephalus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10607-dynamic.png",
+      "sha256": "a1abb9e89e550250e4df181f964ef057051d74ad72ba4a9750653932a80adb00",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        77,
+        255,
+        973,
+        1441
+      ],
+      "rightMarginFraction": 0.0498,
+      "topMarginFraction": 0.166,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05925",
+      "dutchName": "Blauwkopbijeneter",
+      "scientificName": "Merops muelleri",
+      "role": "primary",
+      "file": "birdnet-v3-BN05925-primary.png",
+      "sha256": "f7692d2afc86a64710b553539e910f380497cd237ae54a65884905c991bfa86e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        77,
+        149,
+        1183,
+        1192
+      ],
+      "rightMarginFraction": 0.0566,
+      "topMarginFraction": 0.1188,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05925",
+      "dutchName": "Blauwkopbijeneter",
+      "scientificName": "Merops muelleri",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05925-dynamic.png",
+      "sha256": "19a0c2406d36aab024e6be6245c3752ecf947d81be30bbbe7ca49548975bbf48",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        95,
+        182,
+        902,
+        1361
+      ],
+      "rightMarginFraction": 0.1191,
+      "topMarginFraction": 0.1185,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
