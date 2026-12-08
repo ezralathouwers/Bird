@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN09478",
+      "birdnetID": "BN09478",
+      "scientificName": "Sporathraupis cyanocephala",
+      "dutchName": "Blauwkaptangare",
+      "englishName": "Blue-capped Tanager",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-E97657AA",
+      "ebirdCode": "blctan2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10228,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-capped.tanager.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00754",
+      "birdnetID": "BN00754",
+      "scientificName": "Ara glaucogularis",
+      "dutchName": "Blauwkeelara",
+      "englishName": "Blue-throated Macaw",
+      "family": "Psittacidae",
+      "familyEnglish": "African and New World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-EFF095BD",
+      "ebirdCode": "bltmac1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 862,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-throated.macaw.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08298",
+      "birdnetID": "BN08298",
+      "scientificName": "Psilopogon asiaticus",
+      "dutchName": "Blauwkeelbaardvogel",
+      "englishName": "Blue-throated Barbet",
+      "family": "Megalaimidae",
+      "familyEnglish": "Asian Barbets",
+      "order": "Piciformes",
+      "avibaseID": "avibase-229575C0",
+      "ebirdCode": "bltbar2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9086,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-throated.barbet.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06817",
+      "birdnetID": "BN06817",
+      "scientificName": "Oreotrochilus cyanolaemus",
+      "dutchName": "Blauwkeelbergnimf",
+      "englishName": "Blue-throated Hillstar",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-7503BD8B",
+      "ebirdCode": "buthil1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7499,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-throated.hillstar.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07748",
+      "birdnetID": "BN07748",
+      "scientificName": "Pipile cumanensis",
+      "dutchName": "Blauwkeelgoean",
+      "englishName": "Blue-throated Piping Guan",
+      "family": "Cracidae",
+      "familyEnglish": "Guans, Curassows, and Chachalacas",
+      "order": "Galliformes",
+      "avibaseID": "avibase-0440B291",
+      "ebirdCode": "butpig1",
+      "aliases": [
+        "Aburria cumanensis"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8462,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-throated.piping.guan.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00575",
+      "birdnetID": "BN00575",
+      "scientificName": "Anthreptes reichenowi",
+      "dutchName": "Blauwkeelhoningzuiger",
+      "englishName": "Plain-backed Sunbird",
+      "family": "Nectariniidae",
+      "familyEnglish": "Spiderhunters and Sunbirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-67F06823",
+      "ebirdCode": "plbsun1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 683,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/plain-backed.sunbird.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05053",
+      "birdnetID": "BN05053",
+      "scientificName": "Lampornis clemenciae",
+      "dutchName": "Blauwkeeljuweelkolibrie",
+      "englishName": "Blue-throated Mountaingem",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-97FB2BC9",
+      "ebirdCode": "buthum",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5588,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-throated.mountaingem.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00936",
+      "birdnetID": "BN00936",
+      "scientificName": "Aspatha gularis",
+      "dutchName": "Blauwkeelmotmot",
+      "englishName": "Blue-throated Motmot",
+      "family": "Momotidae",
+      "familyEnglish": "Motmots",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-720774A8",
+      "ebirdCode": "bltmot1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1063,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-throated.motmot.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01766",
+      "birdnetID": "BN01766",
+      "scientificName": "Ceratogymna atrata",
+      "dutchName": "Blauwkeelneushoornvogel",
+      "englishName": "Black-casqued Hornbill",
+      "family": "Bucerotidae",
+      "familyEnglish": "Hornbills",
+      "order": "Bucerotiformes",
+      "avibaseID": "avibase-C05BF908",
+      "ebirdCode": "blchor1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2029,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/black-casqued.hornbill.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03014",
+      "birdnetID": "BN03014",
+      "scientificName": "Cyornis rubeculoides",
+      "dutchName": "Blauwkeelniltava",
+      "englishName": "Blue-throated Blue Flycatcher",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-7CB43266",
+      "ebirdCode": "butfly1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3323,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-throated.blue.flycatcher.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN09478",
+      "Sporathraupis cyanocephala (Blue-capped Tanager, Blauwkaptangare). adult. OLIVE-GREEN upperparts and wings, GREY breast/belly, BLUE crown and head sides, black lores, stout BLACK bill, dark eye and grey feet. No orange belly.",
+      "perched on a short leafy Andean woodland twig",
+      "https://www.oiseaux.net/birds/blue-capped.tanager.html"
+    ],
+    [
+      "BN00754",
+      "Ara glaucogularis (Blue-throated Macaw, Blauwkeelara). adult. TURQUOISE-BLUE upperparts, wings and long tail, rich GOLDEN-YELLOW underparts, BLUE throat bib. Small pale facial skin patch closely striped with blue feathers, pale yellow eye, massive hooked BLACK bill and grey zygodactyl feet. Not black throat of Blue-and-yellow Macaw.",
+      "perched on a short palm branch, whole long tail and branch ends well inside canvas",
+      "https://www.oiseaux.net/birds/blue-throated.macaw.html"
+    ],
+    [
+      "BN08298",
+      "Psilopogon asiaticus (Blue-throated Barbet, Blauwkeelbaardvogel). adult. GREEN body, vivid BLUE throat/cheeks, red forehead and nape, YELLOW crown patch separated by narrow BLACK crown band, black brow stripe and orange-red eye ring. Heavy pale horn bill with dark tip and rictal bristles. Grey zygodactyl feet.",
+      "perched on a short leafy fig branch with one small fig",
+      "https://www.oiseaux.net/birds/blue-throated.barbet.html"
+    ],
+    [
+      "BN06817",
+      "Oreotrochilus cyanolaemus (Blue-throated Hillstar, Blauwkeelbergnimf). adult MALE. Newly described Ecuadorian hillstar, olive-green crown/back, intense royal BLUE entire throat gorget bordered below BLACK, WHITE underparts with narrow BLACK central belly stripe, grey-brown folded wings and tail, slender BLACK slightly decurved bill and dark feet. No purple head.",
+      "perched with BOTH WINGS FOLDED on a small naturally ending Chuquiraga twig with one orange cone-shaped flower",
+      "https://www.oiseaux.net/birds/blue-throated.hillstar.html"
+    ],
+    [
+      "BN07748",
+      "Pipile cumanensis (Blue-throated Piping Guan, Blauwkeelgoean). adult. Large lanky black guan with glossy BLACK body, WHITE streaked crown and nape forming short crest, white bare facial skin, BLUE fleshy throat patch/dewlap, conspicuous WHITE patches on folded wings. Long black tail, pale horn bill dark tip and PINKISH-RED legs. Not red-throated guan.",
+      "perched on a stout short tropical branch with two leaves, entire long tail visible",
+      "https://www.oiseaux.net/birds/blue-throated.piping.guan.html"
+    ],
+    [
+      "BN00575",
+      "Anthreptes reichenowi (Plain-backed Sunbird, Blauwkeelhoningzuiger). adult MALE. Small warbler-like sunbird. Plain OLIVE-GREEN back/crown and folded wings, pale YELLOW underparts, compact iridescent BLUE throat bib appearing black in shade, dark eye, short gently downcurved BLACK bill and dark legs. No bright red chest or long ornamental tail.",
+      "perched on a short coastal forest twig with two small flowers",
+      "https://www.oiseaux.net/birds/plain-backed.sunbird.html"
+    ],
+    [
+      "BN05053",
+      "Lampornis clemenciae (Blue-throated Mountaingem, Blauwkeeljuweelkolibrie). adult MALE. Large hummingbird, dusky GREEN upper back, brownish rump, GREY belly, iridescent BLUE gorget, clear WHITE eyebrow and short WHITE moustache stripe, long dark tail with large WHITE outer tail corners. Straight medium BLACK bill and tiny dark feet. Both wings completely folded.",
+      "perched on a short pine-oak woodland twig with a few small leaves",
+      "https://www.oiseaux.net/birds/blue-throated.mountaingem.html"
+    ],
+    [
+      "BN00936",
+      "Aspatha gularis (Blue-throated Motmot, Blauwkeelmotmot). adult. GREEN back/wings, grey-green underparts, pale GOLDEN-OLIVE face mask, BLACK cheek/ear patch, TURQUOISE-BLUE throat bib. Short stout slightly downcurved dark bill, reddish brown iris, dark feet. Long GREEN-BLUE tail with broad natural feathered tips, NO naked-shaft racket tips.",
+      "perched on a short humid montane forest branch, entire natural tail visible",
+      "https://www.oiseaux.net/birds/blue-throated.motmot.html"
+    ],
+    [
+      "BN01766",
+      "Ceratogymna atrata (Black-casqued Hornbill, Blauwkeelneushoornvogel). adult MALE. Huge glossy BLACK African hornbill, enormous curved BLACK bill with large BLACK raised casque, small bare cobalt BLUE throat skin patch, pale creamy WHITE iris. Long BLACK tail with broad WHITE terminal band, black wings completely folded, black grey powerful feet. Head/neck BLACK, not brown female.",
+      "perched on a stout short fruiting forest branch with one small fruit, entire tail inside frame",
+      "https://www.oiseaux.net/birds/black-casqued.hornbill.html"
+    ],
+    [
+      "BN03014",
+      "Cyornis rubeculoides (Blue-throated Blue Flycatcher, Blauwkeelniltava). adult MALE. Small bright BLUE flycatcher. Royal BLUE upperparts and throat extending well onto upper breast, narrow warm ORANGE breast band, WHITE lower belly and vent. Dark lores, BLACK fine flycatcher bill, dark eyes and legs, blue tail. No orange throat.",
+      "perched on a fine leafy hill-forest twig",
+      "https://www.oiseaux.net/birds/blue-throated.blue.flycatcher.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN09478",
+      "dutchName": "Blauwkaptangare",
+      "scientificName": "Sporathraupis cyanocephala",
+      "role": "primary",
+      "file": "birdnet-v3-BN09478-primary.png",
+      "sha256": "393388e77382be09fb7007c0532a54411e1be97acf4e23b94f3cd9975ab489e5",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        97,
+        226,
+        1144,
+        1075
+      ],
+      "rightMarginFraction": 0.0877,
+      "topMarginFraction": 0.1802,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09478",
+      "dutchName": "Blauwkaptangare",
+      "scientificName": "Sporathraupis cyanocephala",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09478-dynamic.png",
+      "sha256": "af21a31fd4a89c0f94da86e8b11822aac1955f73e8674e580ad0b1dc38d9d9dc",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        140,
+        226,
+        1086,
+        1228
+      ],
+      "rightMarginFraction": 0.0942,
+      "topMarginFraction": 0.1723,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00754",
+      "dutchName": "Blauwkeelara",
+      "scientificName": "Ara glaucogularis",
+      "role": "primary",
+      "file": "birdnet-v3-BN00754-primary.png",
+      "sha256": "35ac89375d3b250da99f27db0e68d631367f774b68a371b3dcedb17a64b66428",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        126,
+        130,
+        1169,
+        1192
+      ],
+      "rightMarginFraction": 0.0678,
+      "topMarginFraction": 0.1037,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00754",
+      "dutchName": "Blauwkeelara",
+      "scientificName": "Ara glaucogularis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00754-dynamic.png",
+      "sha256": "f04ae836bc4660b6f2a1558d53c3882706c257316174ac79b62e1a779cdf3567",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        101,
+        176,
+        858,
+        1463
+      ],
+      "rightMarginFraction": 0.1621,
+      "topMarginFraction": 0.1146,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08298",
+      "dutchName": "Blauwkeelbaardvogel",
+      "scientificName": "Psilopogon asiaticus",
+      "role": "primary",
+      "file": "birdnet-v3-BN08298-primary.png",
+      "sha256": "5b8c2dcee2d24aab2065673b127119ad45ed48a39d73214b924fa2cccd8704c7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        96,
+        169,
+        1177,
+        1147
+      ],
+      "rightMarginFraction": 0.0614,
+      "topMarginFraction": 0.1348,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08298",
+      "dutchName": "Blauwkeelbaardvogel",
+      "scientificName": "Psilopogon asiaticus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08298-dynamic.png",
+      "sha256": "85726774b080719393cb2c8231d71db0454be553d2e3d2e658bcab29a83d8c28",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        94,
+        220,
+        975,
+        1426
+      ],
+      "rightMarginFraction": 0.0479,
+      "topMarginFraction": 0.1432,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06817",
+      "dutchName": "Blauwkeelbergnimf",
+      "scientificName": "Oreotrochilus cyanolaemus",
+      "role": "primary",
+      "file": "birdnet-v3-BN06817-primary.png",
+      "sha256": "5276810356fdfd479a8fc808c3aa3314f47250a8ab776388e14c1ac8d9184383",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        83,
+        180,
+        1167,
+        1057
+      ],
+      "rightMarginFraction": 0.0694,
+      "topMarginFraction": 0.1435,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06817",
+      "dutchName": "Blauwkeelbergnimf",
+      "scientificName": "Oreotrochilus cyanolaemus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06817-dynamic.png",
+      "sha256": "c9c0052070f2332ab9ea73135085d86d489956cc23104356d1a94ddbf77e8a5b",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        69,
+        246,
+        909,
+        1422
+      ],
+      "rightMarginFraction": 0.1123,
+      "topMarginFraction": 0.1602,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07748",
+      "dutchName": "Blauwkeelgoean",
+      "scientificName": "Pipile cumanensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN07748-primary.png",
+      "sha256": "21f26f9d5bf217d8d9ac5444ed76c41cdb5761b508b68b388e4582fdfaed630d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        68,
+        139,
+        1186,
+        1136
+      ],
+      "rightMarginFraction": 0.0542,
+      "topMarginFraction": 0.1108,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07748",
+      "dutchName": "Blauwkeelgoean",
+      "scientificName": "Pipile cumanensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07748-dynamic.png",
+      "sha256": "3a8ac31134fa91007fd011ba36d865d80a25f068f0ddc26906ef7b7e6937ade9",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        44,
+        138,
+        927,
+        1402
+      ],
+      "rightMarginFraction": 0.0947,
+      "topMarginFraction": 0.0898,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00575",
+      "dutchName": "Blauwkeelhoningzuiger",
+      "scientificName": "Anthreptes reichenowi",
+      "role": "primary",
+      "file": "birdnet-v3-BN00575-primary.png",
+      "sha256": "6be981f06c75299b1783cb8d231796f5c7b0002f39fba75f83d62371ae879ff4",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        65,
+        179,
+        1184,
+        1088
+      ],
+      "rightMarginFraction": 0.0558,
+      "topMarginFraction": 0.1427,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00575",
+      "dutchName": "Blauwkeelhoningzuiger",
+      "scientificName": "Anthreptes reichenowi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00575-dynamic.png",
+      "sha256": "6f40dd0be61d9849fef3229de8639be7cf6ff389a257eaf8e807c3c80adad201",
+      "width": 1156,
+      "height": 1361,
+      "alphaBoundsAt8": [
+        28,
+        218,
+        997,
+        1311
+      ],
+      "rightMarginFraction": 0.1375,
+      "topMarginFraction": 0.1602,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05053",
+      "dutchName": "Blauwkeeljuweelkolibrie",
+      "scientificName": "Lampornis clemenciae",
+      "role": "primary",
+      "file": "birdnet-v3-BN05053-primary.png",
+      "sha256": "6051d3924da86e29d4a243ac46301bc3015fbce9625c86978c6c780f7a4ea437",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        112,
+        131,
+        1176,
+        1154
+      ],
+      "rightMarginFraction": 0.0622,
+      "topMarginFraction": 0.1045,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05053",
+      "dutchName": "Blauwkeeljuweelkolibrie",
+      "scientificName": "Lampornis clemenciae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05053-dynamic.png",
+      "sha256": "7a435a02addb1f6f99a8dff5840521b1a25ea2e9d4cdb468f880e9aaed338dcf",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        107,
+        194,
+        962,
+        1326
+      ],
+      "rightMarginFraction": 0.0605,
+      "topMarginFraction": 0.1263,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00936",
+      "dutchName": "Blauwkeelmotmot",
+      "scientificName": "Aspatha gularis",
+      "role": "primary",
+      "file": "birdnet-v3-BN00936-primary.png",
+      "sha256": "1eee28ea1ea7718617b6cc28e7166574d1629f769030f4e4273fff05f64e712b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        123,
+        129,
+        1155,
+        1202
+      ],
+      "rightMarginFraction": 0.0789,
+      "topMarginFraction": 0.1029,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00936",
+      "dutchName": "Blauwkeelmotmot",
+      "scientificName": "Aspatha gularis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00936-dynamic.png",
+      "sha256": "9989afcf95641bc84a82ffe9a30b09d0ebe3db6f057de38294d5e41c7248c690",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        59,
+        136,
+        875,
+        1476
+      ],
+      "rightMarginFraction": 0.1455,
+      "topMarginFraction": 0.0885,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01766",
+      "dutchName": "Blauwkeelneushoornvogel",
+      "scientificName": "Ceratogymna atrata",
+      "role": "primary",
+      "file": "birdnet-v3-BN01766-primary.png",
+      "sha256": "976b6d5f5cac4b0769d18d4530d6a74a21853ba1d2d2b0912b801e43ad0a0a58",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        110,
+        64,
+        1166,
+        1218
+      ],
+      "rightMarginFraction": 0.0702,
+      "topMarginFraction": 0.051,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01766",
+      "dutchName": "Blauwkeelneushoornvogel",
+      "scientificName": "Ceratogymna atrata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01766-dynamic.png",
+      "sha256": "cf9dbaef27c153aecde0e669bab48135d8bc28593acdfd5e4d673638dbdb8c43",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        54,
+        111,
+        908,
+        1481
+      ],
+      "rightMarginFraction": 0.1133,
+      "topMarginFraction": 0.0723,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03014",
+      "dutchName": "Blauwkeelniltava",
+      "scientificName": "Cyornis rubeculoides",
+      "role": "primary",
+      "file": "birdnet-v3-BN03014-primary.png",
+      "sha256": "2c315b47f129af8c13e28eda5e99f1ee26e599a353b7f015f29cab57cf6b2caf",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        155,
+        201,
+        1074,
+        1071
+      ],
+      "rightMarginFraction": 0.1435,
+      "topMarginFraction": 0.1603,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03014",
+      "dutchName": "Blauwkeelniltava",
+      "scientificName": "Cyornis rubeculoides",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03014-dynamic.png",
+      "sha256": "83dead3bab1855fbe92bd792c76622e03b0bee26fa7b125a3a66dbbc34db2b09",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        30,
+        377,
+        926,
+        1360
+      ],
+      "rightMarginFraction": 0.0957,
+      "topMarginFraction": 0.2454,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
