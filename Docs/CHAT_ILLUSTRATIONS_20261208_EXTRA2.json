@@ -1,0 +1,706 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN00511",
+      "birdnetID": "BN00511",
+      "scientificName": "Anodorhynchus glaucus",
+      "dutchName": "Blauwgrijze ara",
+      "englishName": "Glaucous Macaw",
+      "family": "Psittacidae",
+      "familyEnglish": "African and New World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-6DCCF66C",
+      "ebirdCode": "glamac1",
+      "aliases": [],
+      "extinction": "Possibly Extinct",
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Glaucous_macaw"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02524",
+      "birdnetID": "BN02524",
+      "scientificName": "Conopophila whitei",
+      "dutchName": "Blauwgrijze honingeter",
+      "englishName": "Grey Honeyeater",
+      "family": "Meliphagidae",
+      "familyEnglish": "Honeyeaters",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-DA492C3A",
+      "ebirdCode": "gryhon1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2790,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/grey.honeyeater.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08039",
+      "birdnetID": "BN08039",
+      "scientificName": "Polioptila caerulea",
+      "dutchName": "Blauwgrijze muggenvanger",
+      "englishName": "Blue-grey Gnatcatcher",
+      "family": "Polioptilidae",
+      "familyEnglish": "Gnatwrens and Gnatcatchers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-A15C5071",
+      "ebirdCode": "buggna",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8785,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-grey.gnatcatcher.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09006",
+      "birdnetID": "BN09006",
+      "scientificName": "Saltator coerulescens",
+      "dutchName": "Blauwgrijze saltator",
+      "englishName": "Bluish-grey Saltator",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-6D75BBB8",
+      "ebirdCode": "grasal3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9741,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/bluish-grey.saltator.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03924",
+      "birdnetID": "BN03924",
+      "scientificName": "Fraseria caerulescens",
+      "dutchName": "Blauwgrijze vliegenvanger",
+      "englishName": "Ashy Flycatcher",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-3B3A6911",
+      "ebirdCode": "ashfly1",
+      "aliases": [
+        "Muscicapa caerulescens"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4333,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/ashy.flycatcher.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03058",
+      "birdnetID": "BN03058",
+      "scientificName": "Dacnis viguieri",
+      "dutchName": "Blauwgroene pitpit",
+      "englishName": "Viridian Dacnis",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B433F5E3",
+      "ebirdCode": "virdac1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/viridian.dacnis.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10110",
+      "birdnetID": "BN10110",
+      "scientificName": "Thraupis glaucocolpa",
+      "dutchName": "Blauwgroene tangare",
+      "englishName": "Glaucous Tanager",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-9BB9F4C2",
+      "ebirdCode": "glatan1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10822,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/glaucous.tanager.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04109",
+      "birdnetID": "BN04109",
+      "scientificName": "Geoffroyus simplex",
+      "dutchName": "Blauwhalspapegaai",
+      "englishName": "Blue-collared Parrot",
+      "family": "Psittaculidae",
+      "familyEnglish": "Old World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-8C9C1CD3",
+      "ebirdCode": "blcpar3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4547,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-collared.parrot.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04896",
+      "birdnetID": "BN04896",
+      "scientificName": "Ifrita kowaldi",
+      "dutchName": "Blauwkapifrita",
+      "englishName": "Blue-capped Ifrit",
+      "family": "Ifritidae",
+      "familyEnglish": "Ifrit",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-433A907D",
+      "ebirdCode": "bucifr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5391,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Blue-capped_ifrit"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02002",
+      "birdnetID": "BN02002",
+      "scientificName": "Chlorophonia elegantissima",
+      "dutchName": "Blauwkaporganist",
+      "englishName": "Elegant Euphonia",
+      "family": "Fringillidae",
+      "familyEnglish": "Finches, Euphonias, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-35A15369",
+      "ebirdCode": "eleeup1",
+      "aliases": [
+        "Euphonia elegantissima"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2265,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/elegant.euphonia.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN00511",
+      "Anodorhynchus glaucus (Glaucous Macaw, Blauwgrijze ara). adult historical reconstruction based on museum specimens. Large macaw with PALE TURQUOISE-BLUE slightly greenish body, large GREYISH head, long blue-grey tail, massive hooked BLACK bill, bare YELLOW eye-ring and crescent-shaped YELLOW bare skin at base of LOWER bill. Grey zygodactyl feet, pale iris. More grey-green and paler than Hyacinth/Indigo Macaw; not royal blue or red.",
+      "perched on a short palm-wood branch with a small naturally ending palm leaflet, whole long tail inside canvas",
+      "https://en.wikipedia.org/wiki/Glaucous_macaw"
+    ],
+    [
+      "BN02524",
+      "Conopophila whitei (Grey Honeyeater, Blauwgrijze honingeter). adult. Small very PLAIN honeyeater. Soft brownish-GREY upperparts, paler grey-white underparts, unmarked face with NO bold eyebrow/mask, relatively short slender slightly DECURVED dark bill, dark eye, grey feet and dull grey tail with faint pale tips. No yellow ear patch or blue body.",
+      "perched on a fine arid-Australian mulga twig with two small leaves",
+      "https://www.oiseaux.net/birds/grey.honeyeater.html"
+    ],
+    [
+      "BN08039",
+      "Polioptila caerulea (Blue-grey Gnatcatcher, Blauwgrijze muggenvanger). adult breeding MALE. Tiny slender songbird with BLUE-GREY crown/back, black narrow V-shaped forehead/eyebrow line, crisp WHITE eye-ring, WHITE underparts, dark folded wings with pale feather edges and long BLACK tail with WHITE OUTER feathers held cocked. Fine straight BLACK bill and black legs. No blue throat or orange belly.",
+      "perched on a fine woodland twig with two tiny leaves, whole cocked tail visible",
+      "https://www.oiseaux.net/birds/blue-grey.gnatcatcher.html"
+    ],
+    [
+      "BN09006",
+      "Saltator coerulescens (Bluish-grey Saltator, Blauwgrijze saltator). adult. Medium stout saltator, plain BLUISH-GREY upperparts/head/chest, short WHITE eyebrow, white throat subtly edged dark, warm TAWNY-BUFF lower belly/vent, dark grey folded wings and long tail. Deep stout BLACK conical bill and grey-black legs. No olive-green back or yellow face.",
+      "perched in a short leafy hedgerow branch with a single morning-glory leaf",
+      "https://www.oiseaux.net/birds/bluish-grey.saltator.html"
+    ],
+    [
+      "BN03924",
+      "Fraseria caerulescens (Ashy Flycatcher, Blauwgrijze vliegenvanger). adult. Slim upright Ashy Flycatcher, cool BLUE-GREY crown/back/chest with paler grey-white lower belly, narrow WHITE eye-ring BROKEN by dark eye stripe, short pale eyebrow, grey folded wings and tail lacking white outer feathers. Slender flattened BLACK flycatcher bill and dark feet. No orange belly or bold wingbars.",
+      "perched upright on a short forest-edge twig with two small leaves",
+      "https://www.oiseaux.net/birds/ashy.flycatcher.html"
+    ],
+    [
+      "BN03058",
+      "Dacnis viguieri (Viridian Dacnis, Blauwgroene pitpit). adult MALE. Small tanager shining VIRIDIAN-TURQUOISE head/neck/chest/belly, piercing YELLOW iris, BLACK lores and BLACK back, GREEN wing coverts with BLACK flight feathers, blackish tail edged green. Slender sharply pointed BLACK bill and dark legs. No broad black throat patch, no red eye.",
+      "perched on a short humid-forest twig with two small leaves and a tiny berry",
+      "https://www.oiseaux.net/birds/viridian.dacnis.html"
+    ],
+    [
+      "BN10110",
+      "Thraupis glaucocolpa (Glaucous Tanager, Blauwgroene tangare). adult. Medium tanager, GREY head/back, BLUE-GREY chest, WHITE belly/vent, contrasting AQUAMARINE blue-green wing coverts and tail edges, small BLACK patch at primary base. Dark folded flight feathers, short stout grey-black bill and grey feet. No lavender shoulder or all-blue belly.",
+      "perched on a short dry tropical scrub twig with two small leaves",
+      "https://www.oiseaux.net/birds/glaucous.tanager.html"
+    ],
+    [
+      "BN04109",
+      "Geoffroyus simplex (Blue-collared Parrot, Blauwhalspapegaai). adult MALE. Medium uniformly GREEN New Guinea parrot, full pale GREY collar encircling neck with a THIN BLUE front edge, GREEN crown and face, BLACK hooked parrot bill, pale yellow-grey iris, grey zygodactyl feet and narrow green tail. No red cheek, no blue head or white body.",
+      "perched on a short mossy forest branch with two small leaves",
+      "https://www.oiseaux.net/birds/blue-collared.parrot.html"
+    ],
+    [
+      "BN04896",
+      "Ifrita kowaldi (Blue-capped Ifrit, Blauwkapifrita). adult MALE. Stocky New Guinea ifrit. BROWN upperparts and tail, short brown folded wings with fine pale dotted feather edges, pale BUFF-YELLOW throat/breast/belly, vivid BLUE cap edged BLACK with BLACK crown spot, long WHITE postocular ear stripe split by fine black line, narrow WHITE eye-ring. Dark short straight bill and stout grey clawed feet, feathered lower legs. No blue body or white belly.",
+      "perched on a short mossy montane rainforest branch with a few small leaves",
+      "https://en.wikipedia.org/wiki/Blue-capped_ifrit"
+    ],
+    [
+      "BN02002",
+      "Chlorophonia elegantissima (Elegant Euphonia, Blauwkaporganist). adult MALE Elegant Euphonia, catalog Chlorophonia elegantissima. Very small compact finchlike bird with TURQUOISE-BLUE hood on crown/nape, BLACK face/throat, deep RUST-ORANGE breast/belly/vent, blackish-navy upper back/folded wings and short tail. Small stubby BLACK bill and grey legs. No green female body or yellow belly.",
+      "perched on a fine mistletoe twig with three small leaves and two tiny berries",
+      "https://www.oiseaux.net/birds/elegant.euphonia.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN00511",
+      "dutchName": "Blauwgrijze ara",
+      "scientificName": "Anodorhynchus glaucus",
+      "role": "primary",
+      "file": "birdnet-v3-BN00511-primary.png",
+      "sha256": "4a9dd58e0ff43e38dd92068067156475acc29238ba80d71ae2a9f38b8b0d1747",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        63,
+        107,
+        1089,
+        1192
+      ],
+      "rightMarginFraction": 0.1316,
+      "topMarginFraction": 0.0853,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00511",
+      "dutchName": "Blauwgrijze ara",
+      "scientificName": "Anodorhynchus glaucus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00511-dynamic.png",
+      "sha256": "807c657b838b389e3eda91b800d79da78f5872d5278413f5709033a131024d92",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        159,
+        125,
+        842,
+        1490
+      ],
+      "rightMarginFraction": 0.1777,
+      "topMarginFraction": 0.0814,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02524",
+      "dutchName": "Blauwgrijze honingeter",
+      "scientificName": "Conopophila whitei",
+      "role": "primary",
+      "file": "birdnet-v3-BN02524-primary.png",
+      "sha256": "0da80b54e153ff5f03d8cef38ba5b4bfd5c1f0832a43be566697891a5ab569cd",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        106,
+        232,
+        1180,
+        1077
+      ],
+      "rightMarginFraction": 0.059,
+      "topMarginFraction": 0.185,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02524",
+      "dutchName": "Blauwgrijze honingeter",
+      "scientificName": "Conopophila whitei",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02524-dynamic.png",
+      "sha256": "c4170c4ecfc1f27e3646db33f5131df9b6df2e885486a60901e4ffe76a5a4a97",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        69,
+        287,
+        968,
+        1356
+      ],
+      "rightMarginFraction": 0.0547,
+      "topMarginFraction": 0.1868,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08039",
+      "dutchName": "Blauwgrijze muggenvanger",
+      "scientificName": "Polioptila caerulea",
+      "role": "primary",
+      "file": "birdnet-v3-BN08039-primary.png",
+      "sha256": "0524bae53c45c6b6b6cbf1dc37535af1638e35e7c6a1258faa0efddd7c57adb7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        54,
+        179,
+        1140,
+        1093
+      ],
+      "rightMarginFraction": 0.0909,
+      "topMarginFraction": 0.1427,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08039",
+      "dutchName": "Blauwgrijze muggenvanger",
+      "scientificName": "Polioptila caerulea",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08039-dynamic.png",
+      "sha256": "4f30b1d5eedebcebd9c589b8f063086b1a15d7aa8b38184a3ca5b77bd2fa00a7",
+      "width": 1075,
+      "height": 1463,
+      "alphaBoundsAt8": [
+        34,
+        308,
+        990,
+        1385
+      ],
+      "rightMarginFraction": 0.0791,
+      "topMarginFraction": 0.2105,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09006",
+      "dutchName": "Blauwgrijze saltator",
+      "scientificName": "Saltator coerulescens",
+      "role": "primary",
+      "file": "birdnet-v3-BN09006-primary.png",
+      "sha256": "e7d47858d2fd47561f41cde0f212bca85f1773535547dbf14343a5adac1a9e13",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        59,
+        187,
+        1188,
+        1128
+      ],
+      "rightMarginFraction": 0.0526,
+      "topMarginFraction": 0.1491,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09006",
+      "dutchName": "Blauwgrijze saltator",
+      "scientificName": "Saltator coerulescens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09006-dynamic.png",
+      "sha256": "2085b87d5d27786e2beb8437e49351dbe09becacbbc3ba1efb3ea247ea04808c",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        17,
+        231,
+        1045,
+        1355
+      ],
+      "rightMarginFraction": 0.0378,
+      "topMarginFraction": 0.1595,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03924",
+      "dutchName": "Blauwgrijze vliegenvanger",
+      "scientificName": "Fraseria caerulescens",
+      "role": "primary",
+      "file": "birdnet-v3-BN03924-primary.png",
+      "sha256": "833e1a6f637d166d9d7f90af6745412bb707aee65a8f626a528fcfd7842449fc",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        121,
+        170,
+        1095,
+        1114
+      ],
+      "rightMarginFraction": 0.1268,
+      "topMarginFraction": 0.1356,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03924",
+      "dutchName": "Blauwgrijze vliegenvanger",
+      "scientificName": "Fraseria caerulescens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03924-dynamic.png",
+      "sha256": "e844d2265ba92ea84c2d1eb6674e9e85ef028816e1b59c6a15b98082715a6a39",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        123,
+        214,
+        855,
+        1392
+      ],
+      "rightMarginFraction": 0.165,
+      "topMarginFraction": 0.1393,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03058",
+      "dutchName": "Blauwgroene pitpit",
+      "scientificName": "Dacnis viguieri",
+      "role": "primary",
+      "file": "birdnet-v3-BN03058-primary.png",
+      "sha256": "e41d7a770d7194bd65bce2c4eadeac711fe03c63a48ebf2c803dfc68ed7b5ab5",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        107,
+        225,
+        1162,
+        1032
+      ],
+      "rightMarginFraction": 0.0734,
+      "topMarginFraction": 0.1794,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03058",
+      "dutchName": "Blauwgroene pitpit",
+      "scientificName": "Dacnis viguieri",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03058-dynamic.png",
+      "sha256": "e9eb809b21d2876984ce2845bb7146e4beeb601369a51e99e6f1e48be09a6141",
+      "width": 1064,
+      "height": 1478,
+      "alphaBoundsAt8": [
+        97,
+        283,
+        962,
+        1292
+      ],
+      "rightMarginFraction": 0.0959,
+      "topMarginFraction": 0.1915,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10110",
+      "dutchName": "Blauwgroene tangare",
+      "scientificName": "Thraupis glaucocolpa",
+      "role": "primary",
+      "file": "birdnet-v3-BN10110-primary.png",
+      "sha256": "b55d695e1a295b901d13c3fd1e707bae46007f605dc065ec698cc86186dc30ec",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        74,
+        220,
+        1140,
+        1064
+      ],
+      "rightMarginFraction": 0.0909,
+      "topMarginFraction": 0.1754,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10110",
+      "dutchName": "Blauwgroene tangare",
+      "scientificName": "Thraupis glaucocolpa",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10110-dynamic.png",
+      "sha256": "cbb57b244afc7d673971359b831a9f82ddaaa92204f928b131ba77e9096e8186",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        75,
+        237,
+        1022,
+        1260
+      ],
+      "rightMarginFraction": 0.1074,
+      "topMarginFraction": 0.1725,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04109",
+      "dutchName": "Blauwhalspapegaai",
+      "scientificName": "Geoffroyus simplex",
+      "role": "primary",
+      "file": "birdnet-v3-BN04109-primary.png",
+      "sha256": "e1a129ff6b96845384f7d6b3ec02f7bd007766236ed019cb3714f8c81cbd51f7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        103,
+        111,
+        1096,
+        1139
+      ],
+      "rightMarginFraction": 0.126,
+      "topMarginFraction": 0.0885,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04109",
+      "dutchName": "Blauwhalspapegaai",
+      "scientificName": "Geoffroyus simplex",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04109-dynamic.png",
+      "sha256": "9785e7a3432a2eeed3dbe88478ff56362be65d20761cb52e6b2d7fac428a2bad",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        84,
+        172,
+        833,
+        1417
+      ],
+      "rightMarginFraction": 0.1865,
+      "topMarginFraction": 0.112,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04896",
+      "dutchName": "Blauwkapifrita",
+      "scientificName": "Ifrita kowaldi",
+      "role": "primary",
+      "file": "birdnet-v3-BN04896-primary.png",
+      "sha256": "f4cad33f6b257a49c542bea0ef59b88bacc233f38c8747d3ca0c8d7ceb35b27d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        74,
+        181,
+        1105,
+        1102
+      ],
+      "rightMarginFraction": 0.1188,
+      "topMarginFraction": 0.1443,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04896",
+      "dutchName": "Blauwkapifrita",
+      "scientificName": "Ifrita kowaldi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04896-dynamic.png",
+      "sha256": "eabce5f060cde539e0e8550e57d5eb7216656b0feb45daa3148f9e2a29c47ede",
+      "width": 1122,
+      "height": 1402,
+      "alphaBoundsAt8": [
+        83,
+        292,
+        1046,
+        1352
+      ],
+      "rightMarginFraction": 0.0677,
+      "topMarginFraction": 0.2083,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02002",
+      "dutchName": "Blauwkaporganist",
+      "scientificName": "Chlorophonia elegantissima",
+      "role": "primary",
+      "file": "birdnet-v3-BN02002-primary.png",
+      "sha256": "73c67e56568318d4cdbe68568b60370d4bf6b07e971dee3ba92818a709b0bf2f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        90,
+        163,
+        1086,
+        1092
+      ],
+      "rightMarginFraction": 0.134,
+      "topMarginFraction": 0.13,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02002",
+      "dutchName": "Blauwkaporganist",
+      "scientificName": "Chlorophonia elegantissima",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02002-dynamic.png",
+      "sha256": "a6b7af172c78525dfd3507c12cc17f84f87ef883a9e7f8c67ff514a231291cd9",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        116,
+        247,
+        1071,
+        1205
+      ],
+      "rightMarginFraction": 0.1068,
+      "topMarginFraction": 0.1883,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
