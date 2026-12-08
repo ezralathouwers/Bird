@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN02898",
+      "birdnetID": "BN02898",
+      "scientificName": "Cyanerpes cyaneus",
+      "dutchName": "Blauwe suikervogel",
+      "englishName": "Red-legged Honeycreeper",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-5A126D27",
+      "ebirdCode": "relhon1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3197,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/red-legged.honeycreeper.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03761",
+      "birdnetID": "BN03761",
+      "scientificName": "Eupodotis caerulescens",
+      "dutchName": "Blauwe trap",
+      "englishName": "Blue Korhaan",
+      "family": "Otididae",
+      "familyEnglish": "Bustards",
+      "order": "Otidiformes",
+      "avibaseID": "avibase-501B3D62",
+      "ebirdCode": "blubus1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4172,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue.korhaan.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02937",
+      "birdnetID": "BN02937",
+      "scientificName": "Cyanolanius madagascarinus",
+      "dutchName": "Blauwe vanga",
+      "englishName": "Madagascar Blue Vanga",
+      "family": "Vangidae",
+      "familyEnglish": "Vangas, Helmetshrikes, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-FCBB03B8",
+      "ebirdCode": "bluvan3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3233,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/madagascar.blue.vanga.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08893",
+      "birdnetID": "BN08893",
+      "scientificName": "Rhipidura superciliaris",
+      "dutchName": "Blauwe waaierstaart",
+      "englishName": "Mindanao Blue Fantail",
+      "family": "Rhipiduridae",
+      "familyEnglish": "Fantails and Silktails",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-9D0040D1",
+      "ebirdCode": "blufan1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9632,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/mindanao.blue.fantail.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04500",
+      "birdnetID": "BN04500",
+      "scientificName": "Heliangelus regalis",
+      "dutchName": "Blauwe zonnekolibrie",
+      "englishName": "Royal Sunangel",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-80D6D83B",
+      "ebirdCode": "roysun1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4961,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/royal.sunangel.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04663",
+      "birdnetID": "BN04663",
+      "scientificName": "Hirundo atrocaerulea",
+      "dutchName": "Blauwe zwaluw",
+      "englishName": "Blue Swallow",
+      "family": "Hirundinidae",
+      "familyEnglish": "Swallows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-CB7FB32A",
+      "ebirdCode": "bluswa1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5114,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue.swallow.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09253",
+      "birdnetID": "BN09253",
+      "scientificName": "Setophaga caerulescens",
+      "dutchName": "Blauwe zwartkeelzanger",
+      "englishName": "Black-throated Blue Warbler",
+      "family": "Parulidae",
+      "familyEnglish": "New World Warblers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-67B455A7",
+      "ebirdCode": "btbwar",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10011,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/black-throated.blue.warbler.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10606",
+      "birdnetID": "BN10606",
+      "scientificName": "Uraeginthus bengalus",
+      "dutchName": "Blauwfazantje",
+      "englishName": "Red-cheeked Cordon-bleu",
+      "family": "Estrildidae",
+      "familyEnglish": "Munias, Parrotfinches, Waxbills, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-EAE77D96",
+      "ebirdCode": "reccor",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11272,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/red-cheeked.cordon-bleu.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10304",
+      "birdnetID": "BN10304",
+      "scientificName": "Trichoglossus reticulatus",
+      "dutchName": "Blauwgestreepte lori",
+      "englishName": "Blue-streaked Lory",
+      "family": "Psittaculidae",
+      "familyEnglish": "Old World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-219C2746",
+      "ebirdCode": "blslor1",
+      "aliases": [
+        "Eos reticulata"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-streaked.lory.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09500",
+      "birdnetID": "BN09500",
+      "scientificName": "Sporophila intermedia",
+      "dutchName": "Blauwgrijs dikbekje",
+      "englishName": "Grey Seedeater",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-1F11E4F1",
+      "ebirdCode": "grysee1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10250,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/grey.seedeater.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN02898",
+      "Cyanerpes cyaneus (Red-legged Honeycreeper, Blauwe suikervogel). adult BREEDING MALE. Vivid royal BLUE body, TURQUOISE crown, BLACK eye mask/throat/back, BLACK folded wings and tail with fine blue edging. Long slender strongly DECURVED BLACK bill, vivid RED legs. No all-blue wings or green female body.",
+      "perched on a short tropical flowering twig with two small leaves, both wings folded",
+      "https://www.oiseaux.net/birds/red-legged.honeycreeper.html"
+    ],
+    [
+      "BN03761",
+      "Eupodotis caerulescens (Blue Korhaan, Blauwe trap). adult MALE. Medium terrestrial bustard, bluish SLATE-GREY neck and underparts, dull CHESTNUT-BROWN finely patterned back/folded wings, BLACK face/throat, WHITE eyebrow/ear streak, grey crown, short grey bill and long pale YELLOW legs with three forward toes. No giant ostrich neck or blue saturated body.",
+      "standing beside a small naturally rounded root with sparse Karoo grass tufts",
+      "https://www.oiseaux.net/birds/blue.korhaan.html"
+    ],
+    [
+      "BN02937",
+      "Cyanolanius madagascarinus (Madagascar Blue Vanga, Blauwe vanga). adult MALE Madagascar blue vanga. Bright BLUE crown/back/folded wings/tail, WHITE breast/belly/throat behind small BLACK chin and frontal face mask, bright BLUE stout slightly hooked bill, pale bluish-grey iris and grey legs. No entirely blue underparts.",
+      "perched on a short Malagasy forest branch with three small leaves",
+      "https://www.oiseaux.net/birds/madagascar.blue.vanga.html"
+    ],
+    [
+      "BN08893",
+      "Rhipidura superciliaris (Mindanao Blue Fantail, Blauwe waaierstaart). adult. Small Mindanao fantail, dull DARK BLUE head/throat/back, contrasting pale BLUE eyebrow, BLUE wing patch and long BLUE tail, paler grey-blue belly, short BLACK flycatcher bill and dark feet. Tail held partially fanned naturally behind, both wings folded. No white eyebrow or orange breast.",
+      "perched on a fine Mindanao understory twig with two leaves",
+      "https://www.oiseaux.net/birds/mindanao.blue.fantail.html"
+    ],
+    [
+      "BN04500",
+      "Heliangelus regalis (Royal Sunangel, Blauwe zonnekolibrie). adult MALE. Entirely very dark glossy INDIGO-BLUE hummingbird with moderately long slightly forked dark BLUE tail, dark folded wings, straight short-to-medium BLACK bill and tiny black feet. No green female plumage, no buff collar, no white belly or red gorget.",
+      "perched calmly with folded wings on a short cloud-forest flowering twig",
+      "https://www.oiseaux.net/birds/royal.sunangel.html"
+    ],
+    [
+      "BN04663",
+      "Hirundo atrocaerulea (Blue Swallow, Blauwe zwaluw). adult. Glossy BLUE-BLACK swallow throughout with exceptionally LONG slender outer-tail streamers and deeply forked tail. Dark BLACK slender bill and tiny black feet, NO white belly or red face. Both wings completely folded laterally, wing bases from body sides only. Entire long tail fully within transparent frame.",
+      "perched on a short grassland twig beside a small seedhead, all tail tips inside canvas",
+      "https://www.oiseaux.net/birds/blue.swallow.html"
+    ],
+    [
+      "BN09253",
+      "Setophaga caerulescens (Black-throated Blue Warbler, Blauwe zwartkeelzanger). adult MALE. Dark BLUE crown/back, BLACK face/throat and flanks, WHITE breast/belly with sharp black-white boundary. Dark folded wings with a distinct small rectangular WHITE patch at base of primaries, blue-edged dark tail, fine BLACK insectivore bill, slender grey-pink legs. No yellow feathers.",
+      "perched on a short deciduous understory branch with two small leaves",
+      "https://www.oiseaux.net/birds/black-throated.blue.warbler.html"
+    ],
+    [
+      "BN10606",
+      "Uraeginthus bengalus (Red-cheeked Cordon-bleu, Blauwfazantje). adult MALE. Slim waxbill, pale BROWN crown/back/folded wings, sky BLUE face/throat/breast/belly and long blue tail, distinctive round MAGENTA-RED cheek patch. Small pink-grey conical bill with dark tip, grey-pink legs. No all-blue head or purple belly.",
+      "standing on a short naturally rounded savanna root beside two grass seedheads",
+      "https://www.oiseaux.net/birds/red-cheeked.cordon-bleu.html"
+    ],
+    [
+      "BN10304",
+      "Trichoglossus reticulatus (Blue-streaked Lory, Blauwgestreepte lori). adult wild-type Blue-streaked Lory, also called Eos reticulata. SCARLET RED head/body/underparts, deep BLUE streak through eye extending backward onto nape, scattered BLUE-black streaking on neck/back and blackish-blue folded wing feathers with red patches, dark MAROON tail and scarlet undertail. RED-ORANGE curved parrot bill, orange iris, grey zygodactyl feet. No green rainbow-lorikeet plumage.",
+      "perched on a short Tanimbar flowering branch with three small leaves",
+      "https://www.oiseaux.net/birds/blue-streaked.lory.html"
+    ],
+    [
+      "BN09500",
+      "Sporophila intermedia (Grey Seedeater, Blauwgrijs dikbekje). adult MALE nominate. Small compact seedeater with plain SLATE-GREY head/back/upper breast, WHITE belly/vent, darker grey folded wings with tiny WHITE patch at primary base, no wingbars. Thick YELLOWISH-PINK conical curved-culmen bill, grey legs and dark eye. No brown female plumage.",
+      "perched on a short grass stem with one small seedhead, both wings folded",
+      "https://www.oiseaux.net/birds/grey.seedeater.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN02898",
+      "dutchName": "Blauwe suikervogel",
+      "scientificName": "Cyanerpes cyaneus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02898-primary.png",
+      "sha256": "a304e7ae078ce8a9bcc7fec754b7c2882f80cfa345cfed360480bc9711df764e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        79,
+        228,
+        1150,
+        1113
+      ],
+      "rightMarginFraction": 0.0829,
+      "topMarginFraction": 0.1818,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02898",
+      "dutchName": "Blauwe suikervogel",
+      "scientificName": "Cyanerpes cyaneus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02898-dynamic.png",
+      "sha256": "b86a7cae00604c6d6b8d546125aa439da1e74aa581585053856118c719801630",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        66,
+        354,
+        927,
+        1319
+      ],
+      "rightMarginFraction": 0.0947,
+      "topMarginFraction": 0.2305,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03761",
+      "dutchName": "Blauwe trap",
+      "scientificName": "Eupodotis caerulescens",
+      "role": "primary",
+      "file": "birdnet-v3-BN03761-primary.png",
+      "sha256": "ffbc3cb40bdf64b43bafbee6fdfdda6cfb99359dbaf93f3a9a23348b1eeb0e4e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        145,
+        99,
+        1008,
+        1183
+      ],
+      "rightMarginFraction": 0.1962,
+      "topMarginFraction": 0.0789,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03761",
+      "dutchName": "Blauwe trap",
+      "scientificName": "Eupodotis caerulescens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03761-dynamic.png",
+      "sha256": "24606e810c6b376b9eba7bb8e1b2132d604168580b33b34c0dff7fb508bd6eb3",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        90,
+        242,
+        902,
+        1335
+      ],
+      "rightMarginFraction": 0.1191,
+      "topMarginFraction": 0.1576,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02937",
+      "dutchName": "Blauwe vanga",
+      "scientificName": "Cyanolanius madagascarinus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02937-primary.png",
+      "sha256": "6864f7b49b6effd7f0b1d28a45e627ebb20f0451e11a4dca9641f5d97d8e1c23",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        76,
+        151,
+        1178,
+        1110
+      ],
+      "rightMarginFraction": 0.0606,
+      "topMarginFraction": 0.1204,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02937",
+      "dutchName": "Blauwe vanga",
+      "scientificName": "Cyanolanius madagascarinus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02937-dynamic.png",
+      "sha256": "708e276d4163f419c38037e74f024f502e203ee152599aea949410efab0d5457",
+      "width": 1114,
+      "height": 1412,
+      "alphaBoundsAt8": [
+        88,
+        175,
+        1002,
+        1218
+      ],
+      "rightMarginFraction": 0.1005,
+      "topMarginFraction": 0.1239,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08893",
+      "dutchName": "Blauwe waaierstaart",
+      "scientificName": "Rhipidura superciliaris",
+      "role": "primary",
+      "file": "birdnet-v3-BN08893-primary.png",
+      "sha256": "76a394dc6f7ead165d992ec2b927dd1a24e965d75bf1de7cf990dc7eab19e8a3",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        17,
+        341,
+        1191,
+        1038
+      ],
+      "rightMarginFraction": 0.0502,
+      "topMarginFraction": 0.2719,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08893",
+      "dutchName": "Blauwe waaierstaart",
+      "scientificName": "Rhipidura superciliaris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08893-dynamic.png",
+      "sha256": "ee02969045746d1865c92e065d3514c2e3807f99c8727182dc6854710db7d59e",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        33,
+        402,
+        958,
+        1415
+      ],
+      "rightMarginFraction": 0.0645,
+      "topMarginFraction": 0.2617,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04500",
+      "dutchName": "Blauwe zonnekolibrie",
+      "scientificName": "Heliangelus regalis",
+      "role": "primary",
+      "file": "birdnet-v3-BN04500-primary.png",
+      "sha256": "493411ca9755bd89391d709e224cc9c7057744cc4adc9cdb10aac1d279a83e55",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        159,
+        201,
+        1132,
+        1141
+      ],
+      "rightMarginFraction": 0.0973,
+      "topMarginFraction": 0.1603,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04500",
+      "dutchName": "Blauwe zonnekolibrie",
+      "scientificName": "Heliangelus regalis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04500-dynamic.png",
+      "sha256": "a4888e7dc696cb84a5a94da6a2f0824f27515c22d46e131748dcd84762cc4821",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        58,
+        264,
+        920,
+        1366
+      ],
+      "rightMarginFraction": 0.1016,
+      "topMarginFraction": 0.1719,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04663",
+      "dutchName": "Blauwe zwaluw",
+      "scientificName": "Hirundo atrocaerulea",
+      "role": "primary",
+      "file": "birdnet-v3-BN04663-primary.png",
+      "sha256": "8fa2f8a89e3058f2db1ad8878da5a7926a2b59e8dc05816ed89addb6f6a48e24",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        41,
+        337,
+        1216,
+        977
+      ],
+      "rightMarginFraction": 0.0303,
+      "topMarginFraction": 0.2687,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04663",
+      "dutchName": "Blauwe zwaluw",
+      "scientificName": "Hirundo atrocaerulea",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04663-dynamic.png",
+      "sha256": "7241ce220ac2f1e7332eb7fc386250f467ca9f42338472bc6fb41ca49f4b3f2f",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        167,
+        220,
+        830,
+        1396
+      ],
+      "rightMarginFraction": 0.1895,
+      "topMarginFraction": 0.1432,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09253",
+      "dutchName": "Blauwe zwartkeelzanger",
+      "scientificName": "Setophaga caerulescens",
+      "role": "primary",
+      "file": "birdnet-v3-BN09253-primary.png",
+      "sha256": "a7fc7e81aa165eca5a7d00cf1b6f3a1bae0fa78c831a3e853ce682e730e659df",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        80,
+        290,
+        1137,
+        1082
+      ],
+      "rightMarginFraction": 0.0933,
+      "topMarginFraction": 0.2313,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09253",
+      "dutchName": "Blauwe zwartkeelzanger",
+      "scientificName": "Setophaga caerulescens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09253-dynamic.png",
+      "sha256": "42a66ab6d1d022ba6d43c245d63db0f0ba52d88b95f76537930cece9034e9202",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        85,
+        377,
+        957,
+        1293
+      ],
+      "rightMarginFraction": 0.0654,
+      "topMarginFraction": 0.2454,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10606",
+      "dutchName": "Blauwfazantje",
+      "scientificName": "Uraeginthus bengalus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10606-primary.png",
+      "sha256": "d02f13d2906a24fece4f24bfeea3e626560a1de6a8b779b2577dfafc03a82b1b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        53,
+        249,
+        1118,
+        1056
+      ],
+      "rightMarginFraction": 0.1085,
+      "topMarginFraction": 0.1986,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10606",
+      "dutchName": "Blauwfazantje",
+      "scientificName": "Uraeginthus bengalus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10606-dynamic.png",
+      "sha256": "592cec458ed929be8d1ec9eebe85ca73184bc7b414119f30474cdd69a15ea011",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        40,
+        323,
+        962,
+        1294
+      ],
+      "rightMarginFraction": 0.0605,
+      "topMarginFraction": 0.2103,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10304",
+      "dutchName": "Blauwgestreepte lori",
+      "scientificName": "Trichoglossus reticulatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10304-primary.png",
+      "sha256": "9b19fb7a1ae7b8a33dab4bf6e900db34455f3a0bc66f1ee0dd569a801f243825",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        66,
+        154,
+        1180,
+        1126
+      ],
+      "rightMarginFraction": 0.059,
+      "topMarginFraction": 0.1228,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10304",
+      "dutchName": "Blauwgestreepte lori",
+      "scientificName": "Trichoglossus reticulatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10304-dynamic.png",
+      "sha256": "a05acf52a7c93e783b8e24b0260508592ee4a8802f9b08c46842bac6ed482dfd",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        68,
+        225,
+        922,
+        1383
+      ],
+      "rightMarginFraction": 0.0996,
+      "topMarginFraction": 0.1465,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09500",
+      "dutchName": "Blauwgrijs dikbekje",
+      "scientificName": "Sporophila intermedia",
+      "role": "primary",
+      "file": "birdnet-v3-BN09500-primary.png",
+      "sha256": "2d5215923e1fa1e1c631a07d262a0b892c16d756b89d27a36318a935fd5f360c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        107,
+        201,
+        1110,
+        1075
+      ],
+      "rightMarginFraction": 0.1148,
+      "topMarginFraction": 0.1603,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09500",
+      "dutchName": "Blauwgrijs dikbekje",
+      "scientificName": "Sporophila intermedia",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09500-dynamic.png",
+      "sha256": "6e30bb6172e626a963084543c1944c2e5df13e430b33f354f83ae07c10d89c18",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        103,
+        250,
+        895,
+        1442
+      ],
+      "rightMarginFraction": 0.126,
+      "topMarginFraction": 0.1628,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
