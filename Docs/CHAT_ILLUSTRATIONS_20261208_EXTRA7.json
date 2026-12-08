@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN02006",
+      "birdnetID": "BN02006",
+      "scientificName": "Chlorophonia occipitalis",
+      "dutchName": "Blauwkruinorganist",
+      "englishName": "Blue-crowned Chlorophonia",
+      "family": "Fringillidae",
+      "familyEnglish": "Finches, Euphonias, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-6BB566A5",
+      "ebirdCode": "blcchl1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2270,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-crowned.chlorophonia.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03594",
+      "birdnetID": "BN03594",
+      "scientificName": "Eriocnemis glaucopoides",
+      "dutchName": "Blauwkruinpluimbroekje",
+      "englishName": "Blue-capped Puffleg",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-43D99D3F",
+      "ebirdCode": "blcpuf1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-capped.puffleg.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10384",
+      "birdnetID": "BN10384",
+      "scientificName": "Trogon curucui",
+      "dutchName": "Blauwkruintrogon",
+      "englishName": "Blue-crowned Trogon",
+      "family": "Trogonidae",
+      "familyEnglish": "Trogons",
+      "order": "Trogoniformes",
+      "avibaseID": "avibase-706C5A16",
+      "ebirdCode": "blctro1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11093,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-crowned.trogon.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08158",
+      "birdnetID": "BN08158",
+      "scientificName": "Prioniturus discurus",
+      "dutchName": "Blauwkruinvlagstaartpapegaai",
+      "englishName": "Blue-crowned Racket-tail",
+      "family": "Psittaculidae",
+      "familyEnglish": "Old World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-5B2086A6",
+      "ebirdCode": "bcrtai1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8917,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-crowned.racket-tail.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06020",
+      "birdnetID": "BN06020",
+      "scientificName": "Microtarsus nieuwenhuisii",
+      "dutchName": "Blauwlelbuulbuul",
+      "englishName": "Blue-wattled Bulbul",
+      "family": "Pycnonotidae",
+      "familyEnglish": "Bulbuls",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-84F1B408",
+      "ebirdCode": "blwbul1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-wattled.bulbul.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01894",
+      "birdnetID": "BN01894",
+      "scientificName": "Chalcostigma stanleyi",
+      "dutchName": "Blauwmanteldoornsnavel",
+      "englishName": "Blue-mantled Thornbill",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-A9F8C658",
+      "ebirdCode": "blmtho1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2153,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-mantled.thornbill.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02025",
+      "birdnetID": "BN02025",
+      "scientificName": "Chloropsis venusta",
+      "dutchName": "Blauwmaskerbladvogel",
+      "englishName": "Blue-masked Leafbird",
+      "family": "Chloropseidae",
+      "familyEnglish": "Leafbirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-2A6A63B9",
+      "ebirdCode": "blmlea1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-masked.leafbird.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04431",
+      "birdnetID": "BN04431",
+      "scientificName": "Hafferia immaculata",
+      "dutchName": "Blauwmaskermiervogel",
+      "englishName": "Blue-lored Antbird",
+      "family": "Thamnophilidae",
+      "familyEnglish": "Antbirds, Antshrikes, Antwrens, and Antvireos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-F0768885",
+      "ebirdCode": "immant1",
+      "aliases": [
+        "Percnostola immaculata"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4880,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-lored.antbird.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03639",
+      "birdnetID": "BN03639",
+      "scientificName": "Erythrura trichroa",
+      "dutchName": "Blauwmaskerpapegaaiamadine",
+      "englishName": "Blue-faced Parrotfinch",
+      "family": "Estrildidae",
+      "familyEnglish": "Munias, Parrotfinches, Waxbills, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-A47408C2",
+      "ebirdCode": "blfpar3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4033,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-faced.parrotfinch.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10623",
+      "birdnetID": "BN10623",
+      "scientificName": "Urocolius macrourus",
+      "dutchName": "Blauwnekmuisvogel",
+      "englishName": "Blue-naped Mousebird",
+      "family": "Coliidae",
+      "familyEnglish": "Mousebirds",
+      "order": "Coliiformes",
+      "avibaseID": "avibase-E45D9EB2",
+      "ebirdCode": "blnmou1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11287,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-naped.mousebird.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN02006",
+      "Chlorophonia occipitalis (Blue-crowned Chlorophonia, Blauwkruinorganist). adult MALE. Small chunky EMERALD-GREEN chlorophonia with bright YELLOW belly, SKY-BLUE crown/nape patch, green face/throat/chest, stout short BLACK bill, dark eye and grey feet, short green tail. No black head or orange belly.",
+      "perched on a short leafy highland twig with two small berries",
+      "https://www.oiseaux.net/birds/blue-crowned.chlorophonia.html"
+    ],
+    [
+      "BN03594",
+      "Eriocnemis glaucopoides (Blue-capped Puffleg, Blauwkruinpluimbroekje). adult MALE. Iridescent dark GREEN hummingbird, vivid BLUE crown cap, conspicuous fluffy WHITE leg puffs, dark wings folded and long dark blue-black slightly forked tail. Straight BLACK bill and tiny black feet. No orange female belly.",
+      "perched with BOTH WINGS FOLDED on a small Andean bellflower twig",
+      "https://www.oiseaux.net/birds/blue-capped.puffleg.html"
+    ],
+    [
+      "BN10384",
+      "Trogon curucui (Blue-crowned Trogon, Blauwkruintrogon). adult MALE. Blue-crowned Trogon. Metallic BLUE head/upper chest, GREEN-blue back, BLACK face/throat, prominent YELLOW eye-ring, thin WHITE breast band above bright RED belly. Grey-black folded wings finely vermiculated pale, long tail with WHITE underside barred BLACK, pale yellow-green short bill and grey feet. No orange eye-ring or yellow belly.",
+      "perched upright on a short forest branch with two small leaves, whole long tail inside",
+      "https://www.oiseaux.net/birds/blue-crowned.trogon.html"
+    ],
+    [
+      "BN08158",
+      "Prioniturus discurus (Blue-crowned Racket-tail, Blauwkruinvlagstaartpapegaai). adult MALE. Green Philippine racket-tail parrot, darker green upperparts, paler yellow-GREEN underparts, BLUE crown cap, green cheeks, pale HORN hooked bill dark tip, dark eye and grey zygodactyl feet. Two elongated CENTRAL tail feathers with exposed bare shafts ending in small dark GREEN rackets, entire ends visible. No blue cheeks or red head.",
+      "perched on a short leafy rainforest branch with the whole racket-tail inside canvas",
+      "https://www.oiseaux.net/birds/blue-crowned.racket-tail.html"
+    ],
+    [
+      "BN06020",
+      "Microtarsus nieuwenhuisii (Blue-wattled Bulbul, Blauwlelbuulbuul). adult, conservative depiction of poorly known Microtarsus nieuwenhuisii. OLIVE-YELLOW bulbul body, dark olive-black HEAD, conspicuous bare powder BLUE eye-rings/wattles, dark eye, black bill and dark grey feet, olive folded wings and tail. Not all-black body or red eye wattles.",
+      "perched on a short fruiting forest twig with two leaves",
+      "https://www.oiseaux.net/birds/blue-wattled.bulbul.html"
+    ],
+    [
+      "BN01894",
+      "Chalcostigma stanleyi (Blue-mantled Thornbill, Blauwmanteldoornsnavel). adult MALE. Very dark brownish hummingbird with STEELY-BLUE iridescence on back and long tail, short straight BLACK thornbill, small iridescent GREEN and PINK throat patch visible only on throat. Dark folded wings and tiny dark feet. No long curved bill or white belly.",
+      "perched with BOTH WINGS FOLDED on a short Polylepis shrub twig",
+      "https://www.oiseaux.net/birds/blue-mantled.thornbill.html"
+    ],
+    [
+      "BN02025",
+      "Chloropsis venusta (Blue-masked Leafbird, Blauwmaskerbladvogel). adult MALE. Tiny stout leafbird, GREEN upperparts, yellowish-GREEN belly, saturated BLUE face mask, PURPLISH throat and muted ORANGE upper breast. Relatively long faintly curved BLACK bill, dark eye and grey feet. No black male mask or all-orange underparts.",
+      "perched on a short leafy Sumatran foothill forest twig",
+      "https://www.oiseaux.net/birds/blue-masked.leafbird.html"
+    ],
+    [
+      "BN04431",
+      "Hafferia immaculata (Blue-lored Antbird, Blauwmaskermiervogel). adult MALE. Large chunky entirely BLACK antbird, bare BLUE lores and triangular pale BLUE skin patch behind dark eye, strong straight BLACK bill, long broad BLACK tail and sturdy grey legs. All feathers BLACK, not brown female.",
+      "standing beside a small naturally ending low forest root with two leaves, broad tail visible",
+      "https://www.oiseaux.net/birds/blue-lored.antbird.html"
+    ],
+    [
+      "BN03639",
+      "Erythrura trichroa (Blue-faced Parrotfinch, Blauwmaskerpapegaaiamadine). adult. Small bright GREEN finch, vivid BLUE full face/forehead mask, RED rump and short RED pointed tail, stout BLACK conical bill and pinkish-grey feet, dark eye. Green breast/belly, no red throat.",
+      "perched on a fine bamboo twig with one small seed head",
+      "https://www.oiseaux.net/birds/blue-faced.parrotfinch.html"
+    ],
+    [
+      "BN10623",
+      "Urocolius macrourus (Blue-naped Mousebird, Blauwnekmuisvogel). adult. Pale GREY mousebird with short narrow swept crest, glossy BLUE nape patch, RED bare facial skin, RED bill with BLACK tip, pale grey underparts, grey folded wings and extremely LONG narrow GREY tail. Reddish-purple grasping feet. No buff belly or black face. Whole tail fully inside.",
+      "perched on a short arid-savanna thorn twig with two leaves, entire long tail visible",
+      "https://www.oiseaux.net/birds/blue-naped.mousebird.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN02006",
+      "dutchName": "Blauwkruinorganist",
+      "scientificName": "Chlorophonia occipitalis",
+      "role": "primary",
+      "file": "birdnet-v3-BN02006-primary.png",
+      "sha256": "43bb59b1a19c505250c9f3640ecb60f9365901f2edfbda26f8ed5def1947ccda",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        91,
+        182,
+        1142,
+        1116
+      ],
+      "rightMarginFraction": 0.0893,
+      "topMarginFraction": 0.1451,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02006",
+      "dutchName": "Blauwkruinorganist",
+      "scientificName": "Chlorophonia occipitalis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02006-dynamic.png",
+      "sha256": "76ca1f2884a204eb3140abb425a62ab4969e0345f82d4653f1f4401f3d95eb0e",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        30,
+        314,
+        952,
+        1372
+      ],
+      "rightMarginFraction": 0.0703,
+      "topMarginFraction": 0.2044,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03594",
+      "dutchName": "Blauwkruinpluimbroekje",
+      "scientificName": "Eriocnemis glaucopoides",
+      "role": "primary",
+      "file": "birdnet-v3-BN03594-primary.png",
+      "sha256": "5376926276da7aa3bdba285d273b957757a3ff7ddf7e53074949603450578e83",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        110,
+        177,
+        1177,
+        1138
+      ],
+      "rightMarginFraction": 0.0614,
+      "topMarginFraction": 0.1411,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03594",
+      "dutchName": "Blauwkruinpluimbroekje",
+      "scientificName": "Eriocnemis glaucopoides",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03594-dynamic.png",
+      "sha256": "be417c87739572caa1e4b1ee07e01a63b6041e940b231a0f19a04410dfeeecf1",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        49,
+        208,
+        960,
+        1414
+      ],
+      "rightMarginFraction": 0.0625,
+      "topMarginFraction": 0.1354,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10384",
+      "dutchName": "Blauwkruintrogon",
+      "scientificName": "Trogon curucui",
+      "role": "primary",
+      "file": "birdnet-v3-BN10384-primary.png",
+      "sha256": "3cf85ded19b429afc4e1b6c191960c4045174a3b3b4b6b45cdaa2de837741894",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        230,
+        64,
+        970,
+        1210
+      ],
+      "rightMarginFraction": 0.2265,
+      "topMarginFraction": 0.051,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10384",
+      "dutchName": "Blauwkruintrogon",
+      "scientificName": "Trogon curucui",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10384-dynamic.png",
+      "sha256": "444618663af4b131d8d0a1ecb4fb84c5de42490dd28a50d7174951f0b00bfc6c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        111,
+        127,
+        886,
+        1462
+      ],
+      "rightMarginFraction": 0.1348,
+      "topMarginFraction": 0.0827,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08158",
+      "dutchName": "Blauwkruinvlagstaartpapegaai",
+      "scientificName": "Prioniturus discurus",
+      "role": "primary",
+      "file": "birdnet-v3-BN08158-primary.png",
+      "sha256": "409f2053c4cfc6d45020e80e08232a32ed94dc0c27c1808a98642f27a9c83ab6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        124,
+        170,
+        1052,
+        1185
+      ],
+      "rightMarginFraction": 0.1611,
+      "topMarginFraction": 0.1356,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08158",
+      "dutchName": "Blauwkruinvlagstaartpapegaai",
+      "scientificName": "Prioniturus discurus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08158-dynamic.png",
+      "sha256": "dab3cbd71e8686c3fd2d589b5ce48e3c9a26d1ecc5415b3ceb2a702b4eae46eb",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        48,
+        170,
+        929,
+        1401
+      ],
+      "rightMarginFraction": 0.0928,
+      "topMarginFraction": 0.1107,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06020",
+      "dutchName": "Blauwlelbuulbuul",
+      "scientificName": "Microtarsus nieuwenhuisii",
+      "role": "primary",
+      "file": "birdnet-v3-BN06020-primary.png",
+      "sha256": "859d190b290ded210ba7faf4766dd09734c50d01794e72c8abf1ec09cff80e3a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        107,
+        156,
+        1141,
+        1097
+      ],
+      "rightMarginFraction": 0.0901,
+      "topMarginFraction": 0.1244,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06020",
+      "dutchName": "Blauwlelbuulbuul",
+      "scientificName": "Microtarsus nieuwenhuisii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06020-dynamic.png",
+      "sha256": "7545cdc06f7b9a1d976554a6e0431406908ca134905bbeda87ed03b30d84674a",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        80,
+        311,
+        921,
+        1367
+      ],
+      "rightMarginFraction": 0.1006,
+      "topMarginFraction": 0.2025,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01894",
+      "dutchName": "Blauwmanteldoornsnavel",
+      "scientificName": "Chalcostigma stanleyi",
+      "role": "primary",
+      "file": "birdnet-v3-BN01894-primary.png",
+      "sha256": "69b7dc969b852918cda8af20a829734a91fff55019750f085d67cfcb8c259ed2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        106,
+        243,
+        1178,
+        1066
+      ],
+      "rightMarginFraction": 0.0606,
+      "topMarginFraction": 0.1938,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01894",
+      "dutchName": "Blauwmanteldoornsnavel",
+      "scientificName": "Chalcostigma stanleyi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01894-dynamic.png",
+      "sha256": "2815da8edf387b02f33b297ec28880f119bd68360b0b0c4819b9737ecaf6da31",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        40,
+        255,
+        837,
+        1462
+      ],
+      "rightMarginFraction": 0.1826,
+      "topMarginFraction": 0.166,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02025",
+      "dutchName": "Blauwmaskerbladvogel",
+      "scientificName": "Chloropsis venusta",
+      "role": "primary",
+      "file": "birdnet-v3-BN02025-primary.png",
+      "sha256": "4e9ecf31838c617a4effbb73eb9e1e76f28f60917f6ce0d8d31d5a756d67bcdc",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        165,
+        172,
+        1138,
+        1078
+      ],
+      "rightMarginFraction": 0.0925,
+      "topMarginFraction": 0.1372,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02025",
+      "dutchName": "Blauwmaskerbladvogel",
+      "scientificName": "Chloropsis venusta",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02025-dynamic.png",
+      "sha256": "4215dd3803667b87c73d8342cbf715aa273dc958cf2bc2ba2283c81126dbd9cc",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        24,
+        341,
+        910,
+        1419
+      ],
+      "rightMarginFraction": 0.1113,
+      "topMarginFraction": 0.222,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04431",
+      "dutchName": "Blauwmaskermiervogel",
+      "scientificName": "Hafferia immaculata",
+      "role": "primary",
+      "file": "birdnet-v3-BN04431-primary.png",
+      "sha256": "bb62e621d7121fe5d7af686d37dfe69c83fc283d8036daec6520f887ed946183",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        67,
+        146,
+        1147,
+        1113
+      ],
+      "rightMarginFraction": 0.0853,
+      "topMarginFraction": 0.1164,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04431",
+      "dutchName": "Blauwmaskermiervogel",
+      "scientificName": "Hafferia immaculata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04431-dynamic.png",
+      "sha256": "e7656ef63c92571cc780faaa2e0bb41e8010b4cba1c280b0715d030fa3b00e8f",
+      "width": 1136,
+      "height": 1385,
+      "alphaBoundsAt8": [
+        46,
+        238,
+        1063,
+        1299
+      ],
+      "rightMarginFraction": 0.0643,
+      "topMarginFraction": 0.1718,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03639",
+      "dutchName": "Blauwmaskerpapegaaiamadine",
+      "scientificName": "Erythrura trichroa",
+      "role": "primary",
+      "file": "birdnet-v3-BN03639-primary.png",
+      "sha256": "cd388aeb294a81537f0af6f3ed9705283599d857d5a0d17fe8df95c7a85d7f3f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        86,
+        222,
+        1138,
+        1097
+      ],
+      "rightMarginFraction": 0.0925,
+      "topMarginFraction": 0.177,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03639",
+      "dutchName": "Blauwmaskerpapegaaiamadine",
+      "scientificName": "Erythrura trichroa",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03639-dynamic.png",
+      "sha256": "bd926d3f4db8817af812a3c39c2838df425fb88ddd64141d22e855aa554f90b3",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        50,
+        191,
+        1043,
+        1289
+      ],
+      "rightMarginFraction": 0.0891,
+      "topMarginFraction": 0.139,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10623",
+      "dutchName": "Blauwnekmuisvogel",
+      "scientificName": "Urocolius macrourus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10623-primary.png",
+      "sha256": "0466d8a79f8831c3b730109046974d1fba3f4dfab1e1a2a58295e3e7e91b09c7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        60,
+        163,
+        1205,
+        1148
+      ],
+      "rightMarginFraction": 0.0391,
+      "topMarginFraction": 0.13,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10623",
+      "dutchName": "Blauwnekmuisvogel",
+      "scientificName": "Urocolius macrourus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10623-dynamic.png",
+      "sha256": "fedd9a54028f77dad38f4288f02b17982b3648519718a137ffe9c318697ffde4",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        174,
+        122,
+        829,
+        1474
+      ],
+      "rightMarginFraction": 0.1904,
+      "topMarginFraction": 0.0794,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
