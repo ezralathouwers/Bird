@@ -1,8 +1,11 @@
 {
   "series": 80,
-  "status": "partial-image-generation-usage-limit-reached",
-  "generatedImages": 9,
-  "pendingImages": [
+  "status": "completed-2026-12-08",
+  "generatedImages": 20,
+  "error": "http 429 usage_limit_reached; Plus 1440-minute window",
+  "resetAtUTC": "2026-12-07T20:52:17+00:00",
+  "note": "All 11 pending roles completed on 8 December; 9 earlier original PNGs preserved exactly. Complete 20-image archive; not approved or installed.",
+  "completedImages": [
     {
       "speciesID": "birdnet-v3:BN07210",
       "dutchName": "Blauwe pauw",
@@ -125,7 +128,6 @@
       ]
     }
   ],
-  "error": "http 429 usage_limit_reached; Plus 1440-minute window",
-  "resetAtUTC": "2026-12-07T20:52:17+00:00",
-  "note": "Finish these exact 11 roles before selecting new species. Nine successful originals saved separately; no installation or approval."
+  "pendingImages": [],
+  "completionArchive": "Scripts/Birder-reeks-80-20261208.zip"
 }

@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN02806",
+      "birdnetID": "BN02806",
+      "scientificName": "Crossoptilon auritum",
+      "dutchName": "Blauwe oorfazant",
+      "englishName": "Blue Eared Pheasant",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-B3777B6C",
+      "ebirdCode": "blephe1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3088,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue.eared.pheasant.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09996",
+      "birdnetID": "BN09996",
+      "scientificName": "Terpsiphone cyanescens",
+      "dutchName": "Blauwe paradijsmonarch",
+      "englishName": "Blue Paradise Flycatcher",
+      "family": "Monarchidae",
+      "familyEnglish": "Monarch Flycatchers, Paradise Flycatchers, and Shrikebills",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8BEC2BCA",
+      "ebirdCode": "blpfly1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10697,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue.paradise.flycatcher.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07103",
+      "birdnetID": "BN07103",
+      "scientificName": "Paradisornis rudolphi",
+      "dutchName": "Blauwe paradijsvogel",
+      "englishName": "Blue Bird-of-paradise",
+      "family": "Paradisaeidae",
+      "familyEnglish": "Birds-of-paradise",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-4EF0FE4A",
+      "ebirdCode": "bbopar1",
+      "aliases": [
+        "Paradisaea rudolphi"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7772,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue.bird-of-paradise.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07210",
+      "birdnetID": "BN07210",
+      "scientificName": "Pavo cristatus",
+      "dutchName": "Blauwe pauw",
+      "englishName": "Indian Peafowl",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-A8C34DC9",
+      "ebirdCode": "compea",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7883,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/indian.peafowl.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03051",
+      "birdnetID": "BN03051",
+      "scientificName": "Dacnis cayana",
+      "dutchName": "Blauwe pitpit",
+      "englishName": "Blue Dacnis",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C72B6A62",
+      "ebirdCode": "bludac1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3363,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue.dacnis.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04724",
+      "birdnetID": "BN04724",
+      "scientificName": "Hydrornis cyaneus",
+      "dutchName": "Blauwe pitta",
+      "englishName": "Blue Pitta",
+      "family": "Pittidae",
+      "familyEnglish": "Pittas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-37815E0C",
+      "ebirdCode": "blupit1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5181,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue.pitta.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06121",
+      "birdnetID": "BN06121",
+      "scientificName": "Monticola solitarius",
+      "dutchName": "Blauwe rotslijster",
+      "englishName": "Blue Rock Thrush",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-41D76F4B",
+      "ebirdCode": "burthr",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6717,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue.rock.thrush.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02935",
+      "birdnetID": "BN02935",
+      "scientificName": "Cyanograucalus azureus",
+      "dutchName": "Blauwe rupsvogel",
+      "englishName": "Blue Cuckooshrike",
+      "family": "Campephagidae",
+      "familyEnglish": "Cuckooshrikes",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-DCFBF7FD",
+      "ebirdCode": "blucus1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2837,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue.cuckooshrike.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05821",
+      "birdnetID": "BN05821",
+      "scientificName": "Melanotis caerulescens",
+      "dutchName": "Blauwe spotlijster",
+      "englishName": "Blue Mockingbird",
+      "family": "Mimidae",
+      "familyEnglish": "Mockingbirds and Thrashers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C4D41592",
+      "ebirdCode": "blumoc",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6417,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue.mockingbird.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04451",
+      "birdnetID": "BN04451",
+      "scientificName": "Halobaena caerulea",
+      "dutchName": "Blauwe stormvogel",
+      "englishName": "Blue Petrel",
+      "family": "Procellariidae",
+      "familyEnglish": "Petrels, Shearwaters, and Diving Petrels",
+      "order": "Procellariiformes",
+      "avibaseID": "avibase-68D6A13A",
+      "ebirdCode": "blupet1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue.petrel.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN02806",
+      "Crossoptilon auritum (Blue Eared Pheasant, Blauwe oorfazant). adult. Large uniformly SLATE-BLUE GREY pheasant, BLACK velvety crown, RED bare face around brown eye, WHITE throat and long elegant WHITE ear plumes sweeping backward/up beside crown, frilly DARK BLUE-GREY tail curving down, short pale horn bill, RED legs. No eye-spotted peacock tail.",
+      "standing on a small rounded subalpine root beside two short alpine grass tufts",
+      "https://www.oiseaux.net/birds/blue.eared.pheasant.html"
+    ],
+    [
+      "BN09996",
+      "Terpsiphone cyanescens (Blue Paradise Flycatcher, Blauwe paradijsmonarch). adult MALE. Palawan endemic paradise-flycatcher, blue head/chest/back/folded wings and LONG BLUE tail, slightly crested rear crown, bright BLUE bill and eye-ring, lower belly subdued pale grey-blue. No BLACK nape spot, no chestnut female plumage, no exaggerated African paradise streamers.",
+      "perched on a short leafy Palawan forest branch with entire long tail inside frame",
+      "https://www.oiseaux.net/birds/blue.paradise.flycatcher.html"
+    ],
+    [
+      "BN07103",
+      "Paradisornis rudolphi (Blue Bird-of-paradise, Blauwe paradijsvogel). adult MALE resting upright, NOT courtship display. Glossy BLACK head/mantle/chest, light BLUE folded wings and normal tail, dark blue-black belly, two silver-WHITE crescent eye markings around dark-red eye, pale GREY-WHITE crowlike bill, purple-grey feet. Fine AMBER flank plumes with pale BLUE below resting neatly along flanks, two VERY LONG thin blue-black central tail WIRES each ending in a small pale spatulate tip. Wires extend gracefully downward/left within canvas, not extra wings. All bird including wire ends fully visible with 15% margin; shrink subject enough.",
+      "perched upright with both wings folded on a short mossy New Guinea branch, tail wires fully visible down to their spatulate tips, minimal props",
+      "https://www.oiseaux.net/birds/blue.bird-of-paradise.html"
+    ],
+    [
+      "BN07210",
+      "Pavo cristatus (Indian Peafowl, Blauwe pauw). adult MALE Indian peacock. Metallic royal BLUE neck/breast/head, upright slender fan-tipped crest, WHITE face patches bordering dark eye, pale horn bill, grey sturdy legs. GREEN-GOLD finely scaled upper back, cream-and-black barred folded wing coverts. LONG green-bronze eye-spotted TRAIN held CLOSED and trailing gracefully diagonally LEFT/down; no raised fan. Both wings completely folded. Fit the ENTIRE long closed train and crest inside canvas, subject smaller if necessary.",
+      "standing with its closed train on a small rounded root with two sparse Indian woodland grass tufts, no sprawling ground scene",
+      "https://www.oiseaux.net/birds/indian.peafowl.html"
+    ],
+    [
+      "BN03051",
+      "Dacnis cayana (Blue Dacnis, Blauwe pitpit). adult MALE. Small sharply pointed-billed tanager, brilliant TURQUOISE-BLUE head/breast/belly, narrow BLACK eye mask, BLACK throat and upper back, BLACK folded wings and tail edged blue, RED iris, short fine BLACK bill and pinkish-grey legs. No golden head.",
+      "perched on a fine tropical twig with three small leaves and one small berry",
+      "https://www.oiseaux.net/birds/blue.dacnis.html"
+    ],
+    [
+      "BN04724",
+      "Hydrornis cyaneus (Blue Pitta, Blauwe pitta). adult MALE. Plump short-tailed pitta, BLUE back/folded wings and tail, light BLUE breast/belly with fine black polka-dot/scaly marks, pale buff-white face/throat, thin BLACK eye stripe, olive-grey crown with RUST-ORANGE hindcrown/nape, strong dark bill and long fleshy pink legs. No red belly or all-red crown.",
+      "standing naturally on a small mossy rounded forest root with two tiny fallen leaves",
+      "https://www.oiseaux.net/birds/blue.pitta.html"
+    ],
+    [
+      "BN06121",
+      "Monticola solitarius (Blue Rock Thrush, Blauwe rotslijster). adult MALE WESTERN nominate solitarius form. Entirely deep SLATE-BLUE head/body, darker charcoal-blue folded wings and tail with fine subdued feather edges, long slender BLACK bill, dark eye and dark grey-black legs. No orange belly (eastern form), no white throat.",
+      "standing on a small naturally rounded Mediterranean limestone rock with two short dry grass stems",
+      "https://www.oiseaux.net/birds/blue.rock.thrush.html"
+    ],
+    [
+      "BN02935",
+      "Cyanograucalus azureus (Blue Cuckooshrike, Blauwe rupsvogel). adult MALE. Entirely rich BLUE thrush-like cuckooshrike, slightly darker blackish-blue face around RED iris, stout BLACK bill, relatively short black legs, medium blue tail and dark blue folded wings. No white wingbars or orange belly.",
+      "perched close along a short West African rainforest branch with two small leaves",
+      "https://www.oiseaux.net/birds/blue.cuckooshrike.html"
+    ],
+    [
+      "BN05821",
+      "Melanotis caerulescens (Blue Mockingbird, Blauwe spotlijster). adult. Medium-large Mexican mockingbird, rich slate BLUE body/head/long tail, BLACK eye mask, RED iris, fine darker blue streaking on breast/throat, blackish folded wing feathers edged blue. Strong slender slightly curved BLACK bill and dark legs. No white belly or wing patches.",
+      "standing on a small naturally rounded forest root near a short leafy twig",
+      "https://www.oiseaux.net/birds/blue.mockingbird.html"
+    ],
+    [
+      "BN04451",
+      "Halobaena caerulea (Blue Petrel, Blauwe stormvogel). adult. Small subantarctic petrel with BLUE-GREY back/folded wings, BLACKISH cap, WHITE cheeks and underparts, dark neck-side patches forming incomplete half-collar. Slender BLACK hooked tubenose bill, pale blue-grey WEBBED FEET. Square blue-grey tail with bold WHITE terminal tip. Resting naturally with both wings folded, no M-shaped extra wing.",
+      "standing low on a small rounded coastal rock with tiny moss patch, no sea background",
+      "https://www.oiseaux.net/birds/blue.petrel.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN02806",
+      "dutchName": "Blauwe oorfazant",
+      "scientificName": "Crossoptilon auritum",
+      "role": "primary",
+      "file": "birdnet-v3-BN02806-primary.png",
+      "sha256": "b397cd277e6d3986836c96a843ae1ed1fee981b9d94626f2aa3e8b99c3289be5",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        74,
+        133,
+        1187,
+        1182
+      ],
+      "rightMarginFraction": 0.0534,
+      "topMarginFraction": 0.1061,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02806",
+      "dutchName": "Blauwe oorfazant",
+      "scientificName": "Crossoptilon auritum",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02806-dynamic.png",
+      "sha256": "c48685fb45d395204935b6f958a40ee0a979903446c32af167f08e79d0a46843",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        38,
+        242,
+        942,
+        1394
+      ],
+      "rightMarginFraction": 0.0801,
+      "topMarginFraction": 0.1576,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09996",
+      "dutchName": "Blauwe paradijsmonarch",
+      "scientificName": "Terpsiphone cyanescens",
+      "role": "primary",
+      "file": "birdnet-v3-BN09996-primary.png",
+      "sha256": "10e3723d4edaf3d4a4541cd2338a29e4e163476fa75d634428d020787011f530",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        60,
+        191,
+        1142,
+        1116
+      ],
+      "rightMarginFraction": 0.0893,
+      "topMarginFraction": 0.1523,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09996",
+      "dutchName": "Blauwe paradijsmonarch",
+      "scientificName": "Terpsiphone cyanescens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09996-dynamic.png",
+      "sha256": "b329adde3932dae9e8badbe9de480e49a8b0165d9fb329153b21f8cbbfc80741",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        71,
+        256,
+        889,
+        1443
+      ],
+      "rightMarginFraction": 0.1318,
+      "topMarginFraction": 0.1667,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07103",
+      "dutchName": "Blauwe paradijsvogel",
+      "scientificName": "Paradisornis rudolphi",
+      "role": "primary",
+      "file": "birdnet-v3-BN07103-primary.png",
+      "sha256": "981dcf4c08240d59150159556f78334f7364980f40fc76816d3343a6c1c0e27e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        116,
+        163,
+        1115,
+        1129
+      ],
+      "rightMarginFraction": 0.1108,
+      "topMarginFraction": 0.13,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07103",
+      "dutchName": "Blauwe paradijsvogel",
+      "scientificName": "Paradisornis rudolphi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07103-dynamic.png",
+      "sha256": "7eca8f2c2d035023fb6258bfcc4e10c407522ce7abca6b6f724d3332f1ea84de",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        77,
+        161,
+        933,
+        1446
+      ],
+      "rightMarginFraction": 0.0889,
+      "topMarginFraction": 0.1048,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07210",
+      "dutchName": "Blauwe pauw",
+      "scientificName": "Pavo cristatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN07210-primary.png",
+      "sha256": "8827a0d11fe5e9f5d9304f5c32a325639087637a2d2e31e31db4b49b86b3dbbb",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        29,
+        170,
+        1202,
+        1112
+      ],
+      "rightMarginFraction": 0.0415,
+      "topMarginFraction": 0.1356,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07210",
+      "dutchName": "Blauwe pauw",
+      "scientificName": "Pavo cristatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07210-dynamic.png",
+      "sha256": "8936ab13ab4645c8158bbfd5cec641f45187277e5ff0af040a6b9b863d738099",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        23,
+        190,
+        1084,
+        1182
+      ],
+      "rightMarginFraction": 0.0959,
+      "topMarginFraction": 0.1448,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03051",
+      "dutchName": "Blauwe pitpit",
+      "scientificName": "Dacnis cayana",
+      "role": "primary",
+      "file": "birdnet-v3-BN03051-primary.png",
+      "sha256": "4a576cf397304fc80f3c6dfd5103a3134d43b89f8baf7680cd3c4504c06748a4",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        97,
+        273,
+        1132,
+        1017
+      ],
+      "rightMarginFraction": 0.0973,
+      "topMarginFraction": 0.2177,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03051",
+      "dutchName": "Blauwe pitpit",
+      "scientificName": "Dacnis cayana",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03051-dynamic.png",
+      "sha256": "a57ef7a6c6bcb2b8cf32b8007e7cd6a1855907737722142529626c1208eb4fab",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        120,
+        177,
+        1058,
+        1213
+      ],
+      "rightMarginFraction": 0.1176,
+      "topMarginFraction": 0.1349,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04724",
+      "dutchName": "Blauwe pitta",
+      "scientificName": "Hydrornis cyaneus",
+      "role": "primary",
+      "file": "birdnet-v3-BN04724-primary.png",
+      "sha256": "0e71c0d485e3f6f282288f17c95503c26674fd49c4d4e54eaa8abbe6625b7ffd",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        177,
+        129,
+        1077,
+        1172
+      ],
+      "rightMarginFraction": 0.1411,
+      "topMarginFraction": 0.1029,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04724",
+      "dutchName": "Blauwe pitta",
+      "scientificName": "Hydrornis cyaneus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04724-dynamic.png",
+      "sha256": "b820dae60002bb138db53ab28cf5e49f99638611ba49a634984de0267cd9c3c4",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        70,
+        151,
+        1097,
+        1232
+      ],
+      "rightMarginFraction": 0.0851,
+      "topMarginFraction": 0.1151,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06121",
+      "dutchName": "Blauwe rotslijster",
+      "scientificName": "Monticola solitarius",
+      "role": "primary",
+      "file": "birdnet-v3-BN06121-primary.png",
+      "sha256": "db63dabf29f1506bef3b1f058b2f364f1a8ecc583a58fb107ad54985eec21325",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        109,
+        177,
+        1142,
+        1101
+      ],
+      "rightMarginFraction": 0.0893,
+      "topMarginFraction": 0.1411,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06121",
+      "dutchName": "Blauwe rotslijster",
+      "scientificName": "Monticola solitarius",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06121-dynamic.png",
+      "sha256": "b36af47a78078192ff375d664241f6515d6c738931b118367fb175d5c01528ce",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        59,
+        271,
+        965,
+        1425
+      ],
+      "rightMarginFraction": 0.0576,
+      "topMarginFraction": 0.1764,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02935",
+      "dutchName": "Blauwe rupsvogel",
+      "scientificName": "Cyanograucalus azureus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02935-primary.png",
+      "sha256": "041bcae2c3576e342b973d0e6909d38d7541c9dfd7f2167b73bc0e65f3cb99c9",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        66,
+        146,
+        1195,
+        1146
+      ],
+      "rightMarginFraction": 0.047,
+      "topMarginFraction": 0.1164,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02935",
+      "dutchName": "Blauwe rupsvogel",
+      "scientificName": "Cyanograucalus azureus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02935-dynamic.png",
+      "sha256": "8de360c167c649ea5db777c38bb7bcd4c8851ebc3670a47a38e9ca55fa9bb79d",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        100,
+        316,
+        911,
+        1306
+      ],
+      "rightMarginFraction": 0.1104,
+      "topMarginFraction": 0.2057,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05821",
+      "dutchName": "Blauwe spotlijster",
+      "scientificName": "Melanotis caerulescens",
+      "role": "primary",
+      "file": "birdnet-v3-BN05821-primary.png",
+      "sha256": "632c2550087b8cd5fde9403051c83b1d65d6a0d7c169b88be18cb6c60b70dd1c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        55,
+        206,
+        1196,
+        1099
+      ],
+      "rightMarginFraction": 0.0463,
+      "topMarginFraction": 0.1643,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05821",
+      "dutchName": "Blauwe spotlijster",
+      "scientificName": "Melanotis caerulescens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05821-dynamic.png",
+      "sha256": "d44e04cc0d0d8a1e06851c9ca85397a9d880f23cf9572daea37691076866f4eb",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        69,
+        309,
+        1006,
+        1361
+      ],
+      "rightMarginFraction": 0.0176,
+      "topMarginFraction": 0.2012,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04451",
+      "dutchName": "Blauwe stormvogel",
+      "scientificName": "Halobaena caerulea",
+      "role": "primary",
+      "file": "birdnet-v3-BN04451-primary.png",
+      "sha256": "6fe1880f6f830ae0746c97fff6e4649011d245d53b551a4aac645207e2d77ea5",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        44,
+        171,
+        1173,
+        1072
+      ],
+      "rightMarginFraction": 0.0646,
+      "topMarginFraction": 0.1364,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04451",
+      "dutchName": "Blauwe stormvogel",
+      "scientificName": "Halobaena caerulea",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04451-dynamic.png",
+      "sha256": "fdbf128d759d8fe1684dd3d1eb28d1c2ac1f5b5a93fe677ad7a7944d62e8c2fa",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        34,
+        173,
+        1105,
+        1223
+      ],
+      "rightMarginFraction": 0.0784,
+      "topMarginFraction": 0.1319,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
