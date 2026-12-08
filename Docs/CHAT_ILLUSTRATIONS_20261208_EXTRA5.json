@@ -1,0 +1,706 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN10554",
+      "birdnetID": "BN10554",
+      "scientificName": "Turtur brehmeri",
+      "dutchName": "Blauwkopduif",
+      "englishName": "Blue-headed Wood Dove",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-0CA6EE59",
+      "ebirdCode": "bhwdov1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11227,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-headed.wood.dove.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00982",
+      "birdnetID": "BN00982",
+      "scientificName": "Atelornis pittoides",
+      "dutchName": "Blauwkopgrondscharrelaar",
+      "englishName": "Pitta-like Ground Roller",
+      "family": "Brachypteraciidae",
+      "familyEnglish": "Ground Rollers",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-D5C06D94",
+      "ebirdCode": "plgrol1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1111,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/pitta-like.ground.roller.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02956",
+      "birdnetID": "BN02956",
+      "scientificName": "Cyanomitra oritis",
+      "dutchName": "Blauwkophoningzuiger",
+      "englishName": "Cameroon Sunbird",
+      "family": "Nectariniidae",
+      "familyEnglish": "Spiderhunters and Sunbirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B76E3DA1",
+      "ebirdCode": "camsun2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3250,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/cameroon.sunbird.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04363",
+      "birdnetID": "BN04363",
+      "scientificName": "Guttera verreauxi",
+      "dutchName": "Blauwkopkroonparelhoen",
+      "englishName": "Western Crested Guineafowl",
+      "family": "Numididae",
+      "familyEnglish": "Guineafowl",
+      "order": "Galliformes",
+      "avibaseID": "avibase-9D29C252",
+      "ebirdCode": "cregui2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4805,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/western.crested.guineafowl.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10357",
+      "birdnetID": "BN10357",
+      "scientificName": "Trochocercus nitens",
+      "dutchName": "Blauwkopkuifmonarch",
+      "englishName": "Blue-headed Crested Flycatcher",
+      "family": "Monarchidae",
+      "familyEnglish": "Monarch Flycatchers, Paradise Flycatchers, and Shrikebills",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-3800DCCF",
+      "ebirdCode": "bhcfly1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11063,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-headed.crested.flycatcher.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09544",
+      "birdnetID": "BN09544",
+      "scientificName": "Starnoenas cyanocephala",
+      "dutchName": "Blauwkopkwartelduif",
+      "englishName": "Blue-headed Quail-Dove",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-F117ED15",
+      "ebirdCode": "bhqdov1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10292,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-headed.quail-dove.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03693",
+      "birdnetID": "BN03693",
+      "scientificName": "Eumyias hoevelli",
+      "dutchName": "Blauwkopniltava",
+      "englishName": "Blue-fronted Blue Flycatcher",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-64C5A03E",
+      "ebirdCode": "blffly1",
+      "aliases": [
+        "Cyornis hoevelli"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3312,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-fronted.blue.flycatcher.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04722",
+      "birdnetID": "BN04722",
+      "scientificName": "Hydrornis baudii",
+      "dutchName": "Blauwkoppitta",
+      "englishName": "Blue-headed Pitta",
+      "family": "Pittidae",
+      "familyEnglish": "Pittas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-3211B67B",
+      "ebirdCode": "blhpit1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5179,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-headed.pitta.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07515",
+      "birdnetID": "BN07515",
+      "scientificName": "Phoenicurus coeruleocephala",
+      "dutchName": "Blauwkoproodstaart",
+      "englishName": "Blue-capped Redstart",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-DDD9AFC2",
+      "ebirdCode": "bucred1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8186,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-capped.redstart.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02102",
+      "birdnetID": "BN02102",
+      "scientificName": "Chrysuronia grayi",
+      "dutchName": "Blauwkopsaffierkolibrie",
+      "englishName": "Blue-headed Sapphire",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-D4920C92",
+      "ebirdCode": "blhsap1",
+      "aliases": [
+        "Amazilia grayi|Hylocharis grayi"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2382,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-headed.sapphire.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN10554",
+      "Turtur brehmeri (Blue-headed Wood Dove, Blauwkopduif). adult. Small plump wood dove, BLUE-GREY head/hindneck, rich RUFOUS-CHESTNUT body/underparts and tail, folded chestnut wings with several small iridescent TURQUOISE spots. Slender dark bill, dark eye, reddish-purple feet. Not white-bellied or grey-bodied.",
+      "standing beside a small naturally ending forest leaf-litter vignette",
+      "https://www.oiseaux.net/birds/blue-headed.wood.dove.html"
+    ],
+    [
+      "BN00982",
+      "Atelornis pittoides (Pitta-like Ground Roller, Blauwkopgrondscharrelaar). adult. Chunky long-legged Madagascan ground roller. Deep BLUE head with fine WHITE crown speckling, black face/eyestripe, WHITE eyebrow, broad WHITE throat patch bordered by BLUE breast crescent. RUST-ORANGE hindneck and underparts, GREEN back/folded wings, blue green tail, stout BLACK bill and long pinkish-grey legs. No pitta red belly.",
+      "standing beside a small mossy forest root and two leaves, all inside canvas",
+      "https://www.oiseaux.net/birds/pitta-like.ground.roller.html"
+    ],
+    [
+      "BN02956",
+      "Cyanomitra oritis (Cameroon Sunbird, Blauwkophoningzuiger). adult MALE. Cameroon Sunbird with iridescent dark BLUE-PURPLE entire hood extending onto throat, uniformly YELLOW-GREEN body and olive wings/tail. Long noticeably downcurved BLACK bill, dark eye and dark feet. No red breast or yellow belly stripe contrasting with back.",
+      "perched on a short leafy montane forest twig with one small flower",
+      "https://www.oiseaux.net/birds/cameroon.sunbird.html"
+    ],
+    [
+      "BN04363",
+      "Guttera verreauxi (Western Crested Guineafowl, Blauwkopkroonparelhoen). adult. Western Crested Guineafowl. Rounded BLACK body densely patterned in neat rows of hundreds of tiny bluish-WHITE dots, unspotted broad BLACK neck-base collar, mostly BLUE bare face/neck with narrow RED throat, bushy BLACK curly feather crest not hard casque. Small IVORY bill, dark BROWN iris, long grey-black legs and short rounded tail.",
+      "standing beside a small forest floor root with two leaves",
+      "https://www.oiseaux.net/birds/western.crested.guineafowl.html"
+    ],
+    [
+      "BN10357",
+      "Trochocercus nitens (Blue-headed Crested Flycatcher, Blauwkopkuifmonarch). adult MALE. Blue-headed Crested Flycatcher, Trochocercus nitens. Glossy blue-BLACK head with erect pointed feather crest, BLACK throat/back/folded wings and long narrow dark tail, contrasting pale GREY belly/vent. Small flattened dark bluish bill, dark eye, dark feet. Not blue body or white throat.",
+      "perched laterally on a thin naturally ending forest twig with two small leaves",
+      "https://www.oiseaux.net/birds/blue-headed.crested.flycatcher.html"
+    ],
+    [
+      "BN09544",
+      "Starnoenas cyanocephala (Blue-headed Quail-Dove, Blauwkopkwartelduif). adult. Cuban Blue-headed Quail-Dove. Plump brown dove with vivid BLUE crown, BLACK face, crisp WHITE cheek/moustache stripe, broad BLACK throat bib bordered WHITE below, warm CINNAMON body, brown folded wings, slightly darker short tail. Red bill base dark tip, RED legs, dark eye. No blue body.",
+      "standing beside a tiny naturally ending Cuban forest floor vignette with two small fallen leaves",
+      "https://www.oiseaux.net/birds/blue-headed.quail-dove.html"
+    ],
+    [
+      "BN03693",
+      "Eumyias hoevelli (Blue-fronted Blue Flycatcher, Blauwkopniltava). adult MALE. Sulawesi Blue-fronted Blue Flycatcher, Eumyias hoevelli. Entire BLUE hood including throat, OLIVE-BROWN back and folded wings, rich RUFOUS-ORANGE breast/belly/vent, brown tail. Slender BLACK bill and dark feet. Not entirely blue upperparts or white belly.",
+      "perched upright on a short montane forest twig with two small leaves",
+      "https://www.oiseaux.net/birds/blue-fronted.blue.flycatcher.html"
+    ],
+    [
+      "BN04722",
+      "Hydrornis baudii (Blue-headed Pitta, Blauwkoppitta). adult MALE. Borneo Blue-headed Pitta. Glowing electric BLUE crown, BLACK face and nape, crisp WHITE throat, deep BLUE underparts, CINNAMON-BROWN back, BLACK folded wings with a WHITE streak, very short blue tail. Stout BLACK bill, dark eye and pinkish-grey long legs. No red belly.",
+      "standing beside a small mossy log with two naturally ending low leaves",
+      "https://www.oiseaux.net/birds/blue-headed.pitta.html"
+    ],
+    [
+      "BN07515",
+      "Phoenicurus coeruleocephala (Blue-capped Redstart, Blauwkoproodstaart). adult MALE. Himalayan Blue-capped Redstart. Pale slate BLUE crown, BLACK face/throat/upper breast/back and tail, WHITE lower breast/belly/flanks, TWO clear WHITE wingbars and white shoulder patches on folded BLACK wings. Black bill and black legs. No orange chest or rufous tail.",
+      "perched on a short dry open woodland twig with two small leaves",
+      "https://www.oiseaux.net/birds/blue-capped.redstart.html"
+    ],
+    [
+      "BN02102",
+      "Chrysuronia grayi (Blue-headed Sapphire, Blauwkopsaffierkolibrie). adult MALE. Blue-headed Sapphire, Chrysuronia grayi. Entire iridescent BLUE head/throat, shimmering EMERALD-GREEN body, dark blue-green short tail, dark folded wings. Straight mostly RED bill with BLACK tip, tiny dark feet. No white belly or red chest.",
+      "perched with BOTH WINGS FOLDED on a small flowering dry valley twig",
+      "https://www.oiseaux.net/birds/blue-headed.sapphire.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN10554",
+      "dutchName": "Blauwkopduif",
+      "scientificName": "Turtur brehmeri",
+      "role": "primary",
+      "file": "birdnet-v3-BN10554-primary.png",
+      "sha256": "3e93e9005dceb1905b55585c90c351503782412db562182d480029403cebbd1f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        62,
+        216,
+        1137,
+        1068
+      ],
+      "rightMarginFraction": 0.0933,
+      "topMarginFraction": 0.1722,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10554",
+      "dutchName": "Blauwkopduif",
+      "scientificName": "Turtur brehmeri",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10554-dynamic.png",
+      "sha256": "3f112e20c37406960d488817944c15f3413da734a7c9d5fef0c89d507b468398",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        51,
+        296,
+        987,
+        1264
+      ],
+      "rightMarginFraction": 0.0912,
+      "topMarginFraction": 0.2044,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00982",
+      "dutchName": "Blauwkopgrondscharrelaar",
+      "scientificName": "Atelornis pittoides",
+      "role": "primary",
+      "file": "birdnet-v3-BN00982-primary.png",
+      "sha256": "1ed73c70d713534d5d4a77834153bc964768bb3ae7ae4855de8ca31ece97bae8",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        122,
+        103,
+        1075,
+        1144
+      ],
+      "rightMarginFraction": 0.1427,
+      "topMarginFraction": 0.0821,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00982",
+      "dutchName": "Blauwkopgrondscharrelaar",
+      "scientificName": "Atelornis pittoides",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00982-dynamic.png",
+      "sha256": "fe228d6bcfbc466268345d818c3e3fe702ac5a0a6c344f7f39e5a666c393866e",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        37,
+        214,
+        1062,
+        1318
+      ],
+      "rightMarginFraction": 0.0725,
+      "topMarginFraction": 0.1557,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02956",
+      "dutchName": "Blauwkophoningzuiger",
+      "scientificName": "Cyanomitra oritis",
+      "role": "primary",
+      "file": "birdnet-v3-BN02956-primary.png",
+      "sha256": "f0f2a1df2662356fb57e648c37a718d31b29993c97009b41d7bca699183c5761",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        104,
+        233,
+        1162,
+        1053
+      ],
+      "rightMarginFraction": 0.0734,
+      "topMarginFraction": 0.1858,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02956",
+      "dutchName": "Blauwkophoningzuiger",
+      "scientificName": "Cyanomitra oritis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02956-dynamic.png",
+      "sha256": "ce2ea84fbeb66d56957e644ba50577889b8a628d75f15014715da6a115e8ae81",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        64,
+        340,
+        906,
+        1398
+      ],
+      "rightMarginFraction": 0.1152,
+      "topMarginFraction": 0.2214,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04363",
+      "dutchName": "Blauwkopkroonparelhoen",
+      "scientificName": "Guttera verreauxi",
+      "role": "primary",
+      "file": "birdnet-v3-BN04363-primary.png",
+      "sha256": "647e3542f38793a5ae35c9f37ce01687f9be762a60918d8681690825bc9e73cd",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        146,
+        34,
+        1064,
+        1215
+      ],
+      "rightMarginFraction": 0.1515,
+      "topMarginFraction": 0.0271,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04363",
+      "dutchName": "Blauwkopkroonparelhoen",
+      "scientificName": "Guttera verreauxi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04363-dynamic.png",
+      "sha256": "bf8405672029c2c160a8e1b493731d2f68d694abddea6295a926a49c4fa6e510",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        90,
+        189,
+        890,
+        1394
+      ],
+      "rightMarginFraction": 0.1309,
+      "topMarginFraction": 0.123,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10357",
+      "dutchName": "Blauwkopkuifmonarch",
+      "scientificName": "Trochocercus nitens",
+      "role": "primary",
+      "file": "birdnet-v3-BN10357-primary.png",
+      "sha256": "65c01e847a47d5847bc35871b160cad9ba88f9850ce4fbc478824f836360576e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        85,
+        163,
+        1152,
+        1086
+      ],
+      "rightMarginFraction": 0.0813,
+      "topMarginFraction": 0.13,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10357",
+      "dutchName": "Blauwkopkuifmonarch",
+      "scientificName": "Trochocercus nitens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10357-dynamic.png",
+      "sha256": "ccf92be13b94661930ca752f39b289760498ef358652cdf24b7e9ae82fe725f6",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        83,
+        181,
+        940,
+        1379
+      ],
+      "rightMarginFraction": 0.082,
+      "topMarginFraction": 0.1178,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09544",
+      "dutchName": "Blauwkopkwartelduif",
+      "scientificName": "Starnoenas cyanocephala",
+      "role": "primary",
+      "file": "birdnet-v3-BN09544-primary.png",
+      "sha256": "cfdd43c3370e9ce5e0ebd73a90e0e344cf5bd04bd7258ee000233cb1d10b6360",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        63,
+        125,
+        1124,
+        1151
+      ],
+      "rightMarginFraction": 0.1037,
+      "topMarginFraction": 0.0997,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09544",
+      "dutchName": "Blauwkopkwartelduif",
+      "scientificName": "Starnoenas cyanocephala",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09544-dynamic.png",
+      "sha256": "2cce643a5d28751d077e8f338b58868b8e3215580c90f31bf9a770f417629dd0",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        56,
+        107,
+        1132,
+        1239
+      ],
+      "rightMarginFraction": 0.0559,
+      "topMarginFraction": 0.0816,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03693",
+      "dutchName": "Blauwkopniltava",
+      "scientificName": "Eumyias hoevelli",
+      "role": "primary",
+      "file": "birdnet-v3-BN03693-primary.png",
+      "sha256": "bb3646938ad9b6faad6238fd4c8838ab14080f7ce1bf9cb9a2524d62e29e00da",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        90,
+        186,
+        1141,
+        1059
+      ],
+      "rightMarginFraction": 0.0901,
+      "topMarginFraction": 0.1483,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03693",
+      "dutchName": "Blauwkopniltava",
+      "scientificName": "Eumyias hoevelli",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03693-dynamic.png",
+      "sha256": "31474dfee5e8d298e73d64f2da748d901cfefaebbbb94a3af220fee1f1a00189",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        79,
+        299,
+        929,
+        1350
+      ],
+      "rightMarginFraction": 0.0928,
+      "topMarginFraction": 0.1947,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04722",
+      "dutchName": "Blauwkoppitta",
+      "scientificName": "Hydrornis baudii",
+      "role": "primary",
+      "file": "birdnet-v3-BN04722-primary.png",
+      "sha256": "e8d014a937194a747a2e17b53120157ffb2818f32f60a6eec3185e30e1521037",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        168,
+        119,
+        1066,
+        1164
+      ],
+      "rightMarginFraction": 0.1499,
+      "topMarginFraction": 0.0949,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04722",
+      "dutchName": "Blauwkoppitta",
+      "scientificName": "Hydrornis baudii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04722-dynamic.png",
+      "sha256": "aec2c26546482a38241ced542469acfe3970be02d734117977966b3c4fd52182",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        92,
+        229,
+        968,
+        1354
+      ],
+      "rightMarginFraction": 0.1087,
+      "topMarginFraction": 0.1581,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07515",
+      "dutchName": "Blauwkoproodstaart",
+      "scientificName": "Phoenicurus coeruleocephala",
+      "role": "primary",
+      "file": "birdnet-v3-BN07515-primary.png",
+      "sha256": "17af6371e6af5237c2075e65f1291db2a6a150ae407591bc9ef2b16b08bf98d2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        45,
+        178,
+        1159,
+        1097
+      ],
+      "rightMarginFraction": 0.0758,
+      "topMarginFraction": 0.1419,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07515",
+      "dutchName": "Blauwkoproodstaart",
+      "scientificName": "Phoenicurus coeruleocephala",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07515-dynamic.png",
+      "sha256": "e2276556270f11db36b120779c32ebbc8334425d180fe841bfb38784c31d95bc",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        49,
+        324,
+        965,
+        1341
+      ],
+      "rightMarginFraction": 0.0576,
+      "topMarginFraction": 0.2109,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02102",
+      "dutchName": "Blauwkopsaffierkolibrie",
+      "scientificName": "Chrysuronia grayi",
+      "role": "primary",
+      "file": "birdnet-v3-BN02102-primary.png",
+      "sha256": "471d6abfe72bd0281f43b87c2769ebb3180c687aae32bc7d827dc406bca29e88",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        137,
+        272,
+        1128,
+        1043
+      ],
+      "rightMarginFraction": 0.1005,
+      "topMarginFraction": 0.2169,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02102",
+      "dutchName": "Blauwkopsaffierkolibrie",
+      "scientificName": "Chrysuronia grayi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02102-dynamic.png",
+      "sha256": "622e22d344f9ba86fbc3b3b3e0ec625d50d8c87416fe80b491460ea6eb405694",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        20,
+        353,
+        913,
+        1425
+      ],
+      "rightMarginFraction": 0.1084,
+      "topMarginFraction": 0.2298,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
