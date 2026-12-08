@@ -1,3 +1,5 @@
+> Update 8 december 2026: reeks 80 is nu volledig (20 beelden). [Download het volledige pakket en reeksen 81–87](CHAT_ILLUSTRATIONS_DOWNLOADS_80_87.md). Onderstaand verslag beschrijft de eerdere, gedeeltelijke productie van 7 december.
+
 # Birder — downloads reeksen 77–80
 
 Gemaakt op 7 december 2026: 69 nieuwe illustraties voor 35 soorten, rechtstreeks met de ChatGPT-beeldgenerator. Reeksen 77–79 zijn volledig; reeks 80 bevat 9 geslaagde beelden. Alle pakketten bevatten originele transparante PNGs, vaste soort-ID/rol-bestandsnamen, hashes en `bekijk.html`.
