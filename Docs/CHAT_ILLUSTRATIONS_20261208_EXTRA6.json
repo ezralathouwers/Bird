@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN08946",
+      "birdnetID": "BN08946",
+      "scientificName": "Riccordia bicolor",
+      "dutchName": "Blauwkopsmaragdkolibrie",
+      "englishName": "Blue-headed Hummingbird",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-3DBAC388",
+      "ebirdCode": "blhhum1",
+      "aliases": [
+        "Cyanophaia bicolor|Trochilus bicolor"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-headed.hummingbird.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08850",
+      "birdnetID": "BN08850",
+      "scientificName": "Rhipidura cyaniceps",
+      "dutchName": "Blauwkopwaaierstaart",
+      "englishName": "Blue-headed Fantail",
+      "family": "Rhipiduridae",
+      "familyEnglish": "Fantails and Silktails",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-3A07746B",
+      "ebirdCode": "blhfan1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9599,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-headed.fantail.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05489",
+      "birdnetID": "BN05489",
+      "scientificName": "Loriculus galgulus",
+      "dutchName": "Blauwkroontje",
+      "englishName": "Blue-crowned Hanging Parrot",
+      "family": "Psittaculidae",
+      "familyEnglish": "Old World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-34FA84EF",
+      "ebirdCode": "bchpar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6046,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-crowned.hanging.parrot.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00355",
+      "birdnetID": "BN00355",
+      "scientificName": "Amazona finschi",
+      "dutchName": "Blauwkruinamazone",
+      "englishName": "Lilac-crowned Amazon",
+      "family": "Psittacidae",
+      "familyEnglish": "African and New World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-66C32CC9",
+      "ebirdCode": "licpar",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 404,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/lilac-crowned.amazon.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03999",
+      "birdnetID": "BN03999",
+      "scientificName": "Galbula cyanescens",
+      "dutchName": "Blauwkruinglansvogel",
+      "englishName": "Bluish-fronted Jacamar",
+      "family": "Galbulidae",
+      "familyEnglish": "Jacamars",
+      "order": "Piciformes",
+      "avibaseID": "avibase-F5823411",
+      "ebirdCode": "blfjac1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4399,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/bluish-fronted.jacamar.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04180",
+      "birdnetID": "BN04180",
+      "scientificName": "Geotrygon purpurata",
+      "dutchName": "Blauwkruinkwartelduif",
+      "englishName": "Purple Quail-Dove",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-B18C3C10",
+      "ebirdCode": "sapqud1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4608,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/purple.quail-dove.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10709",
+      "birdnetID": "BN10709",
+      "scientificName": "Vini australis",
+      "dutchName": "Blauwkruinlori",
+      "englishName": "Blue-crowned Lorikeet",
+      "family": "Psittaculidae",
+      "familyEnglish": "Old World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-8FDE1AA2",
+      "ebirdCode": "blclor2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11356,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-crowned.lorikeet.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05228",
+      "birdnetID": "BN05228",
+      "scientificName": "Lepidothrix coronata",
+      "dutchName": "Blauwkruinmanakin",
+      "englishName": "Blue-capped Manakin",
+      "family": "Pipridae",
+      "familyEnglish": "Manakins",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-E8FCDE6D",
+      "ebirdCode": "blcman1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5763,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-capped.manakin.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06207",
+      "birdnetID": "BN06207",
+      "scientificName": "Myiagra azureocapilla",
+      "dutchName": "Blauwkruinmonarch",
+      "englishName": "Azure-crested Flycatcher",
+      "family": "Monarchidae",
+      "familyEnglish": "Monarch Flycatchers, Paradise Flycatchers, and Shrikebills",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-D37D32F3",
+      "ebirdCode": "blcfly2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6799,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/azure-crested.flycatcher.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06086",
+      "birdnetID": "BN06086",
+      "scientificName": "Momotus coeruliceps",
+      "dutchName": "Blauwkruinmotmot",
+      "englishName": "Blue-capped Motmot",
+      "family": "Momotidae",
+      "familyEnglish": "Motmots",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-BB7A884C",
+      "ebirdCode": "bucmot1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6680,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-capped.motmot.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN08946",
+      "Riccordia bicolor (Blue-headed Hummingbird, Blauwkopsmaragdkolibrie). adult MALE. Riccordia bicolor, Antillean Blue-headed Hummingbird. Deep iridescent BLUE entire head/throat and upper breast, dark emerald GREEN back/lower body, dark blue unforked tail, dark folded wings. Straight BLACK bill and tiny dark feet. No red bill or crest.",
+      "perched with BOTH WINGS FOLDED on a small flowering Antillean forest twig",
+      "https://www.oiseaux.net/birds/blue-headed.hummingbird.html"
+    ],
+    [
+      "BN08850",
+      "Rhipidura cyaniceps (Blue-headed Fantail, Blauwkopwaaierstaart). adult. Dull BLUE head/chest/back/shoulders with fine pale blue streaking on crown/chest, BUFF belly, RUST-RUFOUS rump/lower back/wing and outer tail feathers, DARK central tail feathers, black bill and feet. Long slightly fanned cocked tail, not wings. No white belly or entirely blue tail.",
+      "perched on a short leafy Luzon forest twig, entire cocked fan-tail visible",
+      "https://www.oiseaux.net/birds/blue-headed.fantail.html"
+    ],
+    [
+      "BN05489",
+      "Loriculus galgulus (Blue-crowned Hanging Parrot, Blauwkroontje). adult MALE. Tiny GREEN hanging parrot, bright BLUE crown patch, RED throat bib and RED rump, small BLACK hooked bill, dark eye, orange-grey zygodactyl feet and very SHORT GREEN tail. No long parakeet tail or orange bill.",
+      "perched upright on a short twig with two small fruiting leaves",
+      "https://www.oiseaux.net/birds/blue-crowned.hanging.parrot.html"
+    ],
+    [
+      "BN00355",
+      "Amazona finschi (Lilac-crowned Amazon, Blauwkruinamazone). adult. Lilac-crowned Amazon, Amazona finschi. Bright GREEN body with dark feather edging, dark MAROON-RED forehead, pale LILAC crown/nape, pale YELLOW-HORN bill, pale eye-ring and orange iris, folded green wings with red primary patch subtly visible, relatively long green tail and grey feet. No blue forehead or yellow head.",
+      "perched on a short western Mexican dry forest branch with two small leaves",
+      "https://www.oiseaux.net/birds/lilac-crowned.amazon.html"
+    ],
+    [
+      "BN03999",
+      "Galbula cyanescens (Bluish-fronted Jacamar, Blauwkruinglansvogel). adult MALE. Bluish-fronted Jacamar. Iridescent metallic GREEN upperparts, subtle BLUE forehead/crown, GREEN throat and breast, rich RUFOUS-ORANGE belly, long narrow green tail, very long straight slender BLACK bill, dark eye and grey short feet. No white male throat.",
+      "perched upright on a short vine twig with two small leaves",
+      "https://www.oiseaux.net/birds/bluish-fronted.jacamar.html"
+    ],
+    [
+      "BN04180",
+      "Geotrygon purpurata (Purple Quail-Dove, Blauwkruinkwartelduif). adult. Purple Quail-Dove. Deep PURPLE-blue crown/nape and breast, WHITE forehead, strong WHITE cheek stripe bordered black, GOLDEN iridescent neck sides, CHESTNUT-MAROON back and folded wings, pale grey-white lower belly, short dark tail, red legs and dark bill. Not completely purple body.",
+      "standing beside a small naturally ending wet forest leaf-litter vignette",
+      "https://www.oiseaux.net/birds/purple.quail-dove.html"
+    ],
+    [
+      "BN10709",
+      "Vini australis (Blue-crowned Lorikeet, Blauwkruinlori). adult. Mostly GREEN rounded-tail lorikeet, vivid BLUE crown, broad RED throat/upper breast bib and small red lower belly patch, bright ORANGE hooked bill and ORANGE feet, dark eye. Short green rounded tail. Not black bill of hanging parrot.",
+      "perched on a short flowering Pacific island tree twig with two leaves",
+      "https://www.oiseaux.net/birds/blue-crowned.lorikeet.html"
+    ],
+    [
+      "BN05228",
+      "Lepidothrix coronata (Blue-capped Manakin, Blauwkruinmanakin). adult MALE nominate BLACK-bodied form from eastern South America. Tiny chunky manakin with velvety BLACK body/face/folded wings and short tail, bright SKY-BLUE crown cap, tiny black bill, dark eye and pinkish-grey feet. Not green-bodied western form or female.",
+      "perched on a short forest understory twig with two tiny berries",
+      "https://www.oiseaux.net/birds/blue-capped.manakin.html"
+    ],
+    [
+      "BN06207",
+      "Myiagra azureocapilla (Azure-crested Flycatcher, Blauwkruinmonarch). adult MALE. Azure-crested Flycatcher, Fiji. Dark BLUE upperparts/folded wings/tail, vivid SKY-BLUE crown and cheek markings, CHESTNUT throat, pale whitish GREY underparts, bright RED short flattened bill, dark eye and grey feet. No long crest plume or all-orange belly.",
+      "perched on a short native Fijian forest twig with two leaves",
+      "https://www.oiseaux.net/birds/azure-crested.flycatcher.html"
+    ],
+    [
+      "BN06086",
+      "Momotus coeruliceps (Blue-capped Motmot, Blauwkruinmotmot). adult. Mexican Blue-capped Motmot. Crown SOLID TURQUOISE-BLUE without central black crown patch, BLACK face mask, green body/wings and warm rusty-buff chest, small BLACK central breast spot, long BLUE-GREEN tail ending in two distinct racket tips on bare shafts. Stout gently decurved BLACK bill, reddish eye and grey feet. Entire two racket tips well inside frame.",
+      "perched on a short leafy forest branch with whole long racket tail visible",
+      "https://www.oiseaux.net/birds/blue-capped.motmot.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN08946",
+      "dutchName": "Blauwkopsmaragdkolibrie",
+      "scientificName": "Riccordia bicolor",
+      "role": "primary",
+      "file": "birdnet-v3-BN08946-primary.png",
+      "sha256": "08ce734498c4e4a21d747a20a65b1e4636d89406bb57b528e4bc08c9014969a2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        133,
+        228,
+        1186,
+        1100
+      ],
+      "rightMarginFraction": 0.0542,
+      "topMarginFraction": 0.1818,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08946",
+      "dutchName": "Blauwkopsmaragdkolibrie",
+      "scientificName": "Riccordia bicolor",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08946-dynamic.png",
+      "sha256": "01ddb943fd97746aabebede09f2c56419b3d278b90d53a76ffefa8b902713677",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        49,
+        248,
+        885,
+        1400
+      ],
+      "rightMarginFraction": 0.1357,
+      "topMarginFraction": 0.1615,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08850",
+      "dutchName": "Blauwkopwaaierstaart",
+      "scientificName": "Rhipidura cyaniceps",
+      "role": "primary",
+      "file": "birdnet-v3-BN08850-primary.png",
+      "sha256": "a4b497652f50979012674e76d11374acdcd427988b5adc4ce37433ad1d1d667d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        31,
+        234,
+        1169,
+        1058
+      ],
+      "rightMarginFraction": 0.0678,
+      "topMarginFraction": 0.1866,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08850",
+      "dutchName": "Blauwkopwaaierstaart",
+      "scientificName": "Rhipidura cyaniceps",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08850-dynamic.png",
+      "sha256": "251fb0523e059167891c00f9a47c36ef69f2c2f2e0709963948802a99f3538c3",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        20,
+        252,
+        914,
+        1359
+      ],
+      "rightMarginFraction": 0.1074,
+      "topMarginFraction": 0.1641,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05489",
+      "dutchName": "Blauwkroontje",
+      "scientificName": "Loriculus galgulus",
+      "role": "primary",
+      "file": "birdnet-v3-BN05489-primary.png",
+      "sha256": "f095b38476ff009e672b16376ad28abdbc43e799a877a339da092b404e5ce374",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        216,
+        161,
+        1054,
+        1109
+      ],
+      "rightMarginFraction": 0.1595,
+      "topMarginFraction": 0.1284,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05489",
+      "dutchName": "Blauwkroontje",
+      "scientificName": "Loriculus galgulus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05489-dynamic.png",
+      "sha256": "eda40ccad93f57f97a44244becd71fa4775e69d77d9bc7d31cce604ac4d58ebf",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        183,
+        246,
+        922,
+        1328
+      ],
+      "rightMarginFraction": 0.0996,
+      "topMarginFraction": 0.1602,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00355",
+      "dutchName": "Blauwkruinamazone",
+      "scientificName": "Amazona finschi",
+      "role": "primary",
+      "file": "birdnet-v3-BN00355-primary.png",
+      "sha256": "5db140dfc3ce17790624fb58189df2500e7f7238c78107f77bc62d040e608e1c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        135,
+        160,
+        1060,
+        1121
+      ],
+      "rightMarginFraction": 0.1547,
+      "topMarginFraction": 0.1276,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00355",
+      "dutchName": "Blauwkruinamazone",
+      "scientificName": "Amazona finschi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00355-dynamic.png",
+      "sha256": "17dae214bdc3f69dba8e19c4e1fccdc40953694d045993440b1886af4b846ac8",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        96,
+        177,
+        849,
+        1367
+      ],
+      "rightMarginFraction": 0.1709,
+      "topMarginFraction": 0.1152,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03999",
+      "dutchName": "Blauwkruinglansvogel",
+      "scientificName": "Galbula cyanescens",
+      "role": "primary",
+      "file": "birdnet-v3-BN03999-primary.png",
+      "sha256": "1dbfaad9fe29d27d1d6f9f01588b3954342e5f3869d3c2d87c1e95ee5b3f38a7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        140,
+        181,
+        1170,
+        1124
+      ],
+      "rightMarginFraction": 0.067,
+      "topMarginFraction": 0.1443,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03999",
+      "dutchName": "Blauwkruinglansvogel",
+      "scientificName": "Galbula cyanescens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03999-dynamic.png",
+      "sha256": "82abe43732c2f1393bbc50f9f09d23b308ab90b8b07683090bbe1f960fc51bff",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        101,
+        172,
+        965,
+        1374
+      ],
+      "rightMarginFraction": 0.0576,
+      "topMarginFraction": 0.112,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04180",
+      "dutchName": "Blauwkruinkwartelduif",
+      "scientificName": "Geotrygon purpurata",
+      "role": "primary",
+      "file": "birdnet-v3-BN04180-primary.png",
+      "sha256": "4740954ef506478b848b31e565b2f4946d0a45e419b2887e80d83e575a7f9a9c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        141,
+        161,
+        1112,
+        1128
+      ],
+      "rightMarginFraction": 0.1132,
+      "topMarginFraction": 0.1284,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04180",
+      "dutchName": "Blauwkruinkwartelduif",
+      "scientificName": "Geotrygon purpurata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04180-dynamic.png",
+      "sha256": "e953efff5d3c912ce99658d5be8fbcf4696ba40c801fe5b62be7450829c11431",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        44,
+        93,
+        1119,
+        1253
+      ],
+      "rightMarginFraction": 0.0667,
+      "topMarginFraction": 0.0709,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10709",
+      "dutchName": "Blauwkruinlori",
+      "scientificName": "Vini australis",
+      "role": "primary",
+      "file": "birdnet-v3-BN10709-primary.png",
+      "sha256": "d02344954d228b1cad3ea52ab13fd75dbf4a01315ab6ca3abcedcf28351fdf60",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        113,
+        148,
+        1115,
+        1138
+      ],
+      "rightMarginFraction": 0.1108,
+      "topMarginFraction": 0.118,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10709",
+      "dutchName": "Blauwkruinlori",
+      "scientificName": "Vini australis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10709-dynamic.png",
+      "sha256": "293a9da1285a0bfbfcbf889c6f91094adca89da03cc3904640d841d9efca7110",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        67,
+        193,
+        910,
+        1408
+      ],
+      "rightMarginFraction": 0.1113,
+      "topMarginFraction": 0.1257,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05228",
+      "dutchName": "Blauwkruinmanakin",
+      "scientificName": "Lepidothrix coronata",
+      "role": "primary",
+      "file": "birdnet-v3-BN05228-primary.png",
+      "sha256": "1737a73939b01c464d13d0bb30f1cad7d425efe087926096c3735dd7c295ab4b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        128,
+        189,
+        1041,
+        1099
+      ],
+      "rightMarginFraction": 0.1699,
+      "topMarginFraction": 0.1507,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05228",
+      "dutchName": "Blauwkruinmanakin",
+      "scientificName": "Lepidothrix coronata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05228-dynamic.png",
+      "sha256": "b3312a6ca698011fab3146d9c5ac57ee0e5631abad672a0999d3d4dac296267d",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        98,
+        275,
+        950,
+        1366
+      ],
+      "rightMarginFraction": 0.1252,
+      "topMarginFraction": 0.1899,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06207",
+      "dutchName": "Blauwkruinmonarch",
+      "scientificName": "Myiagra azureocapilla",
+      "role": "primary",
+      "file": "birdnet-v3-BN06207-primary.png",
+      "sha256": "681fad98957561f6256acb3e7ab871e0fa7f47e3f94cb7c0c95b47356e66adde",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        107,
+        237,
+        1164,
+        1099
+      ],
+      "rightMarginFraction": 0.0718,
+      "topMarginFraction": 0.189,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06207",
+      "dutchName": "Blauwkruinmonarch",
+      "scientificName": "Myiagra azureocapilla",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06207-dynamic.png",
+      "sha256": "6d29c6a62eafe1759beed580e32ed18f72505d5d000d4925a6efab1300befa74",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        74,
+        214,
+        952,
+        1293
+      ],
+      "rightMarginFraction": 0.1234,
+      "topMarginFraction": 0.1478,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06086",
+      "dutchName": "Blauwkruinmotmot",
+      "scientificName": "Momotus coeruliceps",
+      "role": "primary",
+      "file": "birdnet-v3-BN06086-primary.png",
+      "sha256": "89d129f2ca53a7677b8f83671afd02e35460f5071e2157dfbcb1e36a4a4df44b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        279,
+        80,
+        987,
+        1188
+      ],
+      "rightMarginFraction": 0.2129,
+      "topMarginFraction": 0.0638,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06086",
+      "dutchName": "Blauwkruinmotmot",
+      "scientificName": "Momotus coeruliceps",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06086-dynamic.png",
+      "sha256": "2ab77e8141a10c4b3f860a6d7bea743a5335c81de7b419ebf04cefd2bfdc4ceb",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        41,
+        139,
+        965,
+        1446
+      ],
+      "rightMarginFraction": 0.0576,
+      "topMarginFraction": 0.0905,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
