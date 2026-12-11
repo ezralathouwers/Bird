@@ -1,0 +1,640 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN04221",
+      "birdnetID": "BN04221",
+      "scientificName": "Glaucidium bolivianum",
+      "dutchName": "Boliviaanse dwerguil",
+      "englishName": "Yungas Pygmy Owl",
+      "family": "Strigidae",
+      "familyEnglish": "Owls",
+      "order": "Strigiformes",
+      "avibaseID": "avibase-230E64EB",
+      "ebirdCode": "yupowl1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4641,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/chevechette.des.yungas.rajo.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05457",
+      "birdnetID": "BN05457",
+      "scientificName": "Lophospingus pusillus",
+      "dutchName": "Boliviaanse kuifgors",
+      "englishName": "Black-crested Finch",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-AD0D014C",
+      "ebirdCode": "blcfin1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6026,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/lophospingue.a.huppe.noire.frpe.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10075",
+      "birdnetID": "BN10075",
+      "scientificName": "Thamnophilus sticturus",
+      "dutchName": "Boliviaanse mierklauwier",
+      "englishName": "Bolivian Slaty Antshrike",
+      "family": "Thamnophilidae",
+      "familyEnglish": "Antbirds, Antshrikes, Antwrens, and Antvireos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-08F34A09",
+      "ebirdCode": "bolsla1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10786,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/dietmar.petrausch/images/id/batara.a.queue.tachetee.dpet.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04288",
+      "birdnetID": "BN04288",
+      "scientificName": "Grallaria cochabambae",
+      "dutchName": "Boliviaanse mierpitta",
+      "englishName": "Bolivian Antpitta",
+      "family": "Grallariidae",
+      "familyEnglish": "Antpittas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-5F185701",
+      "ebirdCode": "rufant11",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4710,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/grallaire.de.cochabamba.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02732",
+      "birdnetID": "BN02732",
+      "scientificName": "Cranioleuca henricae",
+      "dutchName": "Boliviaanse stekelstaart",
+      "englishName": "Bolivian Spinetail",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-CEAD8DD0",
+      "ebirdCode": "bolspi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3009,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/synallaxe.d.inquisivi.pava.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09154",
+      "birdnetID": "BN09154",
+      "scientificName": "Scytalopus bolivianus",
+      "dutchName": "Boliviaanse tapaculo",
+      "englishName": "Bolivian Tapaculo",
+      "family": "Rhinocryptidae",
+      "familyEnglish": "Tapaculos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-0475179F",
+      "ebirdCode": "boltap1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9913,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/david.sannier.vireon/images/id/merulaxe.de.bolivie.dav1.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10871",
+      "birdnetID": "BN10871",
+      "scientificName": "Zimmerius bolivianus",
+      "dutchName": "Boliviaanse vliegenpikker",
+      "englishName": "Bolivian Tyrannulet",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-1D5F3853",
+      "ebirdCode": "boltyr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11534,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/francois.granja/images/id/tyranneau.de.bolivie.frgr.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01582",
+      "birdnetID": "BN01582",
+      "scientificName": "Caprimulgus concretus",
+      "dutchName": "Bonapartenachtzwaluw",
+      "englishName": "Bonaparte's Nightjar",
+      "family": "Caprimulgidae",
+      "familyEnglish": "Nightjars and Nighthawks",
+      "order": "Caprimulgiformes",
+      "avibaseID": "avibase-CD7EFBB3",
+      "ebirdCode": "bonnig1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1842,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/david.bishop/images/id/engoulevent.de.bonaparte.dabi.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10270",
+      "birdnetID": "BN10270",
+      "scientificName": "Treron griseicauda",
+      "dutchName": "Bonapartepapegaaiduif",
+      "englishName": "Grey-cheeked Green Pigeon",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-72CCDB5A",
+      "ebirdCode": "gycpig1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10989,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/colombar.a.face.grise.frpe.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN04221",
+      "Glaucidium bolivianum (Yungas Pygmy Owl). Adult reddish brown morph: tiny rounded owl, reddish BROWN upperparts with numerous pale white spots, WHITE underparts with brown streaks, short barred brown tail, YELLOW eyes yellowish small hooked bill gray yellow feet, round head without ear tufts. Black and white false eyes on rear nape subtly visible only if anatomically appropriate.",
+      "short humid montane branch with two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/chevechette.des.yungas.rajo.2p.jpg"
+    ],
+    [
+      "BN05457",
+      "Lophospingus pusillus (Black-crested Finch). Adult male: small finch-like tanager, tall pointed BLACK crest, black face with broad WHITE eyebrow and large WHITE cheek patch, black throat patch, gray head nape breast belly and tail, brownish olive folded wings, short PALE PINK bill and gray pink feet.",
+      "short Chaco thornwood twig with two small leaves",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/lophospingue.a.huppe.noire.frpe.2p.jpg"
+    ],
+    [
+      "BN10075",
+      "Thamnophilus sticturus (Bolivian Slaty Antshrike). Adult male: small SLATE GRAY antshrike, BLACK crown, black folded wings and tail conspicuously spotted WHITE, PALE yellowish iris, stout gray hooked bill and gray legs, gray underparts.",
+      "short forest vine tangle with two leaves",
+      "https://www.oiseaux.net/photos/dietmar.petrausch/images/id/batara.a.queue.tachetee.dpet.1p.jpg"
+    ],
+    [
+      "BN04288",
+      "Grallaria cochabambae (Bolivian Antpitta). Adult: rotund plain warm BROWN antpitta, brown upperparts and buff tinged brown underparts, long gray pink legs, short almost concealed tail, stout dark bill dark eyes. NO gray in plumage.",
+      "small Andean forest mossy root with two fallen leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/grallaire.de.cochabamba.pava.1p.jpg"
+    ],
+    [
+      "BN02732",
+      "Cranioleuca henricae (Bolivian Spinetail). Adult: large arboreal spinetail, pale gray brown crown nape and back, pale buff eyebrow, WHITISH breast and gray white underparts, rich RUFOUS folded wings and long pointed RUFOUS tail, slender pink-gray bill with dark tip, dark eyes yellowish gray feet.",
+      "short dry high Andean woodland twig with two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/synallaxe.d.inquisivi.pava.2p.jpg"
+    ],
+    [
+      "BN09154",
+      "Scytalopus bolivianus (Bolivian Tapaculo). Adult male: small compact largely DARK SLATE GRAY bird, small irregular WHITE crown spot, reddish BROWN flanks vent and crissum with subtle dark barring, very short cocked dark tail, fine black bill dark eyes and pale brown feet.",
+      "small damp forest rocky root with two fallen leaves",
+      "https://www.oiseaux.net/photos/david.sannier.vireon/images/id/merulaxe.de.bolivie.dav1.1p.jpg"
+    ],
+    [
+      "BN10871",
+      "Zimmerius bolivianus (Bolivian Tyrannulet). Adult: tiny PALE OLIVE GRAY flycatcher, gray head throat and breast, very PALE whitish belly, olive green back and wing feather edges, pale iris, small dark bill dark gray feet, gray olive tail. No wingbars.",
+      "short elfin forest twig with two small leaves",
+      "https://www.oiseaux.net/photos/francois.granja/images/id/tyranneau.de.bolivie.frgr.1p.jpg"
+    ],
+    [
+      "BN01582",
+      "Caprimulgus concretus (Bonapartes Nightjar). Adult male: small DARK BROWN nightjar, intricate black buff and brown cryptic plumage, bright WHITE throat bib, silvery WHITE tips to OUTER tail feathers, NO white wing patches, long folded pointed wings short broad dark bill dark eyes and small gray feet.",
+      "short lowland forest horizontal branch with two leaves",
+      "https://www.oiseaux.net/photos/david.bishop/images/id/engoulevent.de.bonaparte.dabi.1p.jpg"
+    ],
+    [
+      "BN10270",
+      "Treron griseicauda (Grey-cheeked Green Pigeon). Adult male: chunky GREEN pigeon with lime green eye goggles and SILVERY GRAY forehead crown and cheeks, dark MAROON back and shoulders, dark folded wings edged bright YELLOW GREEN, thick WHITE bill, reddish brown eyes pink feet green gray tail.",
+      "short tropical fruiting branch with two leaves and two small figs",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/colombar.a.face.grise.frpe.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN04221",
+      "dutchName": "Boliviaanse dwerguil",
+      "scientificName": "Glaucidium bolivianum",
+      "role": "primary",
+      "file": "birdnet-v3-BN04221-primary.png",
+      "sha256": "1b6e19b7b4dbb3c43a6d7b55ebf7ed5c2e3d5bc412436d6f0fb68d19767ce640",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        182,
+        127,
+        999,
+        1155
+      ],
+      "rightMarginFraction": 0.2033,
+      "topMarginFraction": 0.1013,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04221",
+      "dutchName": "Boliviaanse dwerguil",
+      "scientificName": "Glaucidium bolivianum",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04221-dynamic.png",
+      "sha256": "4b4d10ced2b1ce3d99ea570fcff7b7896c98fdbfde31f5764a8e4739d5512d50",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        36,
+        255,
+        970,
+        1417
+      ],
+      "rightMarginFraction": 0.0527,
+      "topMarginFraction": 0.166,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05457",
+      "dutchName": "Boliviaanse kuifgors",
+      "scientificName": "Lophospingus pusillus",
+      "role": "primary",
+      "file": "birdnet-v3-BN05457-primary.png",
+      "sha256": "8a4d092a51fd6ffdd2adb0de8f1ab18f7fa16816b041b79c0216dd36b3c8b430",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        118,
+        155,
+        1074,
+        1096
+      ],
+      "rightMarginFraction": 0.1435,
+      "topMarginFraction": 0.1236,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05457",
+      "dutchName": "Boliviaanse kuifgors",
+      "scientificName": "Lophospingus pusillus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05457-dynamic.png",
+      "sha256": "b7d2cac6ce00aa8a8fb2fdb438d98545dce5654493ea99614575255f66cd3cd5",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        56,
+        211,
+        958,
+        1356
+      ],
+      "rightMarginFraction": 0.0645,
+      "topMarginFraction": 0.1374,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10075",
+      "dutchName": "Boliviaanse mierklauwier",
+      "scientificName": "Thamnophilus sticturus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10075-primary.png",
+      "sha256": "a9829d1e7137aa11097f9b094ed7e5986362053d2518b467954ed31875a703b9",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        71,
+        215,
+        1159,
+        1085
+      ],
+      "rightMarginFraction": 0.0758,
+      "topMarginFraction": 0.1715,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10075",
+      "dutchName": "Boliviaanse mierklauwier",
+      "scientificName": "Thamnophilus sticturus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10075-dynamic.png",
+      "sha256": "92f554961df7e84ddf3315add18fcc0dd883756c4809b32f42ed35e2559cbb87",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        87,
+        249,
+        1086,
+        1189
+      ],
+      "rightMarginFraction": 0.0942,
+      "topMarginFraction": 0.1898,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04288",
+      "dutchName": "Boliviaanse mierpitta",
+      "scientificName": "Grallaria cochabambae",
+      "role": "primary",
+      "file": "birdnet-v3-BN04288-primary.png",
+      "sha256": "760bd95f7c4c153fef4daee42acf78a363fc0e59fffd4c4662a40c4a9d9532e2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        270,
+        87,
+        1077,
+        1176
+      ],
+      "rightMarginFraction": 0.1411,
+      "topMarginFraction": 0.0694,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04288",
+      "dutchName": "Boliviaanse mierpitta",
+      "scientificName": "Grallaria cochabambae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04288-dynamic.png",
+      "sha256": "8ac67d687a0fa85597f0f72d7eab0767503b0c846e418c06858dd8e54bcf7725",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        35,
+        146,
+        973,
+        1462
+      ],
+      "rightMarginFraction": 0.0498,
+      "topMarginFraction": 0.0951,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02732",
+      "dutchName": "Boliviaanse stekelstaart",
+      "scientificName": "Cranioleuca henricae",
+      "role": "primary",
+      "file": "birdnet-v3-BN02732-primary.png",
+      "sha256": "272a3421729b232287831c91ca3a32ca27c860565665450cc1364281f229c494",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        95,
+        220,
+        1161,
+        1078
+      ],
+      "rightMarginFraction": 0.0742,
+      "topMarginFraction": 0.1754,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02732",
+      "dutchName": "Boliviaanse stekelstaart",
+      "scientificName": "Cranioleuca henricae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02732-dynamic.png",
+      "sha256": "349dea482f7a335838f1f1bfdf8ea7e89bc486e7ee7d9318cc30f54b6b831cdf",
+      "width": 1122,
+      "height": 1402,
+      "alphaBoundsAt8": [
+        105,
+        230,
+        1003,
+        1282
+      ],
+      "rightMarginFraction": 0.1061,
+      "topMarginFraction": 0.1641,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09154",
+      "dutchName": "Boliviaanse tapaculo",
+      "scientificName": "Scytalopus bolivianus",
+      "role": "primary",
+      "file": "birdnet-v3-BN09154-primary.png",
+      "sha256": "39e960b1bf7dc4bd69c63312037f273e562cf2327ca5ca2e7094e42ee4e15cef",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        121,
+        228,
+        1055,
+        1115
+      ],
+      "rightMarginFraction": 0.1587,
+      "topMarginFraction": 0.1818,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09154",
+      "dutchName": "Boliviaanse tapaculo",
+      "scientificName": "Scytalopus bolivianus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09154-dynamic.png",
+      "sha256": "7233711b0c2ff9972f46035b94461f6f7efcbf8c46329f153fa0871c76f5be5c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        15,
+        338,
+        960,
+        1395
+      ],
+      "rightMarginFraction": 0.0625,
+      "topMarginFraction": 0.2201,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10871",
+      "dutchName": "Boliviaanse vliegenpikker",
+      "scientificName": "Zimmerius bolivianus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10871-primary.png",
+      "sha256": "fcbea6d3bb201306d90a3d3396e3043c1b7045983b924546dfb0bcf85e75b598",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        79,
+        181,
+        1174,
+        1076
+      ],
+      "rightMarginFraction": 0.0638,
+      "topMarginFraction": 0.1443,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10871",
+      "dutchName": "Boliviaanse vliegenpikker",
+      "scientificName": "Zimmerius bolivianus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10871-dynamic.png",
+      "sha256": "542af77dfaf455ad236824bc69266f886e37b07711bd2596978c8223e3cf7360",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        73,
+        169,
+        1006,
+        1294
+      ],
+      "rightMarginFraction": 0.0176,
+      "topMarginFraction": 0.11,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01582",
+      "dutchName": "Bonapartenachtzwaluw",
+      "scientificName": "Caprimulgus concretus",
+      "role": "primary",
+      "file": "birdnet-v3-BN01582-primary.png",
+      "sha256": "77efcbadfeb33dbe0d35eac4fad2ed49f5f651a51f6ed0fdddbca90b6956daf2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        58,
+        287,
+        1169,
+        964
+      ],
+      "rightMarginFraction": 0.0678,
+      "topMarginFraction": 0.2289,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01582",
+      "dutchName": "Bonapartenachtzwaluw",
+      "scientificName": "Caprimulgus concretus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01582-dynamic.png",
+      "sha256": "be172a2c94c54db89eaf8f9eb9f07d0c1fb839c7e8a0ae790f907ff340b37f6c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        47,
+        442,
+        954,
+        1188
+      ],
+      "rightMarginFraction": 0.0684,
+      "topMarginFraction": 0.2878,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10270",
+      "dutchName": "Bonapartepapegaaiduif",
+      "scientificName": "Treron griseicauda",
+      "role": "primary",
+      "file": "birdnet-v3-BN10270-primary.png",
+      "sha256": "4f7e689c0b161708a4fef8cecac0cd21df11f654583eb53f3d84b4697e04024f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        78,
+        204,
+        1089,
+        1138
+      ],
+      "rightMarginFraction": 0.1316,
+      "topMarginFraction": 0.1627,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10270",
+      "dutchName": "Bonapartepapegaaiduif",
+      "scientificName": "Treron griseicauda",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10270-dynamic.png",
+      "sha256": "ccbdad9a7aa6851600b8bf4f404353ed20c708725309d34b8df7735013e14bd3",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        61,
+        243,
+        903,
+        1365
+      ],
+      "rightMarginFraction": 0.1182,
+      "topMarginFraction": 0.1582,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ],
+  "excludedExistingSpecies": [
+    {
+      "id": "birdnet-v3:BN02458",
+      "dutchName": "Bolles laurierduif",
+      "reason": "Owner prefers previous existing illustration; both new candidates excluded from ZIP; no installation or replacement."
+    }
+  ]
+}
