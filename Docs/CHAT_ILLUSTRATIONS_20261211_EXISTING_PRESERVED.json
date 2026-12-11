@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-11",
+  "ownerInstruction": "Bolles laurierduif: previous existing version preferred. Do not install or replace with series 100 candidates.",
+  "selection": [
+    {
+      "id": "birdnet-v3:BN02458",
+      "dutchName": "Bolles laurierduif"
+    },
+    {
+      "id": "birdnet-v3:BN01425",
+      "dutchName": "Blonde ruiter"
+    }
+  ],
+  "findings": "Older repair plan includes source hashes for existing local owner artwork absent from cloud ArtworkManifest. Future production excludes those species. Blonde ruiter in already published series 97 is also a duplicate candidate; preserve published ZIP, retain existing app version and do not install duplicate without explicit request.",
+  "appFilesModified": false
+}

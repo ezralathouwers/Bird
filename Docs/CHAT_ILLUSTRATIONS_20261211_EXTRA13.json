@@ -1,0 +1,349 @@
+{
+  "status": "paused_by_owner",
+  "quotaReached": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN01412",
+      "birdnetID": "BN01412",
+      "scientificName": "Calidris fuscicollis",
+      "dutchName": "Bonapartes strandloper",
+      "englishName": "White-rumped Sandpiper",
+      "family": "Scolopacidae",
+      "familyEnglish": "Sandpipers and allies",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-153BA306",
+      "ebirdCode": "whrsan",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1655
+    },
+    {
+      "id": "birdnet-v3:BN06311",
+      "birdnetID": "BN06311",
+      "scientificName": "Myiothlypis luteoviridis",
+      "dutchName": "Bonapartezanger",
+      "englishName": "Citrine Warbler",
+      "family": "Parulidae",
+      "familyEnglish": "New World Warblers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-9F080871",
+      "ebirdCode": "citwar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6902
+    },
+    {
+      "id": "birdnet-v3:BN00677",
+      "birdnetID": "BN00677",
+      "scientificName": "Apalopteron familiare",
+      "dutchName": "Boninbrilvogel",
+      "englishName": "Bonin White-eye",
+      "family": "Zosteropidae",
+      "familyEnglish": "White-eyes, Yuhinas, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-DF8ECC87",
+      "ebirdCode": "bonhon1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 787
+    },
+    {
+      "id": "birdnet-v3:BN08585",
+      "birdnetID": "BN08585",
+      "scientificName": "Puffinus bannermani",
+      "dutchName": "Boninpijlstormvogel",
+      "englishName": "Bannerman's Shearwater",
+      "family": "Procellariidae",
+      "familyEnglish": "Petrels, Shearwaters, and Diving Petrels",
+      "order": "Procellariiformes",
+      "avibaseID": "avibase-6B59E687",
+      "ebirdCode": "troshe4",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null
+    },
+    {
+      "id": "birdnet-v3:BN08431",
+      "birdnetID": "BN08431",
+      "scientificName": "Pterodroma hypoleuca",
+      "dutchName": "Boninstormvogel",
+      "englishName": "Bonin Petrel",
+      "family": "Procellariidae",
+      "familyEnglish": "Petrels, Shearwaters, and Diving Petrels",
+      "order": "Procellariiformes",
+      "avibaseID": "avibase-C69447E2",
+      "ebirdCode": "bonpet",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9194
+    },
+    {
+      "id": "birdnet-v3:BN09480",
+      "birdnetID": "BN09480",
+      "scientificName": "Sporophila americana",
+      "dutchName": "Bont dikbekje",
+      "englishName": "Wing-barred Seedeater",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-0E5131A2",
+      "ebirdCode": "wibsee1",
+      "aliases": [
+        "Sporophila murallae"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10230
+    },
+    {
+      "id": "birdnet-v3:BN05636",
+      "birdnetID": "BN05636",
+      "scientificName": "Malurus lamberti",
+      "dutchName": "Bont elfje",
+      "englishName": "Variegated Fairywren",
+      "family": "Maluridae",
+      "familyEnglish": "Grasswrens, Fairywrens, and Emu-wrens",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-468816FA",
+      "ebirdCode": "varfai5",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6221
+    },
+    {
+      "id": "birdnet-v3:BN07213",
+      "birdnetID": "BN07213",
+      "scientificName": "Pelagodroma marina",
+      "dutchName": "Bont stormvogeltje",
+      "englishName": "White-faced Storm Petrel",
+      "family": "Oceanitidae",
+      "familyEnglish": "Southern Storm Petrels",
+      "order": "Procellariiformes",
+      "avibaseID": "avibase-E9DF118E",
+      "ebirdCode": "wfspet",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null
+    },
+    {
+      "id": "birdnet-v3:BN08402",
+      "birdnetID": "BN08402",
+      "scientificName": "Pterocles burchelli",
+      "dutchName": "Bont zandhoen",
+      "englishName": "Burchell's Sandgrouse",
+      "family": "Pteroclidae",
+      "familyEnglish": "Sandgrouse",
+      "order": "Pterocliformes",
+      "avibaseID": "avibase-176A4101",
+      "ebirdCode": "bursan1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9173
+    },
+    {
+      "id": "birdnet-v3:BN01177",
+      "birdnetID": "BN01177",
+      "scientificName": "Bolemoreus frenatus",
+      "dutchName": "Bontbekhoningeter",
+      "englishName": "Bridled Honeyeater",
+      "family": "Meliphagidae",
+      "familyEnglish": "Honeyeaters",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-565AF493",
+      "ebirdCode": "brihon1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1379
+    }
+  ],
+  "directions": [
+    [
+      "BN01412",
+      "Calidris fuscicollis (White-rumped Sandpiper). Adult breeding: long-winged elongated small sandpiper, crisp brown and black spangled upperparts, warm brown crown cheeks, pale eyebrow and WHITE underparts with fine streaks on breast and sides, white rump, folded wingtips project beyond short tail, thin dark slightly downcurved bill with brown lower mandible base, black legs.",
+      "small shallow marsh mud patch with two sedge tufts",
+      "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/becasseau.de.bonaparte.pain.1p.jpg"
+    ],
+    [
+      "BN06311",
+      "Myiothlypis luteoviridis (Citrine Warbler). Adult: rather dull yellowish Andean warbler, OLIVE GREEN back crown and folded wings, olive suffused YELLOW underparts with brighter YELLOW throat and eyebrow, grayish olive facial eyeline, slender black bill pale pink feet dark eye olive tail. No black crown.",
+      "short Andean forest twig with two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/paruline.citrine.pava.1p.jpg"
+    ],
+    [
+      "BN00677",
+      "Apalopteron familiare (Bonin White-eye). Adult: small GRAY OLIVE bird with YELLOW head throat upper breast, strange triangular BLACK eye mask extending below and behind eye, thin WHITE eye ring, olive crown and nape, grayish white belly, dark slender bill dark gray feet.",
+      "short Ogasawara native shrub twig with two leaves",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/zosterops.des.bonin.lape.2p.jpg"
+    ],
+    [
+      "BN08585",
+      "Puffinus bannermani (Bannermans Shearwater). Adult RESTING upright natural seabird: blackish BROWN upperparts crown wings and long rounded tail, WHITE throat breast belly with two smudgy dark collar marks from hood, dark face white stays BELOW eye, slender dark tubenose bill, pale gray pink webbed feet. Both wings FOLDED.",
+      "small rounded offshore nesting-island rock",
+      "https://www.oiseaux.net/photos/yasuhiko.komatsu/images/id/puffin.de.bannerman.yako.1p.jpg"
+    ],
+    [
+      "BN08431",
+      "Pterodroma hypoleuca (Bonin Petrel). Adult RESTING upright natural seabird: GRAY upperparts and long tail, dark cap and ear cowl, WHITE forehead cheeks throat breast belly, dark folded wings consistent with black M upperwing pattern, short stout BLACK hooked tubenose bill dark eye pale pink webbed feet. Both wings FOLDED.",
+      "small rounded sandy nesting-island rock with one grass tuft",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/petrel.des.bonin.lape.2p.jpg"
+    ],
+    [
+      "BN09480",
+      "Sporophila americana (Wing-barred Seedeater). Adult male northeastern South American form: small seedeater, thick BLACK curved-culmen bill, BLACK crown head upperparts wings and tail, WHITE throat and collar forming cowled appearance, black breast band WHITE belly, distinct white wingbars and patches, dark eyes black feet.",
+      "short weedy scrub seed stem with two seedheads",
+      "https://www.oiseaux.net/photos/michel.giraud-audine/images/id/sporophile.a.ailes.blanches.miga.8p.jpg"
+    ],
+    [
+      "BN05636",
+      "Malurus lamberti (Variegated Fairywren). Breeding adult male: tiny wren with very long cocked BLUE tail, bright PALE BLUE helmet crown and ear coverts, BLACK face throat and breast, ROYAL BLUE back, CHESTNUT shoulders contrasting black folded wings, whitish belly, small dark bill dark eyes brown legs.",
+      "short dense coastal scrub twig with two leaves",
+      "https://www.oiseaux.net/photos/nathalie.santa.maria/images/id/merion.de.lambert.nasa.3p.jpg"
+    ],
+    [
+      "BN07213",
+      "Pelagodroma marina (White-faced Storm Petrel). Adult RESTING natural seabird: WHITE face and body with dark BLACKISH eye mask, brown crown back and long pointed folded wings, pale rump, short brown tail, exceptionally LONG black legs and black webbed feet, slender black tubenose bill dark eyes. Both wings FOLDED naturally.",
+      "small low nesting-island rock with one grass tuft",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/oceanite.fregate.frpe.1p.jpg"
+    ],
+    [
+      "BN08402",
+      "Pterocles burchelli (Burchells Sandgrouse). Adult male: plump small-headed sandgrouse, CHESTNUT CINNAMON body intricately speckled WHITE, GRAY face with YELLOW spectacles around dark eye, short gray bill, brown folded wings white spotted, pointed brown tail, feathered legs gray feet.",
+      "tiny red Kalahari sand patch with two short dry grass tufts",
+      "https://www.oiseaux.net/photos/yvonnik.lhomer/images/id/ganga.de.burchell.yvlh.2p.jpg"
+    ],
+    [
+      "BN01177",
+      "Bolemoreus frenatus (Bridled Honeyeater). Adult: medium sooty GRAY BROWN honeyeater, dark face with pale gray eye ring and pale bridle line behind eye, obvious bright YELLOW BASE to long dark curved bill, gray underparts lightly streaked, olive brown folded wing edges, long brown tail gray legs.",
+      "short Queensland rainforest twig with two leaves",
+      "https://www.oiseaux.net/photos/jean-michel.fenerole/images/id/meliphage.bride.jefe.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN01412",
+      "role": "primary",
+      "file": "birdnet-v3-BN01412-primary.png",
+      "sha256": "dacf555189dbf61ad716bf10e64b2c94d148b09488d6d5aba20f7d2b6f2ad7f0",
+      "ownerAccepted": false,
+      "installationReady": false
+    },
+    {
+      "speciesID": "birdnet-v3:BN01412",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01412-dynamic.png",
+      "sha256": "046a9e5c8363665ac28e26828b89437984524aa982e5b2ab5c0a6713055f72d6",
+      "ownerAccepted": false,
+      "installationReady": false
+    },
+    {
+      "speciesID": "birdnet-v3:BN06311",
+      "role": "primary",
+      "file": "birdnet-v3-BN06311-primary.png",
+      "sha256": "95d00dbf1b3e2e3bb9202d935a5907fbd60dbb1251f34aa6ebb7de63659a94d1",
+      "ownerAccepted": false,
+      "installationReady": false
+    },
+    {
+      "speciesID": "birdnet-v3:BN06311",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06311-dynamic.png",
+      "sha256": "3ae11580be0a1f8afac7ea5a342944819964dbc5dfc214640833f86b68ee7065",
+      "ownerAccepted": false,
+      "installationReady": false
+    }
+  ],
+  "pendingImages": [
+    {
+      "id": "birdnet-v3:BN00677",
+      "dutchName": "Boninbrilvogel",
+      "role": "primary"
+    },
+    {
+      "id": "birdnet-v3:BN00677",
+      "dutchName": "Boninbrilvogel",
+      "role": "dynamic"
+    },
+    {
+      "id": "birdnet-v3:BN08585",
+      "dutchName": "Boninpijlstormvogel",
+      "role": "primary"
+    },
+    {
+      "id": "birdnet-v3:BN08585",
+      "dutchName": "Boninpijlstormvogel",
+      "role": "dynamic"
+    },
+    {
+      "id": "birdnet-v3:BN08431",
+      "dutchName": "Boninstormvogel",
+      "role": "primary"
+    },
+    {
+      "id": "birdnet-v3:BN08431",
+      "dutchName": "Boninstormvogel",
+      "role": "dynamic"
+    },
+    {
+      "id": "birdnet-v3:BN09480",
+      "dutchName": "Bont dikbekje",
+      "role": "primary"
+    },
+    {
+      "id": "birdnet-v3:BN09480",
+      "dutchName": "Bont dikbekje",
+      "role": "dynamic"
+    },
+    {
+      "id": "birdnet-v3:BN05636",
+      "dutchName": "Bont elfje",
+      "role": "primary"
+    },
+    {
+      "id": "birdnet-v3:BN05636",
+      "dutchName": "Bont elfje",
+      "role": "dynamic"
+    },
+    {
+      "id": "birdnet-v3:BN07213",
+      "dutchName": "Bont stormvogeltje",
+      "role": "primary"
+    },
+    {
+      "id": "birdnet-v3:BN07213",
+      "dutchName": "Bont stormvogeltje",
+      "role": "dynamic"
+    },
+    {
+      "id": "birdnet-v3:BN08402",
+      "dutchName": "Bont zandhoen",
+      "role": "primary"
+    },
+    {
+      "id": "birdnet-v3:BN08402",
+      "dutchName": "Bont zandhoen",
+      "role": "dynamic"
+    },
+    {
+      "id": "birdnet-v3:BN01177",
+      "dutchName": "Bontbekhoningeter",
+      "role": "primary"
+    },
+    {
+      "id": "birdnet-v3:BN01177",
+      "dutchName": "Bontbekhoningeter",
+      "role": "dynamic"
+    }
+  ],
+  "archive": "Birder-reeks-101-deel1-20261211.zip",
+  "ownerAccepted": false,
+  "installationReady": false
+}
