@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN02429",
+      "birdnetID": "BN02429",
+      "scientificName": "Colinus virginianus",
+      "dutchName": "Bobwhite",
+      "englishName": "Northern Bobwhite",
+      "family": "Odontophoridae",
+      "familyEnglish": "New World Quail",
+      "order": "Galliformes",
+      "avibaseID": "avibase-91CCBC71",
+      "ebirdCode": "norbob",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2689,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/dick.daniels/images/id/colin.de.virginie.dida.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06463",
+      "birdnetID": "BN06463",
+      "scientificName": "Nectarinia bocagii",
+      "dutchName": "Bocagehoningzuiger",
+      "englishName": "Bocage's Sunbird",
+      "family": "Nectariniidae",
+      "familyEnglish": "Spiderhunters and Sunbirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-F500EA53",
+      "ebirdCode": "bocsun2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/souimanga.de.bocage.lape.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06133",
+      "birdnetID": "BN06133",
+      "scientificName": "Motacilla bocagii",
+      "dutchName": "Bocagelangsnavelzanger",
+      "englishName": "Sao Tome Shorttail",
+      "family": "Motacillidae",
+      "familyEnglish": "Wagtails and Pipits",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-47CB67FD",
+      "ebirdCode": "boclon2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/nasique.de.bocage.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07921",
+      "birdnetID": "BN07921",
+      "scientificName": "Ploceus temporalis",
+      "dutchName": "Bocagewever",
+      "englishName": "Bocage's Weaver",
+      "family": "Ploceidae",
+      "familyEnglish": "Weavers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-476A437E",
+      "ebirdCode": "bocwea1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/tisserin.de.bocage.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04673",
+      "birdnetID": "BN04673",
+      "scientificName": "Hirundo rustica",
+      "dutchName": "Boerenzwaluw",
+      "englishName": "Barn Swallow",
+      "family": "Hirundinidae",
+      "familyEnglish": "Swallows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-58C502EA",
+      "ebirdCode": "barswa",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5121,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/herve.michel/images/id/hirondelle.rustique.hemi.4p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08748",
+      "birdnetID": "BN08748",
+      "scientificName": "Rallus semiplumbeus",
+      "dutchName": "Bogotaral",
+      "englishName": "Bogota Rail",
+      "family": "Rallidae",
+      "familyEnglish": "Rails, Gallinules, and Coots",
+      "order": "Gruiformes",
+      "avibaseID": "avibase-64D0CACB",
+      "ebirdCode": "bograi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9470,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/rale.de.bogota.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05534",
+      "birdnetID": "BN05534",
+      "scientificName": "Lymnocryptes minimus",
+      "dutchName": "Bokje",
+      "englishName": "Jack Snipe",
+      "family": "Scolopacidae",
+      "familyEnglish": "Sandpipers and allies",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-1A15F0C6",
+      "ebirdCode": "jacsni",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6104,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/aurelien.audevard/images/id/becassine.sourde.auau.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09973",
+      "birdnetID": "BN09973",
+      "scientificName": "Telophorus zeylonus",
+      "dutchName": "Bokmakierieklauwier",
+      "englishName": "Bokmakierie",
+      "family": "Malaconotidae",
+      "familyEnglish": "Bushshrikes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-D194C523",
+      "ebirdCode": "bokmak1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10675,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/robert.balestra/images/id/gonolek.bacbakiri.roba.5p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09940",
+      "birdnetID": "BN09940",
+      "scientificName": "Tarphonomus harterti",
+      "dutchName": "Boliviaanse aardkruiper",
+      "englishName": "Bolivian Earthcreeper",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-10406C28",
+      "ebirdCode": "bolear1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10640,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/jean-michel.fenerole/images/id/fournier.de.bolivie.jefe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08102",
+      "birdnetID": "BN08102",
+      "scientificName": "Poospiza boliviana",
+      "dutchName": "Boliviaanse boomgors",
+      "englishName": "Bolivian Warbling Finch",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-A1341C78",
+      "ebirdCode": "bowfin1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8845,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/chipiu.de.bolivie.pava.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN02429",
+      "Colinus virginianus (Northern Bobwhite). Adult male eastern US form: small rotund quail, bold BLACK and WHITE face with white throat and eyebrow, rich chestnut brown back and folded wings intricate black buff and white patterning, WHITE belly heavily marked dark brown scallops, short gray conical bill and gray legs, short rounded brown tail.",
+      "small scrubby field ground patch with two grass tufts",
+      "https://www.oiseaux.net/photos/dick.daniels/images/id/colin.de.virginie.dida.1p.jpg"
+    ],
+    [
+      "BN06463",
+      "Nectarinia bocagii (Bocages Sunbird). Adult breeding male: slim medium sunbird, mostly BLACK with PURPLE iridescence on crown throat and back, blackish folded wings, long dark purple black tail with extended central feathers, long thin curved BLACK bill, dark eyes black feet. No green iridescence.",
+      "short miombo glade twig with two small leaves",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/souimanga.de.bocage.lape.2p.jpg"
+    ],
+    [
+      "BN06133",
+      "Motacilla bocagii (Sao Tome Shorttail). Adult: small dull brown terrestrial shorttail, cold dark BROWN above, warmer gray brown below with paler throat, very thin pointed dark bill, dark eye, LONG pinkish legs and large feet, very SHORT brown tail.",
+      "small mossy rainforest log fragment with two fallen leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/nasique.de.bocage.pava.1p.jpg"
+    ],
+    [
+      "BN07921",
+      "Ploceus temporalis (Bocages Weaver). Breeding adult male: fairly large weaver, OLIVE GREEN back and folded wings with pale feather edges, YELLOW crown face throat and underparts, brownish ear wash, conspicuous PALE YELLOW iris, long THIN pointed black bill, gray pink legs olive tail. No black head mask.",
+      "short woodland wetland edge reed with two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/tisserin.de.bocage.rajo.1p.jpg"
+    ],
+    [
+      "BN04673",
+      "Hirundo rustica (Barn Swallow). Adult nominate European form: glossy NAVY BLUE upperparts and crown, rich CHESTNUT orange forehead and throat, narrow dark BLUE breast band, creamy WHITE underparts, long deeply FORKED dark blue tail with two streamers and subtle white spots, long pointed folded wings, very short black bill and tiny dark feet.",
+      "short natural meadow twig with two small leaves",
+      "https://www.oiseaux.net/photos/herve.michel/images/id/hirondelle.rustique.hemi.4p.jpg"
+    ],
+    [
+      "BN08748",
+      "Rallus semiplumbeus (Bogota Rail). Adult: medium rail, slate GRAY breast belly face and neck, BROWN upperparts with black streaks and buff feather edges, dark flanks barred white, long RED slightly downcurved bill and RED legs, short brown tail red iris.",
+      "small high Andean marsh mud patch with two sedge tufts",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/rale.de.bogota.rajo.1p.jpg"
+    ],
+    [
+      "BN05534",
+      "Lymnocryptes minimus (Jack Snipe). Adult: small compact snipe, cryptic dark brown buff and black upperparts with TWO broad GOLDEN lengthwise back stripes, DARK crown without pale central stripe, buff double eyebrow and dark eyeline, streaked buff white underparts, straight dark bill shorter than common snipe but still long, short greenish gray legs.",
+      "tiny damp marsh ground patch with two sedge tufts",
+      "https://www.oiseaux.net/photos/aurelien.audevard/images/id/becassine.sourde.auau.3p.jpg"
+    ],
+    [
+      "BN09973",
+      "Telophorus zeylonus (Bokmakierie). Adult: large sturdy bushshrike, GRAY crown head and nape, bright YELLOW eyebrow throat and underparts, broad BLACK chest necklace arcs upward to bill base, OLIVE GREEN back wings, long dark tail with YELLOW tips, strong black hooked bill dark eyes gray legs.",
+      "short shrub twig with two small leaves",
+      "https://www.oiseaux.net/photos/robert.balestra/images/id/gonolek.bacbakiri.roba.5p.jpg"
+    ],
+    [
+      "BN09940",
+      "Tarphonomus harterti (Bolivian Earthcreeper). Adult: medium brown ground bird, dark BROWN crown and back, rufous brown wings and long RUFOUS tail, pale BUFF eyebrow and throat, gray buff underparts, slender slightly downcurved dark bill, dark eyes and gray brown legs.",
+      "small dry thornforest root with two fallen leaves",
+      "https://www.oiseaux.net/photos/jean-michel.fenerole/images/id/fournier.de.bolivie.jefe.1p.jpg"
+    ],
+    [
+      "BN08102",
+      "Poospiza boliviana (Bolivian Warbling Finch). Adult: compact tanager, GRAY head with narrow pale eyebrow and dark eyeline, WHITE throat, broad RUFOUS band across breast and rufous flanks, paler white central belly, brown gray back and wings, long brown gray tail, short dark conical bill gray feet.",
+      "short high Andean scrub twig with two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/chipiu.de.bolivie.pava.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN02429",
+      "dutchName": "Bobwhite",
+      "scientificName": "Colinus virginianus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02429-primary.png",
+      "sha256": "1604c16bef0b1675b40c38d6dfd57495a60c92634bd3bd487965ef4b2d294655",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        136,
+        75,
+        1056,
+        1180
+      ],
+      "rightMarginFraction": 0.1579,
+      "topMarginFraction": 0.0598,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02429",
+      "dutchName": "Bobwhite",
+      "scientificName": "Colinus virginianus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02429-dynamic.png",
+      "sha256": "c5ee44010c2fe2b6a554585bc846aa255da9981da1f7bc710aa5815e7d47b3ad",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        42,
+        369,
+        907,
+        1285
+      ],
+      "rightMarginFraction": 0.1143,
+      "topMarginFraction": 0.2402,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06463",
+      "dutchName": "Bocagehoningzuiger",
+      "scientificName": "Nectarinia bocagii",
+      "role": "primary",
+      "file": "birdnet-v3-BN06463-primary.png",
+      "sha256": "e95332e691ca03d4445b0671178979ef6ad109454de5d7567e6de0ee955bacd1",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        77,
+        219,
+        1204,
+        1113
+      ],
+      "rightMarginFraction": 0.0399,
+      "topMarginFraction": 0.1746,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06463",
+      "dutchName": "Bocagehoningzuiger",
+      "scientificName": "Nectarinia bocagii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06463-dynamic.png",
+      "sha256": "a1e9944358e321001dc88c324102db4c3b2794bf3a7f9764f0fc21b19334f79d",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        109,
+        243,
+        986,
+        1296
+      ],
+      "rightMarginFraction": 0.0921,
+      "topMarginFraction": 0.1678,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06133",
+      "dutchName": "Bocagelangsnavelzanger",
+      "scientificName": "Motacilla bocagii",
+      "role": "primary",
+      "file": "birdnet-v3-BN06133-primary.png",
+      "sha256": "5e6fcd429d1381cfea45688dd26c10b5b203579d2c7521cf01984cff1745786c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        224,
+        197,
+        1102,
+        1142
+      ],
+      "rightMarginFraction": 0.1212,
+      "topMarginFraction": 0.1571,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06133",
+      "dutchName": "Bocagelangsnavelzanger",
+      "scientificName": "Motacilla bocagii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06133-dynamic.png",
+      "sha256": "11897a331b90a0a22a77744451a7a24b4e4b8206ec6b0b5d53e04c7d2ef95711",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        55,
+        207,
+        986,
+        1321
+      ],
+      "rightMarginFraction": 0.0921,
+      "topMarginFraction": 0.143,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07921",
+      "dutchName": "Bocagewever",
+      "scientificName": "Ploceus temporalis",
+      "role": "primary",
+      "file": "birdnet-v3-BN07921-primary.png",
+      "sha256": "ba908d4b03b2a78a83ec3be9fe9866cd5df29554b4e42a1ac5a281e880da8bab",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        107,
+        219,
+        1144,
+        1091
+      ],
+      "rightMarginFraction": 0.0877,
+      "topMarginFraction": 0.1746,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07921",
+      "dutchName": "Bocagewever",
+      "scientificName": "Ploceus temporalis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07921-dynamic.png",
+      "sha256": "5d6a65cecb527487dc579f985e1369779fe92a49ad4e2e60aee41415d5c772bf",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        37,
+        79,
+        928,
+        1494
+      ],
+      "rightMarginFraction": 0.0938,
+      "topMarginFraction": 0.0514,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04673",
+      "dutchName": "Boerenzwaluw",
+      "scientificName": "Hirundo rustica",
+      "role": "primary",
+      "file": "birdnet-v3-BN04673-primary.png",
+      "sha256": "dab3a66f7c08bb26d6a2b0bb39180f4e7c11620086e429f8bf06ae0b479ab19a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        62,
+        233,
+        1198,
+        1112
+      ],
+      "rightMarginFraction": 0.0447,
+      "topMarginFraction": 0.1858,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04673",
+      "dutchName": "Boerenzwaluw",
+      "scientificName": "Hirundo rustica",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04673-dynamic.png",
+      "sha256": "223f6245ce305aa524de1ed9a88b2afe4dd746c5e08b7099ad3c4dd7057d94e4",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        52,
+        288,
+        894,
+        1362
+      ],
+      "rightMarginFraction": 0.127,
+      "topMarginFraction": 0.1875,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08748",
+      "dutchName": "Bogotaral",
+      "scientificName": "Rallus semiplumbeus",
+      "role": "primary",
+      "file": "birdnet-v3-BN08748-primary.png",
+      "sha256": "6e4a77681aaacb8478d6c8a8258aa343d0bbcd33fb8ab6f74ff181506cd94bf6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        87,
+        263,
+        1152,
+        1118
+      ],
+      "rightMarginFraction": 0.0813,
+      "topMarginFraction": 0.2097,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08748",
+      "dutchName": "Bogotaral",
+      "scientificName": "Rallus semiplumbeus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08748-dynamic.png",
+      "sha256": "6a6b869ce1ddd8c0f4897c73ae98172c61a1dbf5c712a21ee95fb043f61d006f",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        38,
+        274,
+        1085,
+        1194
+      ],
+      "rightMarginFraction": 0.0951,
+      "topMarginFraction": 0.2088,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05534",
+      "dutchName": "Bokje",
+      "scientificName": "Lymnocryptes minimus",
+      "role": "primary",
+      "file": "birdnet-v3-BN05534-primary.png",
+      "sha256": "833313297592bceca9abdcb88c29068d9e73a5d131093922f4cb4c3164c01432",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        85,
+        263,
+        1141,
+        1049
+      ],
+      "rightMarginFraction": 0.0901,
+      "topMarginFraction": 0.2097,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05534",
+      "dutchName": "Bokje",
+      "scientificName": "Lymnocryptes minimus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05534-dynamic.png",
+      "sha256": "ec357ed684c104706d170d658081c71ce7e8cc1e97d398d10d793ab33d398aa7",
+      "width": 1103,
+      "height": 1426,
+      "alphaBoundsAt8": [
+        71,
+        349,
+        996,
+        1208
+      ],
+      "rightMarginFraction": 0.097,
+      "topMarginFraction": 0.2447,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09973",
+      "dutchName": "Bokmakierieklauwier",
+      "scientificName": "Telophorus zeylonus",
+      "role": "primary",
+      "file": "birdnet-v3-BN09973-primary.png",
+      "sha256": "fd2717e313c1c5ef1b5c02d60cf5c20080b90d017a502fdd00b43fb3de77de65",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        86,
+        163,
+        1108,
+        1066
+      ],
+      "rightMarginFraction": 0.1164,
+      "topMarginFraction": 0.13,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09973",
+      "dutchName": "Bokmakierieklauwier",
+      "scientificName": "Telophorus zeylonus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09973-dynamic.png",
+      "sha256": "a7064b2f287bae7d4d1b6041798f1f184003bbc8429b082282bb41acdb0e4cfb",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        58,
+        169,
+        962,
+        1457
+      ],
+      "rightMarginFraction": 0.0605,
+      "topMarginFraction": 0.11,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09940",
+      "dutchName": "Boliviaanse aardkruiper",
+      "scientificName": "Tarphonomus harterti",
+      "role": "primary",
+      "file": "birdnet-v3-BN09940-primary.png",
+      "sha256": "c2600b8e0e631c38b4f47ff609e6d6d697f370c4d9f704a42e91542b9a30830f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        52,
+        196,
+        1200,
+        1075
+      ],
+      "rightMarginFraction": 0.0431,
+      "topMarginFraction": 0.1563,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09940",
+      "dutchName": "Boliviaanse aardkruiper",
+      "scientificName": "Tarphonomus harterti",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09940-dynamic.png",
+      "sha256": "faeee673d184cbcaf3636c3b6454a4bb5afafb19bd60704485e8902911ae5fad",
+      "width": 1200,
+      "height": 1310,
+      "alphaBoundsAt8": [
+        68,
+        254,
+        1065,
+        1212
+      ],
+      "rightMarginFraction": 0.1125,
+      "topMarginFraction": 0.1939,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08102",
+      "dutchName": "Boliviaanse boomgors",
+      "scientificName": "Poospiza boliviana",
+      "role": "primary",
+      "file": "birdnet-v3-BN08102-primary.png",
+      "sha256": "e4fd06fd05a62ffbde53e5d6098e52e377f64e70022962ffcf0732f99d452f71",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        81,
+        199,
+        1061,
+        1045
+      ],
+      "rightMarginFraction": 0.1539,
+      "topMarginFraction": 0.1587,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08102",
+      "dutchName": "Boliviaanse boomgors",
+      "scientificName": "Poospiza boliviana",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08102-dynamic.png",
+      "sha256": "05cfc549425bb7779327b248986820a4e0f141abf9801f174883770981cc1464",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        64,
+        290,
+        923,
+        1402
+      ],
+      "rightMarginFraction": 0.0986,
+      "topMarginFraction": 0.1888,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
