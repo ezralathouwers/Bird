@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN09461",
+      "birdnetID": "BN09461",
+      "scientificName": "Spizella pallida",
+      "dutchName": "Bleke gors",
+      "englishName": "Clay-colored Sparrow",
+      "family": "Passerellidae",
+      "familyEnglish": "New World Sparrows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-486265CF",
+      "ebirdCode": "clcspa",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10215,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/michel.lamarche/images/id/bruant.des.plaines.mila.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09867",
+      "birdnetID": "BN09867",
+      "scientificName": "Tachyspiza princeps",
+      "dutchName": "Bleke havik",
+      "englishName": "New Britain Goshawk",
+      "family": "Accipitridae",
+      "familyEnglish": "Kites, Old World Vultures, Eagles, and Hawks",
+      "order": "Accipitriformes",
+      "avibaseID": "avibase-B202721E",
+      "ebirdCode": "nebgos1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/New_Britain_goshawk"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07374",
+      "birdnetID": "BN07374",
+      "scientificName": "Phaethornis anthophilus",
+      "dutchName": "Bleke heremietkolibrie",
+      "englishName": "Pale-bellied Hermit",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-0636BA02",
+      "ebirdCode": "pabher1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8045,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/stanislas.gallen/images/id/ermite.anthophile.stan.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04917",
+      "birdnetID": "BN04917",
+      "scientificName": "Indicator meliphilus",
+      "dutchName": "Bleke honingspeurder",
+      "englishName": "Pallid Honeyguide",
+      "family": "Indicatoridae",
+      "familyEnglish": "Honeyguides",
+      "order": "Piciformes",
+      "avibaseID": "avibase-5B74A911",
+      "ebirdCode": "palhon1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5422,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/indicateur.pale.lape.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00215",
+      "birdnetID": "BN00215",
+      "scientificName": "Agelaioides fringillarius",
+      "dutchName": "Bleke koevogel",
+      "englishName": "Pale Baywing",
+      "family": "Icteridae",
+      "familyEnglish": "New World Blackbirds, Troupials, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C907BF92",
+      "ebirdCode": "bawcow3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 229,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/herve.bourjea/images/carouge.de.spix.hebo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10500",
+      "birdnetID": "BN10500",
+      "scientificName": "Turdus pallidus",
+      "dutchName": "Bleke lijster",
+      "englishName": "Pale Thrush",
+      "family": "Turdidae",
+      "familyEnglish": "Thrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B6A18478",
+      "ebirdCode": "palthr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11184,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/didier.buysse/images/id/merle.pale.dibu.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08955",
+      "birdnetID": "BN08955",
+      "scientificName": "Riparia diluta",
+      "dutchName": "Bleke oeverzwaluw",
+      "englishName": "Pale Martin",
+      "family": "Hirundinidae",
+      "familyEnglish": "Swallows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-A9A9E1D1",
+      "ebirdCode": "pasmar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9683,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/hirondelle.pale.frpe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08153",
+      "birdnetID": "BN08153",
+      "scientificName": "Prinia somalica",
+      "dutchName": "Bleke prinia",
+      "englishName": "Pale Prinia",
+      "family": "Cisticolidae",
+      "familyEnglish": "Cisticolas and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-319F6754",
+      "ebirdCode": "palpri1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8911,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/prinia.pale.lape.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01649",
+      "birdnetID": "BN01649",
+      "scientificName": "Carpodacus stoliczkae",
+      "dutchName": "Bleke roodmus",
+      "englishName": "Pale Rosefinch",
+      "family": "Fringillidae",
+      "familyEnglish": "Finches, Euphonias, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-2AA95030",
+      "ebirdCode": "palros3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1910,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/roselin.pale.lape.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01662",
+      "birdnetID": "BN01662",
+      "scientificName": "Carpospiza brachydactyla",
+      "dutchName": "Bleke rotsmus",
+      "englishName": "Pale Rockfinch",
+      "family": "Passeridae",
+      "familyEnglish": "Snowfinches and Old World Sparrows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B1A5B22C",
+      "ebirdCode": "palroc1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1920,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/herve.michel/images/id/moineau.pale.hemi.4p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN09461",
+      "Spizella pallida (Clay-colored Sparrow). Breeding adult: slender gray and buff sparrow, finely brown streaked back and crown with pale central crown stripe, clean BUFF cheek patch bordered dark brown, WHITE eyebrow, plain pale lores, GRAY nape, pale unstreaked gray-white belly, buff rump, long narrow tail, short pinkish conical bill and pink legs.",
+      "short prairie shrub twig with two leaves",
+      "https://www.oiseaux.net/photos/michel.lamarche/images/id/bruant.des.plaines.mila.1p.jpg"
+    ],
+    [
+      "BN09867",
+      "Tachyspiza princeps (New Britain Goshawk). Adult: fairly large heavy-billed forest hawk, uniform SLATE GRAY upperparts and head, PALE GRAY underparts with only faint barring, long gray tail subtly barred, ORANGE iris legs and cere, powerful hooked dark-tipped bill. No rufous collar and no cream belly.",
+      "short New Britain montane forest branch with two leaves",
+      "https://en.wikipedia.org/wiki/New_Britain_goshawk"
+    ],
+    [
+      "BN07374",
+      "Phaethornis anthophilus (Pale-bellied Hermit). Adult: large hermit hummingbird, dull GREENISH bronze upperparts, pale WHITISH underparts, dark mask and PALE eyebrow, long DEC U RVED bill dark upper and reddish base below, long central tail feathers with WHITE tips, tiny dark feet. No bright rufous tones.",
+      "short dry tropical forest twig with two leaves",
+      "https://www.oiseaux.net/photos/stanislas.gallen/images/id/ermite.anthophile.stan.2p.jpg"
+    ],
+    [
+      "BN04917",
+      "Indicator meliphilus (Pallid Honeyguide). Adult: small plain olive-brown honeyguide with paler grayish head, pale gray-white belly, short chunky gray bill, brown iris, dark folded wings with olive edges, white patches along outer sides of short dark tail, gray feet. No dark facial stripe.",
+      "short African woodland branch with two leaves",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/indicateur.pale.lape.2p.jpg"
+    ],
+    [
+      "BN00215",
+      "Agelaioides fringillarius (Pale Baywing). Adult: medium-sized blackbird, largely PALE GRAY BROWN plumage, conspicuous BLACKISH facial mask and lores, CINNAMON flight feathers folded into wing, brownish long tail, dark bill and dark legs.",
+      "small caatinga ground patch with two grass tufts",
+      "https://www.oiseaux.net/photos/herve.bourjea/images/carouge.de.spix.hebo.1p.jpg"
+    ],
+    [
+      "BN10500",
+      "Turdus pallidus (Pale Thrush). Adult male: earthen BROWN upperparts and tail, ash GRAY head and face, dull buff brown flanks and upper breast, WHITE belly and undertail, subtle white tail corners, yellowish bill with darker upper ridge, pale pinkish legs.",
+      "small woodland root with two fallen leaves",
+      "https://www.oiseaux.net/photos/didier.buysse/images/id/merle.pale.dibu.1p.jpg"
+    ],
+    [
+      "BN08955",
+      "Riparia diluta (Pale Martin). Adult: small swallow, dull PALE BROWN upperparts crown and folded pointed wings, WHITE underparts, diffuse PALE BROWN breast band and cheek patch, short lightly forked brown tail, tiny dark bill and feet.",
+      "short sandy riverbank twig with two small leaves",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/hirondelle.pale.frpe.1p.jpg"
+    ],
+    [
+      "BN08153",
+      "Prinia somalica (Pale Prinia). Adult: very pale slender long-tailed warbler, PALE GRAY BROWN upperparts, WHITE underparts, whitish eyebrow, long graduated brown tail slightly cocked, slender dark bill with paler base, reddish brown iris and pink feet. No rufous flanks.",
+      "short dry thornscrub twig with two small leaves",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/prinia.pale.lape.1p.jpg"
+    ],
+    [
+      "BN01649",
+      "Carpodacus stoliczkae (Pale Rosefinch). Adult male: sandy pale brown rosefinch, bright PINK face and forehead and paler PINK breast, sandy streaked back and pale brown wings and tail, pale belly, stout gray conical bill, dark eyes gray-brown legs.",
+      "small dry high-altitude rocky patch with two grass tufts",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/roselin.pale.lape.1p.jpg"
+    ],
+    [
+      "BN01662",
+      "Carpospiza brachydactyla (Pale Rockfinch). Adult: elongated neat finch, very plain pale SANDY GRAY overall, pale whitish belly, TWO prominent WHITISH wingbars, long pale gray conical bill, dark eyes, narrow pale brown tail, pinkish legs. No bold facial markings.",
+      "small semi-arid rocky outcrop with two grass tufts",
+      "https://www.oiseaux.net/photos/herve.michel/images/id/moineau.pale.hemi.4p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN09461",
+      "dutchName": "Bleke gors",
+      "scientificName": "Spizella pallida",
+      "role": "primary",
+      "file": "birdnet-v3-BN09461-primary.png",
+      "sha256": "713e0da4dd96cf1d59a5e4f6bfaa7130d799aa64f168130ef98f820f203062cf",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        91,
+        245,
+        1116,
+        1037
+      ],
+      "rightMarginFraction": 0.11,
+      "topMarginFraction": 0.1954,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09461",
+      "dutchName": "Bleke gors",
+      "scientificName": "Spizella pallida",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09461-dynamic.png",
+      "sha256": "d97f08de0a19f0eb5e84a9f8b5e50285f392bb6811d8c4986b582a160e97bb44",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        62,
+        293,
+        958,
+        1306
+      ],
+      "rightMarginFraction": 0.0645,
+      "topMarginFraction": 0.1908,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09867",
+      "dutchName": "Bleke havik",
+      "scientificName": "Tachyspiza princeps",
+      "role": "primary",
+      "file": "birdnet-v3-BN09867-primary.png",
+      "sha256": "32192fcd9a381bea60a52c64231ef881207ae664df184df89ad60de2af666449",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        141,
+        127,
+        1030,
+        1181
+      ],
+      "rightMarginFraction": 0.1786,
+      "topMarginFraction": 0.1013,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09867",
+      "dutchName": "Bleke havik",
+      "scientificName": "Tachyspiza princeps",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09867-dynamic.png",
+      "sha256": "35d72b763ab1c60f20cd8a9c31e2bd2dd50d456e94a62038d1af27d3603489bc",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        74,
+        188,
+        895,
+        1439
+      ],
+      "rightMarginFraction": 0.126,
+      "topMarginFraction": 0.1224,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07374",
+      "dutchName": "Bleke heremietkolibrie",
+      "scientificName": "Phaethornis anthophilus",
+      "role": "primary",
+      "file": "birdnet-v3-BN07374-primary.png",
+      "sha256": "951721012e575c6514a602cae32b72d0939352ee4ae3e1168a069d50e2304d12",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        137,
+        154,
+        1169,
+        1178
+      ],
+      "rightMarginFraction": 0.0678,
+      "topMarginFraction": 0.1228,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07374",
+      "dutchName": "Bleke heremietkolibrie",
+      "scientificName": "Phaethornis anthophilus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07374-dynamic.png",
+      "sha256": "f61b170564bb0f4c9885717b4b1057eec7c7d29492e8a1d3d175974b9c0526b7",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        98,
+        216,
+        941,
+        1427
+      ],
+      "rightMarginFraction": 0.0811,
+      "topMarginFraction": 0.1406,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04917",
+      "dutchName": "Bleke honingspeurder",
+      "scientificName": "Indicator meliphilus",
+      "role": "primary",
+      "file": "birdnet-v3-BN04917-primary.png",
+      "sha256": "955049335550e2e36d1c340876e20a6d9b9d310a6a4cab7ef302e05f2eb6c02b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        177,
+        181,
+        1075,
+        1097
+      ],
+      "rightMarginFraction": 0.1427,
+      "topMarginFraction": 0.1443,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04917",
+      "dutchName": "Bleke honingspeurder",
+      "scientificName": "Indicator meliphilus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04917-dynamic.png",
+      "sha256": "4d545e8ceeb45a438063d8541419c6c8a11e680e442c1803b73c8c04de9be85f",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        96,
+        290,
+        925,
+        1348
+      ],
+      "rightMarginFraction": 0.0967,
+      "topMarginFraction": 0.1888,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00215",
+      "dutchName": "Bleke koevogel",
+      "scientificName": "Agelaioides fringillarius",
+      "role": "primary",
+      "file": "birdnet-v3-BN00215-primary.png",
+      "sha256": "6b6f5e46a3da70b2edc877810814532857e2b7eca945b2f799768f96e898f2d4",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        64,
+        192,
+        1158,
+        1098
+      ],
+      "rightMarginFraction": 0.0766,
+      "topMarginFraction": 0.1531,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00215",
+      "dutchName": "Bleke koevogel",
+      "scientificName": "Agelaioides fringillarius",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00215-dynamic.png",
+      "sha256": "42228e0f5911b34571686558941b9ce6f544ee1870653e8968ae80cdb26d729c",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        76,
+        235,
+        1071,
+        1125
+      ],
+      "rightMarginFraction": 0.1068,
+      "topMarginFraction": 0.1791,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10500",
+      "dutchName": "Bleke lijster",
+      "scientificName": "Turdus pallidus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10500-primary.png",
+      "sha256": "941e353a672271e0404086b08b32a04f1ba7a83bd93bbbcd8ae4fd7cdeb312c4",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        81,
+        170,
+        1173,
+        1092
+      ],
+      "rightMarginFraction": 0.0646,
+      "topMarginFraction": 0.1356,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10500",
+      "dutchName": "Bleke lijster",
+      "scientificName": "Turdus pallidus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10500-dynamic.png",
+      "sha256": "e0f7f7c2aebc39d10ae3dc9199b6b43b8e6a963830af9a88910195cb62141d2d",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        114,
+        244,
+        1057,
+        1175
+      ],
+      "rightMarginFraction": 0.1184,
+      "topMarginFraction": 0.186,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08955",
+      "dutchName": "Bleke oeverzwaluw",
+      "scientificName": "Riparia diluta",
+      "role": "primary",
+      "file": "birdnet-v3-BN08955-primary.png",
+      "sha256": "135b14d17b70b90fa41142d0faddc0881622e25022f8a44b4dbbc5133456630c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        87,
+        249,
+        1099,
+        1047
+      ],
+      "rightMarginFraction": 0.1236,
+      "topMarginFraction": 0.1986,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08955",
+      "dutchName": "Bleke oeverzwaluw",
+      "scientificName": "Riparia diluta",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08955-dynamic.png",
+      "sha256": "a8899305ce883eaa9f69482adfd4239b2f663d5187065b7d6ecc1eaf96399fb3",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        64,
+        311,
+        923,
+        1387
+      ],
+      "rightMarginFraction": 0.0986,
+      "topMarginFraction": 0.2025,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08153",
+      "dutchName": "Bleke prinia",
+      "scientificName": "Prinia somalica",
+      "role": "primary",
+      "file": "birdnet-v3-BN08153-primary.png",
+      "sha256": "9da6471ff83b9a0861e751cb3c360d659d993450be14013e7a933caa5bf65d2d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        21,
+        275,
+        1199,
+        1025
+      ],
+      "rightMarginFraction": 0.0439,
+      "topMarginFraction": 0.2193,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08153",
+      "dutchName": "Bleke prinia",
+      "scientificName": "Prinia somalica",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08153-dynamic.png",
+      "sha256": "6ec47b8ccf5fe55434cfe801b97ac4e77008cf8341d4ffa530efd3fdcd694739",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        30,
+        392,
+        967,
+        1363
+      ],
+      "rightMarginFraction": 0.0557,
+      "topMarginFraction": 0.2552,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01649",
+      "dutchName": "Bleke roodmus",
+      "scientificName": "Carpodacus stoliczkae",
+      "role": "primary",
+      "file": "birdnet-v3-BN01649-primary.png",
+      "sha256": "596ed49193a6cfffe824665a08b1e8d2392fa9301e036fb85367efed7b61d367",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        89,
+        195,
+        1056,
+        1111
+      ],
+      "rightMarginFraction": 0.1579,
+      "topMarginFraction": 0.1555,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01649",
+      "dutchName": "Bleke roodmus",
+      "scientificName": "Carpodacus stoliczkae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01649-dynamic.png",
+      "sha256": "93521e6957d8c99c57ebc94bf3d4270833f72a9547c287bd9caa64782e5eed0a",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        75,
+        358,
+        961,
+        1297
+      ],
+      "rightMarginFraction": 0.0615,
+      "topMarginFraction": 0.2331,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01662",
+      "dutchName": "Bleke rotsmus",
+      "scientificName": "Carpospiza brachydactyla",
+      "role": "primary",
+      "file": "birdnet-v3-BN01662-primary.png",
+      "sha256": "6801a8d01b1bfcd711635467a2c21e4ee775c3e95dcb9017a04d3b3b61f1bc8b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        99,
+        279,
+        1083,
+        1104
+      ],
+      "rightMarginFraction": 0.1364,
+      "topMarginFraction": 0.2225,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01662",
+      "dutchName": "Bleke rotsmus",
+      "scientificName": "Carpospiza brachydactyla",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01662-dynamic.png",
+      "sha256": "b298c1e1359ba6306e52032645c910c629ff7d681b8619065fc093489311be8b",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        30,
+        379,
+        918,
+        1396
+      ],
+      "rightMarginFraction": 0.1035,
+      "topMarginFraction": 0.2467,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
