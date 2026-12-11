@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN09860",
+      "birdnetID": "BN09860",
+      "scientificName": "Tachyspiza imitator",
+      "dutchName": "Bonte sperwer",
+      "englishName": "Imitator Goshawk",
+      "family": "Accipitridae",
+      "familyEnglish": "Kites, Old World Vultures, Eagles, and Hawks",
+      "order": "Accipitriformes",
+      "avibaseID": "avibase-466CC533",
+      "ebirdCode": "imispa1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://upload.wikimedia.org/wikipedia/commons/e/e8/Accipiter_imitator.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06787",
+      "birdnetID": "BN06787",
+      "scientificName": "Onychoprion fuscatus",
+      "dutchName": "Bonte stern",
+      "englishName": "Sooty Tern",
+      "family": "Laridae",
+      "familyEnglish": "Skimmers, Noddies, Terns, and Gulls",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-3E7F825D",
+      "ebirdCode": "sooter1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7454,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/loic.epelboin/images/id/sterne.fuligineuse.loep.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02654",
+      "birdnetID": "BN02654",
+      "scientificName": "Corvus typicus",
+      "dutchName": "Bonte sulawesikraai",
+      "englishName": "Piping Crow",
+      "family": "Corvidae",
+      "familyEnglish": "Crows, Jays, and Magpies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-927A64D1",
+      "ebirdCode": "pipcro1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2932,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/peter.ericsson/images/id/corneille.des.celebes.peer.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06765",
+      "birdnetID": "BN06765",
+      "scientificName": "Oenanthe pleschanka",
+      "dutchName": "Bonte tapuit",
+      "englishName": "Pied Wheatear",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-2FB34D83",
+      "ebirdCode": "piewhe1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7413,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/aurelien.audevard/images/id/traquet.pie.auau.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02849",
+      "birdnetID": "BN02849",
+      "scientificName": "Crypturellus variegatus",
+      "dutchName": "Bonte tinamoe",
+      "englishName": "Variegated Tinamou",
+      "family": "Tinamidae",
+      "familyEnglish": "Tinamous",
+      "order": "Tinamiformes",
+      "avibaseID": "avibase-F8BBC7A7",
+      "ebirdCode": "vartin1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3138,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/sylvain.uriot/images/id/tinamou.varie.syur.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03525",
+      "birdnetID": "BN03525",
+      "scientificName": "Empidonomus varius",
+      "dutchName": "Bonte tiran",
+      "englishName": "Variegated Flycatcher",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-BD902263",
+      "ebirdCode": "varfly",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3907,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/tyran.tachete.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05044",
+      "birdnetID": "BN05044",
+      "scientificName": "Lalage nigra",
+      "dutchName": "Bonte triller",
+      "englishName": "Pied Triller",
+      "family": "Campephagidae",
+      "familyEnglish": "Cuckooshrikes",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-84B32303",
+      "ebirdCode": "pietri1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5580,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/nick.smith/images/id/echenilleur.terat.nism.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10549",
+      "birdnetID": "BN10549",
+      "scientificName": "Turnix varius",
+      "dutchName": "Bonte vechtkwartel",
+      "englishName": "Painted Buttonquail",
+      "family": "Turnicidae",
+      "familyEnglish": "Buttonquail",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-53E15B4C",
+      "ebirdCode": "paibut",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11220,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/turnix.bariole.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03885",
+      "birdnetID": "BN03885",
+      "scientificName": "Fluvicola pica",
+      "dutchName": "Bonte watertiran",
+      "englishName": "Pied Water Tyrant",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-131BC7FC",
+      "ebirdCode": "piwtyr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4294,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/maxime.dechelle/images/id/moucherolle.pie.maxd.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03849",
+      "birdnetID": "BN03849",
+      "scientificName": "Ficedula bonthaina",
+      "dutchName": "Bonthainvliegenvanger",
+      "englishName": "Lompobattang Flycatcher",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-42C56290",
+      "ebirdCode": "lomfly1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4257,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/gobemouche.du.lompobattang.rajo.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN09860",
+      "Tachyspiza imitator (Imitator Goshawk). Adult: slim medium forest sparrowhawk BLACKISH head hood throat upper chest back folded wings and long tail, clean WHITE belly and undertail, dark RED BROWN iris, yellow cere yellow orange long legs, gray black hooked bill. Smaller slimmer than Pied Goshawk, dark throat.",
+      "short Solomon Islands rainforest branch with two small leaves",
+      "https://upload.wikimedia.org/wikipedia/commons/e/e8/Accipiter_imitator.jpg"
+    ],
+    [
+      "BN06787",
+      "Onychoprion fuscatus (Sooty Tern). Adult breeding: sleek long-winged tern with JET BLACK crown back folded wings and long deeply forked tail, crisp WHITE forehead cheek neck and underparts, black stripe through eye reaching bill, thin black bill black short legs webbed feet dark eye, narrow WHITE outer tail edges.",
+      "small sandy tropical island patch with one low beach plant",
+      "https://www.oiseaux.net/photos/loic.epelboin/images/id/sterne.fuligineuse.loep.2p.jpg"
+    ],
+    [
+      "BN02654",
+      "Corvus typicus (Piping Crow). Adult: medium crow with BLACK crown face throat bib folded wings back and long tail, WHITE nape broad hindneck collar breast belly and rump, heavy BLACK bill black feet dark brown eyes.",
+      "short Sulawesi montane forest branch with two leaves",
+      "https://www.oiseaux.net/photos/peter.ericsson/images/id/corneille.des.celebes.peer.1p.jpg"
+    ],
+    [
+      "BN06765",
+      "Oenanthe pleschanka (Pied Wheatear). Adult breeding MALE black-throated form: WHITE crown nape belly rump and tail base, BLACK face throat breast back folded wings and broad terminal tail band, short black bill and black legs dark eye, slim upright wheatear proportions.",
+      "small semi-desert rock with one short grass tuft",
+      "https://www.oiseaux.net/photos/aurelien.audevard/images/id/traquet.pie.auau.3p.jpg"
+    ],
+    [
+      "BN02849",
+      "Crypturellus variegatus (Variegated Tinamou). Adult: compact plump ground tinamou tiny concealed tail, slate GRAY crown face, rich RUFOUS ORANGE neck breast, BLACKISH back and folded wings extensively barred BUFF, gray brown belly, medium gray curved bill pale base gray pink legs dark eye.",
+      "small tropical forest leaf litter patch with two fallen leaves",
+      "https://www.oiseaux.net/photos/sylvain.uriot/images/id/tinamou.varie.syur.1p.jpg"
+    ],
+    [
+      "BN03525",
+      "Empidonomus varius (Variegated Flycatcher). Adult: medium flycatcher BROWN crown with concealed yellow center, bold broad WHITE eyebrow and moustache framing dark face mask, WHITE underparts densely streaked BROWN, brown back folded wings with bold BUFF white edges and bars, CINNAMON rump and long cinnamon-edged tail, dark bill gray feet dark eye.",
+      "short exposed woodland branch with two small leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/tyran.tachete.rajo.1p.jpg"
+    ],
+    [
+      "BN05044",
+      "Lalage nigra (Pied Triller). Adult MALE: slim thrush-shaped bird BLACK crown face back folded wings and tail, crisp WHITE eyebrow throat belly rump and large white wing panels, black bill slightly hooked black gray feet dark eyes.",
+      "short tropical forest edge twig with two small leaves",
+      "https://www.oiseaux.net/photos/nick.smith/images/id/echenilleur.terat.nism.1p.jpg"
+    ],
+    [
+      "BN10549",
+      "Turnix varius (Painted Buttonquail). Adult FEMALE: compact plump short-tailed buttonquail, finely mottled BLACK BROWN WHITE crown and gray face, bright RED iris, broad CHESTNUT shoulder mantle patches, complex buff black white spotting and streaking on folded wings chest flanks, pale gray cream belly, pale gray bill pink gray feet with THREE FORWARD TOES and NO HIND TOE.",
+      "tiny dry eucalyptus woodland leaf litter patch with two small leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/turnix.bariole.pava.1p.jpg"
+    ],
+    [
+      "BN03885",
+      "Fluvicola pica (Pied Water Tyrant). Adult MALE: small flycatcher WHITE forehead face throat breast belly and rump, BLACK hindcrown nape upper back folded wings and tail, bold WHITE V along mantle and white wing edging, slim BLACK bill black legs dark eye.",
+      "short marsh twig with two sedge stems",
+      "https://www.oiseaux.net/photos/maxime.dechelle/images/id/moucherolle.pie.maxd.1p.jpg"
+    ],
+    [
+      "BN03849",
+      "Ficedula bonthaina (Lompobattang Flycatcher). Adult: tiny BROWN flycatcher, brown crown face back folded wings, vivid ORANGE patch between bill and eye and clean orange throat chest, WHITE belly, CHESTNUT tail, small dark gray bill pink gray feet dark eye.",
+      "short southwest Sulawesi montane forest twig with two small leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/gobemouche.du.lompobattang.rajo.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN09860",
+      "dutchName": "Bonte sperwer",
+      "scientificName": "Tachyspiza imitator",
+      "role": "primary",
+      "file": "birdnet-v3-BN09860-primary.png",
+      "sha256": "c776debe86c998ea17cb17cf09bc75a97e77b7daf743c502498d889fa8af7e8a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        137,
+        112,
+        1066,
+        1169
+      ],
+      "rightMarginFraction": 0.1499,
+      "topMarginFraction": 0.0893,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09860",
+      "dutchName": "Bonte sperwer",
+      "scientificName": "Tachyspiza imitator",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09860-dynamic.png",
+      "sha256": "0fbf471888291313c095e07e81336fbb865dbf01ae35aa9bf687957298e0e7da",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        106,
+        196,
+        956,
+        1503
+      ],
+      "rightMarginFraction": 0.0664,
+      "topMarginFraction": 0.1276,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06787",
+      "dutchName": "Bonte stern",
+      "scientificName": "Onychoprion fuscatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN06787-primary.png",
+      "sha256": "aaaab34d5b5702d6ef5a4e85ed2e289539d325318ac8587bd311c14d2438362a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        40,
+        368,
+        1205,
+        968
+      ],
+      "rightMarginFraction": 0.0391,
+      "topMarginFraction": 0.2935,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06787",
+      "dutchName": "Bonte stern",
+      "scientificName": "Onychoprion fuscatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06787-dynamic.png",
+      "sha256": "04f5926eb879ac73b140ead47cfe9ddad449f9b82eb1965f170b4ed4968b56dd",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        32,
+        554,
+        987,
+        1228
+      ],
+      "rightMarginFraction": 0.0361,
+      "topMarginFraction": 0.3607,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02654",
+      "dutchName": "Bonte sulawesikraai",
+      "scientificName": "Corvus typicus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02654-primary.png",
+      "sha256": "9b45990a4e9a2a3877ee67a2243d258cd34cbae263faecb9ec35cca221de757d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        77,
+        163,
+        1177,
+        1114
+      ],
+      "rightMarginFraction": 0.0614,
+      "topMarginFraction": 0.13,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02654",
+      "dutchName": "Bonte sulawesikraai",
+      "scientificName": "Corvus typicus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02654-dynamic.png",
+      "sha256": "1aae3f52c4d12c86bdd8e28b9b005f5017458f6d5d919646377000c8be8ba892",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        52,
+        290,
+        924,
+        1387
+      ],
+      "rightMarginFraction": 0.0977,
+      "topMarginFraction": 0.1888,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06765",
+      "dutchName": "Bonte tapuit",
+      "scientificName": "Oenanthe pleschanka",
+      "role": "primary",
+      "file": "birdnet-v3-BN06765-primary.png",
+      "sha256": "941904899a105a09f028129522c1bac95b0dc73a35e2c09c9e88d0a852d30b3d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        133,
+        161,
+        1104,
+        1083
+      ],
+      "rightMarginFraction": 0.1196,
+      "topMarginFraction": 0.1284,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06765",
+      "dutchName": "Bonte tapuit",
+      "scientificName": "Oenanthe pleschanka",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06765-dynamic.png",
+      "sha256": "cf77619e5e0a748d53a84e72a0c42cce0f3a20970a0b5d06bc4f8a09733cf67c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        79,
+        329,
+        908,
+        1302
+      ],
+      "rightMarginFraction": 0.1133,
+      "topMarginFraction": 0.2142,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02849",
+      "dutchName": "Bonte tinamoe",
+      "scientificName": "Crypturellus variegatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02849-primary.png",
+      "sha256": "c31f984df1f46a0612c91e6c6f3e0c26779d243e1ee05e33ad756ac1fda55e27",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        134,
+        106,
+        1139,
+        1181
+      ],
+      "rightMarginFraction": 0.0917,
+      "topMarginFraction": 0.0845,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02849",
+      "dutchName": "Bonte tinamoe",
+      "scientificName": "Crypturellus variegatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02849-dynamic.png",
+      "sha256": "03d6bfb235a435e98964eb4a047b8d9f279102aa843aaca04b2977c49de28b42",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        151,
+        296,
+        926,
+        1176
+      ],
+      "rightMarginFraction": 0.1473,
+      "topMarginFraction": 0.2044,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03525",
+      "dutchName": "Bonte tiran",
+      "scientificName": "Empidonomus varius",
+      "role": "primary",
+      "file": "birdnet-v3-BN03525-primary.png",
+      "sha256": "722b372ede61f99c319b2784c7c960da1eb875768a95316af27ce95fe19d3c78",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        88,
+        133,
+        1158,
+        1136
+      ],
+      "rightMarginFraction": 0.0766,
+      "topMarginFraction": 0.1061,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03525",
+      "dutchName": "Bonte tiran",
+      "scientificName": "Empidonomus varius",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03525-dynamic.png",
+      "sha256": "59e1652588123684884b4fece8d7d3cd6bad53cb451e8f58a873f36ce7d87be4",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        78,
+        149,
+        1071,
+        1232
+      ],
+      "rightMarginFraction": 0.1068,
+      "topMarginFraction": 0.1136,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05044",
+      "dutchName": "Bonte triller",
+      "scientificName": "Lalage nigra",
+      "role": "primary",
+      "file": "birdnet-v3-BN05044-primary.png",
+      "sha256": "876ac5f8f0736255c49d635407f33214b7f543b3fd68a3bd406795a2797b54f8",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        124,
+        244,
+        1134,
+        1073
+      ],
+      "rightMarginFraction": 0.0957,
+      "topMarginFraction": 0.1946,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05044",
+      "dutchName": "Bonte triller",
+      "scientificName": "Lalage nigra",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05044-dynamic.png",
+      "sha256": "6f3add627b62f2b55e18342718ae30402c2b6855e88e52c0a41365f5cc16e1fa",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        66,
+        268,
+        954,
+        1318
+      ],
+      "rightMarginFraction": 0.0684,
+      "topMarginFraction": 0.1745,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10549",
+      "dutchName": "Bonte vechtkwartel",
+      "scientificName": "Turnix varius",
+      "role": "primary",
+      "file": "birdnet-v3-BN10549-primary.png",
+      "sha256": "3c53304320908475d2041f937949be62bde76da23eaddb5e9ba83edc2ba94392",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        113,
+        123,
+        1131,
+        1159
+      ],
+      "rightMarginFraction": 0.0981,
+      "topMarginFraction": 0.0981,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10549",
+      "dutchName": "Bonte vechtkwartel",
+      "scientificName": "Turnix varius",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10549-dynamic.png",
+      "sha256": "86c8d318cef6fae1ef1d00b1028e09531bb569a193872a1eeba2e1cbc06d8c22",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        58,
+        87,
+        1108,
+        1218
+      ],
+      "rightMarginFraction": 0.0759,
+      "topMarginFraction": 0.0663,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03885",
+      "dutchName": "Bonte watertiran",
+      "scientificName": "Fluvicola pica",
+      "role": "primary",
+      "file": "birdnet-v3-BN03885-primary.png",
+      "sha256": "dffa504d9b8a8484079fb2393a49013869d79a6755af046c91020f376d700540",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        72,
+        211,
+        1142,
+        1086
+      ],
+      "rightMarginFraction": 0.0893,
+      "topMarginFraction": 0.1683,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03885",
+      "dutchName": "Bonte watertiran",
+      "scientificName": "Fluvicola pica",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03885-dynamic.png",
+      "sha256": "32a439e7c587f510c292e1a7e35526c427fc616dde3a2a12874908a2aa6c0dcc",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        75,
+        338,
+        908,
+        1429
+      ],
+      "rightMarginFraction": 0.1133,
+      "topMarginFraction": 0.2201,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03849",
+      "dutchName": "Bonthainvliegenvanger",
+      "scientificName": "Ficedula bonthaina",
+      "role": "primary",
+      "file": "birdnet-v3-BN03849-primary.png",
+      "sha256": "28bf61ac63e743e8317fe5c8338f18064d3a9b472b79ac1020bb5780c1c6eca2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        107,
+        205,
+        1098,
+        1050
+      ],
+      "rightMarginFraction": 0.1244,
+      "topMarginFraction": 0.1635,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03849",
+      "dutchName": "Bonthainvliegenvanger",
+      "scientificName": "Ficedula bonthaina",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03849-dynamic.png",
+      "sha256": "d69e40a5d230bb5642958aea34159d959eb2e58e08580bf3871f431f38013211",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        113,
+        317,
+        1058,
+        1239
+      ],
+      "rightMarginFraction": 0.1176,
+      "topMarginFraction": 0.2416,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
