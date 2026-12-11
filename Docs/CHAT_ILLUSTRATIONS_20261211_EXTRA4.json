@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN09380",
+      "birdnetID": "BN09380",
+      "scientificName": "Spatula discors",
+      "dutchName": "Blauwvleugeltaling",
+      "englishName": "Blue-winged Teal",
+      "family": "Anatidae",
+      "familyEnglish": "Ducks, Swans, and Geese",
+      "order": "Anseriformes",
+      "avibaseID": "avibase-90E2543E",
+      "ebirdCode": "buwtea",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10137,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/aurelien.audevard/images/id/sarcelle.a.ailes.bleues.auau.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06829",
+      "birdnetID": "BN06829",
+      "scientificName": "Oriolus brachyrynchus",
+      "dutchName": "Blauwvleugelwielewaal",
+      "englishName": "Western Oriole",
+      "family": "Oriolidae",
+      "familyEnglish": "Old World Orioles",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-418C7CCB",
+      "ebirdCode": "wbhori1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7509,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/loriot.a.tete.noire.pava.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10687",
+      "birdnetID": "BN10687",
+      "scientificName": "Vermivora cyanoptera",
+      "dutchName": "Blauwvleugelzanger",
+      "englishName": "Blue-winged Warbler",
+      "family": "Parulidae",
+      "familyEnglish": "New World Warblers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B617FE7D",
+      "ebirdCode": "buwwar",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11341,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/hans.spiecker/images/id/paruline.a.ailes.bleues.hasp.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09686",
+      "birdnetID": "BN09686",
+      "scientificName": "Sula nebouxii",
+      "dutchName": "Blauwvoetgent",
+      "englishName": "Blue-footed Booby",
+      "family": "Sulidae",
+      "familyEnglish": "Boobies and Gannets",
+      "order": "Suliformes",
+      "avibaseID": "avibase-649F85B5",
+      "ebirdCode": "bfoboo",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10433,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/gerard.vigo/images/id/fou.a.pieds.bleus.gevi.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00341",
+      "birdnetID": "BN00341",
+      "scientificName": "Amazona aestiva",
+      "dutchName": "Blauwvoorhoofdamazone",
+      "englishName": "Turquoise-fronted Amazon",
+      "family": "Psittacidae",
+      "familyEnglish": "African and New World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-4B268FD2",
+      "ebirdCode": "bufpar",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 390,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/gerard.vigo/images/id/amazone.a.front.bleu.gevi.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04511",
+      "birdnetID": "BN04511",
+      "scientificName": "Heliodoxa leadbeateri",
+      "dutchName": "Blauwvoorhoofdbriljantkolibrie",
+      "englishName": "Violet-fronted Brilliant",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-1368181F",
+      "ebirdCode": "vifbri1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4971,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/marc.fasol/images/id/brillant.a.front.violet.mafa.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02123",
+      "birdnetID": "BN02123",
+      "scientificName": "Cinclidium frontale",
+      "dutchName": "Blauwvoorhoofdcallene",
+      "englishName": "Blue-fronted Robin",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-858C33DD",
+      "ebirdCode": "blfrob1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2418,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/langur.eco.travels/images/id/notodele.a.front.bleu.laec.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03282",
+      "birdnetID": "BN03282",
+      "scientificName": "Doryfera johannae",
+      "dutchName": "Blauwvoorhoofdlancetkolibrie",
+      "englishName": "Blue-fronted Lancebill",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-60EFC383",
+      "ebirdCode": "blflan1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3619,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/thierry.becret/images/id/porte-lance.de.jeanne.thbe.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06444",
+      "birdnetID": "BN06444",
+      "scientificName": "Nannopsittacus gulielmitertii",
+      "dutchName": "Blauwvoorhoofdvijgpapegaai",
+      "englishName": "Blue-fronted Fig Parrot",
+      "family": "Psittaculidae",
+      "familyEnglish": "Old World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-1422A495",
+      "ebirdCode": "orbfip2",
+      "aliases": [
+        "Cyclopsitta gulielmitertii"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/arnaud.delberghe/images/psittacule.a.poitrine.orange.adel.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00352",
+      "birdnetID": "BN00352",
+      "scientificName": "Amazona dufresniana",
+      "dutchName": "Blauwwangamazone",
+      "englishName": "Blue-cheeked Amazon",
+      "family": "Psittacidae",
+      "familyEnglish": "African and New World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-7B534E0C",
+      "ebirdCode": "blcpar2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 401,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/maxime.dechelle/images/id/amazone.de.dufresne.maxd.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN09380",
+      "Spatula discors (Blue-winged Teal). Adult breeding MALE: small duck, slate gray head with BOLD WHITE CRESCENT in front of eye, brown black-dotted flanks, dark scalloped back, chalk BLUE upperwing patch subtly visible on folded wings with green speculum, black bill yellowish webbed feet.",
+      "tiny marsh mud bank vignette with two small reeds",
+      "https://www.oiseaux.net/photos/aurelien.audevard/images/id/sarcelle.a.ailes.bleues.auau.1p.jpg"
+    ],
+    [
+      "BN06829",
+      "Oriolus brachyrynchus (Western Oriole). Adult: YELLOW body, BLACK hood head and throat, RED bill and red iris, olive-black wings with small WHITE leading edge patch, olive GREEN central tail contrasting yellow sides, gray feet.",
+      "short West African rainforest branch with two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/loriot.a.tete.noire.pava.2p.jpg"
+    ],
+    [
+      "BN10687",
+      "Vermivora cyanoptera (Blue-winged Warbler). Adult MALE: bright YELLOW head and underparts, thin BLACK eyeline, OLIVE back, BLUE-GRAY wings with two WHITISH wingbars, gray-blue tail, sharply pointed BLACK bill black feet.",
+      "short scrubby woodland twig with two leaves",
+      "https://www.oiseaux.net/photos/hans.spiecker/images/id/paruline.a.ailes.bleues.hasp.3p.jpg"
+    ],
+    [
+      "BN09686",
+      "Sula nebouxii (Blue-footed Booby). Adult: large booby with streaky BROWN-and-WHITE head and neck, BROWN back and folded wings, WHITE belly, pale gray pointed dagger bill, pale yellow eyes, conspicuous vivid BLUE webbed feet, white at tail base and tip.",
+      "small naturally bounded rocky coastal perch vignette",
+      "https://www.oiseaux.net/photos/gerard.vigo/images/id/fou.a.pieds.bleus.gevi.1p.jpg"
+    ],
+    [
+      "BN00341",
+      "Amazona aestiva (Turquoise-fronted Amazon). Adult nominate: large GREEN amazon, TURQUOISE BLUE forehead, YELLOW crown and around eye, small RED shoulder edging, dark green wings with blue tips, short green tail, dark hooked bill orange iris gray feet.",
+      "short South American woodland branch with two leaves",
+      "https://www.oiseaux.net/photos/gerard.vigo/images/id/amazone.a.front.bleu.gevi.1p.jpg"
+    ],
+    [
+      "BN04511",
+      "Heliodoxa leadbeateri (Violet-fronted Brilliant). Adult MALE: chunky emerald GREEN brilliant hummingbird, VIOLET-BLUE forehead, iridescent green throat and belly, dark folded wings and dark blue-green tail, straight stout BLACK bill small dark feet.",
+      "short cloud forest twig with two small tubular flowers",
+      "https://www.oiseaux.net/photos/marc.fasol/images/id/brillant.a.front.violet.mafa.1p.jpg"
+    ],
+    [
+      "BN02123",
+      "Cinclidium frontale (Blue-fronted Robin). Adult MALE: large ground robin, dark BLUE all over, shining SAPPHIRE BLUE forehead, long broad dark BLUE tail with NO WHITE patches, black slender bill and legs.",
+      "small shady mountain forest root with two fallen leaves",
+      "https://www.oiseaux.net/photos/langur.eco.travels/images/id/notodele.a.front.bleu.laec.1p.jpg"
+    ],
+    [
+      "BN03282",
+      "Doryfera johannae (Blue-fronted Lancebill). Adult MALE: chunky hummingbird, very LONG mostly STRAIGHT thin black lance bill, BLUE-PURPLE forecrown, dark metallic green back, BLACK throat breast and underparts, dark wings blue tail tiny feet.",
+      "short cloud forest streamside twig with two flowers",
+      "https://www.oiseaux.net/photos/thierry.becret/images/id/porte-lance.de.jeanne.thbe.2p.jpg"
+    ],
+    [
+      "BN06444",
+      "Nannopsittacus gulielmitertii (Blue-fronted Fig Parrot). Adult MALE: tiny short-tailed GREEN fig parrot, BLACKISH BLUE forecrown and cheek patch, pale yellow fine line outlining cheek and bill, ORANGE breast, DARK BLUE folded wing detail, dark gray hooked bill gray zygodactyl feet. No red forehead.",
+      "short New Guinea fig twig with two leaves and one small fig",
+      "https://www.oiseaux.net/photos/arnaud.delberghe/images/psittacule.a.poitrine.orange.adel.1p.jpg"
+    ],
+    [
+      "BN00352",
+      "Amazona dufresniana (Blue-cheeked Amazon). Adult: GREEN amazon, burnt ORANGE forehead, yellowish crown, conspicuous BLUE cheeks, green body and short tail, dark bill orange iris pale eyering gray feet.",
+      "short Guianan rainforest branch with two leaves",
+      "https://www.oiseaux.net/photos/maxime.dechelle/images/id/amazone.de.dufresne.maxd.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN09380",
+      "dutchName": "Blauwvleugeltaling",
+      "scientificName": "Spatula discors",
+      "role": "primary",
+      "file": "birdnet-v3-BN09380-primary.png",
+      "sha256": "f0856667a8301c99dce5a5b4c7bd55fe31518fa3622ce4f1f39fbd4097773947",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        66,
+        202,
+        1169,
+        1088
+      ],
+      "rightMarginFraction": 0.0678,
+      "topMarginFraction": 0.1611,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09380",
+      "dutchName": "Blauwvleugeltaling",
+      "scientificName": "Spatula discors",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09380-dynamic.png",
+      "sha256": "2d335606aecd4d13acf7c838481d1d574323a3e50fca9ad23c57150871e13208",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        63,
+        221,
+        1093,
+        1196
+      ],
+      "rightMarginFraction": 0.0884,
+      "topMarginFraction": 0.1684,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06829",
+      "dutchName": "Blauwvleugelwielewaal",
+      "scientificName": "Oriolus brachyrynchus",
+      "role": "primary",
+      "file": "birdnet-v3-BN06829-primary.png",
+      "sha256": "ed09a5cebad8ee1ca53124d42265343a505e65800af0e52131117efe341b0261",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        93,
+        224,
+        1123,
+        1053
+      ],
+      "rightMarginFraction": 0.1045,
+      "topMarginFraction": 0.1786,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06829",
+      "dutchName": "Blauwvleugelwielewaal",
+      "scientificName": "Oriolus brachyrynchus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06829-dynamic.png",
+      "sha256": "555f55d2635ffcd12a367e6aece42176c7d1b18c6fa6bd20e36a0e38bd9d58e7",
+      "width": 1062,
+      "height": 1480,
+      "alphaBoundsAt8": [
+        108,
+        249,
+        943,
+        1310
+      ],
+      "rightMarginFraction": 0.1121,
+      "topMarginFraction": 0.1682,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10687",
+      "dutchName": "Blauwvleugelzanger",
+      "scientificName": "Vermivora cyanoptera",
+      "role": "primary",
+      "file": "birdnet-v3-BN10687-primary.png",
+      "sha256": "6aec062a81a65457195289c90311626ed7e1a676f7fea0af1b927f10eef3eb22",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        129,
+        260,
+        1143,
+        1018
+      ],
+      "rightMarginFraction": 0.0885,
+      "topMarginFraction": 0.2073,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10687",
+      "dutchName": "Blauwvleugelzanger",
+      "scientificName": "Vermivora cyanoptera",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10687-dynamic.png",
+      "sha256": "4a4b4da491ce975888e2871c3ab9f119cbf8975e829f8527bd77688eb95f2d36",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        134,
+        225,
+        1032,
+        1197
+      ],
+      "rightMarginFraction": 0.1393,
+      "topMarginFraction": 0.1715,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09686",
+      "dutchName": "Blauwvoetgent",
+      "scientificName": "Sula nebouxii",
+      "role": "primary",
+      "file": "birdnet-v3-BN09686-primary.png",
+      "sha256": "bfe9f42b03c4edff313e2b6b7aae8c66e05e003c9b331edcea964f33995eaf52",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        55,
+        137,
+        1154,
+        1144
+      ],
+      "rightMarginFraction": 0.0797,
+      "topMarginFraction": 0.1093,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09686",
+      "dutchName": "Blauwvoetgent",
+      "scientificName": "Sula nebouxii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09686-dynamic.png",
+      "sha256": "0d3114604d724ad796f5b736ee951966da46f47499dfc83bcb8d5a8018f72515",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        59,
+        143,
+        978,
+        1363
+      ],
+      "rightMarginFraction": 0.0994,
+      "topMarginFraction": 0.0988,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00341",
+      "dutchName": "Blauwvoorhoofdamazone",
+      "scientificName": "Amazona aestiva",
+      "role": "primary",
+      "file": "birdnet-v3-BN00341-primary.png",
+      "sha256": "10a5ed2d7547500c62f96ca39921772685e82970c70cdd1dc812810783d0fc1b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        122,
+        103,
+        1095,
+        1128
+      ],
+      "rightMarginFraction": 0.1268,
+      "topMarginFraction": 0.0821,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00341",
+      "dutchName": "Blauwvoorhoofdamazone",
+      "scientificName": "Amazona aestiva",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00341-dynamic.png",
+      "sha256": "51d36984343f0dfb7d9f0aa371f820cb6d25368677a023150978b5e25974ff8b",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        104,
+        313,
+        936,
+        1382
+      ],
+      "rightMarginFraction": 0.0859,
+      "topMarginFraction": 0.2038,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04511",
+      "dutchName": "Blauwvoorhoofdbriljantkolibrie",
+      "scientificName": "Heliodoxa leadbeateri",
+      "role": "primary",
+      "file": "birdnet-v3-BN04511-primary.png",
+      "sha256": "1c32a8d7bb53f5c365062f370afcd48380669feea7d771a3b7c4c00b9e98c4ab",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        142,
+        220,
+        1150,
+        1141
+      ],
+      "rightMarginFraction": 0.0829,
+      "topMarginFraction": 0.1754,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04511",
+      "dutchName": "Blauwvoorhoofdbriljantkolibrie",
+      "scientificName": "Heliodoxa leadbeateri",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04511-dynamic.png",
+      "sha256": "69b556d553aac361e413bee05ec182db18dc76dc9cf4e559181014f2bbc475aa",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        52,
+        305,
+        940,
+        1406
+      ],
+      "rightMarginFraction": 0.082,
+      "topMarginFraction": 0.1986,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02123",
+      "dutchName": "Blauwvoorhoofdcallene",
+      "scientificName": "Cinclidium frontale",
+      "role": "primary",
+      "file": "birdnet-v3-BN02123-primary.png",
+      "sha256": "cf852a9afc18e41d2b51d021c23cc315a0ece7ad07a15a31ea78dece6db7ace0",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        79,
+        145,
+        1175,
+        1137
+      ],
+      "rightMarginFraction": 0.063,
+      "topMarginFraction": 0.1156,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02123",
+      "dutchName": "Blauwvoorhoofdcallene",
+      "scientificName": "Cinclidium frontale",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02123-dynamic.png",
+      "sha256": "bf7208dc34276c722d364aceae00357b46c881922e177a64857359677431a5f1",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        49,
+        201,
+        1023,
+        1391
+      ],
+      "rightMarginFraction": 0.058,
+      "topMarginFraction": 0.1388,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03282",
+      "dutchName": "Blauwvoorhoofdlancetkolibrie",
+      "scientificName": "Doryfera johannae",
+      "role": "primary",
+      "file": "birdnet-v3-BN03282-primary.png",
+      "sha256": "b32a232692d677e4d118a6215f03ed2398af12498723ed8248cfa0bac7d23411",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        75,
+        301,
+        1207,
+        1055
+      ],
+      "rightMarginFraction": 0.0375,
+      "topMarginFraction": 0.24,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03282",
+      "dutchName": "Blauwvoorhoofdlancetkolibrie",
+      "scientificName": "Doryfera johannae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03282-dynamic.png",
+      "sha256": "52e438fd9b66d692b3807d149cafb9c774c00648700084602d74a90455ff4bcb",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        41,
+        399,
+        973,
+        1439
+      ],
+      "rightMarginFraction": 0.0498,
+      "topMarginFraction": 0.2598,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06444",
+      "dutchName": "Blauwvoorhoofdvijgpapegaai",
+      "scientificName": "Nannopsittacus gulielmitertii",
+      "role": "primary",
+      "file": "birdnet-v3-BN06444-primary.png",
+      "sha256": "18342bd9587e883b069f8f4288ca15b071982a6f1cf9d88b89790415eec2a898",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        143,
+        183,
+        1025,
+        1120
+      ],
+      "rightMarginFraction": 0.1826,
+      "topMarginFraction": 0.1459,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06444",
+      "dutchName": "Blauwvoorhoofdvijgpapegaai",
+      "scientificName": "Nannopsittacus gulielmitertii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06444-dynamic.png",
+      "sha256": "17fba110ccb71e8131ed04f1edbe82142aa902358f45b7a622c0fd93a1668413",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        119,
+        311,
+        929,
+        1407
+      ],
+      "rightMarginFraction": 0.0928,
+      "topMarginFraction": 0.2025,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00352",
+      "dutchName": "Blauwwangamazone",
+      "scientificName": "Amazona dufresniana",
+      "role": "primary",
+      "file": "birdnet-v3-BN00352-primary.png",
+      "sha256": "dadd263058a8eb5ff50900d2ec9f36dbaf6cd3e9561a3dca637a13fd3342e53b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        157,
+        162,
+        1028,
+        1111
+      ],
+      "rightMarginFraction": 0.1802,
+      "topMarginFraction": 0.1292,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00352",
+      "dutchName": "Blauwwangamazone",
+      "scientificName": "Amazona dufresniana",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00352-dynamic.png",
+      "sha256": "1e2f07a0ff78920efd6bb4f7e682d0182a4150348dc9dbce9d6fb6db60f9b6a0",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        109,
+        191,
+        880,
+        1372
+      ],
+      "rightMarginFraction": 0.1406,
+      "topMarginFraction": 0.1243,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
