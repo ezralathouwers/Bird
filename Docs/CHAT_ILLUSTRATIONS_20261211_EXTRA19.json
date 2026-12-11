@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN09011",
+      "birdnetID": "BN09011",
+      "scientificName": "Saltator maximus",
+      "dutchName": "Bontkeelsaltator",
+      "englishName": "Buff-throated Saltator",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8A80DE66",
+      "ebirdCode": "butsal1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9746,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/eric.brunet/images/id/saltator.des.grands-bois.erbr.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04667",
+      "birdnetID": "BN04667",
+      "scientificName": "Hirundo leucosoma",
+      "dutchName": "Bontvleugelzwaluw",
+      "englishName": "Pied-winged Swallow",
+      "family": "Hirundinidae",
+      "familyEnglish": "Swallows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-29D93FC2",
+      "ebirdCode": "piwswa1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/herve.michel/images/id/hirondelle.a.ailes.tachetees.hemi.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04796",
+      "birdnetID": "BN04796",
+      "scientificName": "Hypositta corallirostris",
+      "dutchName": "Boomklevervanga",
+      "englishName": "Nuthatch Vanga",
+      "family": "Vangidae",
+      "familyEnglish": "Vangas, Helmetshrikes, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-667C4DAB",
+      "ebirdCode": "nuthat2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5306,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/hypositte.malgache.frpe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03135",
+      "birdnetID": "BN03135",
+      "scientificName": "Dendronanthus indicus",
+      "dutchName": "Boomkwikstaart",
+      "englishName": "Forest Wagtail",
+      "family": "Motacillidae",
+      "familyEnglish": "Wagtails and Pipits",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8E872FAA",
+      "ebirdCode": "forwag1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3454,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/florent.lecourtier/images/id/bergeronnette.de.foret.flle.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00625",
+      "birdnetID": "BN00625",
+      "scientificName": "Anthus trivialis",
+      "dutchName": "Boompieper",
+      "englishName": "Tree Pipit",
+      "family": "Motacillidae",
+      "familyEnglish": "Wagtails and Pipits",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-365F5E97",
+      "ebirdCode": "trepip",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 734,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/rene.dumoulin/images/id/pipit.des.arbres.redu.13p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03836",
+      "birdnetID": "BN03836",
+      "scientificName": "Falco subbuteo",
+      "dutchName": "Boomvalk",
+      "englishName": "Eurasian Hobby",
+      "family": "Falconidae",
+      "familyEnglish": "Falcons and Caracaras",
+      "order": "Falconiformes",
+      "avibaseID": "avibase-E91E287A",
+      "ebirdCode": "eurhob",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4240,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/stanislas.gallen/images/id/faucon.hobereau.stan.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04206",
+      "birdnetID": "BN04206",
+      "scientificName": "Gerygone ruficollis",
+      "dutchName": "Boomvarenmangrovezanger",
+      "englishName": "Brown-breasted Gerygone",
+      "family": "Acanthizidae",
+      "familyEnglish": "Gerygones, Thornbills, Scrubwrens, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C1F1EBF7",
+      "ebirdCode": "brbger1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4629,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/gerygone.a.cou.brun.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09828",
+      "birdnetID": "BN09828",
+      "scientificName": "Tachycineta bicolor",
+      "dutchName": "Boomzwaluw",
+      "englishName": "Tree Swallow",
+      "family": "Hirundinidae",
+      "familyEnglish": "Swallows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-BBA2F9DF",
+      "ebirdCode": "treswa",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10546,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/herve.michel/images/id/hirondelle.bicolore.hemi.4p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05705",
+      "birdnetID": "BN05705",
+      "scientificName": "Megarynchus pitangua",
+      "dutchName": "Bootsnaveltiran",
+      "englishName": "Boat-billed Flycatcher",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8118C647",
+      "ebirdCode": "bobfly1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6294,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/tyran.pitangua.pain.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04559",
+      "birdnetID": "BN04559",
+      "scientificName": "Hemitriccus josephinae",
+      "dutchName": "Bootsnaveltodietiran",
+      "englishName": "Boat-billed Tody-Tyrant",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8DEC75BC",
+      "ebirdCode": "bbttyr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5019,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/sylvain.uriot/images/todirostre.de.josephine.syur.3p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN09011",
+      "Saltator maximus (Buff-throated Saltator). Adult northern form: large stout songbird with heavy short BLACK conical bill, GRAY head and underparts, OLIVE GREEN back folded wings and tail, short WHITE eyebrow, warm BUFF throat bordered thick BLACK moustaches and black lower border, dark brown eyes gray legs.",
+      "short tropical forest edge fruiting branch with two leaves and one berry",
+      "https://www.oiseaux.net/photos/eric.brunet/images/id/saltator.des.grands-bois.erbr.1p.jpg"
+    ],
+    [
+      "BN04667",
+      "Hirundo leucosoma (Pied-winged Swallow). Adult MALE: small swallow glossy STEEL BLUE head back and folded wings, WHITE underparts, distinctive large WHITE wing patches, dark slightly forked tail with slender elongated outer feathers, tiny BLACK bill dark feet dark eye.",
+      "short bare woodland twig",
+      "https://www.oiseaux.net/photos/herve.michel/images/id/hirondelle.a.ailes.tachetees.hemi.1p.jpg"
+    ],
+    [
+      "BN04796",
+      "Hypositta corallirostris (Nuthatch Vanga). Adult MALE: tiny nuthatch-like bird entirely BLUE gray blue head throat breast back folded wings and short blue tail, distinctive short CORAL RED pointed bill, strong gray gripping feet, dark eyes.",
+      "small upright rainforest bark fragment with one small leaf, bird climbing naturally with both wings folded",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/hypositte.malgache.frpe.1p.jpg"
+    ],
+    [
+      "BN03135",
+      "Dendronanthus indicus (Forest Wagtail). Adult: slender wagtail OLIVE BROWN GRAY back crown and long narrow tail, WHITE eyebrow throat belly, dark face stripe, TWO BLACK crescent shaped bands across upper breast, BLACK folded wings with TWO broad WHITE wingbars, pinkish bill dark tip and pink legs dark eye.",
+      "short woodland branch with two small leaves",
+      "https://www.oiseaux.net/photos/florent.lecourtier/images/id/bergeronnette.de.foret.flle.1p.jpg"
+    ],
+    [
+      "BN00625",
+      "Anthus trivialis (Tree Pipit). Adult: slender small pipit, warm OLIVE BROWN upperparts streaked dark, pale cream eyebrow, BUFF breast heavily streaked BLACK, WHITE belly and flanks with fine narrow dark streaks, brown folded wings pale buff wingbars, brown tail WHITE outer feathers, slim dark bill pale base pink legs short curved hind claw dark eye.",
+      "short grassland edge tree twig with two small leaves",
+      "https://www.oiseaux.net/photos/rene.dumoulin/images/id/pipit.des.arbres.redu.13p.jpg"
+    ],
+    [
+      "BN03836",
+      "Falco subbuteo (Eurasian Hobby). Adult: streamlined small falcon with SLATE GRAY back and long pointed folded wings, BLACK crown cheek and moustache framing WHITE cheeks throat, creamy WHITE underparts heavily streaked BLACK, rich RUST RED thighs and vent, slate long lightly barred tail, dark hooked bill yellow cere feet dark eyes.",
+      "short exposed dead woodland branch",
+      "https://www.oiseaux.net/photos/stanislas.gallen/images/id/faucon.hobereau.stan.2p.jpg"
+    ],
+    [
+      "BN04206",
+      "Gerygone ruficollis (Brown-breasted Gerygone). Adult: tiny songbird warm BROWN crown face and upper chest sides, dark BROWN back folded wings and tail, WHITE throat belly with subtle gray chest, broken narrow WHITE eye ring, WHITE band in outer tail feathers, small fine BLACK bill and gray feet dark eye.",
+      "short New Guinea montane forest twig with two small leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/gerygone.a.cou.brun.rajo.1p.jpg"
+    ],
+    [
+      "BN09828",
+      "Tachycineta bicolor (Tree Swallow). Adult MALE: compact swallow iridescent BLUE GREEN crown face back and upperwing coverts, dark gray black long pointed folded flight feathers and slightly NOTCHED tail, clean WHITE throat breast belly, dark eye and tiny BLACK bill gray black feet. White does NOT wrap around eye or rump.",
+      "short bare wetland woodland twig",
+      "https://www.oiseaux.net/photos/herve.michel/images/id/hirondelle.bicolore.hemi.4p.jpg"
+    ],
+    [
+      "BN05705",
+      "Megarynchus pitangua (Boat-billed Flycatcher). Adult: large flycatcher with exceptionally broad stout BLACK bill strongly arched upper ridge, BLACK cap face mask with broad WHITE eyebrow and white throat, bright YELLOW underparts, dull OLIVE BROWN back folded wings and tail lacking rufous, gray feet dark eye.",
+      "short tropical woodland canopy branch with two leaves",
+      "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/tyran.pitangua.pain.3p.jpg"
+    ],
+    [
+      "BN04559",
+      "Hemitriccus josephinae (Boat-billed Tody-Tyrant). Adult: tiny flycatcher OLIVE GREEN crown back folded wings tail, YELLOW underparts with faint olive breast mottling, notably oversized LONG BROAD bill with black upper mandible and entirely PALE ORANGE CREAM lower mandible, dark eye with subtle pale eye ring, gray feet.",
+      "short vine tangle twig with two small leaves",
+      "https://www.oiseaux.net/photos/sylvain.uriot/images/todirostre.de.josephine.syur.3p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN09011",
+      "dutchName": "Bontkeelsaltator",
+      "scientificName": "Saltator maximus",
+      "role": "primary",
+      "file": "birdnet-v3-BN09011-primary.png",
+      "sha256": "4b5270ac37d49bdd0d4353365c656346d638878b2a4c53226094ea1a084f1f98",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        105,
+        187,
+        1143,
+        1121
+      ],
+      "rightMarginFraction": 0.0885,
+      "topMarginFraction": 0.1491,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09011",
+      "dutchName": "Bontkeelsaltator",
+      "scientificName": "Saltator maximus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09011-dynamic.png",
+      "sha256": "fd4e0786626586ba96a51f7e1b1650721fd397b2b9f599a24afb7c00e0b5c6a2",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        65,
+        200,
+        1033,
+        1296
+      ],
+      "rightMarginFraction": 0.0488,
+      "topMarginFraction": 0.1381,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04667",
+      "dutchName": "Bontvleugelzwaluw",
+      "scientificName": "Hirundo leucosoma",
+      "role": "primary",
+      "file": "birdnet-v3-BN04667-primary.png",
+      "sha256": "3ec374f67b748492b69275581d5d0c3e6b86d60aac18699b89c34cdb19da0ce8",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        96,
+        283,
+        1140,
+        1037
+      ],
+      "rightMarginFraction": 0.0909,
+      "topMarginFraction": 0.2257,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04667",
+      "dutchName": "Bontvleugelzwaluw",
+      "scientificName": "Hirundo leucosoma",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04667-dynamic.png",
+      "sha256": "f4b526234b0484cfaef2a3cbde7ab66fd41e2f1924341ce4e196c3605da952dd",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        65,
+        325,
+        958,
+        1271
+      ],
+      "rightMarginFraction": 0.1179,
+      "topMarginFraction": 0.2244,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04796",
+      "dutchName": "Boomklevervanga",
+      "scientificName": "Hypositta corallirostris",
+      "role": "primary",
+      "file": "birdnet-v3-BN04796-primary.png",
+      "sha256": "5d4ab90f2c329c369d062cca006be339ca2d4dae011e389151eeb2b3ba7caf70",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        129,
+        259,
+        1097,
+        1026
+      ],
+      "rightMarginFraction": 0.1252,
+      "topMarginFraction": 0.2065,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04796",
+      "dutchName": "Boomklevervanga",
+      "scientificName": "Hypositta corallirostris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04796-dynamic.png",
+      "sha256": "e33a5a729ffee07371e2950845056cc145e6923558c211c89c598aa8611da07f",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        178,
+        277,
+        885,
+        1340
+      ],
+      "rightMarginFraction": 0.1357,
+      "topMarginFraction": 0.1803,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03135",
+      "dutchName": "Boomkwikstaart",
+      "scientificName": "Dendronanthus indicus",
+      "role": "primary",
+      "file": "birdnet-v3-BN03135-primary.png",
+      "sha256": "c13cd7995abc6d7666e251b3eaf8a9d2e798bb240156134be19691828185c1af",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        94,
+        239,
+        1180,
+        1024
+      ],
+      "rightMarginFraction": 0.059,
+      "topMarginFraction": 0.1906,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03135",
+      "dutchName": "Boomkwikstaart",
+      "scientificName": "Dendronanthus indicus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03135-dynamic.png",
+      "sha256": "cfbdfb318aae4eee3232005918600ebea31c63dc95bfffe4526a3e2432cf940b",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        41,
+        392,
+        935,
+        1250
+      ],
+      "rightMarginFraction": 0.0869,
+      "topMarginFraction": 0.2552,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00625",
+      "dutchName": "Boompieper",
+      "scientificName": "Anthus trivialis",
+      "role": "primary",
+      "file": "birdnet-v3-BN00625-primary.png",
+      "sha256": "fb38069f20401f7e84cfeb83eff53082faeaf533cb36a576ad86ee992c5f3239",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        101,
+        196,
+        1157,
+        1087
+      ],
+      "rightMarginFraction": 0.0774,
+      "topMarginFraction": 0.1563,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00625",
+      "dutchName": "Boompieper",
+      "scientificName": "Anthus trivialis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00625-dynamic.png",
+      "sha256": "cb26e4bd84b1511476f428c25f94b727082b6a834098d47cbe8fe06e002558f8",
+      "width": 1047,
+      "height": 1502,
+      "alphaBoundsAt8": [
+        18,
+        310,
+        1003,
+        1434
+      ],
+      "rightMarginFraction": 0.042,
+      "topMarginFraction": 0.2064,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03836",
+      "dutchName": "Boomvalk",
+      "scientificName": "Falco subbuteo",
+      "role": "primary",
+      "file": "birdnet-v3-BN03836-primary.png",
+      "sha256": "6b85b9186c11cbefa2522f8e7285f89563558356dc8a7d8e07261eab11ee45ad",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        69,
+        194,
+        1038,
+        1117
+      ],
+      "rightMarginFraction": 0.1722,
+      "topMarginFraction": 0.1547,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03836",
+      "dutchName": "Boomvalk",
+      "scientificName": "Falco subbuteo",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03836-dynamic.png",
+      "sha256": "73674aa9acfe62b88d653688b01ce25e4c7ae18f78611c287578ee9b4f2d0e2c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        91,
+        211,
+        826,
+        1423
+      ],
+      "rightMarginFraction": 0.1934,
+      "topMarginFraction": 0.1374,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04206",
+      "dutchName": "Boomvarenmangrovezanger",
+      "scientificName": "Gerygone ruficollis",
+      "role": "primary",
+      "file": "birdnet-v3-BN04206-primary.png",
+      "sha256": "39ec15935ef2b24cd17c9c683bf7f5ac5a72147a31e5d458311cbeaa620a83db",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        64,
+        204,
+        1179,
+        1098
+      ],
+      "rightMarginFraction": 0.0598,
+      "topMarginFraction": 0.1627,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04206",
+      "dutchName": "Boomvarenmangrovezanger",
+      "scientificName": "Gerygone ruficollis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04206-dynamic.png",
+      "sha256": "af09c7fdcb7b83b7edec657464e01b852622346a2a1b8a606b8c54ecb6f14cc8",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        47,
+        309,
+        986,
+        1353
+      ],
+      "rightMarginFraction": 0.0371,
+      "topMarginFraction": 0.2012,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09828",
+      "dutchName": "Boomzwaluw",
+      "scientificName": "Tachycineta bicolor",
+      "role": "primary",
+      "file": "birdnet-v3-BN09828-primary.png",
+      "sha256": "0eaaba18fef52a09be3d092907eff95429e959a6695345f4f1d7f13f686de8df",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        121,
+        243,
+        1144,
+        1067
+      ],
+      "rightMarginFraction": 0.0877,
+      "topMarginFraction": 0.1938,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09828",
+      "dutchName": "Boomzwaluw",
+      "scientificName": "Tachycineta bicolor",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09828-dynamic.png",
+      "sha256": "c8d0ffc44bcd361ba15010e74f0d4b2fe5870b57a58137f166eb7b08b6b5bdfe",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        41,
+        385,
+        931,
+        1410
+      ],
+      "rightMarginFraction": 0.0908,
+      "topMarginFraction": 0.2507,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05705",
+      "dutchName": "Bootsnaveltiran",
+      "scientificName": "Megarynchus pitangua",
+      "role": "primary",
+      "file": "birdnet-v3-BN05705-primary.png",
+      "sha256": "7216e170d375abeb44c3bf3fe249c1ebd7b4ecf444066b67305009e79eee0d45",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        93,
+        182,
+        1121,
+        1132
+      ],
+      "rightMarginFraction": 0.1061,
+      "topMarginFraction": 0.1451,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05705",
+      "dutchName": "Bootsnaveltiran",
+      "scientificName": "Megarynchus pitangua",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05705-dynamic.png",
+      "sha256": "2a16264bdee1875a86d00f8a38ea175d8c55a92b6e1a823111b1255ee409e7ff",
+      "width": 1103,
+      "height": 1426,
+      "alphaBoundsAt8": [
+        70,
+        223,
+        1053,
+        1333
+      ],
+      "rightMarginFraction": 0.0453,
+      "topMarginFraction": 0.1564,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04559",
+      "dutchName": "Bootsnaveltodietiran",
+      "scientificName": "Hemitriccus josephinae",
+      "role": "primary",
+      "file": "birdnet-v3-BN04559-primary.png",
+      "sha256": "d1d2911753b9922dc055d34109b7d171abb55e73890dcf886ac715e87c13cb5b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        148,
+        182,
+        1104,
+        1067
+      ],
+      "rightMarginFraction": 0.1196,
+      "topMarginFraction": 0.1451,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04559",
+      "dutchName": "Bootsnaveltodietiran",
+      "scientificName": "Hemitriccus josephinae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04559-dynamic.png",
+      "sha256": "482f2061b0fc6ce3a1afecc9be0896b471819513c8a196393e19d082fc5360d1",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        84,
+        171,
+        974,
+        1372
+      ],
+      "rightMarginFraction": 0.1031,
+      "topMarginFraction": 0.1181,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
