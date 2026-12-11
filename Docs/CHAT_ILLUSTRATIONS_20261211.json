@@ -1,0 +1,706 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN02000",
+      "birdnetID": "BN02000",
+      "scientificName": "Chlorophonia cyanea",
+      "dutchName": "Blauwnekorganist",
+      "englishName": "Blue-naped Chlorophonia",
+      "family": "Fringillidae",
+      "familyEnglish": "Finches, Euphonias, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-AB545C67",
+      "ebirdCode": "blnchl1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2263,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-naped.chlorophonia.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09917",
+      "birdnetID": "BN09917",
+      "scientificName": "Tanygnathus lucionensis",
+      "dutchName": "Blauwnekpapegaai",
+      "englishName": "Blue-naped Parrot",
+      "family": "Psittaculidae",
+      "familyEnglish": "Old World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-9A1856F5",
+      "ebirdCode": "blnpar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10621,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-naped.parrot.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04729",
+      "birdnetID": "BN04729",
+      "scientificName": "Hydrornis nipalensis",
+      "dutchName": "Blauwnekpitta",
+      "englishName": "Blue-naped Pitta",
+      "family": "Pittidae",
+      "familyEnglish": "Pittas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-1026AAFD",
+      "ebirdCode": "blnpit1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5186,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-naped.pitta.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01349",
+      "birdnetID": "BN01349",
+      "scientificName": "Cacatua ophthalmica",
+      "dutchName": "Blauwoogkaketoe",
+      "englishName": "Blue-eyed Cockatoo",
+      "family": "Cacatuidae",
+      "familyEnglish": "Cockatoos",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-54B51CFD",
+      "ebirdCode": "blecoc1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1579,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-eyed.cockatoo.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02488",
+      "birdnetID": "BN02488",
+      "scientificName": "Columbina cyanopis",
+      "dutchName": "Blauwoogsteenduif",
+      "englishName": "Blue-eyed Ground Dove",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-C6FA453A",
+      "ebirdCode": "begdov2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2738,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-eyed.ground.dove.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08304",
+      "birdnetID": "BN08304",
+      "scientificName": "Psilopogon cyanotis",
+      "dutchName": "Blauwoorbaardvogel",
+      "englishName": "Blue-eared Barbet",
+      "family": "Megalaimidae",
+      "familyEnglish": "Asian Barbets",
+      "order": "Piciformes",
+      "avibaseID": "avibase-E3ADA3B1",
+      "ebirdCode": "buebar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9091,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-eared.barbet.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05069",
+      "birdnetID": "BN05069",
+      "scientificName": "Lamprotornis chloropterus",
+      "dutchName": "Blauwoorglansspreeuw",
+      "englishName": "Lesser Blue-eared Starling",
+      "family": "Sturnidae",
+      "familyEnglish": "Rhabdornises, Starlings, and Mynas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-0AA15ACA",
+      "ebirdCode": "lbesta1",
+      "aliases": [
+        "Lamprotornis elisabeth"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5603,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/lesser.blue-eared.starling.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03543",
+      "birdnetID": "BN03543",
+      "scientificName": "Entomyzon cyanotis",
+      "dutchName": "Blauwoorhoningeter",
+      "englishName": "Blue-faced Honeyeater",
+      "family": "Meliphagidae",
+      "familyEnglish": "Honeyeaters",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-3EB7F778",
+      "ebirdCode": "blfhon1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3926,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-faced.honeyeater.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02321",
+      "birdnetID": "BN02321",
+      "scientificName": "Cittura cyanotis",
+      "dutchName": "Blauwoorijsvogel",
+      "englishName": "Sulawesi Lilac Kingfisher",
+      "family": "Alcedinidae",
+      "familyEnglish": "Kingfishers",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-DE53CCF7",
+      "ebirdCode": "lickin2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2588,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/sulawesi.lilac.kingfisher.html"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10308",
+      "birdnetID": "BN10308",
+      "scientificName": "Trichoglossus semilarvatus",
+      "dutchName": "Blauwoorlori",
+      "englishName": "Blue-eared Lory",
+      "family": "Psittaculidae",
+      "familyEnglish": "Old World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-E4C292E4",
+      "ebirdCode": "blelor1",
+      "aliases": [
+        "Eos semilarvata"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/birds/blue-eared.lory.html"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN02000",
+      "Chlorophonia cyanea (Blue-naped Chlorophonia, Blauwnekorganist). adult MALE nominate green-backed form. Lime GREEN head, throat, breast and back, bright YELLOW belly, thin BLUE collar on NAPE and BLUE rump, short GREEN tail, small stout BLACK bill, pale bluish eye-ring, dark eye, grey feet. No blue crown cap or black throat.",
+      "perched on a short leafy forest twig with two small berries",
+      "https://www.oiseaux.net/birds/blue-naped.chlorophonia.html"
+    ],
+    [
+      "BN09917",
+      "Tanygnathus lucionensis (Blue-naped Parrot, Blauwnekpapegaai). adult. Bright GREEN medium parrot, huge candy RED hooked bill, SKY-BLUE patch on back of crown and upper nape, eye-catching BLUE and YELLOW edging to folded wing feathers, yellow-green underside, green tapered tail, orange-yellow iris and grey zygodactyl feet. No red forehead or white face.",
+      "perched on a short tropical forest branch with two small leaves, whole tail visible",
+      "https://www.oiseaux.net/birds/blue-naped.parrot.html"
+    ],
+    [
+      "BN04729",
+      "Hydrornis nipalensis (Blue-naped Pitta, Blauwnekpitta). adult MALE. Rotund pitta with bright SKY-BLUE rear crown and NAPE, ochre-brown forehead and face, tea-GREEN folded wings and back, OCHRE-BROWN belly, very short tail, dark strong bill, dark eye and pinkish-grey legs. No black head mask, no bright red belly.",
+      "standing beside a small naturally ending damp forest root and two fallen leaves",
+      "https://www.oiseaux.net/birds/blue-naped.pitta.html"
+    ],
+    [
+      "BN01349",
+      "Cacatua ophthalmica (Blue-eyed Cockatoo, Blauwoogkaketoe). adult. Large bulky WHITE cockatoo with tall WHITE-and-YELLOW feather crest partially raised, vivid BLUE bare skin around dark eyes, charcoal BLACK hooked bill, subtle pale YELLOW underside to tail, grey zygodactyl feet. White plumage fully OPAQUE on transparent canvas. No blue feathers or salmon crest.",
+      "perched on a short lowland forest branch with two small leaves, entire crest and tail visible",
+      "https://www.oiseaux.net/birds/blue-eyed.cockatoo.html"
+    ],
+    [
+      "BN02488",
+      "Columbina cyanopis (Blue-eyed Ground Dove, Blauwoogsteenduif). adult. Small CINNAMON-RUFOUS ground dove, paler cinnamon lower belly, conspicuous pale BLUE IRIS with black pupil, small bright BLUE folded wing spots, reddish-brown short tail, short dark bill and pinkish-red feet. Not blue head or white belly.",
+      "standing beside a tiny naturally ending white-sand grassland vignette with two small grass tufts",
+      "https://www.oiseaux.net/birds/blue-eyed.ground.dove.html"
+    ],
+    [
+      "BN08304",
+      "Psilopogon cyanotis (Blue-eared Barbet, Blauwoorbaardvogel). adult. Small bright GREEN barbet with BLUE cheeks/ear patch and throat, complex BLACK eyebrow/crown markings, small RED forehead/cheek marks and orange-yellow face details, stout BLACK bill with rictal bristles, dark eye and grey zygodactyl feet. Adult complex face, not plain blue juvenile face.",
+      "perched on a short fig twig with two small leaves and one small fig",
+      "https://www.oiseaux.net/birds/blue-eared.barbet.html"
+    ],
+    [
+      "BN05069",
+      "Lamprotornis chloropterus (Lesser Blue-eared Starling, Blauwoorglansspreeuw). adult. Compact glossy metallic GREEN-and-PURPLE starling, narrow deep PURPLE-BLACK eye stripe and BLUE ear-coverts, PURPLE belly, green breast/back, short dark tail, fine straight BLACK bill and black feet, orange-yellow iris. Smaller and shorter-tailed than Greater Blue-eared Starling.",
+      "perched on a short miombo twig with two small leaves",
+      "https://www.oiseaux.net/birds/lesser.blue-eared.starling.html"
+    ],
+    [
+      "BN03543",
+      "Entomyzon cyanotis (Blue-faced Honeyeater, Blauwoorhoningeter). adult. Large honeyeater with bright OLIVE-GREEN back/folded wings and tail, WHITE underparts, BLACK head/throat with WHITE neck/chin streaks, large vivid BLUE bare skin patch around and behind each eye. Long gently decurved dark bill, pale blue-white iris and grey feet. No green juvenile facial skin.",
+      "perched on a short flowering eucalyptus twig with two small leaves",
+      "https://www.oiseaux.net/birds/blue-faced.honeyeater.html"
+    ],
+    [
+      "BN02321",
+      "Cittura cyanotis (Sulawesi Lilac Kingfisher, Blauwoorijsvogel). adult. Sulawesi Lilac Kingfisher, Cittura cyanotis. Pale BROWN crown/back and pale lilac-buff underparts, broad deep BLUE-BLACK eye-mask with pale flecks along upper border, dark BLUE folded wings, RUFOUS tail. Large RED pointed bill, red iris and RED feet. No turquoise back or white belly.",
+      "perched on a short shaded forest branch with two small leaves, all prop ends inside canvas",
+      "https://www.oiseaux.net/birds/sulawesi.lilac.kingfisher.html"
+    ],
+    [
+      "BN10308",
+      "Trichoglossus semilarvatus (Blue-eared Lory, Blauwoorlori). adult. Blue-eared Lory, catalog Trichoglossus semilarvatus, alias Eos semilarvata. Brilliant RED crown/back/breast, extensive PURPLE-BLUE cheeks and throat, deep BLUE belly, scattered BLUE markings on folded RED wings, long pointed dark red-blue tail, ORANGE hooked bill, orange iris and grey feet. No green body or yellow collar.",
+      "perched on a short flowering Seram forest branch with two leaves, entire long tail visible",
+      "https://www.oiseaux.net/birds/blue-eared.lory.html"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN02000",
+      "dutchName": "Blauwnekorganist",
+      "scientificName": "Chlorophonia cyanea",
+      "role": "primary",
+      "file": "birdnet-v3-BN02000-primary.png",
+      "sha256": "f14cdc0cc817e9acc59eb1f90e459062240755057989b2f9a3fdac368737a10a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        115,
+        213,
+        1122,
+        1076
+      ],
+      "rightMarginFraction": 0.1053,
+      "topMarginFraction": 0.1699,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02000",
+      "dutchName": "Blauwnekorganist",
+      "scientificName": "Chlorophonia cyanea",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02000-dynamic.png",
+      "sha256": "57ea772cf22504c975217fdd43b2acc5947aa972b7f4505eec1f7cc1d8c5dec3",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        84,
+        196,
+        1053,
+        1317
+      ],
+      "rightMarginFraction": 0.0803,
+      "topMarginFraction": 0.1426,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09917",
+      "dutchName": "Blauwnekpapegaai",
+      "scientificName": "Tanygnathus lucionensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN09917-primary.png",
+      "sha256": "f58fd8e9c3d13590e1f1e4d1107294638949dcd3a5f85e37ed2457ff1a3fe229",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        81,
+        127,
+        1170,
+        1175
+      ],
+      "rightMarginFraction": 0.067,
+      "topMarginFraction": 0.1013,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09917",
+      "dutchName": "Blauwnekpapegaai",
+      "scientificName": "Tanygnathus lucionensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09917-dynamic.png",
+      "sha256": "ce1aa82d1b643c70bbb1bed8f66759bac37ada52d1a4b5f716a9c74e0e3af9af",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        107,
+        196,
+        866,
+        1433
+      ],
+      "rightMarginFraction": 0.1543,
+      "topMarginFraction": 0.1276,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04729",
+      "dutchName": "Blauwnekpitta",
+      "scientificName": "Hydrornis nipalensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN04729-primary.png",
+      "sha256": "fa4ae8a0cb9c31d6562d1e545e981d39bb0bb2168a23c748d8947a698be5537c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        186,
+        112,
+        1062,
+        1158
+      ],
+      "rightMarginFraction": 0.1531,
+      "topMarginFraction": 0.0893,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04729",
+      "dutchName": "Blauwnekpitta",
+      "scientificName": "Hydrornis nipalensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04729-dynamic.png",
+      "sha256": "81ca707a6f50e93e43fb1aafafaf67907f57bb21ab419d54aac4535ee7f834b8",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        77,
+        273,
+        1038,
+        1334
+      ],
+      "rightMarginFraction": 0.0442,
+      "topMarginFraction": 0.1885,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01349",
+      "dutchName": "Blauwoogkaketoe",
+      "scientificName": "Cacatua ophthalmica",
+      "role": "primary",
+      "file": "birdnet-v3-BN01349-primary.png",
+      "sha256": "9cfd979060066d4c8009fd2aeb37589db12f6755b4c767d343873127c475db78",
+      "width": 1536,
+      "height": 1024,
+      "alphaBoundsAt8": [
+        466,
+        124,
+        1024,
+        904
+      ],
+      "rightMarginFraction": 0.3333,
+      "topMarginFraction": 0.1211,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01349",
+      "dutchName": "Blauwoogkaketoe",
+      "scientificName": "Cacatua ophthalmica",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01349-dynamic.png",
+      "sha256": "49f1ca15cf83d57d13e61e7ee09b3df9cf352824113b0f815d55c38c933e6fc1",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        91,
+        75,
+        833,
+        1478
+      ],
+      "rightMarginFraction": 0.1865,
+      "topMarginFraction": 0.0488,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02488",
+      "dutchName": "Blauwoogsteenduif",
+      "scientificName": "Columbina cyanopis",
+      "role": "primary",
+      "file": "birdnet-v3-BN02488-primary.png",
+      "sha256": "ceb3fe277044fdc59d68569302ab5e0bbb1e6ae47788b2012ef71701741ccf00",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        98,
+        193,
+        1117,
+        1095
+      ],
+      "rightMarginFraction": 0.1093,
+      "topMarginFraction": 0.1539,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02488",
+      "dutchName": "Blauwoogsteenduif",
+      "scientificName": "Columbina cyanopis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02488-dynamic.png",
+      "sha256": "800179af369839ab33b336bc2e5d7e7da78222b28107380342e795df7eac0a68",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        93,
+        244,
+        1050,
+        1178
+      ],
+      "rightMarginFraction": 0.1243,
+      "topMarginFraction": 0.186,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08304",
+      "dutchName": "Blauwoorbaardvogel",
+      "scientificName": "Psilopogon cyanotis",
+      "role": "primary",
+      "file": "birdnet-v3-BN08304-primary.png",
+      "sha256": "64067b5ce6690af57d4ec6252d1b12495f1405b22d4ed3304fc713ff4b19638d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        108,
+        189,
+        1138,
+        1101
+      ],
+      "rightMarginFraction": 0.0925,
+      "topMarginFraction": 0.1507,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08304",
+      "dutchName": "Blauwoorbaardvogel",
+      "scientificName": "Psilopogon cyanotis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08304-dynamic.png",
+      "sha256": "b2da82a62c321bca46dae0beece391942643778a02a7b479c638e50a431701c0",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        81,
+        242,
+        943,
+        1274
+      ],
+      "rightMarginFraction": 0.0791,
+      "topMarginFraction": 0.1576,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05069",
+      "dutchName": "Blauwoorglansspreeuw",
+      "scientificName": "Lamprotornis chloropterus",
+      "role": "primary",
+      "file": "birdnet-v3-BN05069-primary.png",
+      "sha256": "f92daf4f564e80b43097ebd19f30080977b76833542a65320f1c12ea13aec2fd",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        179,
+        220,
+        1080,
+        1101
+      ],
+      "rightMarginFraction": 0.1388,
+      "topMarginFraction": 0.1754,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05069",
+      "dutchName": "Blauwoorglansspreeuw",
+      "scientificName": "Lamprotornis chloropterus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05069-dynamic.png",
+      "sha256": "1dacb45146fd1aa530d8119ef9aa76991665d4d5c21b676bb4f8aa176b49df21",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        103,
+        291,
+        914,
+        1362
+      ],
+      "rightMarginFraction": 0.1074,
+      "topMarginFraction": 0.1895,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03543",
+      "dutchName": "Blauwoorhoningeter",
+      "scientificName": "Entomyzon cyanotis",
+      "role": "primary",
+      "file": "birdnet-v3-BN03543-primary.png",
+      "sha256": "dedad9758a1a01fb41879e9ae5f08252fecf42f20f53c48640bed69551399630",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        97,
+        195,
+        1189,
+        1118
+      ],
+      "rightMarginFraction": 0.0518,
+      "topMarginFraction": 0.1555,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03543",
+      "dutchName": "Blauwoorhoningeter",
+      "scientificName": "Entomyzon cyanotis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03543-dynamic.png",
+      "sha256": "04b224cc4ef98423960e568aed815206fc5f11c2422fecd595da44642c39c8d7",
+      "width": 1106,
+      "height": 1422,
+      "alphaBoundsAt8": [
+        83,
+        157,
+        1037,
+        1282
+      ],
+      "rightMarginFraction": 0.0624,
+      "topMarginFraction": 0.1104,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02321",
+      "dutchName": "Blauwoorijsvogel",
+      "scientificName": "Cittura cyanotis",
+      "role": "primary",
+      "file": "birdnet-v3-BN02321-primary.png",
+      "sha256": "b93f8f5d8e75bd9ce18a7c54c56bf8711a2dd5c22dd1eec9e2a1a8fab96b7b60",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        82,
+        156,
+        1177,
+        1103
+      ],
+      "rightMarginFraction": 0.0614,
+      "topMarginFraction": 0.1244,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02321",
+      "dutchName": "Blauwoorijsvogel",
+      "scientificName": "Cittura cyanotis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02321-dynamic.png",
+      "sha256": "1e1c7feaf3ef7dbd407e2644e1d56405cfdfb421cd9051e49c8d7cf38a4d6de4",
+      "width": 1063,
+      "height": 1480,
+      "alphaBoundsAt8": [
+        84,
+        317,
+        1003,
+        1363
+      ],
+      "rightMarginFraction": 0.0564,
+      "topMarginFraction": 0.2142,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10308",
+      "dutchName": "Blauwoorlori",
+      "scientificName": "Trichoglossus semilarvatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10308-primary.png",
+      "sha256": "99cbd125e52d3af71805fb226ea1db5637ef4c5d734a065072ead662c73b8613",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        78,
+        197,
+        1148,
+        1070
+      ],
+      "rightMarginFraction": 0.0845,
+      "topMarginFraction": 0.1571,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10308",
+      "dutchName": "Blauwoorlori",
+      "scientificName": "Trichoglossus semilarvatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10308-dynamic.png",
+      "sha256": "e623364d2955ee61c500dc6618a7d02d7f3ab2a82f43e18d13ed66301dc1b52e",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        41,
+        194,
+        961,
+        1426
+      ],
+      "rightMarginFraction": 0.0615,
+      "topMarginFraction": 0.1263,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
