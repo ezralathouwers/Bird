@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN09047",
+      "birdnetID": "BN09047",
+      "scientificName": "Saucerottia cyanura",
+      "dutchName": "Blauwstaartamazilia",
+      "englishName": "Blue-tailed Hummingbird",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-33C0BBAE",
+      "ebirdCode": "blthum1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9784,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/marc.fasol/images/id/ariane.a.queue.bleue.mafa.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05932",
+      "birdnetID": "BN05932",
+      "scientificName": "Merops philippinus",
+      "dutchName": "Blauwstaartbijeneter",
+      "englishName": "Blue-tailed Bee-eater",
+      "family": "Meropidae",
+      "familyEnglish": "Bee-eaters",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-809951F0",
+      "ebirdCode": "btbeat1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6507,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/robert.balestra/images/id/guepier.a.queue.d.azur.roba.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02040",
+      "birdnetID": "BN02040",
+      "scientificName": "Chlorostilbon mellisugus",
+      "dutchName": "Blauwstaartsmaragdkolibrie",
+      "englishName": "Blue-tailed Emerald",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-EFE80E7B",
+      "ebirdCode": "blteme1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2301,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/michel.giraud-audine/images/id/emeraude.orvert.miga.8p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10382",
+      "birdnetID": "BN10382",
+      "scientificName": "Trogon comptus",
+      "dutchName": "Blauwstaarttrogon",
+      "englishName": "Choco Trogon",
+      "family": "Trogonidae",
+      "familyEnglish": "Trogons",
+      "order": "Trogoniformes",
+      "avibaseID": "avibase-8E5824B0",
+      "ebirdCode": "buttro1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11092,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/trogon.aux.yeux.blancs.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05230",
+      "birdnetID": "BN05230",
+      "scientificName": "Lepidothrix isidorei",
+      "dutchName": "Blauwstuitmanakin",
+      "englishName": "Blue-rumped Manakin",
+      "family": "Pipridae",
+      "familyEnglish": "Manakins",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-7BAF5701",
+      "ebirdCode": "blrman1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5766,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/manakin.a.dos.bleu.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09915",
+      "birdnetID": "BN09915",
+      "scientificName": "Tanygnathus everetti",
+      "dutchName": "Blauwstuitpapegaai",
+      "englishName": "Blue-backed Parrot",
+      "family": "Psittaculidae",
+      "familyEnglish": "Old World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-C38EDB84",
+      "ebirdCode": "azrpar8",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10620,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Blue-backed_parrot"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04734",
+      "birdnetID": "BN04734",
+      "scientificName": "Hydrornis soror",
+      "dutchName": "Blauwstuitpitta",
+      "englishName": "Blue-rumped Pitta",
+      "family": "Pittidae",
+      "familyEnglish": "Pittas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-AC3A8E40",
+      "ebirdCode": "blrpit1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5190,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/breve.a.dos.bleu.lape.5p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09290",
+      "birdnetID": "BN09290",
+      "scientificName": "Sheppardia gunningi",
+      "dutchName": "Blauwvleugelakalat",
+      "englishName": "East Coast Akalat",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-3E4783BA",
+      "ebirdCode": "eacaka1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10048,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/rougegorge.de.gunning.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08128",
+      "birdnetID": "BN08128",
+      "scientificName": "Primolius maracana",
+      "dutchName": "Blauwvleugelara",
+      "englishName": "Blue-winged Macaw",
+      "family": "Psittacidae",
+      "familyEnglish": "African and New World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-A6B715E5",
+      "ebirdCode": "buwmac1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8887,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/thierry.becret/images/id/ara.d.illiger.thbe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00510",
+      "birdnetID": "BN00510",
+      "scientificName": "Anisognathus somptuosus",
+      "dutchName": "Blauwvleugelbergtangare",
+      "englishName": "Blue-winged Mountain Tanager",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-1F7275CB",
+      "ebirdCode": "bwmtan1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 616,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/marc.steinmetz/images/id/tangara.somptueux.mast.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN09047",
+      "Saucerottia cyanura (Blue-tailed Hummingbird). Adult MALE: deep emerald GREEN body, purple rump, deep BLUE tail, small rusty patch on folded dark wing, straight slender black bill red base to lower mandible, tiny dark feet.",
+      "short flowering twig with two small flowers",
+      "https://www.oiseaux.net/photos/marc.fasol/images/id/ariane.a.queue.bleue.mafa.3p.jpg"
+    ],
+    [
+      "BN05932",
+      "Merops philippinus (Blue-tailed Bee-eater). Adult: GREEN slender body crown and wings, thin BLACK eye mask, RUFOUS throat bordered yellow, BLUE rump and long BLUE tail with elongated central feathers, slender curved BLACK bill.",
+      "short open-country twig with two small leaves",
+      "https://www.oiseaux.net/photos/robert.balestra/images/id/guepier.a.queue.d.azur.roba.2p.jpg"
+    ],
+    [
+      "BN02040",
+      "Chlorostilbon mellisugus (Blue-tailed Emerald). Adult MALE: rich emerald GREEN iridescent plumage, bluish face and breast sheen, dark BLUE slightly forked tail, straight BLACK slender bill tiny dark feet, no white underparts.",
+      "short rainforest twig with two tiny flowers",
+      "https://www.oiseaux.net/photos/michel.giraud-audine/images/id/emeraude.orvert.miga.8p.jpg"
+    ],
+    [
+      "BN10382",
+      "Trogon comptus (Choco Trogon). Adult MALE: metallic GREEN head and upper back, BLACK face, WHITE IRIS dark pupil, YELLOW bill, RED belly with no white breast band, gray finely patterned folded wings, long plain BLACK tail gray feet.",
+      "short rainforest branch with two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/trogon.aux.yeux.blancs.pava.1p.jpg"
+    ],
+    [
+      "BN05230",
+      "Lepidothrix isidorei (Blue-rumped Manakin). Adult MALE: compact BLACK manakin, clean WHITE crown cap, conspicuous powder BLUE rump, short black tail, small dark bill dark feet. Show rump patch in right facing three quarter side pose.",
+      "short cloud forest berry twig with two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/manakin.a.dos.bleu.rajo.1p.jpg"
+    ],
+    [
+      "BN09915",
+      "Tanygnathus everetti (Blue-backed Parrot). Adult MALE nominate Philippine Tanygnathus everetti: bright GREEN head and body, DARKER GREEN mantle, BLUE rump and some blue back, large ORANGE-RED bill, RED iris, green tapered tail without pale terminal band, gray zygodactyl feet. No blue nape cap.",
+      "short Philippine forest branch with two leaves",
+      "https://en.wikipedia.org/wiki/Blue-backed_parrot"
+    ],
+    [
+      "BN04734",
+      "Hydrornis soror (Blue-rumped Pitta). Adult MALE: rotund ground pitta, gray-BROWN face, earthy BROWN underparts, moss GREEN back and folded wings, powder BLUE crown/nape and BLUE rump, short tail, dark bill pink-gray legs.",
+      "small forest root with two fallen leaves",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/breve.a.dos.bleu.lape.5p.jpg"
+    ],
+    [
+      "BN09290",
+      "Sheppardia gunningi (East Coast Akalat). Adult nominate: small robin-like bird, rusty BROWN upperparts, BLUE-GRAY broad eyebrow and shoulder, tiny WHITE lore spot, rich apricot ORANGE throat breast belly, dark slender bill dark feet.",
+      "small shady coastal forest root with two fallen leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/rougegorge.de.gunning.rajo.1p.jpg"
+    ],
+    [
+      "BN08128",
+      "Primolius maracana (Blue-winged Macaw). Adult: small GREEN macaw with small RED forehead, BLUE crown, white bare facial skin around amber eye, large DARK hooked bill, RED lower belly patch, vivid BLUE flight feathers on folded wings, long green-blue reddish tail gray feet.",
+      "short palm-forest branch with two small leaves",
+      "https://www.oiseaux.net/photos/thierry.becret/images/id/ara.d.illiger.thbe.1p.jpg"
+    ],
+    [
+      "BN00510",
+      "Anisognathus somptuosus (Blue-winged Mountain Tanager). Adult nominate: BLACK head and back, conspicuous YELLOW crown and YELLOW throat and belly, vivid BLUE shoulder and blue edges on folded wings and tail, stout dark bill black feet.",
+      "short cloud forest twig with two leaves",
+      "https://www.oiseaux.net/photos/marc.steinmetz/images/id/tangara.somptueux.mast.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN09047",
+      "dutchName": "Blauwstaartamazilia",
+      "scientificName": "Saucerottia cyanura",
+      "role": "primary",
+      "file": "birdnet-v3-BN09047-primary.png",
+      "sha256": "b88fccab0f89e3019a4cf60cde5ddb4d5ac1012493156feac5baa6aa36f08f6e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        118,
+        254,
+        1161,
+        1040
+      ],
+      "rightMarginFraction": 0.0742,
+      "topMarginFraction": 0.2026,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09047",
+      "dutchName": "Blauwstaartamazilia",
+      "scientificName": "Saucerottia cyanura",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09047-dynamic.png",
+      "sha256": "0d0f4e24dcae9a5114355e588ae1c9a04972a44199a6cf4a0739976b70b70622",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        112,
+        285,
+        927,
+        1377
+      ],
+      "rightMarginFraction": 0.0947,
+      "topMarginFraction": 0.1855,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05932",
+      "dutchName": "Blauwstaartbijeneter",
+      "scientificName": "Merops philippinus",
+      "role": "primary",
+      "file": "birdnet-v3-BN05932-primary.png",
+      "sha256": "1fda31f5c3b634901b6840a4baf356df0cf4bf58e324a5f3379b85e3e7e561d8",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        63,
+        202,
+        1200,
+        1138
+      ],
+      "rightMarginFraction": 0.0431,
+      "topMarginFraction": 0.1611,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05932",
+      "dutchName": "Blauwstaartbijeneter",
+      "scientificName": "Merops philippinus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05932-dynamic.png",
+      "sha256": "8f59d97ddb9b35166761d5550a15541f758f39b96dafba51eedc73176935f60d",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        121,
+        238,
+        861,
+        1376
+      ],
+      "rightMarginFraction": 0.1592,
+      "topMarginFraction": 0.1549,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02040",
+      "dutchName": "Blauwstaartsmaragdkolibrie",
+      "scientificName": "Chlorostilbon mellisugus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02040-primary.png",
+      "sha256": "196dd1c658a573ff81b66fda7941458407b11f7a1f4e4628535bde7f6fa84188",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        126,
+        205,
+        1180,
+        1127
+      ],
+      "rightMarginFraction": 0.059,
+      "topMarginFraction": 0.1635,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02040",
+      "dutchName": "Blauwstaartsmaragdkolibrie",
+      "scientificName": "Chlorostilbon mellisugus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02040-dynamic.png",
+      "sha256": "d0d935552f0c54a8c4e65091a14fc0b821d10a867270153cae79ad64ff755eb9",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        87,
+        350,
+        909,
+        1371
+      ],
+      "rightMarginFraction": 0.1123,
+      "topMarginFraction": 0.2279,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10382",
+      "dutchName": "Blauwstaarttrogon",
+      "scientificName": "Trogon comptus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10382-primary.png",
+      "sha256": "9c8cd485fa8e1f17057d1d7635bb5cc89b8761b6178a118ce6af094d18e92111",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        255,
+        73,
+        985,
+        1196
+      ],
+      "rightMarginFraction": 0.2145,
+      "topMarginFraction": 0.0582,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10382",
+      "dutchName": "Blauwstaarttrogon",
+      "scientificName": "Trogon comptus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10382-dynamic.png",
+      "sha256": "ae7f3755a6ac42fefb2e95ff592f9355d34286b7f789c379421acc3d5ea12273",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        60,
+        221,
+        833,
+        1410
+      ],
+      "rightMarginFraction": 0.1865,
+      "topMarginFraction": 0.1439,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05230",
+      "dutchName": "Blauwstuitmanakin",
+      "scientificName": "Lepidothrix isidorei",
+      "role": "primary",
+      "file": "birdnet-v3-BN05230-primary.png",
+      "sha256": "cec8f53c507ac9ffc0807c96615f591e9405339648a23c0dbf4ea46530cd6a67",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        149,
+        170,
+        1076,
+        1131
+      ],
+      "rightMarginFraction": 0.1419,
+      "topMarginFraction": 0.1356,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05230",
+      "dutchName": "Blauwstuitmanakin",
+      "scientificName": "Lepidothrix isidorei",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05230-dynamic.png",
+      "sha256": "52cd8c4fef59da3e8561f9335a15d8c6fc33c9f67229327b1af6b60e0c256395",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        85,
+        193,
+        908,
+        1219
+      ],
+      "rightMarginFraction": 0.2427,
+      "topMarginFraction": 0.1471,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09915",
+      "dutchName": "Blauwstuitpapegaai",
+      "scientificName": "Tanygnathus everetti",
+      "role": "primary",
+      "file": "birdnet-v3-BN09915-primary.png",
+      "sha256": "f8941be023c86b8311fba2ec26274a4e4ebf8496e4809ad1e31bbeb57e604a1f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        132,
+        176,
+        1068,
+        1154
+      ],
+      "rightMarginFraction": 0.1483,
+      "topMarginFraction": 0.1404,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09915",
+      "dutchName": "Blauwstuitpapegaai",
+      "scientificName": "Tanygnathus everetti",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09915-dynamic.png",
+      "sha256": "ea2d3a4403b1e3ff62e512effad5c837dfb495b3746245bdf613b7558c77ea68",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        94,
+        212,
+        854,
+        1344
+      ],
+      "rightMarginFraction": 0.166,
+      "topMarginFraction": 0.138,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04734",
+      "dutchName": "Blauwstuitpitta",
+      "scientificName": "Hydrornis soror",
+      "role": "primary",
+      "file": "birdnet-v3-BN04734-primary.png",
+      "sha256": "374ff664defc366390845e7dff00fc6fc63fe20999af0f65e66e3328b004b0b3",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        199,
+        172,
+        1018,
+        1139
+      ],
+      "rightMarginFraction": 0.1882,
+      "topMarginFraction": 0.1372,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04734",
+      "dutchName": "Blauwstuitpitta",
+      "scientificName": "Hydrornis soror",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04734-dynamic.png",
+      "sha256": "988594ca20f7a7ca9cefcf643f9962f2ee46dcc7e41b8a4976a295a326cc1dd8",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        38,
+        341,
+        932,
+        1347
+      ],
+      "rightMarginFraction": 0.0898,
+      "topMarginFraction": 0.222,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09290",
+      "dutchName": "Blauwvleugelakalat",
+      "scientificName": "Sheppardia gunningi",
+      "role": "primary",
+      "file": "birdnet-v3-BN09290-primary.png",
+      "sha256": "67378b888634f1b8bb0b9882e7d1947fd6add7e8b2446030df506dd6d6d1306b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        79,
+        155,
+        1094,
+        1105
+      ],
+      "rightMarginFraction": 0.1276,
+      "topMarginFraction": 0.1236,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09290",
+      "dutchName": "Blauwvleugelakalat",
+      "scientificName": "Sheppardia gunningi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09290-dynamic.png",
+      "sha256": "833bb4b615e1241d8b74d2ff844c6f0309b25713fee26c54b054283874d1b9e0",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        77,
+        162,
+        1084,
+        1238
+      ],
+      "rightMarginFraction": 0.0959,
+      "topMarginFraction": 0.1235,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08128",
+      "dutchName": "Blauwvleugelara",
+      "scientificName": "Primolius maracana",
+      "role": "primary",
+      "file": "birdnet-v3-BN08128-primary.png",
+      "sha256": "f402dd9b536ac080615501b2e1fab663e14311ab843f6d842dcae522117fbed6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        91,
+        165,
+        1068,
+        1158
+      ],
+      "rightMarginFraction": 0.1483,
+      "topMarginFraction": 0.1316,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08128",
+      "dutchName": "Blauwvleugelara",
+      "scientificName": "Primolius maracana",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08128-dynamic.png",
+      "sha256": "ff4e8dbbfa8ae6973037dce0a2b6bb0da0176275dd21fe7c692da992e2356415",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        143,
+        254,
+        828,
+        1412
+      ],
+      "rightMarginFraction": 0.1914,
+      "topMarginFraction": 0.1654,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00510",
+      "dutchName": "Blauwvleugelbergtangare",
+      "scientificName": "Anisognathus somptuosus",
+      "role": "primary",
+      "file": "birdnet-v3-BN00510-primary.png",
+      "sha256": "d608a15559a52f2d82069f13c505d8524020588cdc97aec7c7eda2c9b97c17ba",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        91,
+        189,
+        1144,
+        1065
+      ],
+      "rightMarginFraction": 0.0877,
+      "topMarginFraction": 0.1507,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00510",
+      "dutchName": "Blauwvleugelbergtangare",
+      "scientificName": "Anisognathus somptuosus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00510-dynamic.png",
+      "sha256": "d79c159259e4ce6b9206c79fe6b46212e21f8b55c5b43f1c19d7dedc38c50ca2",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        78,
+        280,
+        934,
+        1378
+      ],
+      "rightMarginFraction": 0.0879,
+      "topMarginFraction": 0.1823,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
