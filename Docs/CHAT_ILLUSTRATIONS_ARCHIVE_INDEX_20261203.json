@@ -12979,6 +12979,126 @@
       "bytes": 1988473,
       "archive": "/workspace/artwork-chat-20261211-extra12/Birder-reeks-100.zip",
       "member": "Birder-reeks-100/birdnet-v3-BN10270-dynamic.png"
+    },
+    {
+      "sha256": "dacf555189dbf61ad716bf10e64b2c94d148b09488d6d5aba20f7d2b6f2ad7f0",
+      "bytes": 902668,
+      "archive": "/workspace/artwork-chat-20261211-extra13/Birder-reeks-101.zip",
+      "member": "Birder-reeks-101/birdnet-v3-BN01412-primary.png"
+    },
+    {
+      "sha256": "046a9e5c8363665ac28e26828b89437984524aa982e5b2ab5c0a6713055f72d6",
+      "bytes": 1172432,
+      "archive": "/workspace/artwork-chat-20261211-extra13/Birder-reeks-101.zip",
+      "member": "Birder-reeks-101/birdnet-v3-BN01412-dynamic.png"
+    },
+    {
+      "sha256": "95d00dbf1b3e2e3bb9202d935a5907fbd60dbb1251f34aa6ebb7de63659a94d1",
+      "bytes": 871670,
+      "archive": "/workspace/artwork-chat-20261211-extra13/Birder-reeks-101.zip",
+      "member": "Birder-reeks-101/birdnet-v3-BN06311-primary.png"
+    },
+    {
+      "sha256": "3ae11580be0a1f8afac7ea5a342944819964dbc5dfc214640833f86b68ee7065",
+      "bytes": 1699593,
+      "archive": "/workspace/artwork-chat-20261211-extra13/Birder-reeks-101.zip",
+      "member": "Birder-reeks-101/birdnet-v3-BN06311-dynamic.png"
+    },
+    {
+      "sha256": "5333d43fa0a1a0ed3769c2a29899d987d728255dde145eb1f27c89be7e2662ad",
+      "bytes": 1082769,
+      "archive": "/workspace/artwork-chat-20261211-extra13/Birder-reeks-101.zip",
+      "member": "Birder-reeks-101/birdnet-v3-BN00677-primary.png"
+    },
+    {
+      "sha256": "80af8dd8375c30247fd5faa738b584238feedf946d410248c35f2787ac86448f",
+      "bytes": 1652881,
+      "archive": "/workspace/artwork-chat-20261211-extra13/Birder-reeks-101.zip",
+      "member": "Birder-reeks-101/birdnet-v3-BN00677-dynamic.png"
+    },
+    {
+      "sha256": "fc37f03dd1280aafaab755110aad8f744d7bf2cb268b0b886e209c95ac33f362",
+      "bytes": 968191,
+      "archive": "/workspace/artwork-chat-20261211-extra13/Birder-reeks-101.zip",
+      "member": "Birder-reeks-101/birdnet-v3-BN08585-primary.png"
+    },
+    {
+      "sha256": "1bb341554ad0a48708511e6fcf715986fbcc5a1178374350528da2a57f62bf5c",
+      "bytes": 2117627,
+      "archive": "/workspace/artwork-chat-20261211-extra13/Birder-reeks-101.zip",
+      "member": "Birder-reeks-101/birdnet-v3-BN08585-dynamic.png"
+    },
+    {
+      "sha256": "88716564ee272397d4fbcf45bd9070486d60aa5bfbea7e4acf46921d30dfcbe0",
+      "bytes": 932174,
+      "archive": "/workspace/artwork-chat-20261211-extra13/Birder-reeks-101.zip",
+      "member": "Birder-reeks-101/birdnet-v3-BN08431-primary.png"
+    },
+    {
+      "sha256": "828fa6b474a0fc5d01ba0c5adc5017223c708d7191cc402f42c36eec14c0ab6c",
+      "bytes": 1766886,
+      "archive": "/workspace/artwork-chat-20261211-extra13/Birder-reeks-101.zip",
+      "member": "Birder-reeks-101/birdnet-v3-BN08431-dynamic.png"
+    },
+    {
+      "sha256": "fd8da7e05c27d37cc5cbe911bcd1d4aada83bc3d4b2dc6fd91e09ce89ce182b6",
+      "bytes": 853679,
+      "archive": "/workspace/artwork-chat-20261211-extra13/Birder-reeks-101.zip",
+      "member": "Birder-reeks-101/birdnet-v3-BN09480-primary.png"
+    },
+    {
+      "sha256": "919f56430240053a115748535373859589ccf901c6cdfb4b7b10e1fe9fd954c2",
+      "bytes": 1207709,
+      "archive": "/workspace/artwork-chat-20261211-extra13/Birder-reeks-101.zip",
+      "member": "Birder-reeks-101/birdnet-v3-BN09480-dynamic.png"
+    },
+    {
+      "sha256": "734d8a3b75aa6fbde9e552dee2257cc4d9736b01359ec1babfa2380607472ed1",
+      "bytes": 1226636,
+      "archive": "/workspace/artwork-chat-20261211-extra13/Birder-reeks-101.zip",
+      "member": "Birder-reeks-101/birdnet-v3-BN05636-primary.png"
+    },
+    {
+      "sha256": "9f4c720e9c999974c5801591234c84427990c0735e47b764e023b4e7c4afdba6",
+      "bytes": 1976761,
+      "archive": "/workspace/artwork-chat-20261211-extra13/Birder-reeks-101.zip",
+      "member": "Birder-reeks-101/birdnet-v3-BN05636-dynamic.png"
+    },
+    {
+      "sha256": "7ad957a584fc7d0fb5ce64822998588aa9607b5f39daeb604080f384942f629f",
+      "bytes": 896326,
+      "archive": "/workspace/artwork-chat-20261211-extra13/Birder-reeks-101.zip",
+      "member": "Birder-reeks-101/birdnet-v3-BN07213-primary.png"
+    },
+    {
+      "sha256": "e6d14ca1dad5c2ce1e9eb1bcbc71deffaaa4ffc09b3b07765962eea0dd194cd9",
+      "bytes": 1298722,
+      "archive": "/workspace/artwork-chat-20261211-extra13/Birder-reeks-101.zip",
+      "member": "Birder-reeks-101/birdnet-v3-BN07213-dynamic.png"
+    },
+    {
+      "sha256": "9d49aa742b09c9450b249aecca62310257a98b382e3395b601d139cc5882b0a8",
+      "bytes": 1161778,
+      "archive": "/workspace/artwork-chat-20261211-extra13/Birder-reeks-101.zip",
+      "member": "Birder-reeks-101/birdnet-v3-BN08402-primary.png"
+    },
+    {
+      "sha256": "cdc985b99f80de3eb528966bb5578ea1335843426200ccb05ae2b49a4571fd26",
+      "bytes": 1802646,
+      "archive": "/workspace/artwork-chat-20261211-extra13/Birder-reeks-101.zip",
+      "member": "Birder-reeks-101/birdnet-v3-BN08402-dynamic.png"
+    },
+    {
+      "sha256": "1302cd5859c3ab559bd4e905c3d765aad5b256c3af4bf8ff487a4e6339711acc",
+      "bytes": 898385,
+      "archive": "/workspace/artwork-chat-20261211-extra13/Birder-reeks-101.zip",
+      "member": "Birder-reeks-101/birdnet-v3-BN01177-primary.png"
+    },
+    {
+      "sha256": "042590c6edd4a76d257162695706bddfccd43f298c825d03017b82aedad07f1a",
+      "bytes": 1867815,
+      "archive": "/workspace/artwork-chat-20261211-extra13/Birder-reeks-101.zip",
+      "member": "Birder-reeks-101/birdnet-v3-BN01177-dynamic.png"
     }
   ],
   "lastUpdated": "2026-12-11"
