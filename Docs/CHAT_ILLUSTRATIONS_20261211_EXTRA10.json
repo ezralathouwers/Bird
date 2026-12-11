@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN01717",
+      "birdnetID": "BN01717",
+      "scientificName": "Celeus flavescens",
+      "dutchName": "Blondkuifspecht",
+      "englishName": "Blond-crested Woodpecker",
+      "family": "Picidae",
+      "familyEnglish": "Woodpeckers",
+      "order": "Piciformes",
+      "avibaseID": "avibase-CF5A6539",
+      "ebirdCode": "blcwoo4",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1981,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/didier.buysse/images/id/pic.a.tete.blonde.dibu.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09945",
+      "birdnetID": "BN09945",
+      "scientificName": "Tarsiger hyperythrus",
+      "dutchName": "Blythblauwstaart",
+      "englishName": "Rufous-breasted Bush Robin",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-40EF82DE",
+      "ebirdCode": "rbbrob1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10645,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/avinash.bhagat/images/id/robin.a.ventre.roux.avbh.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07641",
+      "birdnetID": "BN07641",
+      "scientificName": "Phylloscopus reguloides",
+      "dutchName": "Blythboszanger",
+      "englishName": "Blyth's Leaf Warbler",
+      "family": "Phylloscopidae",
+      "familyEnglish": "Leaf Warblers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-1219F329",
+      "ebirdCode": "blylew1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8338,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/singhal.sunil/images/id/pouillot.de.blyth.sisu.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01144",
+      "birdnetID": "BN01144",
+      "scientificName": "Batrachostomus affinis",
+      "dutchName": "Blythkikkerbek",
+      "englishName": "Blyth's Frogmouth",
+      "family": "Podargidae",
+      "familyEnglish": "Frogmouths",
+      "order": "Podargiformes",
+      "avibaseID": "avibase-30D8DCD5",
+      "ebirdCode": "javfro2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1305,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/podarge.de.blyth.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08489",
+      "birdnetID": "BN08489",
+      "scientificName": "Pteruthius aeralatus",
+      "dutchName": "Blythklauwiertimalia",
+      "englishName": "White-browed Shrike-babbler",
+      "family": "Vireonidae",
+      "familyEnglish": "Shrike-babblers, Erpornis, and Vireos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-4C6B41B3",
+      "ebirdCode": "whbshb1",
+      "aliases": [
+        "Pteruthius annamensis|Pteruthius ripleyi"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9237,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/pascal.misiek/images/id/allotrie.siamoise.pami.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06611",
+      "birdnetID": "BN06611",
+      "scientificName": "Nisaetus alboniger",
+      "dutchName": "Blythkuifarend",
+      "englishName": "Blyth's Hawk-Eagle",
+      "family": "Accipitridae",
+      "familyEnglish": "Kites, Old World Vultures, Eagles, and Hawks",
+      "order": "Accipitriformes",
+      "avibaseID": "avibase-76745280",
+      "ebirdCode": "blyhae1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7214,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/aigle.de.blyth.rajo.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01636",
+      "birdnetID": "BN01636",
+      "scientificName": "Carpodacus grandis",
+      "dutchName": "Blythroodmus",
+      "englishName": "Blyth's Rosefinch",
+      "family": "Fringillidae",
+      "familyEnglish": "Finches, Euphonias, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-2FF259E0",
+      "ebirdCode": "blyros1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1897,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/roselin.de.blyth.pava.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10252",
+      "birdnetID": "BN10252",
+      "scientificName": "Tragopan blythii",
+      "dutchName": "Blythsaterhoen",
+      "englishName": "Blyth's Tragopan",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-528CC7C2",
+      "ebirdCode": "blytra1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10971,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/samay.srivastava/images/id/tragopan.de.blyth.sasr.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09732",
+      "birdnetID": "BN09732",
+      "scientificName": "Symposiachrus boanensis",
+      "dutchName": "Boanomonarch",
+      "englishName": "Boano Monarch",
+      "family": "Monarchidae",
+      "familyEnglish": "Monarch Flycatchers, Paradise Flycatchers, and Shrikebills",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-9E53BDE4",
+      "ebirdCode": "blcmon1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/monarque.de.boano.rajo.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03275",
+      "birdnetID": "BN03275",
+      "scientificName": "Dolichonyx oryzivorus",
+      "dutchName": "Bobolink",
+      "englishName": "Bobolink",
+      "family": "Icteridae",
+      "familyEnglish": "New World Blackbirds, Troupials, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-F845062F",
+      "ebirdCode": "boboli",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3611,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/hans.spiecker/images/id/goglu.des.pres.hasp.3p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN01717",
+      "Celeus flavescens (Blond-crested Woodpecker). Adult male: fairly large woodpecker with striking pale BLOND YELLOW head and shaggy swept-back crest, RED moustache, BLACK body variably scaled with pale yellow spots, yellow rump, dark pointed bill dark eye gray zygodactyl feet and stiff black tail.",
+      "short diagonal forest trunk with a small moss tuft",
+      "https://www.oiseaux.net/photos/didier.buysse/images/id/pic.a.tete.blonde.dibu.1p.jpg"
+    ],
+    [
+      "BN09945",
+      "Tarsiger hyperythrus (Rufous-breasted Bush Robin). Adult male: stout small-billed robin, dark BLUE upperparts head and tail, darker blackish face, brighter blue eyebrow, rich ORANGE breast and belly with paler central lower belly, small dark bill dark eyes brown legs.",
+      "short high mountain scrub root with two leaves",
+      "https://www.oiseaux.net/photos/avinash.bhagat/images/id/robin.a.ventre.roux.avbh.1p.jpg"
+    ],
+    [
+      "BN07641",
+      "Phylloscopus reguloides (Blyths Leaf Warbler). Adult: small leaf warbler, YELLOW GREEN upperparts, WHITE underparts, TWO pale yellow wingbars, broad yellow-suffused eyebrow, GRAY crown sides framing a bright PALE central crown stripe, thin dark bill with paler base, pale brown legs.",
+      "short mixed montane forest twig with two leaves",
+      "https://www.oiseaux.net/photos/singhal.sunil/images/id/pouillot.de.blyth.sisu.1p.jpg"
+    ],
+    [
+      "BN01144",
+      "Batrachostomus affinis (Blyths Frogmouth). Adult male: cryptic brown nocturnal bird, large broad flattened frogmouth bill and wide head, golden-yellow eyes, brown gray mottled body, extensive fine barring on folded wings and tail, irregular WHITE breast blotches and whitish lower belly, tiny gray feet concealed partly in belly feathers.",
+      "short lowland forest horizontal branch with two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/podarge.de.blyth.pava.1p.jpg"
+    ],
+    [
+      "BN08489",
+      "Pteruthius aeralatus (White-browed Shrike-babbler). Adult male: small stout large-headed bird, BLACK head with broad WHITE eyebrow, GRAY back, WHITE underparts, black folded wings with two FLAME ORANGE tertial stripes, dark gray tail, heavy black hooked bill, dark eye gray feet.",
+      "short foothill forest branch with two leaves",
+      "https://www.oiseaux.net/photos/pascal.misiek/images/id/allotrie.siamoise.pami.1p.jpg"
+    ],
+    [
+      "BN06611",
+      "Nisaetus alboniger (Blyths Hawk-Eagle). Adult: medium eagle, DARK brown BLACK upperparts, small erect black crest, WHITE underparts with heavy BLACK streaks, long dark tail with single broad WHITE band, yellow iris yellow cere dark hooked bill, white feathered tarsi ending yellow toes black talons.",
+      "short montane forest branch with two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/aigle.de.blyth.rajo.2p.jpg"
+    ],
+    [
+      "BN01636",
+      "Carpodacus grandis (Blyths Rosefinch). Adult male: relatively large rosefinch, heavy PALE conical bill, mottled PINK eyebrow cheeks and dull PINK underparts, brown streaked back and brown folded short wings, relatively short brown tail, dark eyes brown legs.",
+      "small high montane rocky ground patch with two grass tufts",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/roselin.de.blyth.pava.2p.jpg"
+    ],
+    [
+      "BN10252",
+      "Tragopan blythii (Blyths Tragopan). Adult male: large chunky short-tailed pheasant, YELLOW bare face enclosed black margins, bright RED upper breast and rear head neck, slate GRAY body wings heavily marked small round WHITE spots, broad WHITE band at base of short dark tail, stout dark bill pink legs. Resting bird with inflatable lappet retracted.",
+      "small evergreen montane forest floor patch with two fallen leaves",
+      "https://www.oiseaux.net/photos/samay.srivastava/images/id/tragopan.de.blyth.sasr.1p.jpg"
+    ],
+    [
+      "BN09732",
+      "Symposiachrus boanensis (Boano Monarch). Adult: striking BLACK and WHITE flycatcher-like bird, BLACK head throat and upperparts, WHITE collar and clean WHITE underparts, broad WHITE outer tail feathers bordering long black tail, fairly heavy dark bill dark eyes blue-gray feet. No peach or orange wash.",
+      "short Boano lowland forest twig with two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/monarque.de.boano.rajo.2p.jpg"
+    ],
+    [
+      "BN03275",
+      "Dolichonyx oryzivorus (Bobolink). Breeding adult male: small BLACK icterid with CREAM BUFF nape patch, WHITE shoulders and rump, black face throat belly wings and spiky pointed tail, short dark conical bill dark eyes and legs.",
+      "short prairie grass stem with two seedheads",
+      "https://www.oiseaux.net/photos/hans.spiecker/images/id/goglu.des.pres.hasp.3p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN01717",
+      "dutchName": "Blondkuifspecht",
+      "scientificName": "Celeus flavescens",
+      "role": "primary",
+      "file": "birdnet-v3-BN01717-primary.png",
+      "sha256": "393db6e4a30186cc755c9679b930db7c012330dea030b34ed19d3d8d04c91e49",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        186,
+        53,
+        1048,
+        1225
+      ],
+      "rightMarginFraction": 0.1643,
+      "topMarginFraction": 0.0423,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01717",
+      "dutchName": "Blondkuifspecht",
+      "scientificName": "Celeus flavescens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01717-dynamic.png",
+      "sha256": "861951a985b02fe9fc0b40e86e434ff1a02ee1e795d7276939dcea112b23b7f6",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        140,
+        99,
+        871,
+        1456
+      ],
+      "rightMarginFraction": 0.1494,
+      "topMarginFraction": 0.0645,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09945",
+      "dutchName": "Blythblauwstaart",
+      "scientificName": "Tarsiger hyperythrus",
+      "role": "primary",
+      "file": "birdnet-v3-BN09945-primary.png",
+      "sha256": "3eb06e4dd16a4d090684109954fc358177ed2baa15f48c64de9afbc893092cd6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        79,
+        198,
+        1081,
+        1089
+      ],
+      "rightMarginFraction": 0.138,
+      "topMarginFraction": 0.1579,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09945",
+      "dutchName": "Blythblauwstaart",
+      "scientificName": "Tarsiger hyperythrus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09945-dynamic.png",
+      "sha256": "3520d495a80a75f7758814245d56c5d6da7ad9d0f60089031e9b602db2537bc3",
+      "width": 1122,
+      "height": 1402,
+      "alphaBoundsAt8": [
+        96,
+        249,
+        1007,
+        1278
+      ],
+      "rightMarginFraction": 0.1025,
+      "topMarginFraction": 0.1776,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07641",
+      "dutchName": "Blythboszanger",
+      "scientificName": "Phylloscopus reguloides",
+      "role": "primary",
+      "file": "birdnet-v3-BN07641-primary.png",
+      "sha256": "1083251519c1d494a72b0c8f4025630ed0dd29cf125020f1d75da59097a206e6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        75,
+        259,
+        1168,
+        1023
+      ],
+      "rightMarginFraction": 0.0686,
+      "topMarginFraction": 0.2065,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07641",
+      "dutchName": "Blythboszanger",
+      "scientificName": "Phylloscopus reguloides",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07641-dynamic.png",
+      "sha256": "73ab6b02b6e3db0fbeb7f98504d545b8678df1c134cc9b109f8c083eb7ecdcb2",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        77,
+        203,
+        1118,
+        1209
+      ],
+      "rightMarginFraction": 0.0676,
+      "topMarginFraction": 0.1547,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01144",
+      "dutchName": "Blythkikkerbek",
+      "scientificName": "Batrachostomus affinis",
+      "role": "primary",
+      "file": "birdnet-v3-BN01144-primary.png",
+      "sha256": "4b3b8e834994e54e520ff5fd20fa124f336fa8e6e9f4e2b70db5d69d78c3b63e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        66,
+        164,
+        1167,
+        1182
+      ],
+      "rightMarginFraction": 0.0694,
+      "topMarginFraction": 0.1308,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01144",
+      "dutchName": "Blythkikkerbek",
+      "scientificName": "Batrachostomus affinis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01144-dynamic.png",
+      "sha256": "8434448b4d69d431dda6dc86beac45110c5dc37160813a4aa068339498092e90",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        83,
+        222,
+        994,
+        1344
+      ],
+      "rightMarginFraction": 0.0847,
+      "topMarginFraction": 0.1533,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08489",
+      "dutchName": "Blythklauwiertimalia",
+      "scientificName": "Pteruthius aeralatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN08489-primary.png",
+      "sha256": "7b468d068208dddbc9272b2fcfc9937d2a7c9ae12baf41faf05606b25c9f900d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        76,
+        133,
+        1169,
+        1112
+      ],
+      "rightMarginFraction": 0.0678,
+      "topMarginFraction": 0.1061,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08489",
+      "dutchName": "Blythklauwiertimalia",
+      "scientificName": "Pteruthius aeralatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08489-dynamic.png",
+      "sha256": "8f6c5a4cd9e65bbdbc6f51f3736882da758e5929fc98e4957c74c17ddb68b3cc",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        71,
+        375,
+        959,
+        1344
+      ],
+      "rightMarginFraction": 0.0635,
+      "topMarginFraction": 0.2441,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06611",
+      "dutchName": "Blythkuifarend",
+      "scientificName": "Nisaetus alboniger",
+      "role": "primary",
+      "file": "birdnet-v3-BN06611-primary.png",
+      "sha256": "3c991846c3ea722c2c8bb1ed70bd93217e7756ce105c722046fd5fb59d76833e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        119,
+        80,
+        1072,
+        1185
+      ],
+      "rightMarginFraction": 0.1451,
+      "topMarginFraction": 0.0638,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06611",
+      "dutchName": "Blythkuifarend",
+      "scientificName": "Nisaetus alboniger",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06611-dynamic.png",
+      "sha256": "7d1d536c84a176291d818e9f0b8982e76fcca100e10b46ab10ce818dd5f33dfc",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        69,
+        195,
+        919,
+        1446
+      ],
+      "rightMarginFraction": 0.1025,
+      "topMarginFraction": 0.127,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01636",
+      "dutchName": "Blythroodmus",
+      "scientificName": "Carpodacus grandis",
+      "role": "primary",
+      "file": "birdnet-v3-BN01636-primary.png",
+      "sha256": "195605fe361a5b793434c809a315cd69442ac203c47c1162754713070951aa97",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        114,
+        223,
+        1064,
+        1109
+      ],
+      "rightMarginFraction": 0.1515,
+      "topMarginFraction": 0.1778,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01636",
+      "dutchName": "Blythroodmus",
+      "scientificName": "Carpodacus grandis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01636-dynamic.png",
+      "sha256": "4292df3067a099a492dda9d1d500e3359840226ec6dff2ebcd01786fabb6d298",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        71,
+        219,
+        1075,
+        1227
+      ],
+      "rightMarginFraction": 0.1034,
+      "topMarginFraction": 0.1669,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10252",
+      "dutchName": "Blythsaterhoen",
+      "scientificName": "Tragopan blythii",
+      "role": "primary",
+      "file": "birdnet-v3-BN10252-primary.png",
+      "sha256": "17bc7e3b46741623911b1a29a0f6e574623eede966213d031de9b241b019c8d7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        110,
+        206,
+        1061,
+        1117
+      ],
+      "rightMarginFraction": 0.1539,
+      "topMarginFraction": 0.1643,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10252",
+      "dutchName": "Blythsaterhoen",
+      "scientificName": "Tragopan blythii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10252-dynamic.png",
+      "sha256": "72b57b36d640ef257c294088f282c61a965e20799e72b78b234bc67da013d979",
+      "width": 1122,
+      "height": 1402,
+      "alphaBoundsAt8": [
+        51,
+        132,
+        1055,
+        1302
+      ],
+      "rightMarginFraction": 0.0597,
+      "topMarginFraction": 0.0942,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09732",
+      "dutchName": "Boanomonarch",
+      "scientificName": "Symposiachrus boanensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN09732-primary.png",
+      "sha256": "72f59076495550a9b9a833db4bdc8d27877bbba610739658f9cf84dc443fa615",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        78,
+        212,
+        1174,
+        1111
+      ],
+      "rightMarginFraction": 0.0638,
+      "topMarginFraction": 0.1691,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09732",
+      "dutchName": "Boanomonarch",
+      "scientificName": "Symposiachrus boanensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09732-dynamic.png",
+      "sha256": "be14c9046bebdacc058ddf842941e65eb7e411fb4a52d65a5f8214ae52e4dd75",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        34,
+        187,
+        962,
+        1470
+      ],
+      "rightMarginFraction": 0.0605,
+      "topMarginFraction": 0.1217,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03275",
+      "dutchName": "Bobolink",
+      "scientificName": "Dolichonyx oryzivorus",
+      "role": "primary",
+      "file": "birdnet-v3-BN03275-primary.png",
+      "sha256": "bc20b352838f82ca8a7c86b6d06b3df4329e251197905a22695627c260bf9a33",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        116,
+        130,
+        1122,
+        1087
+      ],
+      "rightMarginFraction": 0.1053,
+      "topMarginFraction": 0.1037,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03275",
+      "dutchName": "Bobolink",
+      "scientificName": "Dolichonyx oryzivorus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03275-dynamic.png",
+      "sha256": "7c322600e58f368e9dadfeebc4b20c27be873569f1a5d6da71b5886d3ded2558",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        51,
+        242,
+        984,
+        1298
+      ],
+      "rightMarginFraction": 0.0939,
+      "topMarginFraction": 0.1671,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
