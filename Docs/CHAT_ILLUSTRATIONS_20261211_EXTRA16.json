@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN02251",
+      "birdnetID": "BN02251",
+      "scientificName": "Circus melanoleucos",
+      "dutchName": "Bonte kiekendief",
+      "englishName": "Pied Harrier",
+      "family": "Accipitridae",
+      "familyEnglish": "Kites, Old World Vultures, Eagles, and Hawks",
+      "order": "Accipitriformes",
+      "avibaseID": "avibase-1EA96AE1",
+      "ebirdCode": "piehar1",
+      "aliases": [
+        "Circus melanoleucus"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/catherine.et.bernard.lanneluc/images/id/busard.tchoug.cala.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09617",
+      "birdnetID": "BN09617",
+      "scientificName": "Strepera graculina",
+      "dutchName": "Bonte klauwierkraai",
+      "englishName": "Pied Currawong",
+      "family": "Artamidae",
+      "familyEnglish": "Woodswallows, Bellmagpies, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B39778F8",
+      "ebirdCode": "piecur1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10369,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/georges.olioso/images/id/grand.reveilleur.geol.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02618",
+      "birdnetID": "BN02618",
+      "scientificName": "Corvus cornix",
+      "dutchName": "Bonte kraai",
+      "englishName": "Hooded Crow",
+      "family": "Corvidae",
+      "familyEnglish": "Crows, Jays, and Magpies",
+      "order": "Passeriformes",
+      "avibaseID": "F13D8350",
+      "ebirdCode": "hoocro1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": false,
+      "soundIndex": 2897,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/jacques.lede/images/id/corneille.mantelee.jale.8p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09457",
+      "birdnetID": "BN09457",
+      "scientificName": "Spizaetus ornatus",
+      "dutchName": "Bonte kuifarend",
+      "englishName": "Ornate Hawk-Eagle",
+      "family": "Accipitridae",
+      "familyEnglish": "Kites, Old World Vultures, Eagles, and Hawks",
+      "order": "Accipitriformes",
+      "avibaseID": "avibase-EA4FB522",
+      "ebirdCode": "orheag1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10211,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/marc.chretien/images/id/aigle.orne.mach.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04137",
+      "birdnetID": "BN04137",
+      "scientificName": "Geophaps scripta",
+      "dutchName": "Bonte kwartelduif",
+      "englishName": "Squatter Pigeon",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-AD62DDA5",
+      "ebirdCode": "squpig1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4567,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/aurelien.audevard/images/id/colombine.marquetee.auau.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04954",
+      "birdnetID": "BN04954",
+      "scientificName": "Ixoreus naevius",
+      "dutchName": "Bonte lijster",
+      "englishName": "Varied Thrush",
+      "family": "Turdidae",
+      "familyEnglish": "Thrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-58312873",
+      "ebirdCode": "varthr",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5490,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/grive.a.collier.lape.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04833",
+      "birdnetID": "BN04833",
+      "scientificName": "Ianthocincla ocellata",
+      "dutchName": "Bonte lijstergaai",
+      "englishName": "Spotted Laughingthrush",
+      "family": "Leiothrichidae",
+      "familyEnglish": "Laughingthrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-7A44AD5A",
+      "ebirdCode": "spolau1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4500,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/garrulaxe.ocelle.rajo.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08016",
+      "birdnetID": "BN08016",
+      "scientificName": "Pogonotriccus poecilotis",
+      "dutchName": "Bonte looftiran",
+      "englishName": "Variegated Bristle Tyrant",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-0FE016C3",
+      "ebirdCode": "vabtyr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8276,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/tyranneau.varie.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05812",
+      "birdnetID": "BN05812",
+      "scientificName": "Melanopareia elegans",
+      "dutchName": "Bonte maansluiper",
+      "englishName": "Elegant Crescentchest",
+      "family": "Melanopareiidae",
+      "familyEnglish": "Crescentchests",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-42E4A8D9",
+      "ebirdCode": "elecre1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6409,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/cordon-noir.elegant.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05643",
+      "birdnetID": "BN05643",
+      "scientificName": "Manacus manacus",
+      "dutchName": "Bonte manakin",
+      "englishName": "White-bearded Manakin",
+      "family": "Pipridae",
+      "familyEnglish": "Manakins",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-091F833E",
+      "ebirdCode": "whbman1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6228,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/michel.giraud-audine/images/id/manakin.casse-noisette.miga.4p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN02251",
+      "Circus melanoleucos (Pied Harrier). Adult MALE: slim long-tailed harrier with glossy BLACK head neck upper breast scapulars and wing tips, SILVERY WHITE belly flanks tail and large panels on folded wings, golden YELLOW eyes cere and long yellow legs, dark hooked bill.",
+      "tiny marsh meadow ground patch with two sedge tufts",
+      "https://www.oiseaux.net/photos/catherine.et.bernard.lanneluc/images/id/busard.tchoug.cala.1p.jpg"
+    ],
+    [
+      "BN09617",
+      "Strepera graculina (Pied Currawong). Adult: large robust BLACK bird with long heavy pointed BLACK bill and bright YELLOW eyes; WHITE rump undertail and broad tail tip, discreet white primary bases on folded wings, black feet.",
+      "short Australian woodland branch with two eucalyptus leaves",
+      "https://www.oiseaux.net/photos/georges.olioso/images/id/grand.reveilleur.geol.1p.jpg"
+    ],
+    [
+      "BN02618",
+      "Corvus cornix (Hooded Crow). Adult typical European form: ASH GRAY mantle back neck sides breast and belly sharply contrasting BLACK head throat bib folded wings and tail, stout BLACK bill black feet dark brown eyes.",
+      "tiny open farmland grass patch with one low tuft",
+      "https://www.oiseaux.net/photos/jacques.lede/images/id/corneille.mantelee.jale.8p.jpg"
+    ],
+    [
+      "BN09457",
+      "Spizaetus ornatus (Ornate Hawk-Eagle). Adult: powerful forest eagle, long narrow BLACK raised crest and crown, CHESTNUT ORANGE side head neck and upper chest, WHITE throat edged BLACK moustache, WHITE belly and legs boldly barred BLACK, dark brown folded wings and back, long dark banded tail, yellow iris cere feet black hooked bill feathered legs.",
+      "short tropical forest branch with one small leaf",
+      "https://www.oiseaux.net/photos/marc.chretien/images/id/aigle.orne.mach.1p.jpg"
+    ],
+    [
+      "BN04137",
+      "Geophaps scripta (Squatter Pigeon). Adult southern blue-eyed form: compact BROWN ground pigeon scalloped brown folded wings, GRAY chest belly, bold BLACK WHITE cheek and eye stripes, thin WHITE flank stripe to shoulder, blue gray bare orbital skin dark iris, short gray black bill pink gray feet.",
+      "small dry Queensland sandy patch with two grass tufts",
+      "https://www.oiseaux.net/photos/aurelien.audevard/images/id/colombine.marquetee.auau.1p.jpg"
+    ],
+    [
+      "BN04954",
+      "Ixoreus naevius (Varied Thrush). Adult MALE: BLUE GRAY crown back rump tail, ORANGE eyebrow throat breast and belly, BLACK face stripe and broad BLACK breast band, dark folded wings with bold ORANGE wingbars, gray dark pointed bill pink brown legs dark eye.",
+      "small damp Pacific forest leaf litter patch with one fern",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/grive.a.collier.lape.1p.jpg"
+    ],
+    [
+      "BN04833",
+      "Ianthocincla ocellata (Spotted Laughingthrush). Adult: large long tailed laughingthrush BLACK cap throat, warm brown face with pale orbital skin, BROWN back chest folded wings densely WHITE spotted black edged, creamy buff belly, coffee brown long tail and wing edges BLUE GRAY, short dark bill pink gray feet pale eye.",
+      "short rhododendron branch with two small leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/garrulaxe.ocelle.rajo.2p.jpg"
+    ],
+    [
+      "BN08016",
+      "Pogonotriccus poecilotis (Variegated Bristle Tyrant). Adult: tiny flycatcher GRAY crown and grizzled gray face with bold BLACK WHITE cheek crescent, OLIVE green back folded wings and tail, two CINNAMON BUFF wingbars, pale YELLOW throat and belly, small bicolored bill dark upper and orangish lower gray feet dark eye.",
+      "short Andean forest twig with two small leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/tyranneau.varie.rajo.1p.jpg"
+    ],
+    [
+      "BN05812",
+      "Melanopareia elegans (Elegant Crescentchest). Adult: slim long narrow tailed bird, black crown and eye mask split by wide BUFF WHITE eyebrow and cheek throat, broad BLACK chest crescent, RUFOUS flanks and pale buff belly, GRAY BROWN back, folded wings bright CHESTNUT patches, long dark brown tail, slender dark bill gray legs dark eye.",
+      "short dry scrub twig with two small leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/cordon-noir.elegant.rajo.1p.jpg"
+    ],
+    [
+      "BN05643",
+      "Manacus manacus (White-bearded Manakin). Adult MALE: tiny plump manakin short tail, BLACK cap back folded wings and tail, WHITE cheek throat and fluffy white beard, GRAY belly rump, bright ORANGE RED legs, short broad dark gray bill dark eye. Calm resting pose BOTH wings folded naturally.",
+      "short tropical forest understory twig with two leaves",
+      "https://www.oiseaux.net/photos/michel.giraud-audine/images/id/manakin.casse-noisette.miga.4p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN02251",
+      "dutchName": "Bonte kiekendief",
+      "scientificName": "Circus melanoleucos",
+      "role": "primary",
+      "file": "birdnet-v3-BN02251-primary.png",
+      "sha256": "62627a05cca50eeea6f2408f364a36734dbf81029533c2339b63e35d8c998e8e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        76,
+        182,
+        1082,
+        1100
+      ],
+      "rightMarginFraction": 0.1372,
+      "topMarginFraction": 0.1451,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02251",
+      "dutchName": "Bonte kiekendief",
+      "scientificName": "Circus melanoleucos",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02251-dynamic.png",
+      "sha256": "a06991adcc2f483035607e4a00d6249f6bbee7c30eead164e33e564744d5f5b1",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        32,
+        297,
+        944,
+        1352
+      ],
+      "rightMarginFraction": 0.0781,
+      "topMarginFraction": 0.1934,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09617",
+      "dutchName": "Bonte klauwierkraai",
+      "scientificName": "Strepera graculina",
+      "role": "primary",
+      "file": "birdnet-v3-BN09617-primary.png",
+      "sha256": "cdc44d10e9c353da8f03a024884569c36310a4e9ff7c1d5b178a06401abe7728",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        91,
+        192,
+        1168,
+        1083
+      ],
+      "rightMarginFraction": 0.0686,
+      "topMarginFraction": 0.1531,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09617",
+      "dutchName": "Bonte klauwierkraai",
+      "scientificName": "Strepera graculina",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09617-dynamic.png",
+      "sha256": "c9371ff767de6b03b7846a2a23a1ba044f89500a83d3cdcd1297e8af058d879e",
+      "width": 1134,
+      "height": 1387,
+      "alphaBoundsAt8": [
+        101,
+        245,
+        1023,
+        1316
+      ],
+      "rightMarginFraction": 0.0979,
+      "topMarginFraction": 0.1766,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02618",
+      "dutchName": "Bonte kraai",
+      "scientificName": "Corvus cornix",
+      "role": "primary",
+      "file": "birdnet-v3-BN02618-primary.png",
+      "sha256": "bbdb906a5a7920a825a7e0c56c9bf7e711e1e05f1544ce39ea6c0da139877f35",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        51,
+        147,
+        1182,
+        1116
+      ],
+      "rightMarginFraction": 0.0574,
+      "topMarginFraction": 0.1172,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02618",
+      "dutchName": "Bonte kraai",
+      "scientificName": "Corvus cornix",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02618-dynamic.png",
+      "sha256": "15f50290d6e9db9dded657c83c913ee2cad17ac60296b69bc5ee95b82c05703a",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        53,
+        282,
+        924,
+        1255
+      ],
+      "rightMarginFraction": 0.0977,
+      "topMarginFraction": 0.1836,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09457",
+      "dutchName": "Bonte kuifarend",
+      "scientificName": "Spizaetus ornatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN09457-primary.png",
+      "sha256": "01c121ffaa933db55e97e23fa3aea826faeafff6e738e69881bde2eb5cd9dd58",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        108,
+        37,
+        1037,
+        1197
+      ],
+      "rightMarginFraction": 0.173,
+      "topMarginFraction": 0.0295,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09457",
+      "dutchName": "Bonte kuifarend",
+      "scientificName": "Spizaetus ornatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09457-dynamic.png",
+      "sha256": "eac096adc0231952f39fa82fee4009bcb06c209ff58a9bb8c69acf24fc00821a",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        105,
+        91,
+        893,
+        1480
+      ],
+      "rightMarginFraction": 0.1279,
+      "topMarginFraction": 0.0592,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04137",
+      "dutchName": "Bonte kwartelduif",
+      "scientificName": "Geophaps scripta",
+      "role": "primary",
+      "file": "birdnet-v3-BN04137-primary.png",
+      "sha256": "43b3c086da95149fc764b010a0cc41b1eb6e08aad2cbadc7e1440efd4f147c1d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        43,
+        180,
+        1145,
+        1096
+      ],
+      "rightMarginFraction": 0.0869,
+      "topMarginFraction": 0.1435,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04137",
+      "dutchName": "Bonte kwartelduif",
+      "scientificName": "Geophaps scripta",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04137-dynamic.png",
+      "sha256": "e8a56ce01ad984c6fd0a2c2a1614444a2c44d97e16aeb975162d22419eaa5eaa",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        52,
+        356,
+        1033,
+        1218
+      ],
+      "rightMarginFraction": 0.0978,
+      "topMarginFraction": 0.2591,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04954",
+      "dutchName": "Bonte lijster",
+      "scientificName": "Ixoreus naevius",
+      "role": "primary",
+      "file": "birdnet-v3-BN04954-primary.png",
+      "sha256": "892f7af7aaccfd9291c20067e9f05a948201f8b7fa04a515f4ebd5b6db1617b5",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        76,
+        203,
+        1164,
+        1049
+      ],
+      "rightMarginFraction": 0.0718,
+      "topMarginFraction": 0.1619,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04954",
+      "dutchName": "Bonte lijster",
+      "scientificName": "Ixoreus naevius",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04954-dynamic.png",
+      "sha256": "0527198af22d96cce939012cd4a04bd972fd3658043cdcb557ce44cf1f01111d",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        38,
+        384,
+        962,
+        1322
+      ],
+      "rightMarginFraction": 0.0605,
+      "topMarginFraction": 0.25,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04833",
+      "dutchName": "Bonte lijstergaai",
+      "scientificName": "Ianthocincla ocellata",
+      "role": "primary",
+      "file": "birdnet-v3-BN04833-primary.png",
+      "sha256": "56b231aaf9f04d13adbab7f54af1e3fce03a632959e4f2563d7f5fcf31fa9e24",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        76,
+        246,
+        1158,
+        1075
+      ],
+      "rightMarginFraction": 0.0766,
+      "topMarginFraction": 0.1962,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04833",
+      "dutchName": "Bonte lijstergaai",
+      "scientificName": "Ianthocincla ocellata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04833-dynamic.png",
+      "sha256": "53b3ec4faf7203861e68ec73f272354fc2bf8f6b13c36616eacf6ef0b1ec201f",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        43,
+        226,
+        942,
+        1431
+      ],
+      "rightMarginFraction": 0.0801,
+      "topMarginFraction": 0.1471,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08016",
+      "dutchName": "Bonte looftiran",
+      "scientificName": "Pogonotriccus poecilotis",
+      "role": "primary",
+      "file": "birdnet-v3-BN08016-primary.png",
+      "sha256": "38b4145af57e4465b238dbf95aac463cec9b2281e5089e6a2bca6b253658f980",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        134,
+        188,
+        1106,
+        1059
+      ],
+      "rightMarginFraction": 0.118,
+      "topMarginFraction": 0.1499,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08016",
+      "dutchName": "Bonte looftiran",
+      "scientificName": "Pogonotriccus poecilotis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08016-dynamic.png",
+      "sha256": "441eae466d101be2d7526eb4d801bfec475efa9bd5ac982949d20ec5dc81e0b0",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        73,
+        367,
+        938,
+        1320
+      ],
+      "rightMarginFraction": 0.084,
+      "topMarginFraction": 0.2389,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05812",
+      "dutchName": "Bonte maansluiper",
+      "scientificName": "Melanopareia elegans",
+      "role": "primary",
+      "file": "birdnet-v3-BN05812-primary.png",
+      "sha256": "379a0ace7817a3747f5e24ac23784a057c1584771b6643859389c14e93fe4385",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        54,
+        181,
+        1222,
+        1064
+      ],
+      "rightMarginFraction": 0.0255,
+      "topMarginFraction": 0.1443,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05812",
+      "dutchName": "Bonte maansluiper",
+      "scientificName": "Melanopareia elegans",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05812-dynamic.png",
+      "sha256": "b65cf2102449da4e336d4633c626e993b17560355446ad2304d6149e57c9a656",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        90,
+        329,
+        927,
+        1475
+      ],
+      "rightMarginFraction": 0.0947,
+      "topMarginFraction": 0.2142,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05643",
+      "dutchName": "Bonte manakin",
+      "scientificName": "Manacus manacus",
+      "role": "primary",
+      "file": "birdnet-v3-BN05643-primary.png",
+      "sha256": "3330e33752ffffd480cb8ffde851524e710790d5e0da915d86e5842e162f191b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        131,
+        176,
+        1045,
+        1101
+      ],
+      "rightMarginFraction": 0.1667,
+      "topMarginFraction": 0.1404,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05643",
+      "dutchName": "Bonte manakin",
+      "scientificName": "Manacus manacus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05643-dynamic.png",
+      "sha256": "2dcabe64242cf8e59332997078eb8612be99b505e78c1c4bd269ef1603798001",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        101,
+        296,
+        931,
+        1305
+      ],
+      "rightMarginFraction": 0.0908,
+      "topMarginFraction": 0.1927,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
