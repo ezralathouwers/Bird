@@ -1,0 +1,706 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN10847",
+      "birdnetID": "BN10847",
+      "scientificName": "Zapornia paykullii",
+      "dutchName": "Bontbekral",
+      "englishName": "Band-bellied Crake",
+      "family": "Rallidae",
+      "familyEnglish": "Rails, Gallinules, and Coots",
+      "order": "Gruiformes",
+      "avibaseID": "avibase-3FEE66C7",
+      "ebirdCode": "babcra1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8874,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/iiukolov/images/id/marouette.mandarin.iiuk.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07413",
+      "birdnetID": "BN07413",
+      "scientificName": "Phalacrocorax varius",
+      "dutchName": "Bonte aalscholver",
+      "englishName": "Australian Pied Cormorant",
+      "family": "Phalacrocoracidae",
+      "familyEnglish": "Cormorants and Shags",
+      "order": "Suliformes",
+      "avibaseID": "avibase-E5FAABD0",
+      "ebirdCode": "piecor1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8081,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/nick.smith/images/id/cormoran.varie.nism.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06636",
+      "birdnetID": "BN06636",
+      "scientificName": "Notharchus tectus",
+      "dutchName": "Bonte baardkoekoek",
+      "englishName": "Pied Puffbird",
+      "family": "Bucconidae",
+      "familyEnglish": "Puffbirds",
+      "order": "Piciformes",
+      "avibaseID": "avibase-70D5AC76",
+      "ebirdCode": "piepuf1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7239,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/tamatia.pie.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03658",
+      "birdnetID": "BN03658",
+      "scientificName": "Eubucco versicolor",
+      "dutchName": "Bonte baardvogel",
+      "englishName": "Versicolored Barbet",
+      "family": "Capitonidae",
+      "familyEnglish": "New World Barbets",
+      "order": "Piciformes",
+      "avibaseID": "avibase-7E21BBD8",
+      "ebirdCode": "verbar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4054,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/thierry.becret/images/id/cabezon.elegant.thbe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10419",
+      "birdnetID": "BN10419",
+      "scientificName": "Turdoides hypoleuca",
+      "dutchName": "Bonte babbelaar",
+      "englishName": "Northern Pied Babbler",
+      "family": "Leiothrichidae",
+      "familyEnglish": "Laughingthrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B0F2FB67",
+      "ebirdCode": "norpib1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11119,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/craterope.bigarre.pain.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09733",
+      "birdnetID": "BN09733",
+      "scientificName": "Symposiachrus brehmii",
+      "dutchName": "Bonte biakmonarch",
+      "englishName": "Biak Monarch",
+      "family": "Monarchidae",
+      "familyEnglish": "Monarch Flycatchers, Paradise Flycatchers, and Shrikebills",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-F3D4B19D",
+      "ebirdCode": "biamon1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10471,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/monarque.de.brehm.pava.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08027",
+      "birdnetID": "BN08027",
+      "scientificName": "Poicephalus senegalus",
+      "dutchName": "Bonte boertje",
+      "englishName": "Senegal Parrot",
+      "family": "Psittacidae",
+      "familyEnglish": "African and New World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-D7F9C6B5",
+      "ebirdCode": "senpar",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8772,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/didier.rabosee/images/id/perroquet.youyou.dira.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09972",
+      "birdnetID": "BN09972",
+      "scientificName": "Telophorus viridis",
+      "dutchName": "Bonte bosklauwier",
+      "englishName": "Gorgeous Bushshrike",
+      "family": "Malaconotidae",
+      "familyEnglish": "Bushshrikes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-ACDC8DEE",
+      "ebirdCode": "focbus2",
+      "aliases": [
+        "Telophorus quadricolor"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10674,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/gonolek.vert.frpe.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09662",
+      "birdnetID": "BN09662",
+      "scientificName": "Strix virgata",
+      "dutchName": "Bonte bosuil",
+      "englishName": "Mottled Owl",
+      "family": "Strigidae",
+      "familyEnglish": "Owls",
+      "order": "Strigiformes",
+      "avibaseID": "avibase-192FC14D",
+      "ebirdCode": "motowl",
+      "aliases": [
+        "Ciccaba virgata"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2405,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/jean-michel.fenerole/images/id/chouette.mouchetee.jefe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07274",
+      "birdnetID": "BN07274",
+      "scientificName": "Perdicula erythrorhyncha",
+      "dutchName": "Bonte dwergpatrijs",
+      "englishName": "Painted Bush Quail",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-8E9DF823",
+      "ebirdCode": "pabqua1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7954,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/avinash.bhagat/images/id/perdicule.a.bec.rouge.avbh.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN10847",
+      "Zapornia paykullii (Band-bellied Crake). Adult: medium crake with dull GRAY BROWN back folded wings and short tail, rich ORANGE RUFOUS face throat and chest, extensively BLACK and WHITE barred flanks and lower belly, dull RED legs, short gray-green bill pale tip, red iris.",
+      "small densely vegetated marsh mud patch with two sedge tufts",
+      "https://www.oiseaux.net/photos/iiukolov/images/id/marouette.mandarin.iiuk.1p.jpg"
+    ],
+    [
+      "BN07413",
+      "Phalacrocorax varius (Australian Pied Cormorant). Adult: large cormorant with BLACK crown rear neck back wings and long tail, WHITE face fore neck breast belly, turquoise blue eye surrounded yellow orange facial skin, long IVORY gray hooked bill, black webbed feet. Both wings folded.",
+      "small coastal rock with one low seaweed tuft",
+      "https://www.oiseaux.net/photos/nick.smith/images/id/cormoran.varie.nism.1p.jpg"
+    ],
+    [
+      "BN06636",
+      "Notharchus tectus (Pied Puffbird). Adult: small rotund puffbird with HUGE head and thick BLACK pointed bill, BLACK forehead crown back wings and tail, thin WHITE eyebrow, WHITE throat broad neck collar belly, bold BLACK breast band, white flecks on dark wing, dark gray feet.",
+      "short bare tropical forest branch with two small leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/tamatia.pie.pava.1p.jpg"
+    ],
+    [
+      "BN03658",
+      "Eubucco versicolor (Versicolored Barbet). Adult male blue-whiskered form: green back wings and tail, bright RED head and throat, PALE BLUE moustachial cheek patch, YELLOW breast and RED belly band, greenish lower belly, stout PALE GREEN YELLOW bill, dark eye gray feet.",
+      "short montane forest fruiting twig with two leaves and one berry",
+      "https://www.oiseaux.net/photos/thierry.becret/images/id/cabezon.elegant.thbe.1p.jpg"
+    ],
+    [
+      "BN10419",
+      "Turdoides hypoleuca (Northern Pied Babbler). Adult: boldly marked medium babbler, GRAY BROWN upperparts crown wings and long tail, mostly WHITE throat breast belly with variable brown gray blotches on sides, PALE cream eye dark gray bill and gray feet.",
+      "short woodland scrub branch with two leaves",
+      "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/craterope.bigarre.pain.1p.jpg"
+    ],
+    [
+      "BN09733",
+      "Symposiachrus brehmii (Biak Monarch). Adult: medium monarch, glossy BLACK head throat chest back wings and long tail, large PALE YELLOW wing patches and irregular triangular pale yellow cheek patch behind eye, PALE YELLOW belly and undertail, bluish gray stout bill and blue gray feet dark eye.",
+      "short Biak lowland forest twig with two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/monarque.de.brehm.pava.2p.jpg"
+    ],
+    [
+      "BN08027",
+      "Poicephalus senegalus (Senegal Parrot). Adult orange-bellied geographical form: chunky medium parrot, GRAY head with YELLOW iris, green back and breast forming V down chest, orange YELLOW belly, green folded wings short tail, stout dark gray hooked bill gray zygodactyl feet.",
+      "short savanna tree branch with two leaves",
+      "https://www.oiseaux.net/photos/didier.rabosee/images/id/perroquet.youyou.dira.2p.jpg"
+    ],
+    [
+      "BN09972",
+      "Telophorus viridis (Gorgeous Bushshrike). Adult male eastern yellow-bellied form: OLIVE GREEN back crown wings and long tail, YELLOW eyebrow above BLACK face mask, brilliant RED throat, broad BLACK chest band, YELLOW belly and olive flanks, strong dark hooked bill gray feet dark eyes.",
+      "short dense woodland twig with two leaves",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/gonolek.vert.frpe.2p.jpg"
+    ],
+    [
+      "BN09662",
+      "Strix virgata (Mottled Owl). Adult: medium large round-headed owl no ear tufts, BROWN eyes bordered WHITISH crescents beside bill, mottled dark BROWN crown back and folded wings, creamy underparts heavily streaked DARK BROWN, barred rounded tail, yellowish horn small hooked bill pale gray feathered feet.",
+      "short tropical forest branch with two leaves",
+      "https://www.oiseaux.net/photos/jean-michel.fenerole/images/id/chouette.mouchetee.jefe.1p.jpg"
+    ],
+    [
+      "BN07274",
+      "Perdicula erythrorhyncha (Painted Bush Quail). Adult male: small compact quail, RED bill and RED legs, black head with broad WHITE eyebrow and WHITE throat edged black, orange chestnut underparts and flanks marked black teardrop spots outlined pale, mottled brown back and folded wings, tiny concealed brown tail dark eye.",
+      "tiny Western Ghats grassland patch with two grass tufts",
+      "https://www.oiseaux.net/photos/avinash.bhagat/images/id/perdicule.a.bec.rouge.avbh.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN10847",
+      "dutchName": "Bontbekral",
+      "scientificName": "Zapornia paykullii",
+      "role": "primary",
+      "file": "birdnet-v3-BN10847-primary.png",
+      "sha256": "851b2d3678ce4258c6d6841af3781d9f857e5f354b5a2da10e911ce484def549",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        83,
+        229,
+        1067,
+        1129
+      ],
+      "rightMarginFraction": 0.1491,
+      "topMarginFraction": 0.1826,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10847",
+      "dutchName": "Bontbekral",
+      "scientificName": "Zapornia paykullii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10847-dynamic.png",
+      "sha256": "7ae2e6d2c2297f317abf83df5fc195eec939a4f442bb18a3d97cd9869c179b2a",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        31,
+        272,
+        953,
+        1336
+      ],
+      "rightMarginFraction": 0.0693,
+      "topMarginFraction": 0.1771,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07413",
+      "dutchName": "Bonte aalscholver",
+      "scientificName": "Phalacrocorax varius",
+      "role": "primary",
+      "file": "birdnet-v3-BN07413-primary.png",
+      "sha256": "4c1e660b57e3b893378a0bbfe3abf70d7e430e4c0818196da49bcca433149262",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        143,
+        125,
+        1066,
+        1177
+      ],
+      "rightMarginFraction": 0.1499,
+      "topMarginFraction": 0.0997,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07413",
+      "dutchName": "Bonte aalscholver",
+      "scientificName": "Phalacrocorax varius",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07413-dynamic.png",
+      "sha256": "0ec90440712c960c0e13709bcf6347b168921b72e0091b84c32ede930babdcde",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        46,
+        184,
+        884,
+        1435
+      ],
+      "rightMarginFraction": 0.1367,
+      "topMarginFraction": 0.1198,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06636",
+      "dutchName": "Bonte baardkoekoek",
+      "scientificName": "Notharchus tectus",
+      "role": "primary",
+      "file": "birdnet-v3-BN06636-primary.png",
+      "sha256": "5a2d80907444bd8238e6ab854920aed1db41a4d7177ce1574aed7ee59e543270",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        146,
+        159,
+        1097,
+        1143
+      ],
+      "rightMarginFraction": 0.1252,
+      "topMarginFraction": 0.1268,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06636",
+      "dutchName": "Bonte baardkoekoek",
+      "scientificName": "Notharchus tectus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06636-dynamic.png",
+      "sha256": "feb5d19a433cce23b81d66d1d5a4c57405342550c9c60c93b0127cdf0844b8c6",
+      "width": 1110,
+      "height": 1417,
+      "alphaBoundsAt8": [
+        79,
+        167,
+        988,
+        1315
+      ],
+      "rightMarginFraction": 0.1099,
+      "topMarginFraction": 0.1179,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03658",
+      "dutchName": "Bonte baardvogel",
+      "scientificName": "Eubucco versicolor",
+      "role": "primary",
+      "file": "birdnet-v3-BN03658-primary.png",
+      "sha256": "6ce304e7f1ea80c0ee1ea1e7032803d1e242727918aab77fbe783a266d2ee2a6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        119,
+        107,
+        1112,
+        1160
+      ],
+      "rightMarginFraction": 0.1132,
+      "topMarginFraction": 0.0853,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03658",
+      "dutchName": "Bonte baardvogel",
+      "scientificName": "Eubucco versicolor",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03658-dynamic.png",
+      "sha256": "44304e824fdb13a216de846b94a7e683bf23ea8136fb4c482b75caeb3884d2a6",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        110,
+        220,
+        946,
+        1403
+      ],
+      "rightMarginFraction": 0.0762,
+      "topMarginFraction": 0.1432,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10419",
+      "dutchName": "Bonte babbelaar",
+      "scientificName": "Turdoides hypoleuca",
+      "role": "primary",
+      "file": "birdnet-v3-BN10419-primary.png",
+      "sha256": "7bc0d95f198a796dc6d6a9d0e652d422b5937927dc513fb165c42912a57e41f2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        73,
+        195,
+        1175,
+        1076
+      ],
+      "rightMarginFraction": 0.063,
+      "topMarginFraction": 0.1555,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10419",
+      "dutchName": "Bonte babbelaar",
+      "scientificName": "Turdoides hypoleuca",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10419-dynamic.png",
+      "sha256": "341ada802f353163c1d2dc70578b8caae337ef298c1bf114c7fa92516daf34d7",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        81,
+        358,
+        932,
+        1358
+      ],
+      "rightMarginFraction": 0.0898,
+      "topMarginFraction": 0.2331,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09733",
+      "dutchName": "Bonte biakmonarch",
+      "scientificName": "Symposiachrus brehmii",
+      "role": "primary",
+      "file": "birdnet-v3-BN09733-primary.png",
+      "sha256": "c05290eb5a79b4587b9cb24f9c608d4779ecd334af85537b9db1475af8efe456",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        91,
+        187,
+        1163,
+        1130
+      ],
+      "rightMarginFraction": 0.0726,
+      "topMarginFraction": 0.1491,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09733",
+      "dutchName": "Bonte biakmonarch",
+      "scientificName": "Symposiachrus brehmii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09733-dynamic.png",
+      "sha256": "4edd8ab82da3f7166d3882dfde34abd584f01508baeac19c1458dc7ba9116ba8",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        76,
+        311,
+        943,
+        1403
+      ],
+      "rightMarginFraction": 0.0791,
+      "topMarginFraction": 0.2025,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08027",
+      "dutchName": "Bonte boertje",
+      "scientificName": "Poicephalus senegalus",
+      "role": "primary",
+      "file": "birdnet-v3-BN08027-primary.png",
+      "sha256": "aadcc99038eaddfa53f8e42bae4683ebb4f5d09f7c04a4edf157858ea6ed9ecd",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        154,
+        157,
+        1028,
+        1100
+      ],
+      "rightMarginFraction": 0.1802,
+      "topMarginFraction": 0.1252,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08027",
+      "dutchName": "Bonte boertje",
+      "scientificName": "Poicephalus senegalus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08027-dynamic.png",
+      "sha256": "18f508c54457862bafe327d891e839ee01c24c3aff0dfbe6520dcd78654a9523",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        77,
+        190,
+        951,
+        1337
+      ],
+      "rightMarginFraction": 0.0713,
+      "topMarginFraction": 0.1237,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09972",
+      "dutchName": "Bonte bosklauwier",
+      "scientificName": "Telophorus viridis",
+      "role": "primary",
+      "file": "birdnet-v3-BN09972-primary.png",
+      "sha256": "b6496db72de483fa7ecafffb6d9453de23c90b4b1b8497d1fb8e971d2f01930b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        133,
+        206,
+        1177,
+        1112
+      ],
+      "rightMarginFraction": 0.0614,
+      "topMarginFraction": 0.1643,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09972",
+      "dutchName": "Bonte bosklauwier",
+      "scientificName": "Telophorus viridis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09972-dynamic.png",
+      "sha256": "eaf6cdc85385a6a1ebf6b4abbe6345b4efa3fbd89f5558906a9bae5e351a0445",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        100,
+        287,
+        913,
+        1332
+      ],
+      "rightMarginFraction": 0.1084,
+      "topMarginFraction": 0.1868,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09662",
+      "dutchName": "Bonte bosuil",
+      "scientificName": "Strix virgata",
+      "role": "primary",
+      "file": "birdnet-v3-BN09662-primary.png",
+      "sha256": "bb6913d03d3fb9acc8bd56cbdbc27c0ad798f5567a07dad28f2efe956f4507b5",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        196,
+        130,
+        912,
+        1146
+      ],
+      "rightMarginFraction": 0.2727,
+      "topMarginFraction": 0.1037,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09662",
+      "dutchName": "Bonte bosuil",
+      "scientificName": "Strix virgata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09662-dynamic.png",
+      "sha256": "3636dec2a10d39a367a8675bb39429261693724fd060edb8c24807e3fbe84b95",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        163,
+        161,
+        913,
+        1394
+      ],
+      "rightMarginFraction": 0.1084,
+      "topMarginFraction": 0.1048,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07274",
+      "dutchName": "Bonte dwergpatrijs",
+      "scientificName": "Perdicula erythrorhyncha",
+      "role": "primary",
+      "file": "birdnet-v3-BN07274-primary.png",
+      "sha256": "7c18948d4f2184c3f91af7fe175b49c3495f3761d849a670c4bb7417366e6f30",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        140,
+        144,
+        1087,
+        1155
+      ],
+      "rightMarginFraction": 0.1332,
+      "topMarginFraction": 0.1148,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07274",
+      "dutchName": "Bonte dwergpatrijs",
+      "scientificName": "Perdicula erythrorhyncha",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07274-dynamic.png",
+      "sha256": "15ce7cfb6be9a58a41780839acf4b5ae65a5c2f6381a5ddc19c37c77dab2cdb6",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        32,
+        176,
+        966,
+        1318
+      ],
+      "rightMarginFraction": 0.0566,
+      "topMarginFraction": 0.1146,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
