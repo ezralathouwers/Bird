@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN04544",
+      "birdnetID": "BN04544",
+      "scientificName": "Hemipus picatus",
+      "dutchName": "Bonte dwergtriller",
+      "englishName": "Bar-winged Flycatcher-shrike",
+      "family": "Vangidae",
+      "familyEnglish": "Vangas, Helmetshrikes, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B0066A99",
+      "ebirdCode": "bwfshr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5003,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/hemipe.gobemouche.lape.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05990",
+      "birdnetID": "BN05990",
+      "scientificName": "Microhierax melanoleucos",
+      "dutchName": "Bonte dwergvalk",
+      "englishName": "Pied Falconet",
+      "family": "Falconidae",
+      "familyEnglish": "Falcons and Caracaras",
+      "order": "Falconiformes",
+      "avibaseID": "avibase-767A595E",
+      "ebirdCode": "piefal2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6566,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/devashish.deb/images/id/fauconnet.noir.et.blanc.dede.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03922",
+      "birdnetID": "BN03922",
+      "scientificName": "Francolinus pictus",
+      "dutchName": "Bonte frankolijn",
+      "englishName": "Painted Francolin",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-5B182830",
+      "ebirdCode": "paifra1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4331,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/uday.agashe/images/id/francolin.peint.udag.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00167",
+      "birdnetID": "BN00167",
+      "scientificName": "Aeronautes saxatalis",
+      "dutchName": "Bonte gierzwaluw",
+      "englishName": "White-throated Swift",
+      "family": "Apodidae",
+      "familyEnglish": "Swifts",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-B401C2DD",
+      "ebirdCode": "whtswi",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 182,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/vincent.perrin/images/id/martinet.a.gorge.blanche.vipe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09846",
+      "birdnetID": "BN09846",
+      "scientificName": "Tachyspiza albogularis",
+      "dutchName": "Bonte havik",
+      "englishName": "Pied Goshawk",
+      "family": "Accipitridae",
+      "familyEnglish": "Kites, Old World Vultures, Eagles, and Hawks",
+      "order": "Accipitriformes",
+      "avibaseID": "avibase-BBB59880",
+      "ebirdCode": "piegos1",
+      "aliases": [
+        "Accipiter albogularis"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/autour.pie.lape.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04343",
+      "birdnetID": "BN04343",
+      "scientificName": "Grantiella picta",
+      "dutchName": "Bonte honingeter",
+      "englishName": "Painted Honeyeater",
+      "family": "Meliphagidae",
+      "familyEnglish": "Honeyeaters",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-56DDD096",
+      "ebirdCode": "paihon1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4762,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/meliphage.peint.frpe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01393",
+      "birdnetID": "BN01393",
+      "scientificName": "Calcarius pictus",
+      "dutchName": "Bonte ijsgors",
+      "englishName": "Smith's Longspur",
+      "family": "Calcariidae",
+      "familyEnglish": "Longspurs and Snow Buntings",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-D307C9A0",
+      "ebirdCode": "smilon",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1637,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/plectrophane.de.smith.lape.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01816",
+      "birdnetID": "BN01816",
+      "scientificName": "Ceryle rudis",
+      "dutchName": "Bonte ijsvogel",
+      "englishName": "Pied Kingfisher",
+      "family": "Alcedinidae",
+      "familyEnglish": "Kingfishers",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-8205077F",
+      "ebirdCode": "piekin1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2093,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/thierry.helsens/images/id/martin-pecheur.pie.thhe.19p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08562",
+      "birdnetID": "BN08562",
+      "scientificName": "Ptilorrhoa castanonota",
+      "dutchName": "Bonte juweelbabbelaar",
+      "englishName": "Chestnut-backed Jewel-babbler",
+      "family": "Cinclosomatidae",
+      "familyEnglish": "Jewel-babblers and Quail-thrushes",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-BF8E5A32",
+      "ebirdCode": "cbjbab1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9305,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/marc.thibault/images/id/ptilorrhoa.a.dos.roux.math.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08730",
+      "birdnetID": "BN08730",
+      "scientificName": "Rallicula leucospila",
+      "dutchName": "Bonte kaneelral",
+      "englishName": "White-striped Forest Rail",
+      "family": "Sarothruridae",
+      "familyEnglish": "Flufftails",
+      "order": "Gruiformes",
+      "avibaseID": "avibase-545ECAD4",
+      "ebirdCode": "wsfrai1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9454,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/rale.vergete.frpe.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN04544",
+      "Hemipus picatus (Bar-winged Flycatcher-shrike). Adult male: small compact flycatcher with glossy BLACK crown face back wings and long narrow tail, WHITE throat neck sides breast and belly, prominent WHITE slash across folded wing and white outer tail feathers, small black subtly hooked bill black feet dark eye.",
+      "short forest canopy twig with two small leaves",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/hemipe.gobemouche.lape.1p.jpg"
+    ],
+    [
+      "BN05990",
+      "Microhierax melanoleucos (Pied Falconet). Adult: tiny compact falcon BLACK back wings crown and long narrow tail, WHITE forehead eyebrow cheeks throat chest and belly, broad BLACK vertical stripe behind eye, dark hooked bill gray cere and feet dark eyes.",
+      "short exposed dead forest snag",
+      "https://www.oiseaux.net/photos/devashish.deb/images/id/fauconnet.noir.et.blanc.dede.1p.jpg"
+    ],
+    [
+      "BN03922",
+      "Francolinus pictus (Painted Francolin). Adult male: RUST ORANGE head throat and neck, black brown back wings and underparts densely spotted CREAM WHITE, fine brown barred tail, dark short bill orange red legs dark eyes.",
+      "tiny dry Indian grassland patch with two grass tufts",
+      "https://www.oiseaux.net/photos/uday.agashe/images/id/francolin.peint.udag.1p.jpg"
+    ],
+    [
+      "BN00167",
+      "Aeronautes saxatalis (White-throated Swift). Adult resting with both long narrow wings fully folded closely against body. BLACKISH crown face back wings and long forked tail, sharply WHITE throat breast central belly and flank rump patches. Tiny dark bill, very short dark legs and sharp gripping toes, dark eye. Not a swallow.",
+      "small upright desert cliff fragment, bird clinging vertically naturally with fully FOLDED wings",
+      "https://www.oiseaux.net/photos/vincent.perrin/images/id/martinet.a.gorge.blanche.vipe.1p.jpg"
+    ],
+    [
+      "BN09846",
+      "Tachyspiza albogularis (Pied Goshawk). Adult PALE morph: medium slender goshawk SLATE GRAY crown back folded wings and long faintly barred gray tail, warm RUFOUS rear neck collar, clean WHITE throat breast belly, PALE YELLOW iris orange yellow cere and legs, dark hooked bill.",
+      "short forest branch with one small leaf",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/autour.pie.lape.2p.jpg"
+    ],
+    [
+      "BN04343",
+      "Grantiella picta (Painted Honeyeater). Adult: black crown head back folded wings and tail, WHITE underparts with sparse BLACK flank streaks, WHITE small postocular spot, YELLOW panels along folded wings and tail edges, short PINK RED slightly curved bill pale horn tip, gray feet dark eye.",
+      "short mistletoe twig with two small leaves and one berry",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/meliphage.peint.frpe.1p.jpg"
+    ],
+    [
+      "BN01393",
+      "Calcarius pictus (Smith’s Longspur). Adult breeding male: black crown and face crossed by broad WHITE eyebrow and white cheek patch, rich BUFF ORANGE throat breast belly, streaked black brown upperparts, BLACK folded wings with bold WHITE wing patch, long pointed brown tail white outer edges, short pointed dark bill pink legs long hind claw.",
+      "small Arctic tundra soil patch with two low grass tufts",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/plectrophane.de.smith.lape.1p.jpg"
+    ],
+    [
+      "BN01816",
+      "Ceryle rudis (Pied Kingfisher). Adult male: BLACK and WHITE pied plumage, short shaggy black crest, WHITE eyebrow throat belly, black eye stripe, white speckled black back folded wings and tail, TWO separate BLACK breast bands, exceptionally long straight BLACK pointed bill black feet dark eye.",
+      "short waterside broken branch with two reed stems",
+      "https://www.oiseaux.net/photos/thierry.helsens/images/id/martin-pecheur.pie.thhe.19p.jpg"
+    ],
+    [
+      "BN08562",
+      "Ptilorrhoa castanonota (Chestnut-backed Jewel-babbler). Adult male: rich CHESTNUT crown nape and back, DEEP COBALT BLUE folded wings rump long tail and belly, brilliant WHITE throat cheek patch bordered BLACK, narrow BLUE eyebrow, dark gray bill pink gray feet dark eye.",
+      "tiny New Guinea forest leaf litter patch with two small fallen leaves",
+      "https://www.oiseaux.net/photos/marc.thibault/images/id/ptilorrhoa.a.dos.roux.math.1p.jpg"
+    ],
+    [
+      "BN08730",
+      "Rallicula leucospila (White-striped Forest Rail). Adult male: compact small rail deep CHESTNUT head neck breast belly, dark brown back and folded wings with slender WHITE longitudinal streaks, black white barred rear flanks, short dark brown tail, short gray dark bill pinkish brown legs dark eye.",
+      "tiny New Guinea mossy forest ground patch with two fern fronds",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/rale.vergete.frpe.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN04544",
+      "dutchName": "Bonte dwergtriller",
+      "scientificName": "Hemipus picatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN04544-primary.png",
+      "sha256": "0fc8e9f26eab2977337b9e3f7961e7c3bd4bb9f6d8368f1329def0bea4c0a05f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        103,
+        217,
+        1171,
+        1062
+      ],
+      "rightMarginFraction": 0.0662,
+      "topMarginFraction": 0.173,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04544",
+      "dutchName": "Bonte dwergtriller",
+      "scientificName": "Hemipus picatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04544-dynamic.png",
+      "sha256": "d10b48b12cfc533c952a904670adbd2610843bdffd14c7621e65fd249f721a1e",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        83,
+        291,
+        970,
+        1306
+      ],
+      "rightMarginFraction": 0.0527,
+      "topMarginFraction": 0.1895,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05990",
+      "dutchName": "Bonte dwergvalk",
+      "scientificName": "Microhierax melanoleucos",
+      "role": "primary",
+      "file": "birdnet-v3-BN05990-primary.png",
+      "sha256": "f9ade0aa95d768f29d3e14300ffb5fbee813b30470eabe25e941f393c7edd844",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        113,
+        235,
+        1077,
+        1101
+      ],
+      "rightMarginFraction": 0.1411,
+      "topMarginFraction": 0.1874,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05990",
+      "dutchName": "Bonte dwergvalk",
+      "scientificName": "Microhierax melanoleucos",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05990-dynamic.png",
+      "sha256": "2ae169cfcc0edae2a89bc16b3227c5b429eb4fb3df804323552af17e69dd9314",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        80,
+        167,
+        782,
+        1499
+      ],
+      "rightMarginFraction": 0.2363,
+      "topMarginFraction": 0.1087,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03922",
+      "dutchName": "Bonte frankolijn",
+      "scientificName": "Francolinus pictus",
+      "role": "primary",
+      "file": "birdnet-v3-BN03922-primary.png",
+      "sha256": "0abeb01948f06e6808858268002eefd47fbfdcd5b416213ada365a50181c56bc",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        144,
+        99,
+        1085,
+        1176
+      ],
+      "rightMarginFraction": 0.1348,
+      "topMarginFraction": 0.0789,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03922",
+      "dutchName": "Bonte frankolijn",
+      "scientificName": "Francolinus pictus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03922-dynamic.png",
+      "sha256": "5811b7451364e3b258990689141846283d5bf37f41aba0777693915b0667b7df",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        60,
+        219,
+        953,
+        1260
+      ],
+      "rightMarginFraction": 0.1225,
+      "topMarginFraction": 0.1512,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00167",
+      "dutchName": "Bonte gierzwaluw",
+      "scientificName": "Aeronautes saxatalis",
+      "role": "primary",
+      "file": "birdnet-v3-BN00167-primary.png",
+      "sha256": "53826b1dffaa8a0ddaa5d4943831949a59716c066ae7fa959999a3db2de3da7a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        42,
+        312,
+        1193,
+        1082
+      ],
+      "rightMarginFraction": 0.0486,
+      "topMarginFraction": 0.2488,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00167",
+      "dutchName": "Bonte gierzwaluw",
+      "scientificName": "Aeronautes saxatalis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00167-dynamic.png",
+      "sha256": "fc715a213042143e38b6c68468dcbd589332de358974feebf5bb10dfbe67a751",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        57,
+        162,
+        827,
+        1482
+      ],
+      "rightMarginFraction": 0.1924,
+      "topMarginFraction": 0.1055,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09846",
+      "dutchName": "Bonte havik",
+      "scientificName": "Tachyspiza albogularis",
+      "role": "primary",
+      "file": "birdnet-v3-BN09846-primary.png",
+      "sha256": "3f3be2a6474174039c049b223e6c11b9e546d039f1e53eb2d51805e971158a66",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        143,
+        148,
+        1021,
+        1142
+      ],
+      "rightMarginFraction": 0.1858,
+      "topMarginFraction": 0.118,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09846",
+      "dutchName": "Bonte havik",
+      "scientificName": "Tachyspiza albogularis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09846-dynamic.png",
+      "sha256": "5b05f92f7c27bf70f807190ed143ec00774a9a0de9d6cc573ee2e4c7766d349e",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        97,
+        198,
+        893,
+        1412
+      ],
+      "rightMarginFraction": 0.1279,
+      "topMarginFraction": 0.1289,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04343",
+      "dutchName": "Bonte honingeter",
+      "scientificName": "Grantiella picta",
+      "role": "primary",
+      "file": "birdnet-v3-BN04343-primary.png",
+      "sha256": "195b73173885a3d57cc5ac3f909630fcce94327c426a18acff00dd721871b619",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        117,
+        205,
+        1140,
+        1045
+      ],
+      "rightMarginFraction": 0.0909,
+      "topMarginFraction": 0.1635,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04343",
+      "dutchName": "Bonte honingeter",
+      "scientificName": "Grantiella picta",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04343-dynamic.png",
+      "sha256": "6fb27e5004dc7eb9d29dd482ea266b46beda6312fa80df716dcd7c32736c7a41",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        69,
+        226,
+        971,
+        1223
+      ],
+      "rightMarginFraction": 0.1059,
+      "topMarginFraction": 0.1561,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01393",
+      "dutchName": "Bonte ijsgors",
+      "scientificName": "Calcarius pictus",
+      "role": "primary",
+      "file": "birdnet-v3-BN01393-primary.png",
+      "sha256": "4f6d9a4b8352809dc4954cb8392723d64d0932b924c79bd840ed62027397695e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        83,
+        198,
+        1111,
+        1053
+      ],
+      "rightMarginFraction": 0.114,
+      "topMarginFraction": 0.1579,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01393",
+      "dutchName": "Bonte ijsgors",
+      "scientificName": "Calcarius pictus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01393-dynamic.png",
+      "sha256": "6942edd2028a4dabc160b5eaf9ca386feca9bcd5fd76974aa60d5b79ede808fc",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        111,
+        268,
+        978,
+        1233
+      ],
+      "rightMarginFraction": 0.0994,
+      "topMarginFraction": 0.1851,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01816",
+      "dutchName": "Bonte ijsvogel",
+      "scientificName": "Ceryle rudis",
+      "role": "primary",
+      "file": "birdnet-v3-BN01816-primary.png",
+      "sha256": "2ed9165cf8792eebcd1cdd6322630d579994028935de90eb8f1a08a7fb6c4d7c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        72,
+        215,
+        1170,
+        1092
+      ],
+      "rightMarginFraction": 0.067,
+      "topMarginFraction": 0.1715,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01816",
+      "dutchName": "Bonte ijsvogel",
+      "scientificName": "Ceryle rudis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01816-dynamic.png",
+      "sha256": "8cc813e5b059a2a9cb580a1689eccd3a2ef4db390fec06302a67f11a5bfb80ac",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        62,
+        227,
+        947,
+        1436
+      ],
+      "rightMarginFraction": 0.0752,
+      "topMarginFraction": 0.1478,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08562",
+      "dutchName": "Bonte juweelbabbelaar",
+      "scientificName": "Ptilorrhoa castanonota",
+      "role": "primary",
+      "file": "birdnet-v3-BN08562-primary.png",
+      "sha256": "6044cc4ce2aadd75e31deca5790ebd9af5c818e92cf541e3560c3cefa8cb8055",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        82,
+        238,
+        1199,
+        1070
+      ],
+      "rightMarginFraction": 0.0439,
+      "topMarginFraction": 0.1898,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08562",
+      "dutchName": "Bonte juweelbabbelaar",
+      "scientificName": "Ptilorrhoa castanonota",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08562-dynamic.png",
+      "sha256": "e11d74552074f261835dc5712ce4e02bb1ed22b2355ec7a1267b42a83d318484",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        52,
+        367,
+        976,
+        1318
+      ],
+      "rightMarginFraction": 0.1013,
+      "topMarginFraction": 0.2535,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08730",
+      "dutchName": "Bonte kaneelral",
+      "scientificName": "Rallicula leucospila",
+      "role": "primary",
+      "file": "birdnet-v3-BN08730-primary.png",
+      "sha256": "e88de820ebc4c86bcdc053c59c1d3affecefb27e4c033f57eaa54e6db0571739",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        80,
+        169,
+        1079,
+        1108
+      ],
+      "rightMarginFraction": 0.1396,
+      "topMarginFraction": 0.1348,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08730",
+      "dutchName": "Bonte kaneelral",
+      "scientificName": "Rallicula leucospila",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08730-dynamic.png",
+      "sha256": "e7cf39ef7b73098b843d501989dbee6ee4624e8604bb320dfef0f0a6172f3147",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        26,
+        294,
+        1018,
+        1316
+      ],
+      "rightMarginFraction": 0.1109,
+      "topMarginFraction": 0.214,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
