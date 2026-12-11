@@ -13819,6 +13819,36 @@
       "bytes": 1345154,
       "archive": "/workspace/artwork-chat-20261211-extra19/Birder-reeks-107.zip",
       "member": "Birder-reeks-107/birdnet-v3-BN04559-dynamic.png"
+    },
+    {
+      "sha256": "9be72d8dacf3052b225d85daf741af4de30d9da57df5cf3513cdbce1e1589aa6",
+      "bytes": 1136079,
+      "archive": "/workspace/artwork-chat-20261211-extra20/Birder-reeks-108-deel1.zip",
+      "member": "Birder-reeks-108-deel1/birdnet-v3-BN10670-primary.png"
+    },
+    {
+      "sha256": "13bfae72365ecd54fdc74993ca6b92fe4c1748ea2d2a61b1c3fe140fa61bebe2",
+      "bytes": 1571044,
+      "archive": "/workspace/artwork-chat-20261211-extra20/Birder-reeks-108-deel1.zip",
+      "member": "Birder-reeks-108-deel1/birdnet-v3-BN10670-dynamic.png"
+    },
+    {
+      "sha256": "7b9aa95ccaac09f42227bcd071d2336902ebec596200c62f0e06aa4cc8afdf7b",
+      "bytes": 708159,
+      "archive": "/workspace/artwork-chat-20261211-extra20/Birder-reeks-108-deel1.zip",
+      "member": "Birder-reeks-108-deel1/birdnet-v3-BN08722-primary.png"
+    },
+    {
+      "sha256": "0bdde0e90018ddbe75d9d444ea5f6d15eeb174d99ff0dd47cce3f14bcd5eee3d",
+      "bytes": 1906635,
+      "archive": "/workspace/artwork-chat-20261211-extra20/Birder-reeks-108-deel1.zip",
+      "member": "Birder-reeks-108-deel1/birdnet-v3-BN08722-dynamic.png"
+    },
+    {
+      "sha256": "8edd6d5d120719d510d8d67242c95cb70a6ee75a95949afd28cb4ed4acde431c",
+      "bytes": 1877563,
+      "archive": "/workspace/artwork-chat-20261211-extra20/Birder-reeks-108-deel1.zip",
+      "member": "Birder-reeks-108-deel1/birdnet-v3-BN10200-dynamic.png"
     }
   ],
   "lastUpdated": "2026-12-11"

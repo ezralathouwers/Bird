@@ -1,0 +1,360 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN10670",
+      "birdnetID": "BN10670",
+      "scientificName": "Veles binotatus",
+      "dutchName": "Bootstaartnachtzwaluw",
+      "englishName": "Brown Nightjar",
+      "family": "Caprimulgidae",
+      "familyEnglish": "Nightjars and Nighthawks",
+      "order": "Caprimulgiformes",
+      "avibaseID": "avibase-BBC51216",
+      "ebirdCode": "bronig1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11338,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/engoulevent.a.deux.taches.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08722",
+      "birdnetID": "BN08722",
+      "scientificName": "Quiscalus major",
+      "dutchName": "Bootstaarttroepiaal",
+      "englishName": "Boat-tailed Grackle",
+      "family": "Icteridae",
+      "familyEnglish": "New World Blackbirds, Troupials, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-EF47E15D",
+      "ebirdCode": "botgra",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9447,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/michel.lamarche/images/id/quiscale.des.marais.mila.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10200",
+      "birdnetID": "BN10200",
+      "scientificName": "Todiramphus tutus",
+      "dutchName": "Boraboraijsvogel",
+      "englishName": "Chattering Kingfisher",
+      "family": "Alcedinidae",
+      "familyEnglish": "Kingfishers",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-60C7E118",
+      "ebirdCode": "chakin2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10912,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/jean-claude.jamoulle/images/id/martin-chasseur.respecte.jcja.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN10670",
+      "Veles binotatus (Brown Nightjar). Adult: compact forest nightjar, mottled dark REDDISH BROWN plumage densely flecked TAWNY, short rounded head with huge dark eyes tiny dark bill and rictal bristles, TWO distinct WHITE throat spots, narrow folded wings reaching short brown tail, very short dark legs.",
+      "short horizontal dark forest branch with one small leaf, bird resting naturally lengthwise along branch",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/engoulevent.a.deux.taches.pava.1p.jpg"
+    ],
+    [
+      "BN08722",
+      "Quiscalus major (Boat-tailed Grackle). Adult MALE Florida dark-eyed population: large lanky glossy BLACK bird with subtle BLUE PURPLE iridescence, rounded crown dark BROWN iris, exceptionally LONG black tail almost body length held gently keel-shaped, long pointed black bill and long black legs. Both wings folded.",
+      "short coastal marsh branch with two reed stems",
+      "https://www.oiseaux.net/photos/michel.lamarche/images/id/quiscale.des.marais.mila.1p.jpg"
+    ],
+    [
+      "BN10200",
+      "Todiramphus tutus (Chattering Kingfisher). Adult: medium kingfisher WHITE forehead eyebrow collar throat breast belly, light GREENISH BLUE crown cheek back folded wings and tail, thin dark stripe behind cheek around rear neck, large straight BLACK upper bill pale lower base, dark eye gray feet.",
+      "short tropical island streamside branch with two leaves",
+      "https://www.oiseaux.net/photos/jean-claude.jamoulle/images/id/martin-chasseur.respecte.jcja.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN10670",
+      "dutchName": "Bootstaartnachtzwaluw",
+      "scientificName": "Veles binotatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10670-primary.png",
+      "sha256": "9be72d8dacf3052b225d85daf741af4de30d9da57df5cf3513cdbce1e1589aa6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        81,
+        299,
+        1167,
+        991
+      ],
+      "rightMarginFraction": 0.0694,
+      "topMarginFraction": 0.2384,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10670",
+      "dutchName": "Bootstaartnachtzwaluw",
+      "scientificName": "Veles binotatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10670-dynamic.png",
+      "sha256": "13bfae72365ecd54fdc74993ca6b92fe4c1748ea2d2a61b1c3fe140fa61bebe2",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        39,
+        462,
+        986,
+        1179
+      ],
+      "rightMarginFraction": 0.0371,
+      "topMarginFraction": 0.3008,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08722",
+      "dutchName": "Bootstaarttroepiaal",
+      "scientificName": "Quiscalus major",
+      "role": "primary",
+      "file": "birdnet-v3-BN08722-primary.png",
+      "sha256": "7b9aa95ccaac09f42227bcd071d2336902ebec596200c62f0e06aa4cc8afdf7b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        48,
+        253,
+        1206,
+        1040
+      ],
+      "rightMarginFraction": 0.0383,
+      "topMarginFraction": 0.2018,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08722",
+      "dutchName": "Bootstaarttroepiaal",
+      "scientificName": "Quiscalus major",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08722-dynamic.png",
+      "sha256": "0bdde0e90018ddbe75d9d444ea5f6d15eeb174d99ff0dd47cce3f14bcd5eee3d",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        57,
+        164,
+        981,
+        1393
+      ],
+      "rightMarginFraction": 0.042,
+      "topMarginFraction": 0.1068,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10200",
+      "dutchName": "Boraboraijsvogel",
+      "scientificName": "Todiramphus tutus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10200-dynamic.png",
+      "sha256": "8edd6d5d120719d510d8d67242c95cb70a6ee75a95949afd28cb4ed4acde431c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        44,
+        286,
+        957,
+        1403
+      ],
+      "rightMarginFraction": 0.0654,
+      "topMarginFraction": 0.1862,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ],
+  "partial": true,
+  "pendingImages": [
+    {
+      "id": "birdnet-v3:BN10200",
+      "dutchName": "Boraboraijsvogel",
+      "role": "primary"
+    },
+    {
+      "id": "birdnet-v3:BN02271",
+      "dutchName": "Borangraszanger",
+      "role": "primary"
+    },
+    {
+      "id": "birdnet-v3:BN02271",
+      "dutchName": "Borangraszanger",
+      "role": "dynamic"
+    },
+    {
+      "id": "birdnet-v3:BN07486",
+      "dutchName": "Borbamiertimalia",
+      "role": "primary"
+    },
+    {
+      "id": "birdnet-v3:BN07486",
+      "dutchName": "Borbamiertimalia",
+      "role": "dynamic"
+    },
+    {
+      "id": "birdnet-v3:BN05402",
+      "dutchName": "Borneoos bronzemannetje",
+      "role": "primary"
+    },
+    {
+      "id": "birdnet-v3:BN05402",
+      "dutchName": "Borneoos bronzemannetje",
+      "role": "dynamic"
+    },
+    {
+      "id": "birdnet-v3:BN02020",
+      "dutchName": "Borneose bladvogel",
+      "role": "primary"
+    },
+    {
+      "id": "birdnet-v3:BN02020",
+      "dutchName": "Borneose bladvogel",
+      "role": "dynamic"
+    },
+    {
+      "id": "birdnet-v3:BN04733",
+      "dutchName": "Borneose blauwstaartpitta",
+      "role": "primary"
+    },
+    {
+      "id": "birdnet-v3:BN04733",
+      "dutchName": "Borneose blauwstaartpitta",
+      "role": "dynamic"
+    },
+    {
+      "id": "birdnet-v3:BN03099",
+      "dutchName": "Borneose boomekster",
+      "role": "primary"
+    },
+    {
+      "id": "birdnet-v3:BN03099",
+      "dutchName": "Borneose boomekster",
+      "role": "dynamic"
+    },
+    {
+      "id": "birdnet-v3:BN00796",
+      "dutchName": "Borneose bospatrijs",
+      "role": "primary"
+    },
+    {
+      "id": "birdnet-v3:BN00796",
+      "dutchName": "Borneose bospatrijs",
+      "role": "dynamic"
+    }
+  ],
+  "pause": {
+    "reason": "HTTP 429 usage_limit_reached",
+    "plan_type": "plus",
+    "resets_at": 1797059492,
+    "resets_in_seconds": 47530,
+    "resumeAtBrussels": "2026-12-12T08:11:32+01:00",
+    "completedImages": 5,
+    "pendingImages": [
+      {
+        "id": "birdnet-v3:BN10200",
+        "dutchName": "Boraboraijsvogel",
+        "role": "primary"
+      },
+      {
+        "id": "birdnet-v3:BN02271",
+        "dutchName": "Borangraszanger",
+        "role": "primary"
+      },
+      {
+        "id": "birdnet-v3:BN02271",
+        "dutchName": "Borangraszanger",
+        "role": "dynamic"
+      },
+      {
+        "id": "birdnet-v3:BN07486",
+        "dutchName": "Borbamiertimalia",
+        "role": "primary"
+      },
+      {
+        "id": "birdnet-v3:BN07486",
+        "dutchName": "Borbamiertimalia",
+        "role": "dynamic"
+      },
+      {
+        "id": "birdnet-v3:BN05402",
+        "dutchName": "Borneoos bronzemannetje",
+        "role": "primary"
+      },
+      {
+        "id": "birdnet-v3:BN05402",
+        "dutchName": "Borneoos bronzemannetje",
+        "role": "dynamic"
+      },
+      {
+        "id": "birdnet-v3:BN02020",
+        "dutchName": "Borneose bladvogel",
+        "role": "primary"
+      },
+      {
+        "id": "birdnet-v3:BN02020",
+        "dutchName": "Borneose bladvogel",
+        "role": "dynamic"
+      },
+      {
+        "id": "birdnet-v3:BN04733",
+        "dutchName": "Borneose blauwstaartpitta",
+        "role": "primary"
+      },
+      {
+        "id": "birdnet-v3:BN04733",
+        "dutchName": "Borneose blauwstaartpitta",
+        "role": "dynamic"
+      },
+      {
+        "id": "birdnet-v3:BN03099",
+        "dutchName": "Borneose boomekster",
+        "role": "primary"
+      },
+      {
+        "id": "birdnet-v3:BN03099",
+        "dutchName": "Borneose boomekster",
+        "role": "dynamic"
+      },
+      {
+        "id": "birdnet-v3:BN00796",
+        "dutchName": "Borneose bospatrijs",
+        "role": "primary"
+      },
+      {
+        "id": "birdnet-v3:BN00796",
+        "dutchName": "Borneose bospatrijs",
+        "role": "dynamic"
+      }
+    ]
+  }
+}
