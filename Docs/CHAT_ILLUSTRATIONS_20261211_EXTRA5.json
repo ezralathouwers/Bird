@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN09513",
+      "birdnetID": "BN09513",
+      "scientificName": "Sporophila pileata",
+      "dutchName": "Bleek dikbekje",
+      "englishName": "Pearly-bellied Seedeater",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-4240E96E",
+      "ebirdCode": "pebsee1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10263,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/sporophile.a.ceinture.perle.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04800",
+      "birdnetID": "BN04800",
+      "scientificName": "Hypothymis puella",
+      "dutchName": "Bleekblauwe monarch",
+      "englishName": "Pale-blue Monarch",
+      "family": "Monarchidae",
+      "familyEnglish": "Monarch Flycatchers, Paradise Flycatchers, and Shrikebills",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-289B069F",
+      "ebirdCode": "pabmon1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5308,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/tchitrec.des.celebes.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07691",
+      "birdnetID": "BN07691",
+      "scientificName": "Picumnus castelnau",
+      "dutchName": "Bleekborstdwergspecht",
+      "englishName": "Plain-breasted Piculet",
+      "family": "Picidae",
+      "familyEnglish": "Woodpeckers",
+      "order": "Piciformes",
+      "avibaseID": "avibase-8F8E0C78",
+      "ebirdCode": "plbpic1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8400,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/picumne.de.castelnau.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10496",
+      "birdnetID": "BN10496",
+      "scientificName": "Turdus obsoletus",
+      "dutchName": "Bleekbuiklijster",
+      "englishName": "Pale-vented Thrush",
+      "family": "Turdidae",
+      "familyEnglish": "Thrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-E124336D",
+      "ebirdCode": "pavthr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11180,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/merle.cul-blanc.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03548",
+      "birdnetID": "BN03548",
+      "scientificName": "Eopsaltria capito",
+      "dutchName": "Bleekgele vliegenvanger",
+      "englishName": "Pale-yellow Robin",
+      "family": "Petroicidae",
+      "familyEnglish": "Australasian Robins",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-42D29B35",
+      "ebirdCode": "payrob1",
+      "aliases": [
+        "Tregellasia capito"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3931,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/arnaud.delberghe/images/id/miro.jaunatre.adel.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08622",
+      "birdnetID": "BN08622",
+      "scientificName": "Pycnonotus leucops",
+      "dutchName": "Bleekgezichtbuulbuul",
+      "englishName": "Pale-faced Bulbul",
+      "family": "Pycnonotidae",
+      "familyEnglish": "Bulbuls",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-9B0BF560",
+      "ebirdCode": "flabul3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9360,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/bulbul.a.face.pale.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00993",
+      "birdnetID": "BN00993",
+      "scientificName": "Atimastillas flavigula",
+      "dutchName": "Bleekkeelbuulbuul",
+      "englishName": "Pale-throated Greenbul",
+      "family": "Pycnonotidae",
+      "familyEnglish": "Bulbuls",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-04E77EEF",
+      "ebirdCode": "patgre1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1120,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/bulbul.d.angola.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09393",
+      "birdnetID": "BN09393",
+      "scientificName": "Spelaeornis kinneari",
+      "dutchName": "Bleekkeelsluiptimalia",
+      "englishName": "Pale-throated Wren-Babbler",
+      "family": "Timaliidae",
+      "familyEnglish": "Tree Babblers, Scimitar Babblers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-11D591B6",
+      "ebirdCode": "patwrb1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10150,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/tim.dinh/images/id/timalie.de.kinnear.timd.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06234",
+      "birdnetID": "BN06234",
+      "scientificName": "Myiarchus nuttingi",
+      "dutchName": "Bleekkeeltiran",
+      "englishName": "Nutting's Flycatcher",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C7BFBA64",
+      "ebirdCode": "nutfly1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6823,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/stephane.merle/images/id/tyran.de.nutting.stme.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02478",
+      "birdnetID": "BN02478",
+      "scientificName": "Columba punicea",
+      "dutchName": "Bleekkopduif",
+      "englishName": "Pale-capped Pigeon",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-D5C3E9C9",
+      "ebirdCode": "pacpig1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/christophe.sauveur/images/id/pigeon.marron.chsa.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN09513",
+      "Sporophila pileata (Pearly-bellied Seedeater). Adult MALE: tiny finch, BLACK crown cap wings and tail, gray-brown back, pale pearly gray underparts with subtle cinnamon breast hint, very short thick BLACK seed bill pale gray feet.",
+      "short savanna grass stem with two seedheads",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/sporophile.a.ceinture.perle.rajo.1p.jpg"
+    ],
+    [
+      "BN04800",
+      "Hypothymis puella (Pale-blue Monarch). Adult MALE: all pale AZURE BLUE monarch, slight narrow darker BLUE breast band, light BLUE bill with dark tip, dark eyes blue-gray feet, medium blue tail.",
+      "short Sulawesi forest twig with two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/tchitrec.des.celebes.rajo.1p.jpg"
+    ],
+    [
+      "BN07691",
+      "Picumnus castelnau (Plain-breasted Piculet). Adult MALE: tiny piculet with BROWN back and wings, plain PALE buff underparts, dark spots on ear coverts, BLACK crown with tiny white spots and glossy RED forecrown feathers, very short pointed dark bill, short stiff tail and gray zygodactyl feet.",
+      "short broken riverine forest twig with one leaf",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/picumne.de.castelnau.rajo.1p.jpg"
+    ],
+    [
+      "BN10496",
+      "Turdus obsoletus (Pale-vented Thrush). Adult: medium BROWN drab thrush, paler gray-brown throat and belly, distinct WHITE vent, dark gray-black bill and dark eyes gray-brown legs, brown wings and tail.",
+      "short forest fruit twig with two leaves and one small berry",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/merle.cul-blanc.pava.1p.jpg"
+    ],
+    [
+      "BN03548",
+      "Eopsaltria capito (Pale-yellow Robin). Adult: rotund small robin, OLIVE upperparts, GRAY head, pale YELLOW underparts, WHITE lores around base of bill, dark pointed bill dark eye pinkish-gray feet.",
+      "short Australian rainforest twig with two leaves",
+      "https://www.oiseaux.net/photos/arnaud.delberghe/images/id/miro.jaunatre.adel.1p.jpg"
+    ],
+    [
+      "BN08622",
+      "Pycnonotus leucops (Pale-faced Bulbul). Adult: Borneo montane bulbul, BROWNISH OLIVE upperparts, WHITE face framing large dark eye, soft gray-brown underparts and pale yellowish vent, dark bill dark feet.",
+      "short montane berry twig with two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/bulbul.a.face.pale.rajo.1p.jpg"
+    ],
+    [
+      "BN00993",
+      "Atimastillas flavigula (Pale-throated Greenbul). Adult southern yellow-throated form: fairly large long-tailed OLIVE-GREEN greenbul, cleanly defined PALE YELLOW throat, olive breast and yellowish belly, olive-brown tail without red, dark bill dark eye gray feet. No eye crescents.",
+      "short African woodland twig with two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/bulbul.d.angola.pava.1p.jpg"
+    ],
+    [
+      "BN09393",
+      "Spelaeornis kinneari (Pale-throated Wren-Babbler). Adult MALE: small rounded wren-babbler, BROWN upperparts with dark scaly markings, GRAY face, WHITE throat, brown scaled flanks belly, short brown tail, slender dark bill pinkish-gray feet.",
+      "small forest root with two fallen leaves",
+      "https://www.oiseaux.net/photos/tim.dinh/images/id/timalie.de.kinnear.timd.1p.jpg"
+    ],
+    [
+      "BN06234",
+      "Myiarchus nuttingi (Nutting's Flycatcher). Adult: Myiarchus flycatcher with bushy BROWN crest and brown face, GRAY throat and breast, pale YELLOW belly, olive-brown back, brown folded wings with pale feather edges and rusty flight feathers, RUFOUS tail with straight dark outer edging, dark bill and feet.",
+      "short tropical dry forest twig with two leaves",
+      "https://www.oiseaux.net/photos/stephane.merle/images/id/tyran.de.nutting.stme.1p.jpg"
+    ],
+    [
+      "BN02478",
+      "Columba punicea (Pale-capped Pigeon). Adult: rich MAROON pigeon with paler mauve breast, SILVERY PALE crown, dark maroon wings with gray primary tips, dark tail, gray bill pale greenish cere, pale iris reddish feet.",
+      "short forest fruiting branch with two leaves and two small berries",
+      "https://www.oiseaux.net/photos/christophe.sauveur/images/id/pigeon.marron.chsa.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN09513",
+      "dutchName": "Bleek dikbekje",
+      "scientificName": "Sporophila pileata",
+      "role": "primary",
+      "file": "birdnet-v3-BN09513-primary.png",
+      "sha256": "4073bda4676d5ee273bda5ce17d49ca6ac07b178e76df59e587bc31034c51865",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        83,
+        243,
+        1069,
+        1072
+      ],
+      "rightMarginFraction": 0.1475,
+      "topMarginFraction": 0.1938,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09513",
+      "dutchName": "Bleek dikbekje",
+      "scientificName": "Sporophila pileata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09513-dynamic.png",
+      "sha256": "fa5716f1cd8767068140d0e5cf1b0f371895f1c1c86f641d2db48d17d36d6a10",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        70,
+        62,
+        933,
+        1461
+      ],
+      "rightMarginFraction": 0.0889,
+      "topMarginFraction": 0.0404,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04800",
+      "dutchName": "Bleekblauwe monarch",
+      "scientificName": "Hypothymis puella",
+      "role": "primary",
+      "file": "birdnet-v3-BN04800-primary.png",
+      "sha256": "159476431a41f41c7bfbb083a0657f00adbd5fff19f47353dde519105f236e7a",
+      "width": 1402,
+      "height": 1122,
+      "alphaBoundsAt8": [
+        98,
+        175,
+        1252,
+        1080
+      ],
+      "rightMarginFraction": 0.107,
+      "topMarginFraction": 0.156,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04800",
+      "dutchName": "Bleekblauwe monarch",
+      "scientificName": "Hypothymis puella",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04800-dynamic.png",
+      "sha256": "1a44bdf2c46da6e0f1b3ede1d9d96aa777bae0142ddbb0288a6516d3ca47016d",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        66,
+        344,
+        954,
+        1368
+      ],
+      "rightMarginFraction": 0.0684,
+      "topMarginFraction": 0.224,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07691",
+      "dutchName": "Bleekborstdwergspecht",
+      "scientificName": "Picumnus castelnau",
+      "role": "primary",
+      "file": "birdnet-v3-BN07691-primary.png",
+      "sha256": "11cfd39e12817b1ef68089e805222f4a5a4c12d058b67b2eeb2c8cac207966f8",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        149,
+        188,
+        1113,
+        1088
+      ],
+      "rightMarginFraction": 0.1124,
+      "topMarginFraction": 0.1499,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07691",
+      "dutchName": "Bleekborstdwergspecht",
+      "scientificName": "Picumnus castelnau",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07691-dynamic.png",
+      "sha256": "66c1cb7f6c987d13b38c2d0f7aeb9f18e4ec2fdd04babd8430b8b19e3c8bae5c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        145,
+        273,
+        867,
+        1428
+      ],
+      "rightMarginFraction": 0.1533,
+      "topMarginFraction": 0.1777,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10496",
+      "dutchName": "Bleekbuiklijster",
+      "scientificName": "Turdus obsoletus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10496-primary.png",
+      "sha256": "36710121f3e2e006c8cb624d0ffced097ecbb0033315d114dcf5ed24e8482624",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        72,
+        152,
+        1146,
+        1093
+      ],
+      "rightMarginFraction": 0.0861,
+      "topMarginFraction": 0.1212,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10496",
+      "dutchName": "Bleekbuiklijster",
+      "scientificName": "Turdus obsoletus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10496-dynamic.png",
+      "sha256": "34b22a7dbe27f2fb7b663df2339ce3f44d2adebf217335a42fc4ff14d31272a1",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        55,
+        286,
+        1000,
+        1351
+      ],
+      "rightMarginFraction": 0.0792,
+      "topMarginFraction": 0.1975,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03548",
+      "dutchName": "Bleekgele vliegenvanger",
+      "scientificName": "Eopsaltria capito",
+      "role": "primary",
+      "file": "birdnet-v3-BN03548-primary.png",
+      "sha256": "5a5617dd8085e806f84b2c2ba55df68481923b2e2663f0c3a110d1c8eb9366fa",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        75,
+        206,
+        1121,
+        1096
+      ],
+      "rightMarginFraction": 0.1061,
+      "topMarginFraction": 0.1643,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03548",
+      "dutchName": "Bleekgele vliegenvanger",
+      "scientificName": "Eopsaltria capito",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03548-dynamic.png",
+      "sha256": "fc44956f85ee96cb009ad5bfb69b6f69bd26cd844d4ad09cb0aaf52bf6954911",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        59,
+        273,
+        941,
+        1475
+      ],
+      "rightMarginFraction": 0.0811,
+      "topMarginFraction": 0.1777,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08622",
+      "dutchName": "Bleekgezichtbuulbuul",
+      "scientificName": "Pycnonotus leucops",
+      "role": "primary",
+      "file": "birdnet-v3-BN08622-primary.png",
+      "sha256": "82a3e9c3402b8f75f641e0a19c656fbcfd1a00c0fd179ac602949e3f0fcc5d03",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        109,
+        185,
+        1162,
+        1137
+      ],
+      "rightMarginFraction": 0.0734,
+      "topMarginFraction": 0.1475,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08622",
+      "dutchName": "Bleekgezichtbuulbuul",
+      "scientificName": "Pycnonotus leucops",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08622-dynamic.png",
+      "sha256": "53c2e6ae89b80c2bcc3402c8124cb64721e12a6c8fc8206cad2522b17637df6d",
+      "width": 1064,
+      "height": 1478,
+      "alphaBoundsAt8": [
+        50,
+        178,
+        1000,
+        1399
+      ],
+      "rightMarginFraction": 0.0602,
+      "topMarginFraction": 0.1204,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00993",
+      "dutchName": "Bleekkeelbuulbuul",
+      "scientificName": "Atimastillas flavigula",
+      "role": "primary",
+      "file": "birdnet-v3-BN00993-primary.png",
+      "sha256": "dd776b29ae55c877aee20a229b8b65dca463e1ab525de12669eccdac210a4af3",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        91,
+        207,
+        1190,
+        1106
+      ],
+      "rightMarginFraction": 0.051,
+      "topMarginFraction": 0.1651,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00993",
+      "dutchName": "Bleekkeelbuulbuul",
+      "scientificName": "Atimastillas flavigula",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00993-dynamic.png",
+      "sha256": "88c2f0eb53e898b81ba767aa15b1289319467cf8ecd1b7d1e6d4d93759d8245b",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        63,
+        291,
+        998,
+        1329
+      ],
+      "rightMarginFraction": 0.0254,
+      "topMarginFraction": 0.1895,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09393",
+      "dutchName": "Bleekkeelsluiptimalia",
+      "scientificName": "Spelaeornis kinneari",
+      "role": "primary",
+      "file": "birdnet-v3-BN09393-primary.png",
+      "sha256": "8c0f2775a4cd15fd6cda3e1adfd01a019d8ed7155463740fdb55145aa7d2ead9",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        87,
+        241,
+        1185,
+        1086
+      ],
+      "rightMarginFraction": 0.055,
+      "topMarginFraction": 0.1922,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09393",
+      "dutchName": "Bleekkeelsluiptimalia",
+      "scientificName": "Spelaeornis kinneari",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09393-dynamic.png",
+      "sha256": "a83d4cb973ab49c4ed8970ce16ddc796f1e19fac2350d2a166f5c7cf0117d348",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        36,
+        164,
+        1073,
+        1246
+      ],
+      "rightMarginFraction": 0.1051,
+      "topMarginFraction": 0.125,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06234",
+      "dutchName": "Bleekkeeltiran",
+      "scientificName": "Myiarchus nuttingi",
+      "role": "primary",
+      "file": "birdnet-v3-BN06234-primary.png",
+      "sha256": "e2055285f9b251c6dc71d7e5cbac8d341b403a158bab58072009c666665d6c76",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        81,
+        162,
+        1123,
+        1122
+      ],
+      "rightMarginFraction": 0.1045,
+      "topMarginFraction": 0.1292,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06234",
+      "dutchName": "Bleekkeeltiran",
+      "scientificName": "Myiarchus nuttingi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06234-dynamic.png",
+      "sha256": "377c8bf330a6181a195a9f3c3bc423f7d35c00d99d36b4b33dc08a960095c593",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        76,
+        229,
+        909,
+        1369
+      ],
+      "rightMarginFraction": 0.1123,
+      "topMarginFraction": 0.1491,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02478",
+      "dutchName": "Bleekkopduif",
+      "scientificName": "Columba punicea",
+      "role": "primary",
+      "file": "birdnet-v3-BN02478-primary.png",
+      "sha256": "dddd96c18927b18a060bf0af165eae679d022199a6a0c5739b9c3dfddc016daf",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        79,
+        161,
+        1154,
+        1152
+      ],
+      "rightMarginFraction": 0.0797,
+      "topMarginFraction": 0.1284,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02478",
+      "dutchName": "Bleekkopduif",
+      "scientificName": "Columba punicea",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02478-dynamic.png",
+      "sha256": "ddf7452b57ef6e65ef4c4a6b38fb4c5853aef164c79942590436559502cd8ee5",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        67,
+        172,
+        1055,
+        1230
+      ],
+      "rightMarginFraction": 0.0786,
+      "topMarginFraction": 0.1252,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
