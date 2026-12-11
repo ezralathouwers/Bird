@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN09366",
+      "birdnetID": "BN09366",
+      "scientificName": "Sittiparus varius",
+      "dutchName": "Bonte mees",
+      "englishName": "Varied Tit",
+      "family": "Paridae",
+      "familyEnglish": "Tits, Chickadees, and Titmice",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B061340F",
+      "ebirdCode": "vartit1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8699,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/franck.ambrosini/images/id/mesange.variee.fram.5p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06362",
+      "birdnetID": "BN06362",
+      "scientificName": "Myrmornis torquata",
+      "dutchName": "Bonte mierlijster",
+      "englishName": "Wing-banded Antbird",
+      "family": "Thamnophilidae",
+      "familyEnglish": "Antbirds, Antshrikes, Antwrens, and Antvireos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-913CC0AD",
+      "ebirdCode": "wibant1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6964,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/damien.laversanne/images/id/palicour.de.cayenne.lada.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06382",
+      "birdnetID": "BN06382",
+      "scientificName": "Myrmotherula menetriesii",
+      "dutchName": "Bonte miersluiper",
+      "englishName": "Grey Antwren",
+      "family": "Thamnophilidae",
+      "familyEnglish": "Antbirds, Antshrikes, Antwrens, and Antvireos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-3DD03F2C",
+      "ebirdCode": "gryant1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6980,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/myrmidon.gris.pain.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03342",
+      "birdnetID": "BN03342",
+      "scientificName": "Ducula bicolor",
+      "dutchName": "Bonte muskaatduif",
+      "englishName": "Pied Imperial Pigeon",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-61DC1C21",
+      "ebirdCode": "piipig1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3705,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/arnaud.delberghe/images/id/carpophage.blanc.adel.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09112",
+      "birdnetID": "BN09112",
+      "scientificName": "Schoeniparus variegaticeps",
+      "dutchName": "Bonte nontimalia",
+      "englishName": "Golden-fronted Fulvetta",
+      "family": "Pellorneidae",
+      "familyEnglish": "Ground Babblers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-169BEF6D",
+      "ebirdCode": "gofful2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/pseudominla.a.front.jaune.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08705",
+      "birdnetID": "BN08705",
+      "scientificName": "Pyrrhura picta",
+      "dutchName": "Bonte parkiet",
+      "englishName": "Painted Parakeet",
+      "family": "Psittacidae",
+      "familyEnglish": "African and New World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-BDCBDAC0",
+      "ebirdCode": "paipar2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9429,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/richard.parsemain/images/id/conure.versicolore.ripa.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03435",
+      "birdnetID": "BN03435",
+      "scientificName": "Egretta picata",
+      "dutchName": "Bonte reiger",
+      "englishName": "Pied Heron",
+      "family": "Ardeidae",
+      "familyEnglish": "Herons, Egrets, and Bitterns",
+      "order": "Pelecaniformes",
+      "avibaseID": "avibase-2D0ED462",
+      "ebirdCode": "pieher2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3767,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/thierry.becret/images/id/heron.pie.thbe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02570",
+      "birdnetID": "BN02570",
+      "scientificName": "Coracina bicolor",
+      "dutchName": "Bonte rupsvogel",
+      "englishName": "Pied Cuckooshrike",
+      "family": "Campephagidae",
+      "familyEnglish": "Cuckooshrikes",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-70E9B911",
+      "ebirdCode": "piecus1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2838,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/achmadjaelani/images/id/echenilleur.bicolore.achm.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03815",
+      "birdnetID": "BN03815",
+      "scientificName": "Falco deiroleucus",
+      "dutchName": "Bonte slechtvalk",
+      "englishName": "Orange-breasted Falcon",
+      "family": "Falconidae",
+      "familyEnglish": "Falcons and Caracaras",
+      "order": "Falconiformes",
+      "avibaseID": "avibase-FF019083",
+      "ebirdCode": "orbfal1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4222,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/michel.giraud-audine/images/id/faucon.orange.miga.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06185",
+      "birdnetID": "BN06185",
+      "scientificName": "Myadestes coloratus",
+      "dutchName": "Bonte solitaire",
+      "englishName": "Varied Solitaire",
+      "family": "Turdidae",
+      "familyEnglish": "Thrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-6EFA5695",
+      "ebirdCode": "varsol1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6779,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/scotty.lofland/images/id/solitaire.varie.sclo.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN09366",
+      "Sittiparus varius (Varied Tit). Adult typical Japanese form: small tit BLACK crown nape chin and throat, creamy WHITE cheeks and narrow pale crown stripe, CHESTNUT rear neck and ORANGE underparts, BLUE GRAY mantle folded wings and tail, short black bill gray blue feet dark eyes.",
+      "short temperate woodland twig with two small leaves",
+      "https://www.oiseaux.net/photos/franck.ambrosini/images/id/mesange.variee.fram.5p.jpg"
+    ],
+    [
+      "BN06362",
+      "Myrmornis torquata (Wing-banded Antbird). Adult MALE: chunky dumpy short-legged antbird with short tail, BROWN crown back and wing coverts, RUFOUS rump, gray belly, BLACK throat bordered creamy scaly cheeks and neck, blackish folded wings with two clear BUFF wingbars, long narrow slightly hooked dark bill pale base gray feet dark eye.",
+      "small tropical forest leaf litter patch with two fallen leaves",
+      "https://www.oiseaux.net/photos/damien.laversanne/images/id/palicour.de.cayenne.lada.3p.jpg"
+    ],
+    [
+      "BN06382",
+      "Myrmotherula menetriesii (Gray Antwren). Adult MALE typical gray-throated form: tiny slender bird entirely PALE GRAY head throat back and belly, DARK GRAY folded wings with BLACK coverts and WHITE wingbars, short dark gray tail, slim gray black bill blue gray feet dark eye.",
+      "short rainforest midstory twig with two leaves",
+      "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/myrmidon.gris.pain.1p.jpg"
+    ],
+    [
+      "BN03342",
+      "Ducula bicolor (Pied Imperial Pigeon). Adult: large plump pigeon, creamy WHITE head neck body and belly, BLACK flight feathers along folded wings and BLACK broad tail tip, all-white undertail coverts, small gray blue bill greenish base dark eye pink gray feet.",
+      "short tropical coastal tree branch with two small leaves",
+      "https://www.oiseaux.net/photos/arnaud.delberghe/images/id/carpophage.blanc.adel.2p.jpg"
+    ],
+    [
+      "BN09112",
+      "Schoeniparus variegaticeps (Golden-fronted Fulvetta). Adult: small rounded fulvetta GOLDEN YELLOW forehead and crown front, dark brown rear crown, WHITE cheek grizzled gray with BLACK cheek patch, GRAY BROWN back and gray underparts, BLACK folded wings paneled YELLOW and WHITE, short gray tail, pointed yellow horn bill pale gray feet dark eye.",
+      "short mossy montane forest twig with two small leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/pseudominla.a.front.jaune.pava.1p.jpg"
+    ],
+    [
+      "BN08705",
+      "Pyrrhura picta (Painted Parakeet). Adult nominal form: small GREEN parakeet with deep RED belly and MAROON long pointed tail, dark BROWN MAROON head and pale buff cheek patch, narrow BLUE forecrown, GRAY scaly WHITE edged breast, green folded wings with blue primaries, gray horn hooked bill gray zygodactyl feet dark eye with pale orbital ring.",
+      "short lowland rainforest branch with two small leaves",
+      "https://www.oiseaux.net/photos/richard.parsemain/images/id/conure.versicolore.ripa.1p.jpg"
+    ],
+    [
+      "BN03435",
+      "Egretta picata (Pied Heron). Adult: small dainty heron SLATE BLACK crown with slender dark nape plumes, WHITE face throat long neck and upper breast, dark SLATE GRAY back folded wings belly and tail, slender YELLOW pointed bill and YELLOW long legs, yellow eye black pupil.",
+      "tiny Australian tropical wetland mud patch with two sedge stems",
+      "https://www.oiseaux.net/photos/thierry.becret/images/id/heron.pie.thbe.1p.jpg"
+    ],
+    [
+      "BN02570",
+      "Coracina bicolor (Pied Cuckooshrike). Adult MALE: large heavy-billed cuckooshrike, Entire UNDERPARTS WHITE including throat, WHITE rump, BLACK crown face back folded wings and long tail, heavy gray black slightly hooked bill dark eyes black feet. White throat reaches bill base beneath black face.",
+      "short Sulawesi forest canopy branch with two small leaves",
+      "https://www.oiseaux.net/photos/achmadjaelani/images/id/echenilleur.bicolore.achm.1p.jpg"
+    ],
+    [
+      "BN03815",
+      "Falco deiroleucus (Orange-breasted Falcon). Adult: robust big-headed large-footed forest falcon BLACK crown moustache back folded wings tail, WHITE throat, deep ORANGE upper breast and neck sides, BLACK lower chest broadly barred WHITE, RUFOUS belly and thighs, barred dark tail, gray hooked bill yellow cere feet dark eyes.",
+      "short exposed dead rainforest snag",
+      "https://www.oiseaux.net/photos/michel.giraud-audine/images/id/faucon.orange.miga.1p.jpg"
+    ],
+    [
+      "BN06185",
+      "Myadestes coloratus (Varied Solitaire). Adult: medium thrush GRAY head neck chest belly and tail with BLACK face mask, warm CHESTNUT BROWN back and folded wings, bright ORANGE short bill and ORANGE legs dark eye, natural slender proportions.",
+      "short cloud forest fruiting twig with two small leaves and one berry",
+      "https://www.oiseaux.net/photos/scotty.lofland/images/id/solitaire.varie.sclo.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN09366",
+      "dutchName": "Bonte mees",
+      "scientificName": "Sittiparus varius",
+      "role": "primary",
+      "file": "birdnet-v3-BN09366-primary.png",
+      "sha256": "d194b2ffd7845ca9107a552d9932974d917703932041e6fe606a757c5400fd0d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        74,
+        239,
+        1120,
+        1086
+      ],
+      "rightMarginFraction": 0.1069,
+      "topMarginFraction": 0.1906,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09366",
+      "dutchName": "Bonte mees",
+      "scientificName": "Sittiparus varius",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09366-dynamic.png",
+      "sha256": "d55a0e1fbc7da6739f368bab4b13315983907f7f1a5ecef0cf899e1fd65564f7",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        53,
+        327,
+        962,
+        1325
+      ],
+      "rightMarginFraction": 0.0605,
+      "topMarginFraction": 0.2129,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06362",
+      "dutchName": "Bonte mierlijster",
+      "scientificName": "Myrmornis torquata",
+      "role": "primary",
+      "file": "birdnet-v3-BN06362-primary.png",
+      "sha256": "2c273386d4ce1ed0eb582758ce03424cde8b537ed1e3168d1df6741db94ffdfc",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        92,
+        197,
+        1167,
+        1097
+      ],
+      "rightMarginFraction": 0.0694,
+      "topMarginFraction": 0.1571,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06362",
+      "dutchName": "Bonte mierlijster",
+      "scientificName": "Myrmornis torquata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06362-dynamic.png",
+      "sha256": "b7cb6f380e818644763df43a632d6b60dea3449f01a212212f59f2eeab34edfb",
+      "width": 1186,
+      "height": 1327,
+      "alphaBoundsAt8": [
+        17,
+        159,
+        1050,
+        1210
+      ],
+      "rightMarginFraction": 0.1147,
+      "topMarginFraction": 0.1198,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06382",
+      "dutchName": "Bonte miersluiper",
+      "scientificName": "Myrmotherula menetriesii",
+      "role": "primary",
+      "file": "birdnet-v3-BN06382-primary.png",
+      "sha256": "c84c1aea9afaf56ac18cfbd18618464a0f5e37d6d0e55be83d20f914da7d30e1",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        80,
+        221,
+        1128,
+        1059
+      ],
+      "rightMarginFraction": 0.1005,
+      "topMarginFraction": 0.1762,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06382",
+      "dutchName": "Bonte miersluiper",
+      "scientificName": "Myrmotherula menetriesii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06382-dynamic.png",
+      "sha256": "af38ec4b049a432e56a6a8dbb046d31c23477cdf05600470d46eed889393fbb7",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        57,
+        344,
+        921,
+        1367
+      ],
+      "rightMarginFraction": 0.1006,
+      "topMarginFraction": 0.224,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03342",
+      "dutchName": "Bonte muskaatduif",
+      "scientificName": "Ducula bicolor",
+      "role": "primary",
+      "file": "birdnet-v3-BN03342-primary.png",
+      "sha256": "e293c9415a6daad910d61bbbdf62764697281076eadefdcf86a2c54c3d7b7e5e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        77,
+        204,
+        1096,
+        1087
+      ],
+      "rightMarginFraction": 0.126,
+      "topMarginFraction": 0.1627,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03342",
+      "dutchName": "Bonte muskaatduif",
+      "scientificName": "Ducula bicolor",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03342-dynamic.png",
+      "sha256": "84ffb60b9566beb86ad7b1782c734841d0ba7a6f24bcafafc965602200188c26",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        57,
+        288,
+        945,
+        1409
+      ],
+      "rightMarginFraction": 0.0771,
+      "topMarginFraction": 0.1875,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09112",
+      "dutchName": "Bonte nontimalia",
+      "scientificName": "Schoeniparus variegaticeps",
+      "role": "primary",
+      "file": "birdnet-v3-BN09112-primary.png",
+      "sha256": "c5fd0024068d680c0c55b43e1c251ecdbb96312c09b9921b24991bf21b5c179b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        55,
+        202,
+        1126,
+        1085
+      ],
+      "rightMarginFraction": 0.1021,
+      "topMarginFraction": 0.1611,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09112",
+      "dutchName": "Bonte nontimalia",
+      "scientificName": "Schoeniparus variegaticeps",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09112-dynamic.png",
+      "sha256": "6692930be526a39bdb9bd9fae16e96964ac934043ff821ee349702c80fecc71c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        71,
+        349,
+        909,
+        1294
+      ],
+      "rightMarginFraction": 0.1123,
+      "topMarginFraction": 0.2272,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08705",
+      "dutchName": "Bonte parkiet",
+      "scientificName": "Pyrrhura picta",
+      "role": "primary",
+      "file": "birdnet-v3-BN08705-primary.png",
+      "sha256": "23ef588091fc3590104d0627fccab72cc674ef9557e37bc5d788c68905667765",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        75,
+        139,
+        1155,
+        1208
+      ],
+      "rightMarginFraction": 0.0789,
+      "topMarginFraction": 0.1108,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08705",
+      "dutchName": "Bonte parkiet",
+      "scientificName": "Pyrrhura picta",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08705-dynamic.png",
+      "sha256": "44d5d2fe9c9174c4f27f7432dc51855220cedced4194d38cba48831a16474fa3",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        97,
+        299,
+        885,
+        1393
+      ],
+      "rightMarginFraction": 0.1357,
+      "topMarginFraction": 0.1947,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03435",
+      "dutchName": "Bonte reiger",
+      "scientificName": "Egretta picata",
+      "role": "primary",
+      "file": "birdnet-v3-BN03435-primary.png",
+      "sha256": "cf4c5ea302e5012fa890a8fe0f227788a3718114651e50c8acd1aabfea11ee23",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        243,
+        125,
+        1022,
+        1168
+      ],
+      "rightMarginFraction": 0.185,
+      "topMarginFraction": 0.0997,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03435",
+      "dutchName": "Bonte reiger",
+      "scientificName": "Egretta picata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03435-dynamic.png",
+      "sha256": "4a346befcad4ac780066fbf5ab7626ca3e04241fe1451e89f0b5b13dfa295bd5",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        34,
+        209,
+        928,
+        1380
+      ],
+      "rightMarginFraction": 0.0938,
+      "topMarginFraction": 0.1361,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02570",
+      "dutchName": "Bonte rupsvogel",
+      "scientificName": "Coracina bicolor",
+      "role": "primary",
+      "file": "birdnet-v3-BN02570-primary.png",
+      "sha256": "10fba884c569dad0d4d223f1b2c6106a7345c0541a46d46119b02ef5ab1fa363",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        61,
+        193,
+        1129,
+        1135
+      ],
+      "rightMarginFraction": 0.0997,
+      "topMarginFraction": 0.1539,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02570",
+      "dutchName": "Bonte rupsvogel",
+      "scientificName": "Coracina bicolor",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02570-dynamic.png",
+      "sha256": "991cc94c855cd2fe06ecc5874d5a5a25085811f0f2af5d07da54ea18244b7e6f",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        66,
+        266,
+        902,
+        1394
+      ],
+      "rightMarginFraction": 0.1191,
+      "topMarginFraction": 0.1732,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03815",
+      "dutchName": "Bonte slechtvalk",
+      "scientificName": "Falco deiroleucus",
+      "role": "primary",
+      "file": "birdnet-v3-BN03815-primary.png",
+      "sha256": "6e10731bc56c1425284f5dc65b5414a17132a73bcd7d9e2cc56998a93611b10e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        131,
+        119,
+        1072,
+        1161
+      ],
+      "rightMarginFraction": 0.1451,
+      "topMarginFraction": 0.0949,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03815",
+      "dutchName": "Bonte slechtvalk",
+      "scientificName": "Falco deiroleucus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03815-dynamic.png",
+      "sha256": "f37b4e5ddfef1a0da237cd1a53ee8f821ccd2a0f4998e8f9736197f1dce672c1",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        97,
+        209,
+        822,
+        1508
+      ],
+      "rightMarginFraction": 0.1973,
+      "topMarginFraction": 0.1361,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06185",
+      "dutchName": "Bonte solitaire",
+      "scientificName": "Myadestes coloratus",
+      "role": "primary",
+      "file": "birdnet-v3-BN06185-primary.png",
+      "sha256": "dd7c9061378807ae80aebf9711673a5fb2356fb49d4a1c9bb9e5310ec064a318",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        80,
+        113,
+        1168,
+        1116
+      ],
+      "rightMarginFraction": 0.0686,
+      "topMarginFraction": 0.0901,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06185",
+      "dutchName": "Bonte solitaire",
+      "scientificName": "Myadestes coloratus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06185-dynamic.png",
+      "sha256": "52e1f51345708af25d6e5be32b7ab9fe2ec3dfcc9cdd0477c5925b0c177e3cae",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        115,
+        240,
+        1072,
+        1245
+      ],
+      "rightMarginFraction": 0.1059,
+      "topMarginFraction": 0.1829,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
