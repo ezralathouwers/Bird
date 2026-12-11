@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN02022",
+      "birdnetID": "BN02022",
+      "scientificName": "Chloropsis moluccensis",
+      "dutchName": "Blauwvleugelbladvogel",
+      "englishName": "Blue-winged Leafbird",
+      "family": "Chloropseidae",
+      "familyEnglish": "Leafbirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-47CF4ED7",
+      "ebirdCode": "blwlea1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2284,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/herve.michel/images/id/verdin.a.ailes.bleues.hemi.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02905",
+      "birdnetID": "BN02905",
+      "scientificName": "Cyanochen cyanoptera",
+      "dutchName": "Blauwvleugelgans",
+      "englishName": "Blue-winged Goose",
+      "family": "Anatidae",
+      "familyEnglish": "Ducks, Swans, and Geese",
+      "order": "Anseriformes",
+      "avibaseID": "avibase-842CC0BC",
+      "ebirdCode": "buwgoo1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3204,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/patrick.derennes/images/id/cyanoie.a.ailes.bleues.pade.6p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03045",
+      "birdnetID": "BN03045",
+      "scientificName": "Dacelo leachii",
+      "dutchName": "Blauwvleugelkookaburra",
+      "englishName": "Blue-winged Kookaburra",
+      "family": "Alcedinidae",
+      "familyEnglish": "Kingfishers",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-6F0C3A53",
+      "ebirdCode": "blwkoo1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3359,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/martin-chasseur.a.ailes.bleues.pain.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10349",
+      "birdnetID": "BN10349",
+      "scientificName": "Trochalopteron squamatum",
+      "dutchName": "Blauwvleugellijstergaai",
+      "englishName": "Blue-winged Laughingthrush",
+      "family": "Leiothrichidae",
+      "familyEnglish": "Laughingthrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-466F5979",
+      "ebirdCode": "blwlau1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11055,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/garrulaxe.ecaille.frpe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00095",
+      "birdnetID": "BN00095",
+      "scientificName": "Actinodura cyanouroptera",
+      "dutchName": "Blauwvleugelminla",
+      "englishName": "Blue-winged Minla",
+      "family": "Leiothrichidae",
+      "familyEnglish": "Laughingthrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-A6704D52",
+      "ebirdCode": "blwmin1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 123,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/actinodure.a.ailes.bleues.lape.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03910",
+      "birdnetID": "BN03910",
+      "scientificName": "Forpus xanthopterygius",
+      "dutchName": "Blauwvleugelmuspapegaai",
+      "englishName": "Cobalt-rumped Parrotlet",
+      "family": "Psittacidae",
+      "familyEnglish": "African and New World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-B07EFFE6",
+      "ebirdCode": "buwpar3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4317,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/marc.fasol/images/id/toui.de.spix.mafa.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04454",
+      "birdnetID": "BN04454",
+      "scientificName": "Hapalopsittaca fuertesi",
+      "dutchName": "Blauwvleugelpapegaai",
+      "englishName": "Fuertes's Parrot",
+      "family": "Psittacidae",
+      "familyEnglish": "African and New World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-485B3D87",
+      "ebirdCode": "inwpar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4909,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/proaves.fundacion/images/id/caique.de.fuertes.prfu.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06498",
+      "birdnetID": "BN06498",
+      "scientificName": "Neophema chrysostoma",
+      "dutchName": "Blauwvleugelparkiet",
+      "englishName": "Blue-winged Parrot",
+      "family": "Psittaculidae",
+      "familyEnglish": "Old World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-DEEC38A7",
+      "ebirdCode": "blwpar3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7096,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/perruche.a.bouche.d.or.frpe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07801",
+      "birdnetID": "BN07801",
+      "scientificName": "Pitta moluccensis",
+      "dutchName": "Blauwvleugelpitta",
+      "englishName": "Blue-winged Pitta",
+      "family": "Pittidae",
+      "familyEnglish": "Pittas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-AA127B89",
+      "ebirdCode": "blwpit1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8519,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/pascal.bernardin/images/id/breve.a.ailes.bleues.pber.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00905",
+      "birdnetID": "BN00905",
+      "scientificName": "Artamus cyanopterus",
+      "dutchName": "Blauwvleugelspitsvogel",
+      "englishName": "Dusky Woodswallow",
+      "family": "Artamidae",
+      "familyEnglish": "Woodswallows, Bellmagpies, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-0DA479A1",
+      "ebirdCode": "duswoo1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1024,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/langrayen.sordide.frpe.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN02022",
+      "Chloropsis moluccensis (Blue-winged Leafbird). Adult MALE: bright GREEN leafbird, yellowish head, triangular BLACK face and throat patch with deep BLUE moustache center, vivid BLUE wing highlights and tail, slender gently decurved dark bill dark feet.",
+      "short tropical forest twig with two leaves",
+      "https://www.oiseaux.net/photos/herve.michel/images/id/verdin.a.ailes.bleues.hemi.2p.jpg"
+    ],
+    [
+      "BN02905",
+      "Cyanochen cyanoptera (Blue-winged Goose). Adult both sexes: chunky Ethiopian goose, GRAY-BROWN scalloped upperparts, pale gray head and neck, dirty WHITE underparts, subdued pale BLUE folded wing edge, short BLACK bill and black webbed feet.",
+      "tiny Ethiopian montane grassland wetland vignette with two grass tufts",
+      "https://www.oiseaux.net/photos/patrick.derennes/images/id/cyanoie.a.ailes.bleues.pade.6p.jpg"
+    ],
+    [
+      "BN03045",
+      "Dacelo leachii (Blue-winged Kookaburra). Adult MALE: very large kingfisher, pale cream head with fine BROWN streaks, no strong black eye-mask, pale WHITE iris, huge gray-dark upper bill and pale cream lower mandible, brown mantle, BLUE folded wings and BLUE tail, pale lightly streaked underparts gray feet.",
+      "short eucalyptus branch with two small leaves",
+      "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/martin-chasseur.a.ailes.bleues.pain.2p.jpg"
+    ],
+    [
+      "BN10349",
+      "Trochalopteron squamatum (Blue-winged Laughingthrush). Adult: BROWN laughingthrush with scalloped fine markings, BLACK brow, silver AZURE folded wing panel, rufous tinged belly rump wings and long tail, dark slender bill dark feet.",
+      "short dense forest twig with two leaves",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/garrulaxe.ecaille.frpe.1p.jpg"
+    ],
+    [
+      "BN00095",
+      "Actinodura cyanouroptera (Blue-winged Minla). Adult nominate: powder GRAY-BLUE bird, soft gray-brown cheeks and flanks, bright BLUE edging on wings and tail, small dark pointed bill dark feet, pale buff central belly.",
+      "short foothill forest twig with two leaves",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/actinodure.a.ailes.bleues.lape.2p.jpg"
+    ],
+    [
+      "BN03910",
+      "Forpus xanthopterygius (Cobalt-rumped Parrotlet). Adult MALE: tiny GREEN parrotlet, short pointed tail, pale ivory hooked bill, COBALT BLUE rump and BLUE folded wing panel, dark eyes pale gray feet, no blue head.",
+      "short woodland twig with two leaves",
+      "https://www.oiseaux.net/photos/marc.fasol/images/id/toui.de.spix.mafa.1p.jpg"
+    ],
+    [
+      "BN04454",
+      "Hapalopsittaca fuertesi (Fuertes's Parrot). Adult: Colombian Fuertes parrot, golden GREEN body, sapphire BLUE crown and forehead, BLUE wings with RED shoulder patch, blue and red tail, pale horn bill, dark eye pale bare eyering gray feet.",
+      "short high Andean cloud forest branch with two leaves",
+      "https://www.oiseaux.net/photos/proaves.fundacion/images/id/caique.de.fuertes.prfu.1p.jpg"
+    ],
+    [
+      "BN06498",
+      "Neophema chrysostoma (Blue-winged Parrot). Adult: OLIVE-GREEN parrot, YELLOW belly and yellow lores/face with tiny yellow triangle behind eye, thin BLUE forehead line, dark BLUE folded wings, long pointed green-blue tail, gray bill gray feet.",
+      "tiny Australian open grassland vignette with two grass tufts",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/perruche.a.bouche.d.or.frpe.1p.jpg"
+    ],
+    [
+      "BN07801",
+      "Pitta moluccensis (Blue-winged Pitta). Adult: buff-brown crown stripe and BLACK mask, WHITE throat, GREEN back, vivid BLUE folded wings with tiny white panel, orange-buff belly with RED vent, short BLUE tail, dark stout bill and pinkish legs.",
+      "small forest root with two fallen leaves",
+      "https://www.oiseaux.net/photos/pascal.bernardin/images/id/breve.a.ailes.bleues.pber.1p.jpg"
+    ],
+    [
+      "BN00905",
+      "Artamus cyanopterus (Dusky Woodswallow). Adult: chunky DARK BROWN-GRAY woodswallow, blacker face and tail, WHITE narrow outer primary edging visible on folded wings, tail WHITE tip interrupted black center, short pale BLUE-GRAY gently downcurved bill black tip, black feet.",
+      "short dry Australian woodland twig with two leaves",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/langrayen.sordide.frpe.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN02022",
+      "dutchName": "Blauwvleugelbladvogel",
+      "scientificName": "Chloropsis moluccensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN02022-primary.png",
+      "sha256": "9f9733ff444b8b24bffd907fc256b0642c683274185b206ecf312dfa964b90f0",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        74,
+        211,
+        1181,
+        1066
+      ],
+      "rightMarginFraction": 0.0582,
+      "topMarginFraction": 0.1683,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02022",
+      "dutchName": "Blauwvleugelbladvogel",
+      "scientificName": "Chloropsis moluccensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02022-dynamic.png",
+      "sha256": "2703856bf64fc9b807696f304c4988fe183a4ee79eaab5af78db27766f7fd3e9",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        113,
+        360,
+        909,
+        1341
+      ],
+      "rightMarginFraction": 0.1123,
+      "topMarginFraction": 0.2344,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02905",
+      "dutchName": "Blauwvleugelgans",
+      "scientificName": "Cyanochen cyanoptera",
+      "role": "primary",
+      "file": "birdnet-v3-BN02905-primary.png",
+      "sha256": "5e68639ab56350c2046857e4bdd5ad33ba5916cd88ca3b62d390d6775e18ea35",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        121,
+        138,
+        1097,
+        1167
+      ],
+      "rightMarginFraction": 0.1252,
+      "topMarginFraction": 0.11,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02905",
+      "dutchName": "Blauwvleugelgans",
+      "scientificName": "Cyanochen cyanoptera",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02905-dynamic.png",
+      "sha256": "9751327dbb3809cb5d9477076ebe55f0f79a5e1dc198c55fe10ed082916d8223",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        83,
+        228,
+        1018,
+        1257
+      ],
+      "rightMarginFraction": 0.1109,
+      "topMarginFraction": 0.1659,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03045",
+      "dutchName": "Blauwvleugelkookaburra",
+      "scientificName": "Dacelo leachii",
+      "role": "primary",
+      "file": "birdnet-v3-BN03045-primary.png",
+      "sha256": "f0f00233c402c7e1f8f1f36ea66a360a4699d16fa5b43aae9b0076f3d828e53e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        91,
+        126,
+        1162,
+        1150
+      ],
+      "rightMarginFraction": 0.0734,
+      "topMarginFraction": 0.1005,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03045",
+      "dutchName": "Blauwvleugelkookaburra",
+      "scientificName": "Dacelo leachii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03045-dynamic.png",
+      "sha256": "07597b72dd2994cdcf6ceef038c32c91d35399875b9d7a64067b3c96244ccfe7",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        46,
+        253,
+        906,
+        1377
+      ],
+      "rightMarginFraction": 0.1152,
+      "topMarginFraction": 0.1647,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10349",
+      "dutchName": "Blauwvleugellijstergaai",
+      "scientificName": "Trochalopteron squamatum",
+      "role": "primary",
+      "file": "birdnet-v3-BN10349-primary.png",
+      "sha256": "6f137d332bd54658de95a594839aafd85b14bcbabce68bbe57b5ca9b9434b575",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        80,
+        251,
+        1157,
+        1079
+      ],
+      "rightMarginFraction": 0.0774,
+      "topMarginFraction": 0.2002,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10349",
+      "dutchName": "Blauwvleugellijstergaai",
+      "scientificName": "Trochalopteron squamatum",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10349-dynamic.png",
+      "sha256": "b85e47907bba20922111974b3fa72a8b6cef52338d4cb127e94b60a8bb15fe8e",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        104,
+        371,
+        937,
+        1248
+      ],
+      "rightMarginFraction": 0.085,
+      "topMarginFraction": 0.2415,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00095",
+      "dutchName": "Blauwvleugelminla",
+      "scientificName": "Actinodura cyanouroptera",
+      "role": "primary",
+      "file": "birdnet-v3-BN00095-primary.png",
+      "sha256": "5e21b281634f3a5de7b0abd7eaafdb78383e24da2fa2264c555b23d6a4735c71",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        92,
+        222,
+        1147,
+        1029
+      ],
+      "rightMarginFraction": 0.0853,
+      "topMarginFraction": 0.177,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00095",
+      "dutchName": "Blauwvleugelminla",
+      "scientificName": "Actinodura cyanouroptera",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00095-dynamic.png",
+      "sha256": "3aec57ed027f2f94aea364cf2c710dd788ec3b0f172a756879367be15de6b92c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        67,
+        371,
+        974,
+        1310
+      ],
+      "rightMarginFraction": 0.0488,
+      "topMarginFraction": 0.2415,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03910",
+      "dutchName": "Blauwvleugelmuspapegaai",
+      "scientificName": "Forpus xanthopterygius",
+      "role": "primary",
+      "file": "birdnet-v3-BN03910-primary.png",
+      "sha256": "4416bf38f714efa459b1bdaf497e002d3629ba6714ecbc0075f73e4bdb74f638",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        138,
+        159,
+        1075,
+        1123
+      ],
+      "rightMarginFraction": 0.1427,
+      "topMarginFraction": 0.1268,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03910",
+      "dutchName": "Blauwvleugelmuspapegaai",
+      "scientificName": "Forpus xanthopterygius",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03910-dynamic.png",
+      "sha256": "83d39b184247f6c7ea21bb36e47c3ff42835b44970eda9a38906a3c83f69d8d4",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        117,
+        236,
+        934,
+        1344
+      ],
+      "rightMarginFraction": 0.0879,
+      "topMarginFraction": 0.1536,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04454",
+      "dutchName": "Blauwvleugelpapegaai",
+      "scientificName": "Hapalopsittaca fuertesi",
+      "role": "primary",
+      "file": "birdnet-v3-BN04454-primary.png",
+      "sha256": "8113530bfeed178f33f78639a074f431ca68d5aa4b2fd17c9da94951829bc3c1",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        96,
+        157,
+        1126,
+        1090
+      ],
+      "rightMarginFraction": 0.1021,
+      "topMarginFraction": 0.1252,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04454",
+      "dutchName": "Blauwvleugelpapegaai",
+      "scientificName": "Hapalopsittaca fuertesi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04454-dynamic.png",
+      "sha256": "907566afef8817fdf16bb8e58c524fe458fd20e598a5e1ead660075e56e56d19",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        82,
+        235,
+        890,
+        1366
+      ],
+      "rightMarginFraction": 0.1309,
+      "topMarginFraction": 0.153,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06498",
+      "dutchName": "Blauwvleugelparkiet",
+      "scientificName": "Neophema chrysostoma",
+      "role": "primary",
+      "file": "birdnet-v3-BN06498-primary.png",
+      "sha256": "3d0e50e756f907a99314cbc4d522862acc97b76d39d9f8266ce0b27d23d52a7f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        89,
+        234,
+        1135,
+        1023
+      ],
+      "rightMarginFraction": 0.0949,
+      "topMarginFraction": 0.1866,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06498",
+      "dutchName": "Blauwvleugelparkiet",
+      "scientificName": "Neophema chrysostoma",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06498-dynamic.png",
+      "sha256": "ca37316e3f9547f77623cb72b347bf8cd4f270aae8fef011f1556e7f073d0bc7",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        38,
+        417,
+        962,
+        1335
+      ],
+      "rightMarginFraction": 0.0605,
+      "topMarginFraction": 0.2715,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07801",
+      "dutchName": "Blauwvleugelpitta",
+      "scientificName": "Pitta moluccensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN07801-primary.png",
+      "sha256": "5700fd8f2d26604c748dd8dd4c925c55e8822240bdd8bc161b3854d8f85bc18c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        167,
+        140,
+        1092,
+        1137
+      ],
+      "rightMarginFraction": 0.1292,
+      "topMarginFraction": 0.1116,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07801",
+      "dutchName": "Blauwvleugelpitta",
+      "scientificName": "Pitta moluccensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07801-dynamic.png",
+      "sha256": "048e5759669d5b331cb01bbfdb0a137114ae90f6fcd842f3c0427c789c0d8924",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        0,
+        287,
+        915,
+        1536
+      ],
+      "rightMarginFraction": 0.1064,
+      "topMarginFraction": 0.1868,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00905",
+      "dutchName": "Blauwvleugelspitsvogel",
+      "scientificName": "Artamus cyanopterus",
+      "role": "primary",
+      "file": "birdnet-v3-BN00905-primary.png",
+      "sha256": "0f00608e1c49d9d2e081924939883c5232234d58954da0ecbc5eada92dc4e86f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        60,
+        227,
+        1133,
+        1053
+      ],
+      "rightMarginFraction": 0.0965,
+      "topMarginFraction": 0.181,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00905",
+      "dutchName": "Blauwvleugelspitsvogel",
+      "scientificName": "Artamus cyanopterus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00905-dynamic.png",
+      "sha256": "1e80dba7ad70b3e0d3f978d624309a5b9a55728b21612ba52c53e337bb2af901",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        112,
+        177,
+        1012,
+        1285
+      ],
+      "rightMarginFraction": 0.1162,
+      "topMarginFraction": 0.1288,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
