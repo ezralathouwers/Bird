@@ -1,0 +1,706 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN00980",
+      "birdnetID": "BN00980",
+      "scientificName": "Atalotriccus pilaris",
+      "dutchName": "Bleekoogdwergtiran",
+      "englishName": "Pale-eyed Pygmy Tyrant",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-CD3601B0",
+      "ebirdCode": "peptyr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1103,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/laval.roy/images/id/microtyran.coiffe.laro.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03989",
+      "birdnetID": "BN03989",
+      "scientificName": "Furnarius leucopus",
+      "dutchName": "Bleekpootovenvogel",
+      "englishName": "Pale-legged Hornero",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-71B6E38F",
+      "ebirdCode": "palhor3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4384,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/marc.fasol/images/id/fournier.variable.mafa.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04546",
+      "birdnetID": "BN04546",
+      "scientificName": "Hemitesia pallidipes",
+      "dutchName": "Bleekpootstruikzanger",
+      "englishName": "Pale-footed Bush Warbler",
+      "family": "Cettiidae",
+      "familyEnglish": "Bush Warblers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-E87512DF",
+      "ebirdCode": "pfbwar1",
+      "aliases": [
+        "Urosphena pallidipes"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5006,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/xihong/images/id/bouscarle.a.pattes.claires.xiho.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06314",
+      "birdnetID": "BN06314",
+      "scientificName": "Myiothlypis signata",
+      "dutchName": "Bleekpootzanger",
+      "englishName": "Pale-legged Warbler",
+      "family": "Parulidae",
+      "familyEnglish": "New World Warblers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-BBD736B2",
+      "ebirdCode": "palwar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6905,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/marc.fasol/images/id/paruline.a.pattes.pales.mafa.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06865",
+      "birdnetID": "BN06865",
+      "scientificName": "Orochelidon flavipes",
+      "dutchName": "Bleekpootzwaluw",
+      "englishName": "Pale-footed Swallow",
+      "family": "Hirundinidae",
+      "familyEnglish": "Swallows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-863A0FD8",
+      "ebirdCode": "pafswa1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7255,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/gerard.vigo/images/id/hirondelle.de.chapman.gevi.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08454",
+      "birdnetID": "BN08454",
+      "scientificName": "Pteroglossus erythropygius",
+      "dutchName": "Bleeksnavelarassari",
+      "englishName": "Pale-mandibled Aracari",
+      "family": "Ramphastidae",
+      "familyEnglish": "Toucans",
+      "order": "Piciformes",
+      "avibaseID": "avibase-F15523C6",
+      "ebirdCode": "pamara1",
+      "aliases": [
+        "Pteroglossus sanguineus"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9209,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/aracari.a.bec.macule.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04285",
+      "birdnetID": "BN04285",
+      "scientificName": "Grallaria carrikeri",
+      "dutchName": "Bleeksnavelmierpitta",
+      "englishName": "Pale-billed Antpitta",
+      "family": "Grallariidae",
+      "familyEnglish": "Antpittas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-18671DC1",
+      "ebirdCode": "pabant1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4707,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/didier.perrocheau/images/id/grallaire.de.carriker.dipe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03993",
+      "birdnetID": "BN03993",
+      "scientificName": "Furnarius torridus",
+      "dutchName": "Bleeksnavelovenvogel",
+      "englishName": "Bay Hornero",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-2D43DA6A",
+      "ebirdCode": "pabhor2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4390,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/fournier.a.bec.clair.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00950",
+      "birdnetID": "BN00950",
+      "scientificName": "Asthenes huancavelicae",
+      "dutchName": "Bleekstaartcanastero",
+      "englishName": "Pale-tailed Canastero",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-94499117",
+      "ebirdCode": "patcan1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1080,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/synallaxe.a.queue.pale.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00313",
+      "birdnetID": "BN00313",
+      "scientificName": "Alophoixus pallidus",
+      "dutchName": "Bleke baardbuulbuul",
+      "englishName": "Puff-throated Bulbul",
+      "family": "Pycnonotidae",
+      "familyEnglish": "Bulbuls",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C916F1C7",
+      "ebirdCode": "putbul1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 349,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/didier.buysse/images/id/bulbul.pale.dibu.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN00980",
+      "Atalotriccus pilaris (Pale-eyed Pygmy Tyrant). Adult: tiny flycatcher, brownish OLIVE upperparts, dingy WHITISH subtly streaked underparts, yellow wash on flanks, two whitish wingbars, PALE YELLOW iris and reddish eyering, pinkish-brown small bill and legs.",
+      "short lowland scrub twig with two leaves",
+      "https://www.oiseaux.net/photos/laval.roy/images/id/microtyran.coiffe.laro.1p.jpg"
+    ],
+    [
+      "BN03989",
+      "Furnarius leucopus (Pale-legged Hornero). Adult: plump thrush-sized hornero, rich RUFOUS upperparts and tail, pale TAN underparts, WHITER throat and eyebrow, dark reddish-brown iris, long dark slender slightly curved bill pale pink legs.",
+      "tiny riverside mud bank with two small grass tufts",
+      "https://www.oiseaux.net/photos/marc.fasol/images/id/fournier.variable.mafa.3p.jpg"
+    ],
+    [
+      "BN04546",
+      "Hemitesia pallidipes (Pale-footed Bush Warbler). Adult: small stout plain BROWN bush warbler, paler brown buff below, WHITE throat and eyebrow, dark eyeline, slender dark bill pale PINK feet, short rounded brown tail.",
+      "small forest-edge root with two fallen leaves",
+      "https://www.oiseaux.net/photos/xihong/images/id/bouscarle.a.pattes.claires.xiho.1p.jpg"
+    ],
+    [
+      "BN06314",
+      "Myiothlypis signata (Pale-legged Warbler). Adult: small yellowish warbler, OLIVE upperparts and crown, YELLOW underparts and pale yellow eyebrow, faint facial pattern and pale lores, thin dark bill, pale PINK legs, olive tail.",
+      "short montane forest twig with two leaves",
+      "https://www.oiseaux.net/photos/marc.fasol/images/id/paruline.a.pattes.pales.mafa.2p.jpg"
+    ],
+    [
+      "BN06865",
+      "Orochelidon flavipes (Pale-footed Swallow). Adult: compact swallow, glossy BLUE upperparts and crown, buffy cream THROAT, WHITISH belly, BROWNISH flanks, dark folded pointed wings short notched blue tail, very short dark bill and PALE pink feet.",
+      "short Andean forest twig with two small leaves",
+      "https://www.oiseaux.net/photos/gerard.vigo/images/id/hirondelle.de.chapman.gevi.2p.jpg"
+    ],
+    [
+      "BN08454",
+      "Pteroglossus erythropygius (Pale-mandibled Aracari). Adult southern pale-billed form: small toucan with BLACK head throat back and long tail, YELLOW underparts with central BLACK spot and RED belly band, RED rump, huge pale IVORY bill with central BLACK longitudinal stripe and black basal edge, orange-red bare eye skin pale iris gray zygodactyl feet.",
+      "short tropical forest fig branch with two leaves and one fruit",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/aracari.a.bec.macule.pava.1p.jpg"
+    ],
+    [
+      "BN04285",
+      "Grallaria carrikeri (Pale-billed Antpitta). Adult: rotund long-legged antpitta, CHESTNUT upperparts, GRAY belly and breast, BLACK face and throat, chalk WHITE stout bill, RED iris, long pale gray-pink legs, tiny nearly concealed tail.",
+      "small high Andean cloud forest root with two fallen leaves",
+      "https://www.oiseaux.net/photos/didier.perrocheau/images/id/grallaire.de.carriker.dipe.1p.jpg"
+    ],
+    [
+      "BN03993",
+      "Furnarius torridus (Bay Hornero). Adult: chunky CHESTNUT BROWN hornero with dark chestnut breast face and crown, PALE eyebrow throat and lower belly, pale horn bill, pale PINK legs, chestnut tail.",
+      "tiny seasonally flooded Amazon mud bank with two small leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/fournier.a.bec.clair.pava.1p.jpg"
+    ],
+    [
+      "BN00950",
+      "Asthenes huancavelicae (Pale-tailed Canastero). Adult: brownish back, RUFOUS-BROWN folded wings, plain PALE cream breast and belly, long RUFOUS and BLACK graduated tail, small slender dark bill pink-gray legs.",
+      "short dry Andean scrub twig with two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/synallaxe.a.queue.pale.pava.1p.jpg"
+    ],
+    [
+      "BN00313",
+      "Alophoixus pallidus (Puff-throated Bulbul). Adult: large crested bulbul, BROWN crown crest wings and long tail, light YELLOW-GREEN body, slight small WHITE throat puff, dark bill dark eyes pinkish-gray feet.",
+      "short tropical forest berry twig with two leaves and two small berries",
+      "https://www.oiseaux.net/photos/didier.buysse/images/id/bulbul.pale.dibu.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN00980",
+      "dutchName": "Bleekoogdwergtiran",
+      "scientificName": "Atalotriccus pilaris",
+      "role": "primary",
+      "file": "birdnet-v3-BN00980-primary.png",
+      "sha256": "b83621b141f9517374228d988eb99e95ba65e43edb95e9f2b0b853eb6b581458",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        114,
+        167,
+        1169,
+        1115
+      ],
+      "rightMarginFraction": 0.0678,
+      "topMarginFraction": 0.1332,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00980",
+      "dutchName": "Bleekoogdwergtiran",
+      "scientificName": "Atalotriccus pilaris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00980-dynamic.png",
+      "sha256": "e55b1a23433496c744e1f737dd29cfafa30ffc099529d5d1063497ab5c6db412",
+      "width": 1161,
+      "height": 1355,
+      "alphaBoundsAt8": [
+        145,
+        197,
+        1045,
+        1236
+      ],
+      "rightMarginFraction": 0.0999,
+      "topMarginFraction": 0.1454,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03989",
+      "dutchName": "Bleekpootovenvogel",
+      "scientificName": "Furnarius leucopus",
+      "role": "primary",
+      "file": "birdnet-v3-BN03989-primary.png",
+      "sha256": "11949091d15544c23933caa27e92a118d8234ae8b7c66884c611e77e2cce89ba",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        64,
+        168,
+        1160,
+        1106
+      ],
+      "rightMarginFraction": 0.075,
+      "topMarginFraction": 0.134,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03989",
+      "dutchName": "Bleekpootovenvogel",
+      "scientificName": "Furnarius leucopus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03989-dynamic.png",
+      "sha256": "011423f71e7addffcf9835df2c707d8b858cd9714ca066c283050f844ef4996f",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        62,
+        321,
+        1004,
+        1304
+      ],
+      "rightMarginFraction": 0.0755,
+      "topMarginFraction": 0.2217,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04546",
+      "dutchName": "Bleekpootstruikzanger",
+      "scientificName": "Hemitesia pallidipes",
+      "role": "primary",
+      "file": "birdnet-v3-BN04546-primary.png",
+      "sha256": "1f1524eeeb193e79671e7b5ef00d789ad0bb5c51b5235f6f30a989db92d096a7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        86,
+        247,
+        1149,
+        1087
+      ],
+      "rightMarginFraction": 0.0837,
+      "topMarginFraction": 0.197,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04546",
+      "dutchName": "Bleekpootstruikzanger",
+      "scientificName": "Hemitesia pallidipes",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04546-dynamic.png",
+      "sha256": "bfe5bdd0d282d4a5d9d5f8f68371de14c29ebdaebc0caf8b01ca3664ffc27e4e",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        40,
+        237,
+        984,
+        1358
+      ],
+      "rightMarginFraction": 0.0939,
+      "topMarginFraction": 0.1637,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06314",
+      "dutchName": "Bleekpootzanger",
+      "scientificName": "Myiothlypis signata",
+      "role": "primary",
+      "file": "birdnet-v3-BN06314-primary.png",
+      "sha256": "0d4201dc31b40f8155189132cb9bffadbf6885a43e5aecad0cafd56c97f69c9a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        86,
+        257,
+        1157,
+        1055
+      ],
+      "rightMarginFraction": 0.0774,
+      "topMarginFraction": 0.2049,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06314",
+      "dutchName": "Bleekpootzanger",
+      "scientificName": "Myiothlypis signata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06314-dynamic.png",
+      "sha256": "6827f6562d05cf22c9bb75993819af03fdf4a43dfc5337fc12070cb7a41b9a1f",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        94,
+        395,
+        902,
+        1275
+      ],
+      "rightMarginFraction": 0.1191,
+      "topMarginFraction": 0.2572,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06865",
+      "dutchName": "Bleekpootzwaluw",
+      "scientificName": "Orochelidon flavipes",
+      "role": "primary",
+      "file": "birdnet-v3-BN06865-primary.png",
+      "sha256": "5682b3392c59c0b61517b9f5fa368e4b8aabc7db64cade9b5f3eea272aa37364",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        119,
+        255,
+        1072,
+        1028
+      ],
+      "rightMarginFraction": 0.1451,
+      "topMarginFraction": 0.2033,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06865",
+      "dutchName": "Bleekpootzwaluw",
+      "scientificName": "Orochelidon flavipes",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06865-dynamic.png",
+      "sha256": "aab5129b41ef1782454d67a30680a170faba8459fb0c9bec1c93ad44e9d777eb",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        129,
+        421,
+        1011,
+        1329
+      ],
+      "rightMarginFraction": 0.0691,
+      "topMarginFraction": 0.2907,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08454",
+      "dutchName": "Bleeksnavelarassari",
+      "scientificName": "Pteroglossus erythropygius",
+      "role": "primary",
+      "file": "birdnet-v3-BN08454-primary.png",
+      "sha256": "207fc12363a37383df4b7b4ad0e01fcea230b9c4168ffa577dfd9823cad47696",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        65,
+        197,
+        1137,
+        1186
+      ],
+      "rightMarginFraction": 0.0933,
+      "topMarginFraction": 0.1571,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08454",
+      "dutchName": "Bleeksnavelarassari",
+      "scientificName": "Pteroglossus erythropygius",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08454-dynamic.png",
+      "sha256": "6bfc7104b77a1c49705534da42da838922055cbfc4ffd12a1f3eb0e2598842f3",
+      "width": 1191,
+      "height": 1320,
+      "alphaBoundsAt8": [
+        103,
+        178,
+        1074,
+        1214
+      ],
+      "rightMarginFraction": 0.0982,
+      "topMarginFraction": 0.1348,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04285",
+      "dutchName": "Bleeksnavelmierpitta",
+      "scientificName": "Grallaria carrikeri",
+      "role": "primary",
+      "file": "birdnet-v3-BN04285-primary.png",
+      "sha256": "6531b147a21c2dfa50a878d2e246ec55589e85c6fb84325ac67659a340464e10",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        218,
+        69,
+        1029,
+        1203
+      ],
+      "rightMarginFraction": 0.1794,
+      "topMarginFraction": 0.055,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04285",
+      "dutchName": "Bleeksnavelmierpitta",
+      "scientificName": "Grallaria carrikeri",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04285-dynamic.png",
+      "sha256": "40f85e96bb511af4f299382213860b485a55eb8b77edae101c8752056df739d3",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        47,
+        138,
+        998,
+        1302
+      ],
+      "rightMarginFraction": 0.1284,
+      "topMarginFraction": 0.1004,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03993",
+      "dutchName": "Bleeksnavelovenvogel",
+      "scientificName": "Furnarius torridus",
+      "role": "primary",
+      "file": "birdnet-v3-BN03993-primary.png",
+      "sha256": "800e0afbd52a5b2992422e73dbc7a9a3c7f288c3cf326a3f54794390b77d5668",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        98,
+        163,
+        1186,
+        1118
+      ],
+      "rightMarginFraction": 0.0542,
+      "topMarginFraction": 0.13,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03993",
+      "dutchName": "Bleeksnavelovenvogel",
+      "scientificName": "Furnarius torridus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03993-dynamic.png",
+      "sha256": "7f3f3a21cb78ecc14c630a39930829327f52119041137f374bd50792888ced21",
+      "width": 1195,
+      "height": 1316,
+      "alphaBoundsAt8": [
+        71,
+        215,
+        1097,
+        1247
+      ],
+      "rightMarginFraction": 0.082,
+      "topMarginFraction": 0.1634,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00950",
+      "dutchName": "Bleekstaartcanastero",
+      "scientificName": "Asthenes huancavelicae",
+      "role": "primary",
+      "file": "birdnet-v3-BN00950-primary.png",
+      "sha256": "bbbcdf419c76ac5808bd259893aa76ffc5e26c612da506afaf9b31364a79be89",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        58,
+        203,
+        1200,
+        1067
+      ],
+      "rightMarginFraction": 0.0431,
+      "topMarginFraction": 0.1619,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00950",
+      "dutchName": "Bleekstaartcanastero",
+      "scientificName": "Asthenes huancavelicae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00950-dynamic.png",
+      "sha256": "6a76be769b131bab5d0498f45e16afc7696c603e26a983111c12d94e88322442",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        80,
+        232,
+        986,
+        1328
+      ],
+      "rightMarginFraction": 0.0921,
+      "topMarginFraction": 0.1602,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00313",
+      "dutchName": "Bleke baardbuulbuul",
+      "scientificName": "Alophoixus pallidus",
+      "role": "primary",
+      "file": "birdnet-v3-BN00313-primary.png",
+      "sha256": "5dcdf08ea584c205018817d2c25cf035a3c6190c17c070f98ad9085f14f9ed55",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        83,
+        99,
+        1175,
+        1156
+      ],
+      "rightMarginFraction": 0.063,
+      "topMarginFraction": 0.0789,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00313",
+      "dutchName": "Bleke baardbuulbuul",
+      "scientificName": "Alophoixus pallidus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00313-dynamic.png",
+      "sha256": "625180e8880989a74ffcfe083bf22f45420095b626a1debde2e49d78b7543611",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        119,
+        131,
+        1050,
+        1251
+      ],
+      "rightMarginFraction": 0.1243,
+      "topMarginFraction": 0.0998,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
