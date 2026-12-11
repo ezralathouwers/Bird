@@ -1,0 +1,708 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN09866",
+      "birdnetID": "BN09866",
+      "scientificName": "Tachyspiza poliocephala",
+      "dutchName": "Bleke sperwer",
+      "englishName": "Grey-headed Goshawk",
+      "family": "Accipitridae",
+      "familyEnglish": "Kites, Old World Vultures, Eagles, and Hawks",
+      "order": "Accipitriformes",
+      "avibaseID": "avibase-435FF493",
+      "ebirdCode": "gyhgos1",
+      "aliases": [
+        "Accipiter poliocephalus"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/autour.a.tete.grise.frpe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04952",
+      "birdnetID": "BN04952",
+      "scientificName": "Ithaginis cruentus",
+      "dutchName": "Bloedfazant",
+      "englishName": "Blood Pheasant",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-FFF63987",
+      "ebirdCode": "blophe1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5480,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/ithagine.ensanglantee.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05598",
+      "birdnetID": "BN05598",
+      "scientificName": "Malaconotus cruentus",
+      "dutchName": "Bloedklauwier",
+      "englishName": "Fiery-breasted Bushshrike",
+      "family": "Malaconotidae",
+      "familyEnglish": "Bushshrikes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-2714B2A7",
+      "ebirdCode": "fibbus1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6190,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/gladiateur.ensanglante.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10683",
+      "birdnetID": "BN10683",
+      "scientificName": "Veniliornis sanguineus",
+      "dutchName": "Bloedrugspecht",
+      "englishName": "Blood-colored Woodpecker",
+      "family": "Picidae",
+      "familyEnglish": "Woodpeckers",
+      "order": "Piciformes",
+      "avibaseID": "avibase-5BC09062",
+      "ebirdCode": "blcwoo3",
+      "aliases": [
+        "Dryobates sanguineus"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3667,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/pic.rougeatre.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03683",
+      "birdnetID": "BN03683",
+      "scientificName": "Eugerygone rubra",
+      "dutchName": "Bloedrugvliegenvanger",
+      "englishName": "Garnet Robin",
+      "family": "Petroicidae",
+      "familyEnglish": "Australasian Robins",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-92AA62A0",
+      "ebirdCode": "garrob1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4081,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/thierry.becret/images/id/miro.grenat.thbe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01363",
+      "birdnetID": "BN01363",
+      "scientificName": "Cacicus uropygialis",
+      "dutchName": "Bloedstuitbuidelspreeuw",
+      "englishName": "Scarlet-rumped Cacique",
+      "family": "Icteridae",
+      "familyEnglish": "New World Blackbirds, Troupials, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-73399D4E",
+      "ebirdCode": "scrcac1",
+      "aliases": [
+        "Cacicus microrhynchus"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1590,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/gabriel.leboff/images/id/cassique.a.bec.mince.gale.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07774",
+      "birdnetID": "BN07774",
+      "scientificName": "Piranga bidentata",
+      "dutchName": "Bloedtangare",
+      "englishName": "Flame-colored Tanager",
+      "family": "Cardinalidae",
+      "familyEnglish": "Cardinals and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-3C3C23CA",
+      "ebirdCode": "flctan",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8488,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/florent.lecourtier/images/id/piranga.a.dos.raye.flle.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08360",
+      "birdnetID": "BN08360",
+      "scientificName": "Psittacula roseata",
+      "dutchName": "Bloesemkopparkiet",
+      "englishName": "Blossom-headed Parakeet",
+      "family": "Psittaculidae",
+      "familyEnglish": "Old World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-7FBB0C8D",
+      "ebirdCode": "blhpar3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9130,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/perruche.a.tete.rose.frpe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03517",
+      "birdnetID": "BN03517",
+      "scientificName": "Empidonax fulvifrons",
+      "dutchName": "Blonde feetiran",
+      "englishName": "Buff-breasted Flycatcher",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-58AC300F",
+      "ebirdCode": "bubfly",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3899,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/moucherolle.beige.lape.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01425",
+      "birdnetID": "BN01425",
+      "scientificName": "Calidris subruficollis",
+      "dutchName": "Blonde ruiter",
+      "englishName": "Buff-breasted Sandpiper",
+      "family": "Scolopacidae",
+      "familyEnglish": "Sandpipers and allies",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-3A3C62BC",
+      "ebirdCode": "bubsan",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1668,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/corentin.morvan/images/id/becasseau.rousset.como.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN09866",
+      "Tachyspiza poliocephala (Grey-headed Goshawk). Adult pale-bellied form: medium raptor, PALE GRAY head, DARK GRAY back wings and long barred gray tail, WHITISH breast belly, dark brown eyes, striking ORANGE bare facial skin cere and legs, hooked dark-tipped bill.",
+      "short New Guinea lowland forest branch with two leaves",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/autour.a.tete.grise.frpe.1p.jpg"
+    ],
+    [
+      "BN04952",
+      "Ithaginis cruentus (Blood Pheasant). Adult male: chunky short-tailed partridge-like pheasant, SILVERY GRAY plumage with extensive pale lanceolate streaking, greenish lower breast with CRIMSON bloodlike streaks on breast and flanks, crimson tinged tail, red facial skin and red legs, small head with weak swept-back gray crest, dark stout short bill.",
+      "small Himalayan scrub rocky ground patch with two grass tufts",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/ithagine.ensanglantee.rajo.1p.jpg"
+    ],
+    [
+      "BN05598",
+      "Malaconotus cruentus (Fiery-breasted Bushshrike). Adult: massive bushshrike, giant hooked BLACK bill, GRAY head, wide WHITE spectacle rings around each dark eye, ORANGE RED throat and breast fading to YELLOW undertail, YELLOW GREEN back wings and tail, dark tips to secondaries and tail, gray feet.",
+      "short African lowland forest branch with two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/gladiateur.ensanglante.rajo.1p.jpg"
+    ],
+    [
+      "BN10683",
+      "Veniliornis sanguineus (Blood-colored Woodpecker). Adult male: small compact woodpecker, RED crown and crimson RED back and rump, olive-brown face with subtle buff lines, dark wings barred olive buff, strong dark and buff barring on underparts, stiff short tail, dark gray pointed bill and gray zygodactyl feet.",
+      "short diagonal mangrove trunk segment with a small moss tuft",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/pic.rougeatre.pava.1p.jpg"
+    ],
+    [
+      "BN03683",
+      "Eugerygone rubra (Garnet Robin). Adult male: tiny robin with dark GARNET RED back, GRAY face and underparts with WHITISH throat and belly, BLACK folded wings with a distinct WHITE wing flash, BLACK tail with WHITE outer feathers and undertail tips, WHITE eye ring broader behind eye, thin black bill dark feet.",
+      "short New Guinea montane forest twig with two small leaves",
+      "https://www.oiseaux.net/photos/thierry.becret/images/id/miro.grenat.thbe.1p.jpg"
+    ],
+    [
+      "BN01363",
+      "Cacicus uropygialis (Scarlet-rumped Cacique). Adult: medium glossy BLACK forest icterid with bright SCARLET RED rump visible above tail, pale BLUE iris, long pointed PALE YELLOW bill, long black tail black legs.",
+      "short tropical forest branch with two leaves",
+      "https://www.oiseaux.net/photos/gabriel.leboff/images/id/cassique.a.bec.mince.gale.1p.jpg"
+    ],
+    [
+      "BN07774",
+      "Piranga bidentata (Flame-colored Tanager). Adult male west Mexican form: FLAME ORANGE head and body, DARK streaks on orange-brown back, dark brown folded wings with TWO bold WHITE wingbars and large WHITE tertial spots, dark tail with white spots, stout GRAY bill dark eyes gray legs.",
+      "short montane pine-oak twig with two leaves",
+      "https://www.oiseaux.net/photos/florent.lecourtier/images/id/piranga.a.dos.raye.flle.1p.jpg"
+    ],
+    [
+      "BN08360",
+      "Psittacula roseata (Blossom-headed Parakeet). Adult male: small slim lime GREEN parakeet, blossom PINK RED head shading pale blue at nape, narrow BLACK chin stripe and collar, yellowish upper mandible dark lower, red shoulder patch, very long BLUE GREEN central tail with pale yellow tips, gray zygodactyl feet. Do not depict female gray head.",
+      "short lowland forest branch with two leaves",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/perruche.a.tete.rose.frpe.1p.jpg"
+    ],
+    [
+      "BN03517",
+      "Empidonax fulvifrons (Buff-breasted Flycatcher). Adult fresh plumage: TINY compact flycatcher with short bill and short tail, warm brown upperparts, bright BUFF ORANGE breast and buff belly, pale eye ring, two buff wingbars on dark brown folded wings, dark upper bill orange lower bill, dark legs. No crest.",
+      "short open mountain pine woodland twig with two needles",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/moucherolle.beige.lape.1p.jpg"
+    ],
+    [
+      "BN01425",
+      "Calidris subruficollis (Buff-breasted Sandpiper). Adult: elegant evenly BUFF head neck breast and belly, plain face with large dark eye, brown back with pale scalloped edges, short straight dark bill, medium length YELLOW legs, short brown tail. No extensive dark face or neck markings.",
+      "tiny dry tundra patch with two short grass tufts",
+      "https://www.oiseaux.net/photos/corentin.morvan/images/id/becasseau.rousset.como.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN09866",
+      "dutchName": "Bleke sperwer",
+      "scientificName": "Tachyspiza poliocephala",
+      "role": "primary",
+      "file": "birdnet-v3-BN09866-primary.png",
+      "sha256": "02ab5820099e67f3ca0ffd79944ab503b4b3ffebe0f1e10e7e2635dfc1509401",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        103,
+        108,
+        1095,
+        1161
+      ],
+      "rightMarginFraction": 0.1268,
+      "topMarginFraction": 0.0861,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09866",
+      "dutchName": "Bleke sperwer",
+      "scientificName": "Tachyspiza poliocephala",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09866-dynamic.png",
+      "sha256": "c9380a97e7ed4548c9dbeedd41ecab235f7c31bb2920074c1b210a7b3c55df58",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        56,
+        214,
+        943,
+        1447
+      ],
+      "rightMarginFraction": 0.0791,
+      "topMarginFraction": 0.1393,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04952",
+      "dutchName": "Bloedfazant",
+      "scientificName": "Ithaginis cruentus",
+      "role": "primary",
+      "file": "birdnet-v3-BN04952-primary.png",
+      "sha256": "3b0d037bedc6ea3a9fb3dbdb9fbf4a2b15db7eeee1047e46d168693e3b58ac99",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        93,
+        174,
+        1058,
+        1125
+      ],
+      "rightMarginFraction": 0.1563,
+      "topMarginFraction": 0.1388,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04952",
+      "dutchName": "Bloedfazant",
+      "scientificName": "Ithaginis cruentus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04952-dynamic.png",
+      "sha256": "a08d667a027c84b5cf72df62ee9991378acac9e9f2a36aa7d59b2043c9e13f8c",
+      "width": 1122,
+      "height": 1402,
+      "alphaBoundsAt8": [
+        27,
+        255,
+        1060,
+        1307
+      ],
+      "rightMarginFraction": 0.0553,
+      "topMarginFraction": 0.1819,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05598",
+      "dutchName": "Bloedklauwier",
+      "scientificName": "Malaconotus cruentus",
+      "role": "primary",
+      "file": "birdnet-v3-BN05598-primary.png",
+      "sha256": "8744543f0611fc9867a8bf2ee198918b9f166878e0fd6aa1c2d7fd3a7ad48063",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        77,
+        166,
+        1134,
+        1117
+      ],
+      "rightMarginFraction": 0.0957,
+      "topMarginFraction": 0.1324,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05598",
+      "dutchName": "Bloedklauwier",
+      "scientificName": "Malaconotus cruentus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05598-dynamic.png",
+      "sha256": "0b172ac75d3264f516fac7a43bad18554cc66454d008579ab3c9d0be707ff56c",
+      "width": 1103,
+      "height": 1426,
+      "alphaBoundsAt8": [
+        78,
+        259,
+        996,
+        1239
+      ],
+      "rightMarginFraction": 0.097,
+      "topMarginFraction": 0.1816,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10683",
+      "dutchName": "Bloedrugspecht",
+      "scientificName": "Veniliornis sanguineus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10683-primary.png",
+      "sha256": "c1f136f2ea51b2e30bf989c0929df3eb954c12b663c4d33314d860055d0c27da",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        171,
+        176,
+        1096,
+        1127
+      ],
+      "rightMarginFraction": 0.126,
+      "topMarginFraction": 0.1404,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10683",
+      "dutchName": "Bloedrugspecht",
+      "scientificName": "Veniliornis sanguineus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10683-dynamic.png",
+      "sha256": "9bbc8f5dbdb5dc6e0d1855bc4520d3efca8a3937238730947a411bcec784f8c1",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        116,
+        239,
+        916,
+        1433
+      ],
+      "rightMarginFraction": 0.1055,
+      "topMarginFraction": 0.1556,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03683",
+      "dutchName": "Bloedrugvliegenvanger",
+      "scientificName": "Eugerygone rubra",
+      "role": "primary",
+      "file": "birdnet-v3-BN03683-primary.png",
+      "sha256": "b5af0d83fff50cc1155e67c61b2f0757e758c37d5180689a484769096eb0539b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        83,
+        293,
+        1144,
+        1108
+      ],
+      "rightMarginFraction": 0.0877,
+      "topMarginFraction": 0.2337,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03683",
+      "dutchName": "Bloedrugvliegenvanger",
+      "scientificName": "Eugerygone rubra",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03683-dynamic.png",
+      "sha256": "1fd5f44807fd7c36b4d44c9494ebd18324e13fdcd5df9441f897092231e5b770",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        52,
+        451,
+        909,
+        1401
+      ],
+      "rightMarginFraction": 0.1123,
+      "topMarginFraction": 0.2936,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01363",
+      "dutchName": "Bloedstuitbuidelspreeuw",
+      "scientificName": "Cacicus uropygialis",
+      "role": "primary",
+      "file": "birdnet-v3-BN01363-primary.png",
+      "sha256": "ad19b06f0811ab38a9874656c3123b55b1b7c06be6ce1727a201092d6c5bb62b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        60,
+        197,
+        1179,
+        1077
+      ],
+      "rightMarginFraction": 0.0598,
+      "topMarginFraction": 0.1571,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01363",
+      "dutchName": "Bloedstuitbuidelspreeuw",
+      "scientificName": "Cacicus uropygialis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01363-dynamic.png",
+      "sha256": "b2041adeb67c378308e2c81a7203ad46d87374cb483e60af0d8deeb3f326cbc9",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        71,
+        258,
+        953,
+        1309
+      ],
+      "rightMarginFraction": 0.0693,
+      "topMarginFraction": 0.168,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07774",
+      "dutchName": "Bloedtangare",
+      "scientificName": "Piranga bidentata",
+      "role": "primary",
+      "file": "birdnet-v3-BN07774-primary.png",
+      "sha256": "be49307952dac7783e265777061e675a57082b3c726a7ce54c6651e07544766c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        69,
+        189,
+        1165,
+        1078
+      ],
+      "rightMarginFraction": 0.071,
+      "topMarginFraction": 0.1507,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07774",
+      "dutchName": "Bloedtangare",
+      "scientificName": "Piranga bidentata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07774-dynamic.png",
+      "sha256": "6b8454169e38011cea4b12fafa86d21eba8bbde68cd873ada940a61ccb513001",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        71,
+        307,
+        908,
+        1362
+      ],
+      "rightMarginFraction": 0.1133,
+      "topMarginFraction": 0.1999,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08360",
+      "dutchName": "Bloesemkopparkiet",
+      "scientificName": "Psittacula roseata",
+      "role": "primary",
+      "file": "birdnet-v3-BN08360-primary.png",
+      "sha256": "2222301703810755840214dd777432934e55985078f84e452f4ab1ef41949d4b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        113,
+        198,
+        1111,
+        1140
+      ],
+      "rightMarginFraction": 0.114,
+      "topMarginFraction": 0.1579,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08360",
+      "dutchName": "Bloesemkopparkiet",
+      "scientificName": "Psittacula roseata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08360-dynamic.png",
+      "sha256": "203880b3421da88959ad742a7c19740357c19fac089263bda732544700613666",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        107,
+        250,
+        895,
+        1426
+      ],
+      "rightMarginFraction": 0.126,
+      "topMarginFraction": 0.1628,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03517",
+      "dutchName": "Blonde feetiran",
+      "scientificName": "Empidonax fulvifrons",
+      "role": "primary",
+      "file": "birdnet-v3-BN03517-primary.png",
+      "sha256": "09b756786d533c138f4ae0a0e8ab02c7961297b6d72c1b054493a0a87cb0610d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        86,
+        194,
+        1038,
+        1078
+      ],
+      "rightMarginFraction": 0.1722,
+      "topMarginFraction": 0.1547,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03517",
+      "dutchName": "Blonde feetiran",
+      "scientificName": "Empidonax fulvifrons",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03517-dynamic.png",
+      "sha256": "db650b9c573ff013d2740a37369b05e00f2d790d7ddeb560debebfc30dd02ddd",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        100,
+        304,
+        903,
+        1274
+      ],
+      "rightMarginFraction": 0.1182,
+      "topMarginFraction": 0.1979,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01425",
+      "dutchName": "Blonde ruiter",
+      "scientificName": "Calidris subruficollis",
+      "role": "primary",
+      "file": "birdnet-v3-BN01425-primary.png",
+      "sha256": "5d0a32e1be3309d8beba4d55505fa861ae0436309e819f3e489080f2bfe35df2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        105,
+        145,
+        1138,
+        1137
+      ],
+      "rightMarginFraction": 0.0925,
+      "topMarginFraction": 0.1156,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01425",
+      "dutchName": "Blonde ruiter",
+      "scientificName": "Calidris subruficollis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01425-dynamic.png",
+      "sha256": "7bd42cbd6890d0025a5fdb34cb5759d1b8dc152277a0d605a9db4fa4c39e52a0",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        103,
+        158,
+        1045,
+        1200
+      ],
+      "rightMarginFraction": 0.1284,
+      "topMarginFraction": 0.1204,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
