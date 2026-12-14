@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN06275",
+      "birdnetID": "BN06275",
+      "scientificName": "Myiopagis gaimardii",
+      "dutchName": "Boselenia",
+      "englishName": "Forest Elaenia",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-54EC5236",
+      "ebirdCode": "forela1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6865,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/thierry.nogaro/images/id/elenie.de.gaimard.thno.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02266",
+      "birdnetID": "BN02266",
+      "scientificName": "Cisticola anonymus",
+      "dutchName": "Bosgraszanger",
+      "englishName": "Chattering Cisticola",
+      "family": "Cisticolidae",
+      "familyEnglish": "Cisticolas and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-01CFA60A",
+      "ebirdCode": "chacis1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2539,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/guillaume.passavy/images/id/cisticole.babillarde.gupa.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00300",
+      "birdnetID": "BN00300",
+      "scientificName": "Alectura lathami",
+      "dutchName": "Boskalkoen",
+      "englishName": "Australian Brushturkey",
+      "family": "Megapodiidae",
+      "familyEnglish": "Megapodes",
+      "order": "Galliformes",
+      "avibaseID": "avibase-6BD20F58",
+      "ebirdCode": "ausbrt1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 317,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/talegalle.de.latham.pain.7p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02794",
+      "birdnetID": "BN02794",
+      "scientificName": "Crithagra scotops",
+      "dutchName": "Boskanarie",
+      "englishName": "Forest Canary",
+      "family": "Fringillidae",
+      "familyEnglish": "Finches, Euphonias, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-994D87C2",
+      "ebirdCode": "forcan1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3076,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/robert.balestra/images/id/serin.forestier.roba.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00548",
+      "birdnetID": "BN00548",
+      "scientificName": "Anthoscopus flavifrons",
+      "dutchName": "Boskapokmees",
+      "englishName": "Forest Penduline Tit",
+      "family": "Remizidae",
+      "familyEnglish": "Penduline Tits",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-515353F2",
+      "ebirdCode": "foptit1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 657,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/remiz.a.front.jaune.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02856",
+      "birdnetID": "BN02856",
+      "scientificName": "Cuculus optatus",
+      "dutchName": "Boskoekoek",
+      "englishName": "Oriental Cuckoo",
+      "family": "Cuculidae",
+      "familyEnglish": "Cuckoos",
+      "order": "Cuculiformes",
+      "avibaseID": "avibase-6A735030",
+      "ebirdCode": "oricuc2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3150,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/aurelien.audevard/images/id/coucou.oriental.auau.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03387",
+      "birdnetID": "BN03387",
+      "scientificName": "Dysithamnus mentalis",
+      "dutchName": "Bosmiervireo",
+      "englishName": "Plain Antvireo",
+      "family": "Thamnophilidae",
+      "familyEnglish": "Antbirds, Antshrikes, Antwrens, and Antvireos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-90AD65F2",
+      "ebirdCode": "plaant1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3746,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/didier.buysse/images/id/batara.gorgeret.dibu.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04750",
+      "birdnetID": "BN04750",
+      "scientificName": "Hylonympha macrocerca",
+      "dutchName": "Bosnimfkolibrie",
+      "englishName": "Scissor-tailed Hummingbird",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-E6180714",
+      "ebirdCode": "scthum1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5231,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/william.hart/images/colibri.a.queue.en.ciseaux.wiha.0p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04990",
+      "birdnetID": "BN04990",
+      "scientificName": "Ketupa nipalensis",
+      "dutchName": "Bosoehoe",
+      "englishName": "Spot-bellied Eagle-Owl",
+      "family": "Strigidae",
+      "familyEnglish": "Owls",
+      "order": "Strigiformes",
+      "avibaseID": "avibase-F5EBAA64",
+      "ebirdCode": "sbeowl1",
+      "aliases": [
+        "Bubo nipalensis"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5528,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/grand-duc.du.nepal.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07246",
+      "birdnetID": "BN07246",
+      "scientificName": "Peltops blainvillii",
+      "dutchName": "Bospeltops",
+      "englishName": "Lowland Peltops",
+      "family": "Artamidae",
+      "familyEnglish": "Woodswallows, Bellmagpies, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-4EE509C8",
+      "ebirdCode": "lowpel1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/peltopse.des.plaines.lape.3p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN06275",
+      "Myiopagis gaimardii (Forest Elaenia). Adult sexes alike small flycatcher GRAY head with faint WHITE eyebrow BLACK eyeline, OLIVE back wings tail, two pale YELLOW wingbars, pale yellow belly gray olive breast, fine black bill and gray feet.",
+      "short lowland forest twig with two leaves",
+      "https://www.oiseaux.net/photos/thierry.nogaro/images/id/elenie.de.gaimard.thno.1p.jpg"
+    ],
+    [
+      "BN02266",
+      "Cisticola anonymus (Chattering Cisticola). Adult sexes alike small cisticola REDDISH BROWN plain cap, BROWN upperparts and tail, WHITE throat dingy white belly buff sides, dark eye fine dark bill pink legs, unobtrusive uniform coloration.",
+      "short grassy treefall gap stem with two leaves",
+      "https://www.oiseaux.net/photos/guillaume.passavy/images/id/cisticole.babillarde.gupa.2p.jpg"
+    ],
+    [
+      "BN00300",
+      "Alectura lathami (Australian Brushturkey). Adult MALE large megapode BLACK dark brown body folded wings and laterally flattened broad BLACK tail, bare RED wrinkled head long red neck with pendulous bright YELLOW throat wattle, orange brown eye gray horn bill, immense strong GRAY legs and toes. Nominate eastern Australian form not mauve Cape York.",
+      "small Australian rainforest floor leaf litter patch with two leaves",
+      "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/talegalle.de.latham.pain.7p.jpg"
+    ],
+    [
+      "BN02794",
+      "Crithagra scotops (Forest Canary). Adult MALE YELLOW GREEN canary with extensive dark streaks on back breast sides, BLACKISH face chin with YELLOW eyebrow, olive green wings and short tail yellow edges, chunky pale PINK conical bill and pink gray feet dark brown eyes.",
+      "short South African forest edge twig with two leaves",
+      "https://www.oiseaux.net/photos/robert.balestra/images/id/serin.forestier.roba.1p.jpg"
+    ],
+    [
+      "BN00548",
+      "Anthoscopus flavifrons (Forest Penduline Tit). Adult sexes alike tiny drab penduline tit, dull OLIVE GREEN back and folded wings, BUFF YELLOW forehead and underparts, plain brown olive crown face, tiny short tail, sharp short deeper based dark bill and dark gray feet.",
+      "short lowland rainforest twig with two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/remiz.a.front.jaune.rajo.1p.jpg"
+    ],
+    [
+      "BN02856",
+      "Cuculus optatus (Oriental Cuckoo). Adult MALE GRAY cuckoo head back folded wings long dark tail with white spots, gray upper breast, WHITE belly broadly barred BLACK, BUFF vent, BROWNISH YELLOW iris yellow eye ring, dark bill yellow base and yellow feet.",
+      "short boreal woodland branch with two leaves",
+      "https://www.oiseaux.net/photos/aurelien.audevard/images/id/coucou.oriental.auau.1p.jpg"
+    ],
+    [
+      "BN03387",
+      "Dysithamnus mentalis (Plain Antvireo). Adult MALE small heavy billed antvireo short tail, GRAY face breast with broad BLACK mask, olive gray back wings with subtle pale wingbars, pale gray cream belly, dark heavy hooked bill gray legs and dark eye.",
+      "short humid Neotropical understory twig with two leaves",
+      "https://www.oiseaux.net/photos/didier.buysse/images/id/batara.gorgeret.dibu.1p.jpg"
+    ],
+    [
+      "BN04750",
+      "Hylonympha macrocerca (Scissor-tailed Hummingbird). Adult MALE unique hummingbird overall iridescent GREEN body and folded wings, BLUE forehead and crown, small WHITE postocular spot, long slightly DECURVED BLACK bill, enormous long narrow scissor forked BLACK tail, tiny dark feet. Both wings completely folded naturally.",
+      "short Paria forest twig with two small leaves, long tail completely visible",
+      "https://www.oiseaux.net/photos/william.hart/images/colibri.a.queue.en.ciseaux.wiha.0p.jpg"
+    ],
+    [
+      "BN04990",
+      "Ketupa nipalensis (Spot-bellied Eagle-Owl). Adult immense SILVER GRAY eagle owl with dense dark heart shaped spots and barring on whitish underparts, dark mottled gray brown wings back, huge sweeping SIDEWAYS ear tufts, BLACK eyes yellow bill yellow sturdy talons feathered legs, medium gray barred tail.",
+      "short thick wet forest branch with one small leaf",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/grand-duc.du.nepal.pava.1p.jpg"
+    ],
+    [
+      "BN07246",
+      "Peltops blainvillii (Lowland Peltops). Adult sexes alike medium forest bird glossy BLACK body wings tail, small WHITE cheek patch behind eye and WHITE patch upper back, bright RED rump and vent, black slightly hooked bill dark eye gray feet.",
+      "short New Guinea lowland forest branch with two leaves",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/peltopse.des.plaines.lape.3p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN06275",
+      "dutchName": "Boselenia",
+      "scientificName": "Myiopagis gaimardii",
+      "role": "primary",
+      "file": "birdnet-v3-BN06275-primary.png",
+      "sha256": "807a3f1e7c4a1ea0425f5d3c4f7cfc9af296ba2e9df571d86bd4c38f209df25a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        111,
+        200,
+        1094,
+        1114
+      ],
+      "rightMarginFraction": 0.1276,
+      "topMarginFraction": 0.1595,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06275",
+      "dutchName": "Boselenia",
+      "scientificName": "Myiopagis gaimardii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06275-dynamic.png",
+      "sha256": "2e0aeb4b4e8b6987c8b632196e378a5771f60922118f11161d92a00aae85d740",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        148,
+        185,
+        1093,
+        1211
+      ],
+      "rightMarginFraction": 0.0884,
+      "topMarginFraction": 0.141,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02266",
+      "dutchName": "Bosgraszanger",
+      "scientificName": "Cisticola anonymus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02266-primary.png",
+      "sha256": "cb307f5fbb818a226b60cad8d9277b250f6c60bbe84c7943a3fa01e8e2817e03",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        61,
+        194,
+        1136,
+        1075
+      ],
+      "rightMarginFraction": 0.0941,
+      "topMarginFraction": 0.1547,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02266",
+      "dutchName": "Bosgraszanger",
+      "scientificName": "Cisticola anonymus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02266-dynamic.png",
+      "sha256": "be01668691b33db79c38940db9e2357ad6085bc736b13aa69fce49f7b31f3f1f",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        108,
+        286,
+        867,
+        1405
+      ],
+      "rightMarginFraction": 0.1533,
+      "topMarginFraction": 0.1862,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00300",
+      "dutchName": "Boskalkoen",
+      "scientificName": "Alectura lathami",
+      "role": "primary",
+      "file": "birdnet-v3-BN00300-primary.png",
+      "sha256": "50d6564cf21863ac791de79dcd82c4eba8c540057c0a4ab1330838774cec495e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        25,
+        172,
+        1178,
+        1123
+      ],
+      "rightMarginFraction": 0.0606,
+      "topMarginFraction": 0.1372,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00300",
+      "dutchName": "Boskalkoen",
+      "scientificName": "Alectura lathami",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00300-dynamic.png",
+      "sha256": "8c2625c021cc5e106cc84c1be60106f1449d32017c4fa9171ea9c3ea46049d7f",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        30,
+        253,
+        1042,
+        1320
+      ],
+      "rightMarginFraction": 0.0405,
+      "topMarginFraction": 0.1747,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02794",
+      "dutchName": "Boskanarie",
+      "scientificName": "Crithagra scotops",
+      "role": "primary",
+      "file": "birdnet-v3-BN02794-primary.png",
+      "sha256": "9af4706f48e7bf0ca2db837a83648e2102f6327cf9d484aee7a022ef3016f7d3",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        138,
+        203,
+        1073,
+        1108
+      ],
+      "rightMarginFraction": 0.1443,
+      "topMarginFraction": 0.1619,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02794",
+      "dutchName": "Boskanarie",
+      "scientificName": "Crithagra scotops",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02794-dynamic.png",
+      "sha256": "6b2b5a174f85bdaf4d24c7d7eb34a96cf8afcd3c42ce2bedb2eca78bcd33d0da",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        86,
+        251,
+        847,
+        1417
+      ],
+      "rightMarginFraction": 0.1729,
+      "topMarginFraction": 0.1634,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00548",
+      "dutchName": "Boskapokmees",
+      "scientificName": "Anthoscopus flavifrons",
+      "role": "primary",
+      "file": "birdnet-v3-BN00548-primary.png",
+      "sha256": "512aa9bb4ba729485cdcf963a453d7263082a2c1e05b5d90083752d7255a65ae",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        150,
+        235,
+        1043,
+        1067
+      ],
+      "rightMarginFraction": 0.1683,
+      "topMarginFraction": 0.1874,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00548",
+      "dutchName": "Boskapokmees",
+      "scientificName": "Anthoscopus flavifrons",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00548-dynamic.png",
+      "sha256": "29f93bb23a5229639d07fac17e3bb4ba9f782dc17c7d045afe5c9c807d9bc502",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        111,
+        365,
+        939,
+        1365
+      ],
+      "rightMarginFraction": 0.083,
+      "topMarginFraction": 0.2376,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02856",
+      "dutchName": "Boskoekoek",
+      "scientificName": "Cuculus optatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02856-primary.png",
+      "sha256": "862613c68500d29f528f29f79dcb77f2c9a66219a9a1f12b4d3c7d95c4c0475c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        54,
+        262,
+        1205,
+        1000
+      ],
+      "rightMarginFraction": 0.0391,
+      "topMarginFraction": 0.2089,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02856",
+      "dutchName": "Boskoekoek",
+      "scientificName": "Cuculus optatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02856-dynamic.png",
+      "sha256": "69463b5e996821dd75b1141a6cec2b8c7858531147adc0bfe7d06fa74a4e592f",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        59,
+        333,
+        925,
+        1313
+      ],
+      "rightMarginFraction": 0.0967,
+      "topMarginFraction": 0.2168,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03387",
+      "dutchName": "Bosmiervireo",
+      "scientificName": "Dysithamnus mentalis",
+      "role": "primary",
+      "file": "birdnet-v3-BN03387-primary.png",
+      "sha256": "6e3e0b1fae82a6a496c9f739f0466c30fac708664809692da8de4d4914988498",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        136,
+        194,
+        1157,
+        1112
+      ],
+      "rightMarginFraction": 0.0774,
+      "topMarginFraction": 0.1547,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03387",
+      "dutchName": "Bosmiervireo",
+      "scientificName": "Dysithamnus mentalis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03387-dynamic.png",
+      "sha256": "bac9df042d47c4d6e8ed736eb53981b7e7718fdd7277c35757cdc596dcb60636",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        77,
+        258,
+        913,
+        1445
+      ],
+      "rightMarginFraction": 0.1084,
+      "topMarginFraction": 0.168,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04750",
+      "dutchName": "Bosnimfkolibrie",
+      "scientificName": "Hylonympha macrocerca",
+      "role": "primary",
+      "file": "birdnet-v3-BN04750-primary.png",
+      "sha256": "99f347c554233be5495aa612cdac3e9081b6c9c6d5755cf4fb93a2edff446eee",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        141,
+        250,
+        1149,
+        1137
+      ],
+      "rightMarginFraction": 0.0837,
+      "topMarginFraction": 0.1994,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04750",
+      "dutchName": "Bosnimfkolibrie",
+      "scientificName": "Hylonympha macrocerca",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04750-dynamic.png",
+      "sha256": "2c84cf331b4198738fed9ccba02ad5bb62fc150cc4be0291713503e8875352fa",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        142,
+        207,
+        919,
+        1421
+      ],
+      "rightMarginFraction": 0.1025,
+      "topMarginFraction": 0.1348,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04990",
+      "dutchName": "Bosoehoe",
+      "scientificName": "Ketupa nipalensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN04990-primary.png",
+      "sha256": "d69c9a7ea259df4a67cebbdbd31356616d8f03c3df20b5c55d5de0efaf121eae",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        185,
+        76,
+        1032,
+        1200
+      ],
+      "rightMarginFraction": 0.177,
+      "topMarginFraction": 0.0606,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04990",
+      "dutchName": "Bosoehoe",
+      "scientificName": "Ketupa nipalensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04990-dynamic.png",
+      "sha256": "220675ccd9939892c28da40e3610965767c481871c9a828a4614fc2256d84b16",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        88,
+        195,
+        896,
+        1456
+      ],
+      "rightMarginFraction": 0.125,
+      "topMarginFraction": 0.127,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07246",
+      "dutchName": "Bospeltops",
+      "scientificName": "Peltops blainvillii",
+      "role": "primary",
+      "file": "birdnet-v3-BN07246-primary.png",
+      "sha256": "a8229aeda6ea7b0694d118f55935ef7db332e1d780e614f4fb5f279b907c5574",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        109,
+        194,
+        1137,
+        1085
+      ],
+      "rightMarginFraction": 0.0933,
+      "topMarginFraction": 0.1547,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07246",
+      "dutchName": "Bospeltops",
+      "scientificName": "Peltops blainvillii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07246-dynamic.png",
+      "sha256": "06b77a0725f6928c1bfb0869896f2d015c1b375439cb4b9113168aa6dfed80d0",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        73,
+        311,
+        933,
+        1426
+      ],
+      "rightMarginFraction": 0.0889,
+      "topMarginFraction": 0.2025,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
