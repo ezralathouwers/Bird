@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN04931",
+      "birdnetID": "BN04931",
+      "scientificName": "Iole charlottae",
+      "dutchName": "Borneose buulbuul",
+      "englishName": "Charlotte's Bulbul",
+      "family": "Pycnonotidae",
+      "familyEnglish": "Bulbuls",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-BD51402C",
+      "ebirdCode": "chabul1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5441,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/samuel.marlin/images/bulbul.de.charlotte.sama.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05989",
+      "birdnetID": "BN05989",
+      "scientificName": "Microhierax latifrons",
+      "dutchName": "Borneose dwergvalk",
+      "englishName": "White-fronted Falconet",
+      "family": "Falconidae",
+      "familyEnglish": "Falcons and Caracaras",
+      "order": "Falconiformes",
+      "avibaseID": "avibase-C538C440",
+      "ebirdCode": "whffal1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/nicolas.rakotopare/images/id/fauconnet.de.borneo.nira.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06992",
+      "birdnetID": "BN06992",
+      "scientificName": "Pachycephala hypoxantha",
+      "dutchName": "Borneose fluiter",
+      "englishName": "Bornean Whistler",
+      "family": "Pachycephalidae",
+      "familyEnglish": "Whistlers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-D99B20DF",
+      "ebirdCode": "borwhi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7681,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/siffleur.de.borneo.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06321",
+      "birdnetID": "BN06321",
+      "scientificName": "Myophonus borneensis",
+      "dutchName": "Borneose fluitlijster",
+      "englishName": "Bornean Whistling Thrush",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-5C64346C",
+      "ebirdCode": "borwht1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6913,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/arrenga.de.borneo.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08978",
+      "birdnetID": "BN08978",
+      "scientificName": "Rubigula montis",
+      "dutchName": "Borneose goudborstbuulbuul",
+      "englishName": "Bornean Bulbul",
+      "family": "Pycnonotidae",
+      "familyEnglish": "Bulbuls",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-D0DE2864",
+      "ebirdCode": "bkcbul4",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9369,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/bulbul.de.borneo.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03186",
+      "birdnetID": "BN03186",
+      "scientificName": "Dicaeum monticolum",
+      "dutchName": "Borneose honingvogel",
+      "englishName": "Black-sided Flowerpecker",
+      "family": "Dicaeidae",
+      "familyEnglish": "Flowerpeckers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-86A57304",
+      "ebirdCode": "blsflo1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3524,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/nicolas.rakotopare/images/id/dicee.de.borneo.nira.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07233",
+      "birdnetID": "BN07233",
+      "scientificName": "Pellorneum capistratoides",
+      "dutchName": "Borneose jungletimalia",
+      "englishName": "Bornean Black-capped Babbler",
+      "family": "Pellorneidae",
+      "familyEnglish": "Ground Babblers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-2510ED3A",
+      "ebirdCode": "bbcbab1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7902,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/akalat.de.borneo.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01151",
+      "birdnetID": "BN01151",
+      "scientificName": "Batrachostomus mixtus",
+      "dutchName": "Borneose kikkerbek",
+      "englishName": "Bornean Frogmouth",
+      "family": "Podargidae",
+      "familyEnglish": "Frogmouths",
+      "order": "Podargiformes",
+      "avibaseID": "avibase-E882E75A",
+      "ebirdCode": "shtfro2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1312,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/podarge.de.borneo.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01207",
+      "birdnetID": "BN01207",
+      "scientificName": "Brachypteryx erythrogyna",
+      "dutchName": "Borneose kortvleugel",
+      "englishName": "Bornean Shortwing",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-1599A511",
+      "ebirdCode": "whbsho8",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1408,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/brachyptere.de.borneo.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05474",
+      "birdnetID": "BN05474",
+      "scientificName": "Lophura ignita",
+      "dutchName": "Borneose kuiffazant",
+      "englishName": "Bornean Crested Fireback",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-A2C24EB3",
+      "ebirdCode": "crefir4",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6039,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/faisan.noble.rajo.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN04931",
+      "Iole charlottae (Charlotte's Bulbul). Adult sexes alike, plain olive BROWN head back folded wings and tail, clean WHITE throat, pale yellowish cream unmarked underparts, long slender dark horn bill, distinctive pale cream iris, gray legs.",
+      "short lowland forest twig with two leaves",
+      "https://www.oiseaux.net/photos/samuel.marlin/images/bulbul.de.charlotte.sama.2p.jpg"
+    ],
+    [
+      "BN05989",
+      "Microhierax latifrons (White-fronted Falconet). Adult MALE tiny compact falcon, BLACK upperparts wings and short tail, WHITE forehead crown face and chest, black eye mask and cheek patch, pale rusty orange lower belly thighs, dark eyes black hooked bill and gray feet.",
+      "short bare tropical forest branch",
+      "https://www.oiseaux.net/photos/nicolas.rakotopare/images/id/fauconnet.de.borneo.nira.1p.jpg"
+    ],
+    [
+      "BN06992",
+      "Pachycephala hypoxantha (Bornean Whistler). Adult MALE, dark OLIVE GREEN head back folded wings and tail, bright YELLOW throat and underparts with olive sides, dark eye black short stout bill blackish legs, no black throat band.",
+      "short mossy montane twig with two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/siffleur.de.borneo.pava.1p.jpg"
+    ],
+    [
+      "BN06321",
+      "Myophonus borneensis (Bornean Whistling Thrush). Adult MALE, overall very dark navy BLUE BLACK bird with subtle blue gloss, dark eyes BLACK bill and black legs, medium broad dark tail and folded wings.",
+      "small rocky streamside stone with moss",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/arrenga.de.borneo.rajo.1p.jpg"
+    ],
+    [
+      "BN08978",
+      "Rubigula montis (Bornean Bulbul). Adult sexes alike, BLACK head with tall erect black crest, bright YELLOW throat and underparts, olive yellow back and folded wings, brown olive tail, dark bill red brown iris gray legs.",
+      "short hill forest twig with two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/bulbul.de.borneo.pava.1p.jpg"
+    ],
+    [
+      "BN03186",
+      "Dicaeum monticolum (Black-sided Flowerpecker). Adult MALE, tiny flowerpecker, glossy dark BLUE upperparts and head, bright RED throat bib, GRAY chest belly with BLACK flanks, tiny short dark tail, fine short pointed black bill and gray feet.",
+      "short mistletoe twig with two berries",
+      "https://www.oiseaux.net/photos/nicolas.rakotopare/images/id/dicee.de.borneo.nira.1p.jpg"
+    ],
+    [
+      "BN07233",
+      "Pellorneum capistratoides (Bornean Black-capped Babbler). Adult sexes alike, thickset babbler BLACKISH crown and dark face, long crisp WHITE eyebrow, WHITE throat, orange buff breast and belly, OLIVE BROWN back wings and medium brown tail, dark bill pink gray legs.",
+      "small forest leaf litter patch with two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/akalat.de.borneo.pava.1p.jpg"
+    ],
+    [
+      "BN01151",
+      "Batrachostomus mixtus (Bornean Frogmouth). Adult MALE dark BROWN frogmouth, mottled brown cream finely barred plumage with small pale scapular marks, wide whiskery bristled face pale yellow iris, very wide short dark hooked bill, long mottled brown tail, tiny gray feet. Resting posture both wings folded.",
+      "short horizontal montane forest branch",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/podarge.de.borneo.rajo.1p.jpg"
+    ],
+    [
+      "BN01207",
+      "Brachypteryx erythrogyna (Bornean Shortwing). Adult MALE overall dark INDIGO BLUE head body wings and very short tail, faint small WHITE eyebrow behind eye, dark eye fine black bill long pink gray legs, plump shortwing proportions.",
+      "small mossy rainforest floor rock with two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/brachyptere.de.borneo.rajo.1p.jpg"
+    ],
+    [
+      "BN05474",
+      "Lophura ignita (Bornean Crested Fireback). Adult MALE spectacular pheasant glossy BLUE BLACK body neck folded wings with tufted black crest, bare electric BLUE facial skin red brown eye, orange chestnut BELLY and rump, pale yellowish cream central long tail and dark outer tail feathers, whitish gray legs, pale horn bill.",
+      "small forest floor patch with two fallen leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/faisan.noble.rajo.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN04931",
+      "dutchName": "Borneose buulbuul",
+      "scientificName": "Iole charlottae",
+      "role": "primary",
+      "file": "birdnet-v3-BN04931-primary.png",
+      "sha256": "b79fdfa4c6c6041f7fee4598f88f45a25bc98a89186874cf7374edbcf1e9d331",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        78,
+        223,
+        1175,
+        1050
+      ],
+      "rightMarginFraction": 0.063,
+      "topMarginFraction": 0.1778,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04931",
+      "dutchName": "Borneose buulbuul",
+      "scientificName": "Iole charlottae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04931-dynamic.png",
+      "sha256": "8aeb16bb6537b92e90f3a6802d8b69fed21f60690e5b0f9a5336aff8c43eabce",
+      "width": 1070,
+      "height": 1470,
+      "alphaBoundsAt8": [
+        95,
+        294,
+        1001,
+        1318
+      ],
+      "rightMarginFraction": 0.0645,
+      "topMarginFraction": 0.2,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05989",
+      "dutchName": "Borneose dwergvalk",
+      "scientificName": "Microhierax latifrons",
+      "role": "primary",
+      "file": "birdnet-v3-BN05989-primary.png",
+      "sha256": "a4027236968ac59d4c3dc5194f2e5088deb9be5f886c10b4e7790b9c5fd228e8",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        139,
+        145,
+        1017,
+        1131
+      ],
+      "rightMarginFraction": 0.189,
+      "topMarginFraction": 0.1156,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05989",
+      "dutchName": "Borneose dwergvalk",
+      "scientificName": "Microhierax latifrons",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05989-dynamic.png",
+      "sha256": "072181f5290a2b2377aa572a13cadd6d89b58e50230f1e7cda6d5d6311c0268a",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        32,
+        257,
+        942,
+        1470
+      ],
+      "rightMarginFraction": 0.0801,
+      "topMarginFraction": 0.1673,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06992",
+      "dutchName": "Borneose fluiter",
+      "scientificName": "Pachycephala hypoxantha",
+      "role": "primary",
+      "file": "birdnet-v3-BN06992-primary.png",
+      "sha256": "aa672eabe49f9d744608a04d42a80962fa307394609c6235a10af6d8ab54d378",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        93,
+        174,
+        1160,
+        1073
+      ],
+      "rightMarginFraction": 0.075,
+      "topMarginFraction": 0.1388,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06992",
+      "dutchName": "Borneose fluiter",
+      "scientificName": "Pachycephala hypoxantha",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06992-dynamic.png",
+      "sha256": "507eab6d7ccc1e0b673390574834b37c5497a86be1713c3bde4749d234593d49",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        67,
+        302,
+        947,
+        1302
+      ],
+      "rightMarginFraction": 0.0752,
+      "topMarginFraction": 0.1966,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06321",
+      "dutchName": "Borneose fluitlijster",
+      "scientificName": "Myophonus borneensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN06321-primary.png",
+      "sha256": "a292add01b2da15768cc5453a271c42b37976dfa034062f11634ccc15ad7094e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        66,
+        172,
+        1190,
+        1101
+      ],
+      "rightMarginFraction": 0.051,
+      "topMarginFraction": 0.1372,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06321",
+      "dutchName": "Borneose fluitlijster",
+      "scientificName": "Myophonus borneensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06321-dynamic.png",
+      "sha256": "cb05aea32df57dbf39654b9e4a3802c929f52029754a8b4a038b6aedd7d1f76c",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        27,
+        208,
+        992,
+        1389
+      ],
+      "rightMarginFraction": 0.0866,
+      "topMarginFraction": 0.1436,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08978",
+      "dutchName": "Borneose goudborstbuulbuul",
+      "scientificName": "Rubigula montis",
+      "role": "primary",
+      "file": "birdnet-v3-BN08978-primary.png",
+      "sha256": "50a72fa90b1d93a3a83ee8171add764c6a230a76cf1d7ca8b8d45dc64dc50468",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        108,
+        107,
+        1105,
+        1150
+      ],
+      "rightMarginFraction": 0.1188,
+      "topMarginFraction": 0.0853,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08978",
+      "dutchName": "Borneose goudborstbuulbuul",
+      "scientificName": "Rubigula montis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08978-dynamic.png",
+      "sha256": "5272027da3cf6d8ee43feb7c970980b3f16318b4c37fc5c2aed30131767e5185",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        130,
+        109,
+        1092,
+        1245
+      ],
+      "rightMarginFraction": 0.0892,
+      "topMarginFraction": 0.0831,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03186",
+      "dutchName": "Borneose honingvogel",
+      "scientificName": "Dicaeum monticolum",
+      "role": "primary",
+      "file": "birdnet-v3-BN03186-primary.png",
+      "sha256": "b3628a03b702df4d508dd6e222312088a9a2ff386e456c38658ffdf46a424983",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        206,
+        212,
+        1133,
+        1096
+      ],
+      "rightMarginFraction": 0.0965,
+      "topMarginFraction": 0.1691,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03186",
+      "dutchName": "Borneose honingvogel",
+      "scientificName": "Dicaeum monticolum",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03186-dynamic.png",
+      "sha256": "6a08ac9779354741fd0ed63c49b73452a7dc7a76ab5ac0b26922422ab541fc12",
+      "width": 1122,
+      "height": 1402,
+      "alphaBoundsAt8": [
+        95,
+        230,
+        1026,
+        1299
+      ],
+      "rightMarginFraction": 0.0856,
+      "topMarginFraction": 0.1641,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07233",
+      "dutchName": "Borneose jungletimalia",
+      "scientificName": "Pellorneum capistratoides",
+      "role": "primary",
+      "file": "birdnet-v3-BN07233-primary.png",
+      "sha256": "4dd6f6c92599e2c912ab819f72252756cbfbd9cd37e074e6acd8894bf622f70c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        103,
+        204,
+        1187,
+        1066
+      ],
+      "rightMarginFraction": 0.0534,
+      "topMarginFraction": 0.1627,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07233",
+      "dutchName": "Borneose jungletimalia",
+      "scientificName": "Pellorneum capistratoides",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07233-dynamic.png",
+      "sha256": "af978f08b19a80b25d2fc95f5957f3796d2d10be76e4208966cd974a8011c45b",
+      "width": 1122,
+      "height": 1402,
+      "alphaBoundsAt8": [
+        73,
+        358,
+        1020,
+        1268
+      ],
+      "rightMarginFraction": 0.0909,
+      "topMarginFraction": 0.2553,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01151",
+      "dutchName": "Borneose kikkerbek",
+      "scientificName": "Batrachostomus mixtus",
+      "role": "primary",
+      "file": "birdnet-v3-BN01151-primary.png",
+      "sha256": "2fc3548425f6269c1989846901cf9ee83ff95a14ac7b76a81a9b0146dd100ca0",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        53,
+        190,
+        1205,
+        1134
+      ],
+      "rightMarginFraction": 0.0391,
+      "topMarginFraction": 0.1515,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01151",
+      "dutchName": "Borneose kikkerbek",
+      "scientificName": "Batrachostomus mixtus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01151-dynamic.png",
+      "sha256": "9a8e746ef192c630329531b817461952a6de5135f3a14e625f4cdfefa04acaf9",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        36,
+        193,
+        973,
+        1432
+      ],
+      "rightMarginFraction": 0.0498,
+      "topMarginFraction": 0.1257,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01207",
+      "dutchName": "Borneose kortvleugel",
+      "scientificName": "Brachypteryx erythrogyna",
+      "role": "primary",
+      "file": "birdnet-v3-BN01207-primary.png",
+      "sha256": "c7f93abeb86da3df645edba71610d019ce70749e265ad1c8838d04871fef3244",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        169,
+        160,
+        1105,
+        1153
+      ],
+      "rightMarginFraction": 0.1188,
+      "topMarginFraction": 0.1276,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01207",
+      "dutchName": "Borneose kortvleugel",
+      "scientificName": "Brachypteryx erythrogyna",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01207-dynamic.png",
+      "sha256": "1f8eb910ba75cf6d88d63aa3fe28ab345179080de389a123522fa13e61cfe579",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        67,
+        339,
+        899,
+        1377
+      ],
+      "rightMarginFraction": 0.1221,
+      "topMarginFraction": 0.2207,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05474",
+      "dutchName": "Borneose kuiffazant",
+      "scientificName": "Lophura ignita",
+      "role": "primary",
+      "file": "birdnet-v3-BN05474-primary.png",
+      "sha256": "2e7700d9d2a793fa075d0caa052199a49d23f6069e23d87ab83ab82a842791ae",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        67,
+        129,
+        1132,
+        1107
+      ],
+      "rightMarginFraction": 0.0973,
+      "topMarginFraction": 0.1029,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05474",
+      "dutchName": "Borneose kuiffazant",
+      "scientificName": "Lophura ignita",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05474-dynamic.png",
+      "sha256": "05ddcfe1bd088e873d0370ad045f2a19d5eda54c39d1c6a059fabd2a087b0625",
+      "width": 1112,
+      "height": 1415,
+      "alphaBoundsAt8": [
+        76,
+        168,
+        979,
+        1272
+      ],
+      "rightMarginFraction": 0.1196,
+      "topMarginFraction": 0.1187,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
