@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN03020",
+      "birdnetID": "BN03020",
+      "scientificName": "Cyornis superbus",
+      "dutchName": "Borneose niltava",
+      "englishName": "Bornean Blue Flycatcher",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-CA394EC6",
+      "ebirdCode": "bobfly2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3329,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/gobemouche.de.borneo.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08065",
+      "birdnetID": "BN08065",
+      "scientificName": "Polyplectron schleiermacheri",
+      "dutchName": "Borneose spiegelpauw",
+      "englishName": "Bornean Peacock-Pheasant",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-2F560EC7",
+      "ebirdCode": "bopphe1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8813,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/eperonnier.de.borneo.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10637",
+      "birdnetID": "BN10637",
+      "scientificName": "Urosphena whiteheadi",
+      "dutchName": "Borneose struikzanger",
+      "englishName": "Bornean Stubtail",
+      "family": "Cettiidae",
+      "familyEnglish": "Bush Warblers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C83F6098",
+      "ebirdCode": "borstu1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11301,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/bouscarle.de.borneo.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03529",
+      "birdnetID": "BN03529",
+      "scientificName": "Enicurus borneensis",
+      "dutchName": "Borneose vorkstaart",
+      "englishName": "Bornean Forktail",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B87B3B02",
+      "ebirdCode": "whcfor3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3914,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/enicure.de.borneo.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05478",
+      "birdnetID": "BN05478",
+      "scientificName": "Lophura pyronota",
+      "dutchName": "Borneose vuurrugfazant",
+      "englishName": "Bornean Crestless Fireback",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-B600ECBA",
+      "ebirdCode": "crefir6",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/justin.philbois/images/id/faisan.pyronote.juph.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08544",
+      "birdnetID": "BN08544",
+      "scientificName": "Ptilocichla leucogrammica",
+      "dutchName": "Borneose woltimalia",
+      "englishName": "Bornean Wren-Babbler",
+      "family": "Pellorneidae",
+      "familyEnglish": "Ground Babblers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-84D17453",
+      "ebirdCode": "bowbab1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9290,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/turdinule.de.borneo.pava.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07834",
+      "birdnetID": "BN07834",
+      "scientificName": "Platysmurus aterrimus",
+      "dutchName": "Borneose zwarte gaai",
+      "englishName": "Bornean Black Magpie",
+      "family": "Corvidae",
+      "familyEnglish": "Crows, Jays, and Magpies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-93908467",
+      "ebirdCode": "blkmag2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8583,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/platysmure.de.borneo.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08478",
+      "birdnetID": "BN08478",
+      "scientificName": "Pterorhinus pectoralis",
+      "dutchName": "Borstbandlijstergaai",
+      "englishName": "Greater Necklaced Laughingthrush",
+      "family": "Leiothrichidae",
+      "familyEnglish": "Laughingthrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-75BA8D16",
+      "ebirdCode": "gnlthr",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4502,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/catherine.et.bernard.lanneluc/images/id/garrulaxe.a.plastron.cala.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04594",
+      "birdnetID": "BN04594",
+      "scientificName": "Herpsilochmus pectoralis",
+      "dutchName": "Borstbandmiersluiper",
+      "englishName": "Pectoral Antwren",
+      "family": "Thamnophilidae",
+      "familyEnglish": "Antbirds, Antshrikes, Antwrens, and Antvireos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-277F57DE",
+      "ebirdCode": "pecant1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5054,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/grisin.a.collier.lape.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07813",
+      "birdnetID": "BN07813",
+      "scientificName": "Pityriasis gymnocephala",
+      "dutchName": "Borstelkop",
+      "englishName": "Bornean Bristlehead",
+      "family": "Pityriasidae",
+      "familyEnglish": "Bristlehead",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-5B196640",
+      "ebirdCode": "borbri1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8532,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/barite.chauve.pava.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN03020",
+      "Cyornis superbus (Bornean Blue Flycatcher). Adult MALE flycatcher, vivid BLUE crown back wings and tail, dark navy face, rich ORANGE throat and breast paler orange belly, black slender bill and gray legs dark brown eyes.",
+      "short lowland forest twig with two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/gobemouche.de.borneo.pava.1p.jpg"
+    ],
+    [
+      "BN08065",
+      "Polyplectron schleiermacheri (Bornean Peacock-Pheasant). Adult MALE compact peacock pheasant, finely speckled dark BROWN body and wings with luminous BLUE GREEN ocelli, broad rounded brown tail with blue ocelli held CLOSED naturally, pale blue iridescent short crest and throat, bright ORANGE bare eye patch dark eye, gray bill gray legs.",
+      "small forest leaf litter patch with two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/eperonnier.de.borneo.rajo.1p.jpg"
+    ],
+    [
+      "BN10637",
+      "Urosphena whiteheadi (Bornean Stubtail). Adult sexes alike tiny ground warbler, very short STUB tail long slender dark bill, BROWN crown back and wings, bright orange buff eyebrow with black eye stripe, gray white underparts gray sides pink gray legs.",
+      "small montane forest moss patch with two fallen leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/bouscarle.de.borneo.rajo.1p.jpg"
+    ],
+    [
+      "BN03529",
+      "Enicurus borneensis (Bornean Forktail). Adult sexes alike BLACK head chest back and wings, small WHITE forecrown not entire crown, WHITE broad wingbar belly rump, exceptionally long forked BLACK tail with WHITE bands and edges, black bill pale pink legs dark eye.",
+      "small whitewater stream boulder with moss",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/enicure.de.borneo.pava.1p.jpg"
+    ],
+    [
+      "BN05478",
+      "Lophura pyronota (Bornean Crestless Fireback). Adult MALE compact CRESTLESS pheasant, blue BLACK head neck chest finely WHITE streaked and vermiculated, deep ORANGE fire back rump, pale ORANGE buff tail with dark base cocked gently upwards, bright RED facial skin, dark eye horn gray bill and gray legs.",
+      "small peat swamp forest floor patch with two leaves",
+      "https://www.oiseaux.net/photos/justin.philbois/images/id/faisan.pyronote.juph.1p.jpg"
+    ],
+    [
+      "BN08544",
+      "Ptilocichla leucogrammica (Bornean Wren-Babbler). Adult sexes alike large ground babbler unmarked CHESTNUT BROWN upperparts deeper brown folded wings, OLIVE BROWN head WHITE face throat marked BLACK especially cheek stripe, BLACK underparts densely WHITE longitudinal stripes, OCHRE CHESTNUT flanks vent, short brown tail, long black gray bill and gray feet.",
+      "small lowland forest leaf litter patch with two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/turdinule.de.borneo.pava.2p.jpg"
+    ],
+    [
+      "BN07834",
+      "Platysmurus aterrimus (Bornean Black Magpie). Adult sexes alike entirely glossy BLACK plumage with blue sheen, weak small tufted crest, long black tail, very heavy hooked BLACK bill, red brown iris black legs.",
+      "short tropical forest branch with two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/platysmure.de.borneo.pava.1p.jpg"
+    ],
+    [
+      "BN08478",
+      "Pterorhinus pectoralis (Greater Necklaced Laughingthrush). Adult sexes alike large long tailed laughingthrush OLIVE BROWN upperparts tail, pale BUFF underparts, WHITE throat and finely BLACK streaked white cheek patch completely surrounded by BLACK face border and BLACK neckband, pale band near dark tail tip, dark eyes gray bill gray legs.",
+      "short dense forest twig with two leaves",
+      "https://www.oiseaux.net/photos/catherine.et.bernard.lanneluc/images/id/garrulaxe.a.plastron.cala.3p.jpg"
+    ],
+    [
+      "BN04594",
+      "Herpsilochmus pectoralis (Pectoral Antwren). Adult MALE tiny antwren BLACK crown nape with WHITE spots at edges, long WHITE eyebrow narrow BLACK eyeline gray cheeks, GRAY back rump, BLACK folded wings with white tipped wingbars, BLACK tail WHITE tips outer tail white, WHITE throat belly with distinct BLACK breast patch gray flanks, fine black bill gray feet.",
+      "short Brazilian caatinga twig with two small leaves",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/grisin.a.collier.lape.1p.jpg"
+    ],
+    [
+      "BN07813",
+      "Pityriasis gymnocephala (Bornean Bristlehead). Adult MALE chunky bristlehead mostly BLACK body wings short tail, RED head throat neck and thighs, GRAY ear coverts, bare deep YELLOW crown with short stiff bristlelike projections, enormous heavy hooked BLACK bill, dark eye gray feet. No red flank patch required in male, wings fully folded so white flight patch hidden.",
+      "short dipterocarp canopy branch with two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/barite.chauve.pava.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN03020",
+      "dutchName": "Borneose niltava",
+      "scientificName": "Cyornis superbus",
+      "role": "primary",
+      "file": "birdnet-v3-BN03020-primary.png",
+      "sha256": "0e1d9ff7f2b49fa8fd430da87689c2f39d2430458123eaa5114adc3f179ea77b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        112,
+        194,
+        1127,
+        1071
+      ],
+      "rightMarginFraction": 0.1013,
+      "topMarginFraction": 0.1547,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03020",
+      "dutchName": "Borneose niltava",
+      "scientificName": "Cyornis superbus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03020-dynamic.png",
+      "sha256": "991b89703fab3684008e3666283e79b97e4292d315b44eceb9f0ad727a02dd22",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        90,
+        333,
+        894,
+        1375
+      ],
+      "rightMarginFraction": 0.127,
+      "topMarginFraction": 0.2168,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08065",
+      "dutchName": "Borneose spiegelpauw",
+      "scientificName": "Polyplectron schleiermacheri",
+      "role": "primary",
+      "file": "birdnet-v3-BN08065-primary.png",
+      "sha256": "51a808e706d0d25e4ae10eb7a7d6c7a9fb87ff39a71f456ad2ce7853465e0214",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        52,
+        173,
+        1168,
+        1106
+      ],
+      "rightMarginFraction": 0.0686,
+      "topMarginFraction": 0.138,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08065",
+      "dutchName": "Borneose spiegelpauw",
+      "scientificName": "Polyplectron schleiermacheri",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08065-dynamic.png",
+      "sha256": "d81feab41d6948b8ffc95d8f644f73c3797e797c38598821a9f6226edae756be",
+      "width": 1116,
+      "height": 1409,
+      "alphaBoundsAt8": [
+        64,
+        319,
+        1044,
+        1257
+      ],
+      "rightMarginFraction": 0.0645,
+      "topMarginFraction": 0.2264,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10637",
+      "dutchName": "Borneose struikzanger",
+      "scientificName": "Urosphena whiteheadi",
+      "role": "primary",
+      "file": "birdnet-v3-BN10637-primary.png",
+      "sha256": "1b8b840c4e2b499f52ef83484c0e715cbb297c454a21e996ed06af82833e85ec",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        107,
+        220,
+        1151,
+        1115
+      ],
+      "rightMarginFraction": 0.0821,
+      "topMarginFraction": 0.1754,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10637",
+      "dutchName": "Borneose struikzanger",
+      "scientificName": "Urosphena whiteheadi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10637-dynamic.png",
+      "sha256": "331d8acfd95a0b2a9419be6f04c692fa2986eb0cae42d04d8614c5b3ea2b4150",
+      "width": 1200,
+      "height": 1310,
+      "alphaBoundsAt8": [
+        50,
+        212,
+        1107,
+        1208
+      ],
+      "rightMarginFraction": 0.0775,
+      "topMarginFraction": 0.1618,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03529",
+      "dutchName": "Borneose vorkstaart",
+      "scientificName": "Enicurus borneensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN03529-primary.png",
+      "sha256": "89882a3ce52d8ad24fcd3fc80a7789c7773724fe715b782fc7cf94e1013b946f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        48,
+        227,
+        1213,
+        1057
+      ],
+      "rightMarginFraction": 0.0327,
+      "topMarginFraction": 0.181,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03529",
+      "dutchName": "Borneose vorkstaart",
+      "scientificName": "Enicurus borneensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03529-dynamic.png",
+      "sha256": "cbfc177ab2d10c20d7f586b6317e49468ab8f8f4299a809b4e30b1f796b9c795",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        32,
+        142,
+        983,
+        1436
+      ],
+      "rightMarginFraction": 0.04,
+      "topMarginFraction": 0.0924,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05478",
+      "dutchName": "Borneose vuurrugfazant",
+      "scientificName": "Lophura pyronota",
+      "role": "primary",
+      "file": "birdnet-v3-BN05478-primary.png",
+      "sha256": "cc5f2c961a808e4459f0013ee03d8f8cbff7f8f1ffef1a6bbc774e7783d43b8e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        81,
+        200,
+        1093,
+        1104
+      ],
+      "rightMarginFraction": 0.1284,
+      "topMarginFraction": 0.1595,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05478",
+      "dutchName": "Borneose vuurrugfazant",
+      "scientificName": "Lophura pyronota",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05478-dynamic.png",
+      "sha256": "dca4439149c2ac06d28fca3c3c68f70907587ad8d450e476fe19ec98dc75a4cf",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        159,
+        388,
+        904,
+        1144
+      ],
+      "rightMarginFraction": 0.1676,
+      "topMarginFraction": 0.268,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08544",
+      "dutchName": "Borneose woltimalia",
+      "scientificName": "Ptilocichla leucogrammica",
+      "role": "primary",
+      "file": "birdnet-v3-BN08544-primary.png",
+      "sha256": "f2650299a7a9dab9ad490be055758e4d5ba6cf90eec53dda7e833463efcdda50",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        100,
+        219,
+        1151,
+        1141
+      ],
+      "rightMarginFraction": 0.0821,
+      "topMarginFraction": 0.1746,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08544",
+      "dutchName": "Borneose woltimalia",
+      "scientificName": "Ptilocichla leucogrammica",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08544-dynamic.png",
+      "sha256": "19f3ec77a4ce0a2ce19a4a4223b383c069bc7c1a87859eae1f5d2fb00db92c43",
+      "width": 1140,
+      "height": 1380,
+      "alphaBoundsAt8": [
+        26,
+        224,
+        1078,
+        1239
+      ],
+      "rightMarginFraction": 0.0544,
+      "topMarginFraction": 0.1623,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07834",
+      "dutchName": "Borneose zwarte gaai",
+      "scientificName": "Platysmurus aterrimus",
+      "role": "primary",
+      "file": "birdnet-v3-BN07834-primary.png",
+      "sha256": "a6e63cb20bae62a88d9ff9cdd0d5e2e4c6d8e8c656e51b85570611e93adc3119",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        43,
+        178,
+        1212,
+        1163
+      ],
+      "rightMarginFraction": 0.0335,
+      "topMarginFraction": 0.1419,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07834",
+      "dutchName": "Borneose zwarte gaai",
+      "scientificName": "Platysmurus aterrimus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07834-dynamic.png",
+      "sha256": "dc78a35620950f465c0db432db04156a0cc1f1c69c7a5c233979582486ad21f6",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        55,
+        283,
+        880,
+        1416
+      ],
+      "rightMarginFraction": 0.1406,
+      "topMarginFraction": 0.1842,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08478",
+      "dutchName": "Borstbandlijstergaai",
+      "scientificName": "Pterorhinus pectoralis",
+      "role": "primary",
+      "file": "birdnet-v3-BN08478-primary.png",
+      "sha256": "82e6a8ffe7cb9cf39bac225819893885b1e982a492a21313d985d8869c0af8fb",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        64,
+        172,
+        1203,
+        1156
+      ],
+      "rightMarginFraction": 0.0407,
+      "topMarginFraction": 0.1372,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08478",
+      "dutchName": "Borstbandlijstergaai",
+      "scientificName": "Pterorhinus pectoralis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08478-dynamic.png",
+      "sha256": "b008e81e81febb236011d6e98f605be3ce6a19b5e85acd13884fe654c8d3d6b7",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        35,
+        279,
+        965,
+        1373
+      ],
+      "rightMarginFraction": 0.0576,
+      "topMarginFraction": 0.1816,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04594",
+      "dutchName": "Borstbandmiersluiper",
+      "scientificName": "Herpsilochmus pectoralis",
+      "role": "primary",
+      "file": "birdnet-v3-BN04594-primary.png",
+      "sha256": "af699f29a13197701d751d664851e05ef768474fac9c53d36b6b51f242b29a03",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        92,
+        225,
+        1152,
+        1072
+      ],
+      "rightMarginFraction": 0.0813,
+      "topMarginFraction": 0.1794,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04594",
+      "dutchName": "Borstbandmiersluiper",
+      "scientificName": "Herpsilochmus pectoralis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04594-dynamic.png",
+      "sha256": "200edcad92a1a02a05afde96c64829cf546b2388a58da72e5fc455577c273261",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        48,
+        331,
+        961,
+        1305
+      ],
+      "rightMarginFraction": 0.0615,
+      "topMarginFraction": 0.2155,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07813",
+      "dutchName": "Borstelkop",
+      "scientificName": "Pityriasis gymnocephala",
+      "role": "primary",
+      "file": "birdnet-v3-BN07813-primary.png",
+      "sha256": "828a1b17a067fcfe06ee3fbb0d7a99991305722b8599ec45e0bc6f3c7b40942f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        86,
+        75,
+        1163,
+        1169
+      ],
+      "rightMarginFraction": 0.0726,
+      "topMarginFraction": 0.0598,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07813",
+      "dutchName": "Borstelkop",
+      "scientificName": "Pityriasis gymnocephala",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07813-dynamic.png",
+      "sha256": "5b424dfb2dd1adc258644e8b6f19194850a90c2204b89c2fc432b933eea38080",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        60,
+        245,
+        967,
+        1390
+      ],
+      "rightMarginFraction": 0.0557,
+      "topMarginFraction": 0.1595,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
