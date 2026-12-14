@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN09650",
+      "birdnetID": "BN09650",
+      "scientificName": "Strix hylophila",
+      "dutchName": "Braziliaanse bosuil",
+      "englishName": "Rusty-barred Owl",
+      "family": "Strigidae",
+      "familyEnglish": "Owls",
+      "order": "Strigiformes",
+      "avibaseID": "avibase-06406B92",
+      "ebirdCode": "rubowl2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10396,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/chouette.dryade.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05186",
+      "birdnetID": "BN05186",
+      "scientificName": "Laterallus melanophaius",
+      "dutchName": "Braziliaanse dwergral",
+      "englishName": "Rufous-sided Crake",
+      "family": "Rallidae",
+      "familyEnglish": "Rails, Gallinules, and Coots",
+      "order": "Gruiformes",
+      "avibaseID": "avibase-2202698C",
+      "ebirdCode": "ruscra1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5712,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/stephane.merle/images/id/rale.brunoir.stme.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05109",
+      "birdnetID": "BN05109",
+      "scientificName": "Laniisoma elegans",
+      "dutchName": "Braziliaanse klauwiercotinga",
+      "englishName": "Brazilian Laniisoma",
+      "family": "Tityridae",
+      "familyEnglish": "Tityras, Becards, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-A13F03C6",
+      "ebirdCode": "shlcot3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5641,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/lanisome.elegant.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04720",
+      "birdnetID": "BN04720",
+      "scientificName": "Hydropsalis forcipata",
+      "dutchName": "Braziliaanse nachtzwaluw",
+      "englishName": "Long-trained Nightjar",
+      "family": "Caprimulgidae",
+      "familyEnglish": "Nightjars and Nighthawks",
+      "order": "Caprimulgiformes",
+      "avibaseID": "avibase-9EFE07E9",
+      "ebirdCode": "lotnig2",
+      "aliases": [
+        "Macropsalis forcipata"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6151,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/engoulevent.a.traine.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09820",
+      "birdnetID": "BN09820",
+      "scientificName": "Tachornis squamata",
+      "dutchName": "Braziliaanse palmgierzwaluw",
+      "englishName": "Fork-tailed Palm Swift",
+      "family": "Apodidae",
+      "familyEnglish": "Swifts",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-F0D08AFF",
+      "ebirdCode": "ftpswi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10538,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/martinet.claudia.pain.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02845",
+      "birdnetID": "BN02845",
+      "scientificName": "Crypturellus strigulosus",
+      "dutchName": "Braziliaanse tinamoe",
+      "englishName": "Brazilian Tinamou",
+      "family": "Tinamidae",
+      "familyEnglish": "Tinamous",
+      "order": "Tinamiformes",
+      "avibaseID": "avibase-FE2B5A6B",
+      "ebirdCode": "bratin1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3134,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/tinamou.oariana.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05907",
+      "birdnetID": "BN05907",
+      "scientificName": "Mergus octosetaceus",
+      "dutchName": "Braziliaanse zaagbek",
+      "englishName": "Brazilian Merganser",
+      "family": "Anatidae",
+      "familyEnglish": "Ducks, Swans, and Geese",
+      "order": "Anseriformes",
+      "avibaseID": "avibase-9DAC1E8B",
+      "ebirdCode": "bramer1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6484,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/jean-michel.fenerole/images/id/harle.huppard.jefe.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07433",
+      "birdnetID": "BN07433",
+      "scientificName": "Phedinopsis brazzae",
+      "dutchName": "Brazzazwaluw",
+      "englishName": "Brazza's Martin",
+      "family": "Hirundinidae",
+      "familyEnglish": "Swallows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-118ACEB7",
+      "ebirdCode": "bramar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/hirondelle.de.brazza.lape.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10143",
+      "birdnetID": "BN10143",
+      "scientificName": "Tickellia hodgsoni",
+      "dutchName": "Breedbekboszanger",
+      "englishName": "Broad-billed Warbler",
+      "family": "Cettiidae",
+      "familyEnglish": "Bush Warblers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-681B5F66",
+      "ebirdCode": "brbwar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10863,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/bouscarle.de.hodgson.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09020",
+      "birdnetID": "BN09020",
+      "scientificName": "Sapayoa aenigma",
+      "dutchName": "Breedbekmanakin",
+      "englishName": "Sapayoa",
+      "family": "Sapayoidae",
+      "familyEnglish": "Sapayoa",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-D2A3B070",
+      "ebirdCode": "sapayo1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9754,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/laval.roy/images/id/sapayoa.a.bec.large.laro.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN09650",
+      "Strix hylophila adult Rusty-barred Owl. Round head NO ear tufts, buffy tawny facial discs dark BROWN eyes pale yellow hooked bill. Brown upperparts mottled white, warm BUFFY underside finely horizontally RUST BROWN barred, feathered legs gray yellow talons.",
+      "short Atlantic forest branch two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/chouette.dryade.rajo.1p.jpg"
+    ],
+    [
+      "BN05186",
+      "Laterallus melanophaius adult Rufous-sided Crake. Small compact rail OLIVE BROWN above DARK cap, RUFOUS cheeks neck sides and chest sides, WHITE throat center breast and belly, bold BLACK WHITE bars on flanks vent, short pointed dark bill greenish base, gray olive long toes.",
+      "small wetland ground patch with two grass stems",
+      "https://www.oiseaux.net/photos/stephane.merle/images/id/rale.brunoir.stme.1p.jpg"
+    ],
+    [
+      "BN05109",
+      "Laniisoma elegans adult MALE Brazilian Laniisoma. Olive GREEN upperparts and cheeks BLACK cap large dark eyes long broad hooked bill dark gray. Bright YELLOW underparts heavily BLACK SCALED breast and sides, olive folded wings tail gray pink feet.",
+      "short humid Atlantic forest branch two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/lanisome.elegant.rajo.1p.jpg"
+    ],
+    [
+      "BN04720",
+      "Hydropsalis forcipata adult MALE Long-trained Nightjar. Brown upperparts intricate spots bars gray brown tawny buff cinnamon. Broad TAWNY collar hindneck faint tawny throat patch, brown breast buff scalloping BUFF belly BROWN barred. Folded wings mottled brown NO white wing patch. Two extremely long outer TAIL feathers about TWICE BODY length narrow brown with broad WHITE edges, naturally long and fully enclosed canvas. Wide flat head tiny dark bill long rictal bristles dark eyes very short gray legs.",
+      "small Atlantic forest leaf litter patch with two leaves. Entire very long tail extends diagonally downward left within canvas, zoom out to fit",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/engoulevent.a.traine.rajo.1p.jpg"
+    ],
+    [
+      "BN09820",
+      "Tachornis squamata adult Fork-tailed Palm Swift. Tiny slender swift DARK BROWN upperparts wings and crown WHITISH throat breast belly gray brown sides. Long deeply FORKED narrow tail held mostly closed, long slender pointed wings FOLDED naturally along body. Tiny dark bill very short black legs curved gripping toes.",
+      "short vertical palm leaflet stem with a second small leaflet, clinging naturally wings folded",
+      "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/martinet.claudia.pain.1p.jpg"
+    ],
+    [
+      "BN02845",
+      "Crypturellus strigulosus adult FEMALE Brazilian Tinamou. Compact cold GRAY BROWN tinamou more REDDISH BROWN head neck, dark finely BLACK barred upperparts and folded wings, plain gray brown chest underside dark bill gray brown legs dark eye, very short tail.",
+      "small mature rainforest leaf litter patch two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/tinamou.oariana.pava.1p.jpg"
+    ],
+    [
+      "BN05907",
+      "Mergus octosetaceus adult Brazilian Merganser. Dark green BLACK head long thin DARK saw edged bill, long narrow spiky BLACK rear crest, dark gray scaled upperparts and folded wings with WHITE panel, paler GRAY chest belly barred fine dark lines, gray black tail pink red WEBBED feet brown dark eye.",
+      "small clearwater river rock with two grass tufts",
+      "https://www.oiseaux.net/photos/jean-michel.fenerole/images/id/harle.huppard.jefe.2p.jpg"
+    ],
+    [
+      "BN07433",
+      "Phedinopsis brazzae adult Brazza martin. BROWN upperparts crown folded pointed wings short slightly forked tail, PALE CREAM WHITE underside heavily LONG DARK BROWN STREAKS on throat breast belly, dark tiny bill short brown legs curved gripping toes dark eyes.",
+      "short riverside twig two leaves",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/hirondelle.de.brazza.lape.1p.jpg"
+    ],
+    [
+      "BN10143",
+      "Tickellia hodgsoni adult Broad-billed Warbler. Small compact warbler RUFOUS crown large cap GRAY face throat chest, GREEN OLIVE back wings tail BRIGHT YELLOW belly vent, short notably BROAD dark bill gray pink legs dark eye.",
+      "short bamboo understory twig two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/bouscarle.de.hodgson.pava.1p.jpg"
+    ],
+    [
+      "BN09020",
+      "Sapayoa aenigma adult MALE Sapayoa. Large headed front heavy songbird DULL OLIVE green upperparts folded wings and moderate tail, slightly brighter YELLOW OLIVE throat upper breast, dull olive yellow belly, concealed yellow crown patch barely visible, notably BROAD flat dark subtly hooked bill dark large eyes gray pink feet.",
+      "short lowland rainforest branch two leaves",
+      "https://www.oiseaux.net/photos/laval.roy/images/id/sapayoa.a.bec.large.laro.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN09650",
+      "dutchName": "Braziliaanse bosuil",
+      "scientificName": "Strix hylophila",
+      "role": "primary",
+      "file": "birdnet-v3-BN09650-primary.png",
+      "sha256": "27a0b0eaa21bc1eb0ced28d89911ed66d1e271de5d8d5d8cac95be55d3d3cd08",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        238,
+        74,
+        973,
+        1184
+      ],
+      "rightMarginFraction": 0.2241,
+      "topMarginFraction": 0.059,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09650",
+      "dutchName": "Braziliaanse bosuil",
+      "scientificName": "Strix hylophila",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09650-dynamic.png",
+      "sha256": "5baf4f065d371e6e11ac888d2a74cd6bb949c8470a4d6e5d7d930315564c133c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        72,
+        132,
+        908,
+        1454
+      ],
+      "rightMarginFraction": 0.1133,
+      "topMarginFraction": 0.0859,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05186",
+      "dutchName": "Braziliaanse dwergral",
+      "scientificName": "Laterallus melanophaius",
+      "role": "primary",
+      "file": "birdnet-v3-BN05186-primary.png",
+      "sha256": "afcbf9328b58111939a49d24a17ba7e2d796817ecee9211e7aa16760e2338da6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        123,
+        207,
+        1149,
+        1129
+      ],
+      "rightMarginFraction": 0.0837,
+      "topMarginFraction": 0.1651,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05186",
+      "dutchName": "Braziliaanse dwergral",
+      "scientificName": "Laterallus melanophaius",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05186-dynamic.png",
+      "sha256": "1913dcd4da8f8a51e0549d14ba93e77e55f46fbdcd4833ac2c47a4a896130d1b",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        58,
+        126,
+        1065,
+        1217
+      ],
+      "rightMarginFraction": 0.1118,
+      "topMarginFraction": 0.096,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05109",
+      "dutchName": "Braziliaanse klauwiercotinga",
+      "scientificName": "Laniisoma elegans",
+      "role": "primary",
+      "file": "birdnet-v3-BN05109-primary.png",
+      "sha256": "3ba1a170e4fb9b7e9ac624a5776dff80d67dc1642c8844357b8f7a696a098bad",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        145,
+        181,
+        1113,
+        1087
+      ],
+      "rightMarginFraction": 0.1124,
+      "topMarginFraction": 0.1443,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05109",
+      "dutchName": "Braziliaanse klauwiercotinga",
+      "scientificName": "Laniisoma elegans",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05109-dynamic.png",
+      "sha256": "75af7b99bcc2fb578cf8a46151e1387c7f246e995c181f94db7f9c4fe9abb54c",
+      "width": 1098,
+      "height": 1433,
+      "alphaBoundsAt8": [
+        71,
+        179,
+        1003,
+        1310
+      ],
+      "rightMarginFraction": 0.0865,
+      "topMarginFraction": 0.1249,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04720",
+      "dutchName": "Braziliaanse nachtzwaluw",
+      "scientificName": "Hydropsalis forcipata",
+      "role": "primary",
+      "file": "birdnet-v3-BN04720-primary.png",
+      "sha256": "1524e7ce73614657bdcdf809265aa357b8aa6cbaa280db519ff9167a37d2ba8e",
+      "width": 1331,
+      "height": 1181,
+      "alphaBoundsAt8": [
+        31,
+        334,
+        1267,
+        936
+      ],
+      "rightMarginFraction": 0.0481,
+      "topMarginFraction": 0.2828,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04720",
+      "dutchName": "Braziliaanse nachtzwaluw",
+      "scientificName": "Hydropsalis forcipata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04720-dynamic.png",
+      "sha256": "7b15d21efc63dfc90fc1da75391b6a3b505c824e36f2d492c4edf303a7f32ad1",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        22,
+        262,
+        1006,
+        1466
+      ],
+      "rightMarginFraction": 0.0176,
+      "topMarginFraction": 0.1706,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09820",
+      "dutchName": "Braziliaanse palmgierzwaluw",
+      "scientificName": "Tachornis squamata",
+      "role": "primary",
+      "file": "birdnet-v3-BN09820-primary.png",
+      "sha256": "add43c89a45f9a6b3f3e04fe15b35ae3f7464fc2dc4b8de8242bddb8e1e6cb72",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        81,
+        241,
+        1145,
+        1113
+      ],
+      "rightMarginFraction": 0.0869,
+      "topMarginFraction": 0.1922,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09820",
+      "dutchName": "Braziliaanse palmgierzwaluw",
+      "scientificName": "Tachornis squamata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09820-dynamic.png",
+      "sha256": "ec03c24b9933914db374c01df19d23960cfb61729adfbc24339d9318d584795a",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        99,
+        284,
+        840,
+        1355
+      ],
+      "rightMarginFraction": 0.1797,
+      "topMarginFraction": 0.1849,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02845",
+      "dutchName": "Braziliaanse tinamoe",
+      "scientificName": "Crypturellus strigulosus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02845-primary.png",
+      "sha256": "a873bc700a0d20696d74de30b89ac78bf9ad8e7340bdd5b7d0fe9bbbc80dbc00",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        83,
+        133,
+        1127,
+        1160
+      ],
+      "rightMarginFraction": 0.1013,
+      "topMarginFraction": 0.1061,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02845",
+      "dutchName": "Braziliaanse tinamoe",
+      "scientificName": "Crypturellus strigulosus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02845-dynamic.png",
+      "sha256": "3b6f11d85a9d66ea401ef0345dd38776c224e508e61a3db3180d91ab3395cc9c",
+      "width": 1149,
+      "height": 1369,
+      "alphaBoundsAt8": [
+        51,
+        298,
+        1009,
+        1270
+      ],
+      "rightMarginFraction": 0.1218,
+      "topMarginFraction": 0.2177,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05907",
+      "dutchName": "Braziliaanse zaagbek",
+      "scientificName": "Mergus octosetaceus",
+      "role": "primary",
+      "file": "birdnet-v3-BN05907-primary.png",
+      "sha256": "32dd3aff0cb9bfc210ad2d936ef85e593abe8ee03e3f26af70c424daadb14639",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        66,
+        182,
+        1170,
+        1080
+      ],
+      "rightMarginFraction": 0.067,
+      "topMarginFraction": 0.1451,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05907",
+      "dutchName": "Braziliaanse zaagbek",
+      "scientificName": "Mergus octosetaceus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05907-dynamic.png",
+      "sha256": "b5e74ebf8219a8fd477a5434a0c43d287ddc09b081edac5f546bcabedea74699",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        56,
+        267,
+        1123,
+        1256
+      ],
+      "rightMarginFraction": 0.0634,
+      "topMarginFraction": 0.2035,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07433",
+      "dutchName": "Brazzazwaluw",
+      "scientificName": "Phedinopsis brazzae",
+      "role": "primary",
+      "file": "birdnet-v3-BN07433-primary.png",
+      "sha256": "5816a0d8a771666935e5b1b37ef3d622e6635bef6498448e6262b89c95b69729",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        132,
+        258,
+        1123,
+        1096
+      ],
+      "rightMarginFraction": 0.1045,
+      "topMarginFraction": 0.2057,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07433",
+      "dutchName": "Brazzazwaluw",
+      "scientificName": "Phedinopsis brazzae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07433-dynamic.png",
+      "sha256": "5e9cf1e36de2820317eb9e444671a6784a560e18e574166138c136881b6a237c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        85,
+        253,
+        982,
+        1324
+      ],
+      "rightMarginFraction": 0.041,
+      "topMarginFraction": 0.1647,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10143",
+      "dutchName": "Breedbekboszanger",
+      "scientificName": "Tickellia hodgsoni",
+      "role": "primary",
+      "file": "birdnet-v3-BN10143-primary.png",
+      "sha256": "a3a521780984ea933198fd7da6f4768ba707c1d5c8d7767001e957fb5e3a7889",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        57,
+        218,
+        1090,
+        1088
+      ],
+      "rightMarginFraction": 0.1308,
+      "topMarginFraction": 0.1738,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10143",
+      "dutchName": "Breedbekboszanger",
+      "scientificName": "Tickellia hodgsoni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10143-dynamic.png",
+      "sha256": "4516875753490449c7b712419c6a0a6327a4a432e4ad184aa4415c9c1a206349",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        72,
+        348,
+        1032,
+        1395
+      ],
+      "rightMarginFraction": 0.0497,
+      "topMarginFraction": 0.2403,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09020",
+      "dutchName": "Breedbekmanakin",
+      "scientificName": "Sapayoa aenigma",
+      "role": "primary",
+      "file": "birdnet-v3-BN09020-primary.png",
+      "sha256": "950b3d7e60a8981666b0f061da70fa05dcb34c34e826e5c70c08cc7e420ef2d7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        99,
+        147,
+        1179,
+        1133
+      ],
+      "rightMarginFraction": 0.0598,
+      "topMarginFraction": 0.1172,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09020",
+      "dutchName": "Breedbekmanakin",
+      "scientificName": "Sapayoa aenigma",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09020-dynamic.png",
+      "sha256": "f1df87cb4b22c32c70ae49cb2fff0833548e9c6848b4e7238601a3e585e87746",
+      "width": 1055,
+      "height": 1491,
+      "alphaBoundsAt8": [
+        63,
+        254,
+        954,
+        1406
+      ],
+      "rightMarginFraction": 0.0957,
+      "topMarginFraction": 0.1704,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
