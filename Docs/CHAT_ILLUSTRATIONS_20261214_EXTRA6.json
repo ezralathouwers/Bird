@@ -1,0 +1,706 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN10559",
+      "birdnetID": "BN10559",
+      "scientificName": "Tychaedon leucosticta",
+      "dutchName": "Boswaaierstaart",
+      "englishName": "Forest Scrub Robin",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-712C7EA0",
+      "ebirdCode": "fosrob1",
+      "aliases": [
+        "Cercotrichas leucosticta"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2063,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/agrobate.du.ghana.lape.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04582",
+      "birdnetID": "BN04582",
+      "scientificName": "Henicorhina leucosticta",
+      "dutchName": "Boswinterkoning",
+      "englishName": "White-breasted Wood Wren",
+      "family": "Troglodytidae",
+      "familyEnglish": "Wrens",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-3563183F",
+      "ebirdCode": "wbwwre1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5040,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/marc.fasol/images/id/troglodyte.a.poitrine.blanche.mafa.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09725",
+      "birdnetID": "BN09725",
+      "scientificName": "Sylviparus modestus",
+      "dutchName": "Boszangermees",
+      "englishName": "Yellow-browed Tit",
+      "family": "Paridae",
+      "familyEnglish": "Tits, Chickadees, and Titmice",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-02CF8BF8",
+      "ebirdCode": "yebtit3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10464,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/mesange.modeste.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09471",
+      "birdnetID": "BN09471",
+      "scientificName": "Spizocorys fringillaris",
+      "dutchName": "Bothaleeuwerik",
+      "englishName": "Botha's Lark",
+      "family": "Alaudidae",
+      "familyEnglish": "Larks",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-53C0293A",
+      "ebirdCode": "botlar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/alouette.de.botha.frpe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01811",
+      "birdnetID": "BN01811",
+      "scientificName": "Certhilauda chuana",
+      "dutchName": "Botswanaleeuwerik",
+      "englishName": "Short-clawed Lark",
+      "family": "Alaudidae",
+      "familyEnglish": "Larks",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-3244C204",
+      "ebirdCode": "shclar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2085,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/pascal.bernardin/images/id/alouette.a.ongles.courts.pber.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00203",
+      "birdnetID": "BN00203",
+      "scientificName": "Afrotis afraoides",
+      "dutchName": "Botswanatrap",
+      "englishName": "Northern Black Korhaan",
+      "family": "Otididae",
+      "familyEnglish": "Bustards",
+      "order": "Otidiformes",
+      "avibaseID": "avibase-A6720AF5",
+      "ebirdCode": "whqbus1",
+      "aliases": [
+        "Eupodotis afraoides"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 213,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/stephane.merle/images/id/outarde.a.miroir.blanc.stme.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07337",
+      "birdnetID": "BN07337",
+      "scientificName": "Peucaea botterii",
+      "dutchName": "Botterigors",
+      "englishName": "Botteri's Sparrow",
+      "family": "Passerellidae",
+      "familyEnglish": "New World Sparrows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-F4C9CD76",
+      "ebirdCode": "botspa",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8012,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/hans.spiecker/images/id/bruant.de.botteri.hasp.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10948",
+      "birdnetID": "BN10948",
+      "scientificName": "Zosterops hamlini",
+      "dutchName": "Bougainvillebrilvogel",
+      "englishName": "Bougainville White-eye",
+      "family": "Zosteropidae",
+      "familyEnglish": "White-eyes, Yuhinas, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-15A2A9E8",
+      "ebirdCode": "gytwhe2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11588,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/oscar.thomas/images/id/zosterops.de.hamlin.osth.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07014",
+      "birdnetID": "BN07014",
+      "scientificName": "Pachycephala richardsi",
+      "dutchName": "Bougainvillefluiter",
+      "englishName": "Bougainville Whistler",
+      "family": "Pachycephalidae",
+      "familyEnglish": "Whistlers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-76644DFB",
+      "ebirdCode": "bohwhi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://ebird.org/species/bohwhi1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10893",
+      "birdnetID": "BN10893",
+      "scientificName": "Zoothera atrigena",
+      "dutchName": "Bougainvillegoudlijster",
+      "englishName": "Bougainville Thrush",
+      "family": "Turdidae",
+      "familyEnglish": "Thrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-6DF9DA47",
+      "ebirdCode": "bouthr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://ebird.org/species/bouthr1"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN10559",
+      "Tychaedon leucosticta (Forest Scrub Robin). Adult sexes alike BUFF BROWN scrub robin with bold WHITE eyebrow throat wing patches and tail tips, warm BROWN underparts RUFOUS rump, dark brown head eyeline dark eye, long brown tail gently cocked, slender black bill pink gray legs.",
+      "short lowland evergreen forest twig with two leaves",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/agrobate.du.ghana.lape.1p.jpg"
+    ],
+    [
+      "BN04582",
+      "Henicorhina leucosticta (White-breasted Wood Wren). Adult sexes alike tiny STUB TAILED wren rich DARK BROWN upperparts barred short wings tail, BLACK cap and face with bold WHITE eyebrow and cheek stripes, crisp WHITE throat bib breast, gray buff lower belly, dark slender bill gray legs dark eye.",
+      "small tropical lowland forest leaf litter patch with two leaves",
+      "https://www.oiseaux.net/photos/marc.fasol/images/id/troglodyte.a.poitrine.blanche.mafa.3p.jpg"
+    ],
+    [
+      "BN09725",
+      "Sylviparus modestus (Yellow-browed Tit). Adult sexes alike plain muted OLIVE GREEN tiny tit with weak pointed crest, pale YELLOW eyebrow and pale yellowish underparts, darker olive wings short tail pale edges, short sharp gray bill and gray feet dark eye.",
+      "short montane evergreen twig with two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/mesange.modeste.rajo.1p.jpg"
+    ],
+    [
+      "BN09471",
+      "Spizocorys fringillaris (Botha's Lark). Adult sexes alike compact lark GRAY BROWN streaked back wings tail, boldly marked face BUFF eyebrow dark eyeline malar stripe, pale yellow buff breast streaked dark, pale belly with diffuse streaking on flanks, small ORANGE PINK conical bill and pink legs brown eye.",
+      "small short upland grass clay ground patch",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/alouette.de.botha.frpe.1p.jpg"
+    ],
+    [
+      "BN01811",
+      "Certhilauda chuana (Short-clawed Lark). Adult sexes alike slim long pipitlike lark with long slender horn bill, BOLD WHITE eyebrow, warm golden BROWN dark spangled upperparts, pale cream underparts with dense dark upper breast streaking, long brown tail pale outer edge, long pink gray legs and short hindclaws.",
+      "small open thorn savanna short grass patch",
+      "https://www.oiseaux.net/photos/pascal.bernardin/images/id/alouette.a.ongles.courts.pber.1p.jpg"
+    ],
+    [
+      "BN00203",
+      "Afrotis afraoides (Northern Black Korhaan). Adult MALE medium bustard BLACK head neck and belly, bold WHITE cheek patch behind eye and white lower neck collar, finely BLACK BUFF barred back and folded wings with white small panel edge, red pink bill pale yellow eye, long YELLOW legs three forward toes no hind toe, short barred tail.",
+      "small arid savanna dry ground patch with two grass tufts",
+      "https://www.oiseaux.net/photos/stephane.merle/images/id/outarde.a.miroir.blanc.stme.1p.jpg"
+    ],
+    [
+      "BN07337",
+      "Peucaea botterii (Botteri's Sparrow). Adult western population Botteri sparrow, dull warm BROWN overall with dark streaked back and folded wings rufous edges, FLAT head darker crown subtle eyeline no bold eyering, buff plain chest belly, long pale horn bill dark upper ridge, medium brown tail pink legs.",
+      "short Mexican grassland shrub twig with two leaves",
+      "https://www.oiseaux.net/photos/hans.spiecker/images/id/bruant.de.botteri.hasp.1p.jpg"
+    ],
+    [
+      "BN10948",
+      "Zosterops hamlini (Bougainville White-eye). Adult sexes alike OLIVE GREEN upperparts wings tail, GRAY throat breast belly and YELLOW undertail, bold complete WHITE eyering and smudgy BLACK lores in front of eye, small dark sharp bill gray legs.",
+      "short Bougainville montane forest twig with two leaves",
+      "https://www.oiseaux.net/photos/oscar.thomas/images/id/zosterops.de.hamlin.osth.1p.jpg"
+    ],
+    [
+      "BN07014",
+      "Pachycephala richardsi (Bougainville Whistler). Adult MALE golden OLIVE back and folded wings tail, complete BLACK hood throat and upper chest, bright YELLOW lower breast and belly, stout black bill dark eyes black gray legs. Hood extends through throat, no white throat or yellow throat.",
+      "short Bougainville highland forest twig with two leaves",
+      "https://ebird.org/species/bohwhi1"
+    ],
+    [
+      "BN10893",
+      "Zoothera atrigena (Bougainville Thrush). Adult sexes alike pied forest thrush BLACK upperparts folded wings with TWO strings small WHITE spots, WHITE throat chest and belly with BLACK arrowhead scales from shoulder through underparts, black tail dark bill and pink gray feet dark eyes.",
+      "small Bougainville montane forest mossy ground patch with two leaves",
+      "https://ebird.org/species/bouthr1"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN10559",
+      "dutchName": "Boswaaierstaart",
+      "scientificName": "Tychaedon leucosticta",
+      "role": "primary",
+      "file": "birdnet-v3-BN10559-primary.png",
+      "sha256": "c4623efc3d978b84ab93b6f7d73a7b93bcab23dc05fec14ad38a58e4fd9f657e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        45,
+        253,
+        1167,
+        1086
+      ],
+      "rightMarginFraction": 0.0694,
+      "topMarginFraction": 0.2018,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10559",
+      "dutchName": "Boswaaierstaart",
+      "scientificName": "Tychaedon leucosticta",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10559-dynamic.png",
+      "sha256": "872c12058f389e8321a276ca2a1a6527d11520f80773cb59a3ac5690b6eeb245",
+      "width": 1196,
+      "height": 1315,
+      "alphaBoundsAt8": [
+        33,
+        282,
+        1084,
+        1174
+      ],
+      "rightMarginFraction": 0.0936,
+      "topMarginFraction": 0.2144,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04582",
+      "dutchName": "Boswinterkoning",
+      "scientificName": "Henicorhina leucosticta",
+      "role": "primary",
+      "file": "birdnet-v3-BN04582-primary.png",
+      "sha256": "fdac7a81ca0382c304649a571e5b01bd96519ea75e2d378069b4c473f7f14c09",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        104,
+        228,
+        1155,
+        1103
+      ],
+      "rightMarginFraction": 0.0789,
+      "topMarginFraction": 0.1818,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04582",
+      "dutchName": "Boswinterkoning",
+      "scientificName": "Henicorhina leucosticta",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04582-dynamic.png",
+      "sha256": "cf381e787c1d172b1e05793b23a90880afa08be8d1be78a05181fae9ffc994da",
+      "width": 1132,
+      "height": 1390,
+      "alphaBoundsAt8": [
+        88,
+        218,
+        1008,
+        1287
+      ],
+      "rightMarginFraction": 0.1095,
+      "topMarginFraction": 0.1568,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09725",
+      "dutchName": "Boszangermees",
+      "scientificName": "Sylviparus modestus",
+      "role": "primary",
+      "file": "birdnet-v3-BN09725-primary.png",
+      "sha256": "8f715fed902894d049f35e390f03e053335d6707484cdccdcb6fc6a53bcb58cc",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        68,
+        196,
+        1143,
+        1082
+      ],
+      "rightMarginFraction": 0.0885,
+      "topMarginFraction": 0.1563,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09725",
+      "dutchName": "Boszangermees",
+      "scientificName": "Sylviparus modestus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09725-dynamic.png",
+      "sha256": "b3b5cca50838cac10e13852555fcb2b9ca1129b9b82018b44f6f2a1a69e4c26c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        68,
+        354,
+        942,
+        1383
+      ],
+      "rightMarginFraction": 0.0801,
+      "topMarginFraction": 0.2305,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09471",
+      "dutchName": "Bothaleeuwerik",
+      "scientificName": "Spizocorys fringillaris",
+      "role": "primary",
+      "file": "birdnet-v3-BN09471-primary.png",
+      "sha256": "155cab937c0ba14df3fcb2e2ea8b9bd100feed14cedab8c1b9da60d420fc7c0c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        81,
+        157,
+        1084,
+        1117
+      ],
+      "rightMarginFraction": 0.1356,
+      "topMarginFraction": 0.1252,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09471",
+      "dutchName": "Bothaleeuwerik",
+      "scientificName": "Spizocorys fringillaris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09471-dynamic.png",
+      "sha256": "ce177321170e57c7551d8930b802d3b6ca6f5e255139df275874f7c843165370",
+      "width": 1145,
+      "height": 1373,
+      "alphaBoundsAt8": [
+        50,
+        214,
+        1072,
+        1261
+      ],
+      "rightMarginFraction": 0.0638,
+      "topMarginFraction": 0.1559,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01811",
+      "dutchName": "Botswanaleeuwerik",
+      "scientificName": "Certhilauda chuana",
+      "role": "primary",
+      "file": "birdnet-v3-BN01811-primary.png",
+      "sha256": "83c32c3629559356053e9cdd35679c13d5e83fce9ae346baad351316f08a8494",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        106,
+        127,
+        1154,
+        1135
+      ],
+      "rightMarginFraction": 0.0797,
+      "topMarginFraction": 0.1013,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01811",
+      "dutchName": "Botswanaleeuwerik",
+      "scientificName": "Certhilauda chuana",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01811-dynamic.png",
+      "sha256": "dc0ea966bbde1a897529f9425e7410fcaefecccae0b038cd7b5fc04cfdd363b9",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        18,
+        208,
+        1081,
+        1271
+      ],
+      "rightMarginFraction": 0.0559,
+      "topMarginFraction": 0.1514,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00203",
+      "dutchName": "Botswanatrap",
+      "scientificName": "Afrotis afraoides",
+      "role": "primary",
+      "file": "birdnet-v3-BN00203-primary.png",
+      "sha256": "cf5edf59e7f81788215b458c828d86934a4368c3536db8e0f49b5c673e814c59",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        163,
+        68,
+        1016,
+        1182
+      ],
+      "rightMarginFraction": 0.1898,
+      "topMarginFraction": 0.0542,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00203",
+      "dutchName": "Botswanatrap",
+      "scientificName": "Afrotis afraoides",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00203-dynamic.png",
+      "sha256": "728d452c55050d9337f204e2b0a5a07e894bcada0b19519cef7998b0c3cecacf",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        77,
+        217,
+        893,
+        1404
+      ],
+      "rightMarginFraction": 0.1279,
+      "topMarginFraction": 0.1413,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07337",
+      "dutchName": "Botterigors",
+      "scientificName": "Peucaea botterii",
+      "role": "primary",
+      "file": "birdnet-v3-BN07337-primary.png",
+      "sha256": "b45cafcf2b4acdef453b09552550d7896f84e919c8e05338d9c5c3b35edab9b0",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        79,
+        263,
+        1106,
+        1035
+      ],
+      "rightMarginFraction": 0.118,
+      "topMarginFraction": 0.2097,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07337",
+      "dutchName": "Botterigors",
+      "scientificName": "Peucaea botterii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07337-dynamic.png",
+      "sha256": "5fb347dc3f8eaca4e93372596dd45c96f450ee0458afa7c76f0325506a69da04",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        72,
+        328,
+        983,
+        1422
+      ],
+      "rightMarginFraction": 0.04,
+      "topMarginFraction": 0.2135,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10948",
+      "dutchName": "Bougainvillebrilvogel",
+      "scientificName": "Zosterops hamlini",
+      "role": "primary",
+      "file": "birdnet-v3-BN10948-primary.png",
+      "sha256": "b896be956557ccc23ec0d6eab4b72f8e2ea00e636588c435905e5eb4229e45a4",
+      "width": 1263,
+      "height": 1245,
+      "alphaBoundsAt8": [
+        76,
+        197,
+        1146,
+        1086
+      ],
+      "rightMarginFraction": 0.0926,
+      "topMarginFraction": 0.1582,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10948",
+      "dutchName": "Bougainvillebrilvogel",
+      "scientificName": "Zosterops hamlini",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10948-dynamic.png",
+      "sha256": "978301c740f80fb3d896bd442bd1fcdf8e3b3e7d1e1016c3bd271bf060f4bd10",
+      "width": 1102,
+      "height": 1428,
+      "alphaBoundsAt8": [
+        98,
+        286,
+        991,
+        1329
+      ],
+      "rightMarginFraction": 0.1007,
+      "topMarginFraction": 0.2003,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07014",
+      "dutchName": "Bougainvillefluiter",
+      "scientificName": "Pachycephala richardsi",
+      "role": "primary",
+      "file": "birdnet-v3-BN07014-primary.png",
+      "sha256": "16409a806b49b15fd25c0751d5eb70063a2c90eea01f583b8b72279923ace815",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        99,
+        164,
+        1125,
+        1076
+      ],
+      "rightMarginFraction": 0.1029,
+      "topMarginFraction": 0.1308,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07014",
+      "dutchName": "Bougainvillefluiter",
+      "scientificName": "Pachycephala richardsi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07014-dynamic.png",
+      "sha256": "a2a23f0372c331295d761e8d38bc32e8edb8e2bce60d7ef77b512601b83e8a41",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        159,
+        146,
+        1021,
+        1226
+      ],
+      "rightMarginFraction": 0.1485,
+      "topMarginFraction": 0.1113,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10893",
+      "dutchName": "Bougainvillegoudlijster",
+      "scientificName": "Zoothera atrigena",
+      "role": "primary",
+      "file": "birdnet-v3-BN10893-primary.png",
+      "sha256": "3e2d3a49cdb3bd573f56de63f90a23da8fa8ff7c318efcd8debaa392e3843b14",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        94,
+        170,
+        1168,
+        1148
+      ],
+      "rightMarginFraction": 0.0686,
+      "topMarginFraction": 0.1356,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10893",
+      "dutchName": "Bougainvillegoudlijster",
+      "scientificName": "Zoothera atrigena",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10893-dynamic.png",
+      "sha256": "b66a1705ccd86539b8bd5db915c2231678141592d3e587610c2d9823a7fbf75e",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        58,
+        159,
+        1033,
+        1241
+      ],
+      "rightMarginFraction": 0.1384,
+      "topMarginFraction": 0.1212,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
