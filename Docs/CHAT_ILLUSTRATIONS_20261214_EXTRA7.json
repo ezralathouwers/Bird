@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN09641",
+      "birdnetID": "BN09641",
+      "scientificName": "Stresemannia bougainvillei",
+      "dutchName": "Bougainvillehoningeter",
+      "englishName": "Bougainville Honeyeater",
+      "family": "Meliphagidae",
+      "familyEnglish": "Honeyeaters",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-0C7BD256",
+      "ebirdCode": "bouhon1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://ebird.org/species/bouhon1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02635",
+      "birdnetID": "BN02635",
+      "scientificName": "Corvus meeki",
+      "dutchName": "Bougainvillekraai",
+      "englishName": "Bougainville Crow",
+      "family": "Corvidae",
+      "familyEnglish": "Crows, Jays, and Magpies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-667E6F77",
+      "ebirdCode": "boucro1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2914,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/oscar.thomas/images/id/corneille.de.meek.osth.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10441",
+      "birdnetID": "BN10441",
+      "scientificName": "Turdus bougainvillei",
+      "dutchName": "Bougainvillemerel",
+      "englishName": "Bougainville Island Thrush",
+      "family": "Turdidae",
+      "familyEnglish": "Thrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-203DAC8F",
+      "ebirdCode": "islthr48",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://ebird.org/species/islthr48"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08854",
+      "birdnetID": "BN08854",
+      "scientificName": "Rhipidura drownei",
+      "dutchName": "Bougainvillewaaierstaart",
+      "englishName": "Bougainville Fantail",
+      "family": "Rhipiduridae",
+      "familyEnglish": "Fantails and Silktails",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-042AEBF1",
+      "ebirdCode": "brnfan1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9602,
+      "referenceURLs": [
+        "https://ebird.org/species/brnfan1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02144",
+      "birdnetID": "BN02144",
+      "scientificName": "Cincloramphus llaneae",
+      "dutchName": "Bougainvillezanger",
+      "englishName": "Bougainville Thicketbird",
+      "family": "Locustellidae",
+      "familyEnglish": "Grasshopper Warblers, Grassbirds, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-62B8ED27",
+      "ebirdCode": "bouthi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2437,
+      "referenceURLs": [
+        "https://ebird.org/species/bouthi1"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00802",
+      "birdnetID": "BN00802",
+      "scientificName": "Arborophila rufipectus",
+      "dutchName": "Boultonbospatrijs",
+      "englishName": "Sichuan Partridge",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-53A3FEBE",
+      "ebirdCode": "sicpar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 925,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/torqueole.de.boulton.frpe.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07619",
+      "birdnetID": "BN07619",
+      "scientificName": "Phylloscopus laurae",
+      "dutchName": "Boultonboszanger",
+      "englishName": "Laura's Woodland Warbler",
+      "family": "Phylloscopidae",
+      "familyEnglish": "Leaf Warblers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-A10F5F87",
+      "ebirdCode": "lauwow1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8317,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/niall.perrins/images/id/pouillot.de.laura.nper.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01131",
+      "birdnetID": "BN01131",
+      "scientificName": "Batis margaritae",
+      "dutchName": "Boultonvliegenvanger",
+      "englishName": "Margaret's Batis",
+      "family": "Platysteiridae",
+      "familyEnglish": "Wattle-eyes and Batises",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-5D9428D8",
+      "ebirdCode": "boubat1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1294,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/heinrich.human/images/id/pririt.de.boulton.hehu.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05290",
+      "birdnetID": "BN05290",
+      "scientificName": "Leucocarbo ranfurlyi",
+      "dutchName": "Bountyaalscholver",
+      "englishName": "Bounty Shag",
+      "family": "Phalacrocoracidae",
+      "familyEnglish": "Cormorants and Shags",
+      "order": "Suliformes",
+      "avibaseID": "avibase-0866195D",
+      "ebirdCode": "boisha1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/photo.bug/images/id/cormoran.de.bounty.phot.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06507",
+      "birdnetID": "BN06507",
+      "scientificName": "Neopsephotus bourkii",
+      "dutchName": "Bourkeparkiet",
+      "englishName": "Bourke's Parrot",
+      "family": "Psittaculidae",
+      "familyEnglish": "Old World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-3CB1B8E8",
+      "ebirdCode": "boupar2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7104,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/perruche.de.bourke.pain.4p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN09641",
+      "Stresemannia bougainvillei (Bougainville Honeyeater). Adult sexes alike plain GRAY BROWN honeyeater, lighter GRAY throat and underparts, slight subtle mottling on forehead crown, brown gray folded wings medium tail, slender gently decurved dark bill dark eyes gray legs.",
+      "short montane bamboo forest twig with two leaves",
+      "https://ebird.org/species/bouhon1"
+    ],
+    [
+      "BN02635",
+      "Corvus meeki (Bougainville Crow). Adult sexes alike entirely BLACK medium crow blue gloss head PURPLE gloss upperparts, very LARGE BLACK bill with strongly ARCHED top edge, relatively SHORT narrow black tail, dark brown eyes black feet.",
+      "short Bougainville rainforest branch with two leaves",
+      "https://www.oiseaux.net/photos/oscar.thomas/images/id/corneille.de.meek.osth.1p.jpg"
+    ],
+    [
+      "BN10441",
+      "Turdus bougainvillei (Bougainville Island Thrush). Adult sexes alike dark BLACKISH BROWN island thrush uniform dark body head wings tail, orange bill ORANGE orbital ring and orange legs and feet dark eyes.",
+      "small Bougainville montane forest ground patch with two leaves",
+      "https://ebird.org/species/islthr48"
+    ],
+    [
+      "BN08854",
+      "Rhipidura drownei (Bougainville Fantail). Adult sexes alike small GRAY BROWN fantail above, slightly lighter tawny GRAY underparts plain GRAY chest and head, WHITE narrow eyebrow, long light BROWN tail gently fanned with NO WHITE tail tips, black bill pale lower base and gray brown feet dark brown eyes.",
+      "short montane forest twig with two leaves",
+      "https://ebird.org/species/brnfan1"
+    ],
+    [
+      "BN02144",
+      "Cincloramphus llaneae (Bougainville Thicketbird). Adult sexes alike thick bodied long tailed warbler DARK BROWN upperparts wings and long tail, paler ORANGE RUFOUS face chest with dark eye stripe, belly darker brown than chest, long slender dark horn bill gray pink legs dark eye.",
+      "short bamboo understory twig with two leaves",
+      "https://ebird.org/species/bouthi1"
+    ],
+    [
+      "BN00802",
+      "Arborophila rufipectus (Sichuan Partridge). Adult sexes alike compact partridge barred GRAY BROWN back folded wings and short tail, orange cheek patch, WHITE throat densely BLACK striped, broad MAROON chest band, gray belly rufous flanks with white spots edged dark, short black bill and pink gray feet dark eye.",
+      "small Sichuan mixed forest mossy ground patch with two leaves",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/torqueole.de.boulton.frpe.2p.jpg"
+    ],
+    [
+      "BN07619",
+      "Phylloscopus laurae (Laura's Woodland Warbler). Adult sexes alike eastern form, medium leaf warbler GREEN OLIVE upperparts, bright YELLOW throat eyebrow and vent, distinctly WHITE pale belly, olive gray folded wings pale edges and moderate tail, fine dark bill pale lower base gray pink feet dark eye.",
+      "short miombo evergreen forest twig with two leaves",
+      "https://www.oiseaux.net/photos/niall.perrins/images/id/pouillot.de.laura.nper.1p.jpg"
+    ],
+    [
+      "BN01131",
+      "Batis margaritae (Margaret's Batis). Adult MALE dumpy Batis GRAY crown back, BLACK face mask and broad BLACK chest band, WHITE throat belly broad WHITE folded wing stripe, black wings tail with WHITE outer tail tips, golden YELLOW iris black bill gray feet.",
+      "short montane riverine forest twig with two leaves",
+      "https://www.oiseaux.net/photos/heinrich.human/images/id/pririt.de.boulton.hehu.1p.jpg"
+    ],
+    [
+      "BN05290",
+      "Leucocarbo ranfurlyi (Bounty Shag). Adult breeding large marine shag BLACK blue sheen upperparts folded wings with white small panel, WHITE throat lower neck underside, long slim pale pink brown HOOKED bill, orange yellow facial skin around eye and bill base RED ORANGE gular patch, single short black crest, pink WEBBED feet.",
+      "small Bounty Islands coastal rock with tiny kelp strand",
+      "https://www.oiseaux.net/photos/photo.bug/images/id/cormoran.de.bounty.phot.1p.jpg"
+    ],
+    [
+      "BN06507",
+      "Neopsephotus bourkii (Bourke's Parrot). Adult MALE wild type Bourke parrot, GRAY BROWN finely pale scalloped crown back and folded wings, pastel PINK underparts, subtle BLUE forehead brow and rump, BLUE outer primaries, long brown blue tail pink underside, pale horn short hooked bill gray pink feet dark eyes. No captive all pink mutation.",
+      "short Australian mulga branch with two small leaves",
+      "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/perruche.de.bourke.pain.4p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN09641",
+      "dutchName": "Bougainvillehoningeter",
+      "scientificName": "Stresemannia bougainvillei",
+      "role": "primary",
+      "file": "birdnet-v3-BN09641-primary.png",
+      "sha256": "3bb0e855add12bfb718231267771becdae2ef85c9cf3175cb7248dfe78b41a42",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        83,
+        246,
+        1154,
+        1042
+      ],
+      "rightMarginFraction": 0.0797,
+      "topMarginFraction": 0.1962,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09641",
+      "dutchName": "Bougainvillehoningeter",
+      "scientificName": "Stresemannia bougainvillei",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09641-dynamic.png",
+      "sha256": "7fd32365cf75243826c5af5d4554847118ca82bab82bf875ae4b67d37231287b",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        97,
+        256,
+        916,
+        1357
+      ],
+      "rightMarginFraction": 0.1055,
+      "topMarginFraction": 0.1667,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02635",
+      "dutchName": "Bougainvillekraai",
+      "scientificName": "Corvus meeki",
+      "role": "primary",
+      "file": "birdnet-v3-BN02635-primary.png",
+      "sha256": "0a7154cffe5b1c3857af975e71962deedf2d29e1f20f91cd6601e21916bad1ad",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        90,
+        160,
+        1173,
+        1129
+      ],
+      "rightMarginFraction": 0.0646,
+      "topMarginFraction": 0.1276,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02635",
+      "dutchName": "Bougainvillekraai",
+      "scientificName": "Corvus meeki",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02635-dynamic.png",
+      "sha256": "342901fd761344a3cf7b9a1cb43520e8c5b316713ff797eeed1269e7ab1fa113",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        91,
+        267,
+        962,
+        1422
+      ],
+      "rightMarginFraction": 0.0605,
+      "topMarginFraction": 0.1738,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10441",
+      "dutchName": "Bougainvillemerel",
+      "scientificName": "Turdus bougainvillei",
+      "role": "primary",
+      "file": "birdnet-v3-BN10441-primary.png",
+      "sha256": "24657951e1cbed821071dff779ee4a71edd1fde4da76427215405474a3baa71b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        69,
+        137,
+        1190,
+        1122
+      ],
+      "rightMarginFraction": 0.051,
+      "topMarginFraction": 0.1093,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10441",
+      "dutchName": "Bougainvillemerel",
+      "scientificName": "Turdus bougainvillei",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10441-dynamic.png",
+      "sha256": "02ed49867e40eb3df29c8279b068bc13865aa6cddf8ffe866fd581a2c239ea38",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        58,
+        335,
+        946,
+        1359
+      ],
+      "rightMarginFraction": 0.0762,
+      "topMarginFraction": 0.2181,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08854",
+      "dutchName": "Bougainvillewaaierstaart",
+      "scientificName": "Rhipidura drownei",
+      "role": "primary",
+      "file": "birdnet-v3-BN08854-primary.png",
+      "sha256": "0807718fb81250f48da5cc4c57824a261d1e8b0085474da076b77946d99e2d81",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        42,
+        303,
+        1165,
+        998
+      ],
+      "rightMarginFraction": 0.071,
+      "topMarginFraction": 0.2416,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08854",
+      "dutchName": "Bougainvillewaaierstaart",
+      "scientificName": "Rhipidura drownei",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08854-dynamic.png",
+      "sha256": "5a23acdc17b9cb2c7ce061ab9264a15849e6f64887208280a3e205bf9d6299bc",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        30,
+        290,
+        1101,
+        1200
+      ],
+      "rightMarginFraction": 0.0817,
+      "topMarginFraction": 0.221,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02144",
+      "dutchName": "Bougainvillezanger",
+      "scientificName": "Cincloramphus llaneae",
+      "role": "primary",
+      "file": "birdnet-v3-BN02144-primary.png",
+      "sha256": "842b393fe039a0ca7141a586bd78fbaa151e62d753808dc355895558c2e65988",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        59,
+        279,
+        1172,
+        1026
+      ],
+      "rightMarginFraction": 0.0654,
+      "topMarginFraction": 0.2225,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02144",
+      "dutchName": "Bougainvillezanger",
+      "scientificName": "Cincloramphus llaneae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02144-dynamic.png",
+      "sha256": "dbf62f4c101301b3c1bf9c646fe9f569eeb03a0ae6cd108f08ac5ce9d72ab9bc",
+      "width": 1122,
+      "height": 1402,
+      "alphaBoundsAt8": [
+        51,
+        203,
+        1088,
+        1262
+      ],
+      "rightMarginFraction": 0.0303,
+      "topMarginFraction": 0.1448,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00802",
+      "dutchName": "Boultonbospatrijs",
+      "scientificName": "Arborophila rufipectus",
+      "role": "primary",
+      "file": "birdnet-v3-BN00802-primary.png",
+      "sha256": "c7dcaa6c75714f87427dae43cd82f90d59b2d9b10e5d237f100a737d80438033",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        121,
+        136,
+        1091,
+        1166
+      ],
+      "rightMarginFraction": 0.13,
+      "topMarginFraction": 0.1085,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00802",
+      "dutchName": "Boultonbospatrijs",
+      "scientificName": "Arborophila rufipectus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00802-dynamic.png",
+      "sha256": "c81dac6a9fa8976bde7a6304097a96800aa84e3e5f83873988c7da85f48b87a1",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        27,
+        135,
+        963,
+        1410
+      ],
+      "rightMarginFraction": 0.0596,
+      "topMarginFraction": 0.0879,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07619",
+      "dutchName": "Boultonboszanger",
+      "scientificName": "Phylloscopus laurae",
+      "role": "primary",
+      "file": "birdnet-v3-BN07619-primary.png",
+      "sha256": "505954ffcfcb10151e830f3aaa12d2e831112924c5405a84306716c65ed9861b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        80,
+        259,
+        1162,
+        1033
+      ],
+      "rightMarginFraction": 0.0734,
+      "topMarginFraction": 0.2065,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07619",
+      "dutchName": "Boultonboszanger",
+      "scientificName": "Phylloscopus laurae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07619-dynamic.png",
+      "sha256": "26a6401fc1448a1be42691d49082de031c0c511054c6bb2667e3424e8ba3c0a7",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        45,
+        419,
+        946,
+        1364
+      ],
+      "rightMarginFraction": 0.0762,
+      "topMarginFraction": 0.2728,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01131",
+      "dutchName": "Boultonvliegenvanger",
+      "scientificName": "Batis margaritae",
+      "role": "primary",
+      "file": "birdnet-v3-BN01131-primary.png",
+      "sha256": "bc55562de76163fdb70bcb7704d4c9165305219b458b240a631c2c286c3d4832",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        101,
+        140,
+        1135,
+        1126
+      ],
+      "rightMarginFraction": 0.0949,
+      "topMarginFraction": 0.1116,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01131",
+      "dutchName": "Boultonvliegenvanger",
+      "scientificName": "Batis margaritae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01131-dynamic.png",
+      "sha256": "a59baf696a29c8c0e53bc128df024be3cfdeff3e800db38df0588979d61fd9ef",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        79,
+        254,
+        1023,
+        1327
+      ],
+      "rightMarginFraction": 0.058,
+      "topMarginFraction": 0.1754,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05290",
+      "dutchName": "Bountyaalscholver",
+      "scientificName": "Leucocarbo ranfurlyi",
+      "role": "primary",
+      "file": "birdnet-v3-BN05290-primary.png",
+      "sha256": "7c1a8d220744879fbc8be151efd6debe3ca50212ce4ba87ea9be2c8196d3dc39",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        91,
+        41,
+        1143,
+        1212
+      ],
+      "rightMarginFraction": 0.0885,
+      "topMarginFraction": 0.0327,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05290",
+      "dutchName": "Bountyaalscholver",
+      "scientificName": "Leucocarbo ranfurlyi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05290-dynamic.png",
+      "sha256": "f4c392fa0ba8be6ae8150b4d936bdea9c9953e525c4f25b6a30361a395c992ad",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        47,
+        160,
+        965,
+        1469
+      ],
+      "rightMarginFraction": 0.0576,
+      "topMarginFraction": 0.1042,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06507",
+      "dutchName": "Bourkeparkiet",
+      "scientificName": "Neopsephotus bourkii",
+      "role": "primary",
+      "file": "birdnet-v3-BN06507-primary.png",
+      "sha256": "318941d6956fd5cf87df149ce9684529d258b27c6127008cd0f08efe674893d3",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        66,
+        220,
+        1166,
+        1005
+      ],
+      "rightMarginFraction": 0.0702,
+      "topMarginFraction": 0.1754,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06507",
+      "dutchName": "Bourkeparkiet",
+      "scientificName": "Neopsephotus bourkii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06507-dynamic.png",
+      "sha256": "093476363224148c176c1da4797edaba07b97a992515c40f5e635fb2b3c49bbe",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        43,
+        357,
+        926,
+        1283
+      ],
+      "rightMarginFraction": 0.0957,
+      "topMarginFraction": 0.2324,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
