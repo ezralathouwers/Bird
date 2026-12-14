@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN00610",
+      "birdnetID": "BN00610",
+      "scientificName": "Anthus nyassae",
+      "dutchName": "Bospieper",
+      "englishName": "Wood Pipit",
+      "family": "Motacillidae",
+      "familyEnglish": "Wagtails and Pipits",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C21A0347",
+      "ebirdCode": "woopip1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 720,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/heinrich.human/images/id/pipit.forestier.hehu.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03332",
+      "birdnetID": "BN03332",
+      "scientificName": "Dryoscopus senegalensis",
+      "dutchName": "Bospoederdonsklauwier",
+      "englishName": "Red-eyed Puffback",
+      "family": "Malaconotidae",
+      "familyEnglish": "Bushshrikes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-AFE5B0C4",
+      "ebirdCode": "reepuf1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3696,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/cubla.aux.yeux.rouges.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00070",
+      "birdnetID": "BN00070",
+      "scientificName": "Acrocephalus palustris",
+      "dutchName": "Bosrietzanger",
+      "englishName": "Marsh Warbler",
+      "family": "Acrocephalidae",
+      "familyEnglish": "Reed Warblers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B675E006",
+      "ebirdCode": "marwar3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 99,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/alain.chappuis/images/id/rousserolle.verderolle.alch.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06120",
+      "birdnetID": "BN06120",
+      "scientificName": "Monticola sharpei",
+      "dutchName": "Bosrotslijster",
+      "englishName": "Forest Rock Thrush",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-17CE23D4",
+      "ebirdCode": "forrot2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6716,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/samuel.marlin/images/id/monticole.de.foret.sama.4p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10324",
+      "birdnetID": "BN10324",
+      "scientificName": "Tringa glareola",
+      "dutchName": "Bosruiter",
+      "englishName": "Wood Sandpiper",
+      "family": "Scolopacidae",
+      "familyEnglish": "Sandpipers and allies",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-8E67DC5F",
+      "ebirdCode": "woosan",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11030,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/chevalier.sylvain.frpe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01700",
+      "birdnetID": "BN01700",
+      "scientificName": "Ceblepyris caesius",
+      "dutchName": "Bosrupsvogel",
+      "englishName": "Grey Cuckooshrike",
+      "family": "Campephagidae",
+      "familyEnglish": "Cuckooshrikes",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C7B05F46",
+      "ebirdCode": "grycus1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1959,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/echenilleur.gris.pava.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05720",
+      "birdnetID": "BN05720",
+      "scientificName": "Megascops marshalli",
+      "dutchName": "Bosschreeuwuil",
+      "englishName": "Cloud-forest Screech Owl",
+      "family": "Strigidae",
+      "familyEnglish": "Owls",
+      "order": "Strigiformes",
+      "avibaseID": "avibase-331C23BF",
+      "ebirdCode": "clfsco1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6309,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/petit-duc.de.marshall.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01548",
+      "birdnetID": "BN01548",
+      "scientificName": "Canachites canadensis",
+      "dutchName": "Bossneeuwhoen",
+      "englishName": "Spruce Grouse",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-4BCA4FFF",
+      "ebirdCode": "sprgro",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1797,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/rene.lortie/images/id/tetras.du.canada.relo.4p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04031",
+      "birdnetID": "BN04031",
+      "scientificName": "Gallinago nemoricola",
+      "dutchName": "Bossnip",
+      "englishName": "Wood Snipe",
+      "family": "Scolopacidae",
+      "familyEnglish": "Sandpipers and allies",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-34ABFEB7",
+      "ebirdCode": "woosni1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4429,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/james.eaton/images/id/becassine.des.bois.jaea.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00983",
+      "birdnetID": "BN00983",
+      "scientificName": "Athene blewitti",
+      "dutchName": "Bossteenuil",
+      "englishName": "Forest Owlet",
+      "family": "Strigidae",
+      "familyEnglish": "Owls",
+      "order": "Strigiformes",
+      "avibaseID": "avibase-DD89F95C",
+      "ebirdCode": "forowl1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1112,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/cheveche.forestiere.lape.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN00610",
+      "Anthus nyassae (Wood Pipit). Adult sexes alike large pipit streaked BROWN back and folded wings, gray brown crown pale BUFF eyebrow dark malar stripe, buff cream underparts with dark breast streaks, long brown tail with BUFF outer feathers, long fine horn bill and pink gray long legs.",
+      "small miombo woodland dry ground patch with two leaves",
+      "https://www.oiseaux.net/photos/heinrich.human/images/id/pipit.forestier.hehu.2p.jpg"
+    ],
+    [
+      "BN03332",
+      "Dryoscopus senegalensis (Red-eyed Puffback). Adult MALE bicolored shrikelike bird iridescent BLACK head back wings tail, WHITE rump and entirely WHITE underparts, vivid RED iris, smallish black hooked bill and gray feet. Normal smooth plumage not puffed display.",
+      "short secondary forest twig with two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/cubla.aux.yeux.rouges.pava.1p.jpg"
+    ],
+    [
+      "BN00070",
+      "Acrocephalus palustris (Marsh Warbler). Adult sexes alike Acrocephalus warbler, OLIVE BROWN upperparts and plain folded wings, rounded head faint cream eyebrow dark eye pale orbital ring, creamy WHITE throat and buff washed underparts, moderate brown tail, fine horn bill pale lower mandible and pale pink legs.",
+      "short nettle marsh stem with two leaves",
+      "https://www.oiseaux.net/photos/alain.chappuis/images/id/rousserolle.verderolle.alch.3p.jpg"
+    ],
+    [
+      "BN06120",
+      "Monticola sharpei (Forest Rock Thrush). Adult MALE nominate eastern rainforest form, SLATE BLUE GRAY head back chest and folded wings, rich ORANGE belly flanks and vent, dark gray tail, black bill and gray legs dark brown eyes.",
+      "small Malagasy montane forest rock with moss",
+      "https://www.oiseaux.net/photos/samuel.marlin/images/id/monticole.de.foret.sama.4p.jpg"
+    ],
+    [
+      "BN10324",
+      "Tringa glareola (Wood Sandpiper). Adult breeding plumage brown wader finely pale spotted and spangled back wings, pale eyebrow, streaked gray brown neck and breast, WHITE belly, straight medium slender dark bill pale base, long GREENISH YELLOW legs dark eye, short barred brown tail.",
+      "small grassy wetland mud island with two sedge stems",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/chevalier.sylvain.frpe.1p.jpg"
+    ],
+    [
+      "BN01700",
+      "Ceblepyris caesius (Grey Cuckooshrike). Adult MALE large chunky entirely SLATE GRAY cuckooshrike, slightly darker folded wings and tail, subtle pale eyering around dark eye, black stout gently hooked bill and gray feet.",
+      "short montane forest branch with two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/echenilleur.gris.pava.2p.jpg"
+    ],
+    [
+      "BN05720",
+      "Megascops marshalli (Cloud-forest Screech Owl). Adult small brown screech owl with small ear tufts, BUFF facial discs strongly bordered BLACK crescent markings, brown cream mottled head wings back, pale underparts with dark STAR shaped cross markings, dark brown eyes horn gray bill gray talons.",
+      "short mossy cloud forest branch with one small leaf",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/petit-duc.de.marshall.pava.1p.jpg"
+    ],
+    [
+      "BN01548",
+      "Canachites canadensis (Spruce Grouse). Adult MALE nominate canadensis Spruce Grouse, dark gray brown finely barred back wings, BLACK throat breast with bold WHITE side and belly spotting, scarlet RED eyebrow comb, short BLACK tail with RUFOUS terminal band, gray horn bill feathered legs gray toes.",
+      "small spruce forest moss patch with two needles sprigs",
+      "https://www.oiseaux.net/photos/rene.lortie/images/id/tetras.du.canada.relo.4p.jpg"
+    ],
+    [
+      "BN04031",
+      "Gallinago nemoricola (Wood Snipe). Adult sexes alike large cryptic snipe BLACK BROWN RUFUS upperparts strongly marked CREAM WHITE long back stripes, striped buff brown head with dark eyeline, cream underparts dense dark transverse bars sides, long straight dark bill pale pinkish base, gray green legs dark eye.",
+      "small boggy forest pool mud patch with two sedges",
+      "https://www.oiseaux.net/photos/james.eaton/images/id/becassine.des.bois.jaea.1p.jpg"
+    ],
+    [
+      "BN00983",
+      "Athene blewitti (Forest Owlet). Adult Forest Owlet large squared gray BROWN head WITHOUT ear tufts, severe WHITE eyebrows yellow eyes yellow horn bill, BROWN upper breast, WHITE central belly dark barred flanks, gray brown back folded wings with white small spots, short brown barred tail yellow feet.",
+      "short Indian teak forest branch with two small leaves",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/cheveche.forestiere.lape.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN00610",
+      "dutchName": "Bospieper",
+      "scientificName": "Anthus nyassae",
+      "role": "primary",
+      "file": "birdnet-v3-BN00610-primary.png",
+      "sha256": "b064ffcb75709c644dab88465cd1fe275c77e088ad3cad5242ca335328c93271",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        95,
+        175,
+        1114,
+        1087
+      ],
+      "rightMarginFraction": 0.1116,
+      "topMarginFraction": 0.1396,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00610",
+      "dutchName": "Bospieper",
+      "scientificName": "Anthus nyassae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00610-dynamic.png",
+      "sha256": "47954d7027cf5194abc5d6a44b5507232c7a3bbf50b5fee1c13cc4630c568ead",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        32,
+        72,
+        1117,
+        1243
+      ],
+      "rightMarginFraction": 0.0684,
+      "topMarginFraction": 0.0549,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03332",
+      "dutchName": "Bospoederdonsklauwier",
+      "scientificName": "Dryoscopus senegalensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN03332-primary.png",
+      "sha256": "8b141835ff84d4aefa38de71d1119b1d50813a4815019f729e6392880feb554e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        31,
+        166,
+        1210,
+        1099
+      ],
+      "rightMarginFraction": 0.0351,
+      "topMarginFraction": 0.1324,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03332",
+      "dutchName": "Bospoederdonsklauwier",
+      "scientificName": "Dryoscopus senegalensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03332-dynamic.png",
+      "sha256": "ab29ad1aacc18cb8d3d234cfbe61f43214a02cb79467596f734745a52b686545",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        65,
+        372,
+        936,
+        1373
+      ],
+      "rightMarginFraction": 0.0859,
+      "topMarginFraction": 0.2422,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00070",
+      "dutchName": "Bosrietzanger",
+      "scientificName": "Acrocephalus palustris",
+      "role": "primary",
+      "file": "birdnet-v3-BN00070-primary.png",
+      "sha256": "fac865f482875ec8c2432a6b78f7ade5d35fdfa284c621b2ccb2e5ccbdd73041",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        105,
+        198,
+        1126,
+        1079
+      ],
+      "rightMarginFraction": 0.1021,
+      "topMarginFraction": 0.1579,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00070",
+      "dutchName": "Bosrietzanger",
+      "scientificName": "Acrocephalus palustris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00070-dynamic.png",
+      "sha256": "f4deb27f6fc69e2dde8c13f452efdcdd8d55de9baaac3b6492046f237532a913",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        102,
+        165,
+        1084,
+        1267
+      ],
+      "rightMarginFraction": 0.0959,
+      "topMarginFraction": 0.1258,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06120",
+      "dutchName": "Bosrotslijster",
+      "scientificName": "Monticola sharpei",
+      "role": "primary",
+      "file": "birdnet-v3-BN06120-primary.png",
+      "sha256": "a0482ef520b34e59a178c9a544f563769155127df02a60ddc5561905c40081b3",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        55,
+        151,
+        1187,
+        1105
+      ],
+      "rightMarginFraction": 0.0534,
+      "topMarginFraction": 0.1204,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06120",
+      "dutchName": "Bosrotslijster",
+      "scientificName": "Monticola sharpei",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06120-dynamic.png",
+      "sha256": "fbbb4f4424451c23f7800b4e713bceae6094206e4b2b964f70d59f487d06995c",
+      "width": 1140,
+      "height": 1380,
+      "alphaBoundsAt8": [
+        50,
+        107,
+        1010,
+        1335
+      ],
+      "rightMarginFraction": 0.114,
+      "topMarginFraction": 0.0775,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10324",
+      "dutchName": "Bosruiter",
+      "scientificName": "Tringa glareola",
+      "role": "primary",
+      "file": "birdnet-v3-BN10324-primary.png",
+      "sha256": "d6026b47a0fda0fb3daa31364f0f96a884b4fed8b049ee1699bef936a86865d6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        77,
+        177,
+        1135,
+        1133
+      ],
+      "rightMarginFraction": 0.0949,
+      "topMarginFraction": 0.1411,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10324",
+      "dutchName": "Bosruiter",
+      "scientificName": "Tringa glareola",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10324-dynamic.png",
+      "sha256": "d752b959e17d2eabc56468aa3ab65aa7de689fafdf607b83100a5f4be644f020",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        54,
+        335,
+        961,
+        1344
+      ],
+      "rightMarginFraction": 0.0615,
+      "topMarginFraction": 0.2181,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01700",
+      "dutchName": "Bosrupsvogel",
+      "scientificName": "Ceblepyris caesius",
+      "role": "primary",
+      "file": "birdnet-v3-BN01700-primary.png",
+      "sha256": "9dd9ab9599693c8f9d6b1807b22ead35afccbeb208cdaef8cd844ef9ee1e5025",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        59,
+        172,
+        1160,
+        1126
+      ],
+      "rightMarginFraction": 0.075,
+      "topMarginFraction": 0.1372,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01700",
+      "dutchName": "Bosrupsvogel",
+      "scientificName": "Ceblepyris caesius",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01700-dynamic.png",
+      "sha256": "20c09b9c1440b994c831045f1e3533b25a5739532444650b684da4e5e46a86b5",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        97,
+        298,
+        959,
+        1377
+      ],
+      "rightMarginFraction": 0.0635,
+      "topMarginFraction": 0.194,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05720",
+      "dutchName": "Bosschreeuwuil",
+      "scientificName": "Megascops marshalli",
+      "role": "primary",
+      "file": "birdnet-v3-BN05720-primary.png",
+      "sha256": "64a766df4731c8ea08106b93368cba49a1515ec534eba3bf3c7f52049e52f8b7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        282,
+        85,
+        995,
+        1155
+      ],
+      "rightMarginFraction": 0.2065,
+      "topMarginFraction": 0.0678,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05720",
+      "dutchName": "Bosschreeuwuil",
+      "scientificName": "Megascops marshalli",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05720-dynamic.png",
+      "sha256": "9bbeca7e9ffe630013acc884dbf75f5c25173e82e080ab568724633f1e75dd55",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        101,
+        196,
+        921,
+        1414
+      ],
+      "rightMarginFraction": 0.1006,
+      "topMarginFraction": 0.1276,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01548",
+      "dutchName": "Bossneeuwhoen",
+      "scientificName": "Canachites canadensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN01548-primary.png",
+      "sha256": "43b94bc662d3e20e793178bde7f8cf29d757e0698978b977915db3ba0f2dfe92",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        90,
+        177,
+        1030,
+        1112
+      ],
+      "rightMarginFraction": 0.1786,
+      "topMarginFraction": 0.1411,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01548",
+      "dutchName": "Bossneeuwhoen",
+      "scientificName": "Canachites canadensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01548-dynamic.png",
+      "sha256": "410207153e9bc8dd642a36d865163419333b8e699cac8818c7a415babd392fff",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        41,
+        288,
+        1025,
+        1365
+      ],
+      "rightMarginFraction": 0.0562,
+      "topMarginFraction": 0.1989,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04031",
+      "dutchName": "Bossnip",
+      "scientificName": "Gallinago nemoricola",
+      "role": "primary",
+      "file": "birdnet-v3-BN04031-primary.png",
+      "sha256": "119de06a8e25e110b2efebf95cbc8e046e88332b2585e3ce46dfa04df18e3ec8",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        48,
+        180,
+        1159,
+        1137
+      ],
+      "rightMarginFraction": 0.0758,
+      "topMarginFraction": 0.1435,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04031",
+      "dutchName": "Bossnip",
+      "scientificName": "Gallinago nemoricola",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04031-dynamic.png",
+      "sha256": "d3763e14346862a01804cbb1aad72b165c9f51890e7b75094515751593c01755",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        20,
+        325,
+        1049,
+        1329
+      ],
+      "rightMarginFraction": 0.0341,
+      "topMarginFraction": 0.2244,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00983",
+      "dutchName": "Bossteenuil",
+      "scientificName": "Athene blewitti",
+      "role": "primary",
+      "file": "birdnet-v3-BN00983-primary.png",
+      "sha256": "a10348e50e26ff15b6a646570aaf0e199c006821abe516e3f6cb310677d311a2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        256,
+        66,
+        955,
+        1176
+      ],
+      "rightMarginFraction": 0.2384,
+      "topMarginFraction": 0.0526,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00983",
+      "dutchName": "Bossteenuil",
+      "scientificName": "Athene blewitti",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00983-dynamic.png",
+      "sha256": "759fb9f88be650a87f826629f4659cae631fe887a38fa1632d9a9fb3421f6260",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        65,
+        209,
+        916,
+        1441
+      ],
+      "rightMarginFraction": 0.1055,
+      "topMarginFraction": 0.1361,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
