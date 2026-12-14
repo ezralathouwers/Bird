@@ -1,0 +1,706 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN10700",
+      "birdnetID": "BN10700",
+      "scientificName": "Vidua obtusa",
+      "dutchName": "Breedstaartparadijswida",
+      "englishName": "Broad-tailed Paradise Whydah",
+      "family": "Viduidae",
+      "familyEnglish": "Whydahs and Indigobirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C1A42CCA",
+      "ebirdCode": "btpwhy1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/veuve.de.chapin.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09103",
+      "birdnetID": "BN09103",
+      "scientificName": "Schoenicola platyurus",
+      "dutchName": "Breedstaartzanger",
+      "englishName": "Broad-tailed Grassbird",
+      "family": "Locustellidae",
+      "familyEnglish": "Grasshopper Warblers, Grassbirds, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-63CBD04F",
+      "ebirdCode": "brtgra2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9828,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/avinash.bhagat/images/id/megalure.a.queue.large.avbh.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01310",
+      "birdnetID": "BN01310",
+      "scientificName": "Buteo platypterus",
+      "dutchName": "Breedvleugelbuizerd",
+      "englishName": "Broad-winged Hawk",
+      "family": "Accipitridae",
+      "familyEnglish": "Kites, Old World Vultures, Eagles, and Hawks",
+      "order": "Accipitriformes",
+      "avibaseID": "avibase-79F3C681",
+      "ebirdCode": "brwhaw",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1539,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/ricketdi/images/id/petite.buse.fori.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03343",
+      "birdnetID": "BN03343",
+      "scientificName": "Ducula brenchleyi",
+      "dutchName": "Brenchleymuskaatduif",
+      "englishName": "Chestnut-bellied Imperial Pigeon",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-C7FDE047",
+      "ebirdCode": "cbipig1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3706,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/carpophage.de.brenchley.lape.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09460",
+      "birdnetID": "BN09460",
+      "scientificName": "Spizella breweri",
+      "dutchName": "Brewergors",
+      "englishName": "Brewer's Sparrow",
+      "family": "Passerellidae",
+      "familyEnglish": "New World Sparrows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-29967541",
+      "ebirdCode": "brespa",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10214,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/hans.spiecker/images/id/bruant.de.brewer.hasp.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03711",
+      "birdnetID": "BN03711",
+      "scientificName": "Euphagus cyanocephalus",
+      "dutchName": "Brewertroepiaal",
+      "englishName": "Brewer's Blackbird",
+      "family": "Icteridae",
+      "familyEnglish": "New World Blackbirds, Troupials, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-EA5E858A",
+      "ebirdCode": "brebla",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4115,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/regine.le.courtois.nivart/images/id/quiscale.de.brewer.rlcn.8p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08920",
+      "birdnetID": "BN08920",
+      "scientificName": "Rhynchocyclus brevirostris",
+      "dutchName": "Brilbreedbektiran",
+      "englishName": "Eye-ringed Flatbill",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-25B7AC2F",
+      "ebirdCode": "eyrfla1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9653,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/tyranneau.a.bec.court.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08974",
+      "birdnetID": "BN08974",
+      "scientificName": "Rubigula erythropthalmos",
+      "dutchName": "Brilbuulbuul",
+      "englishName": "Spectacled Bulbul",
+      "family": "Pycnonotidae",
+      "familyEnglish": "Bulbuls",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-01D478BD",
+      "ebirdCode": "spebul1",
+      "aliases": [
+        "Ixodia erythropthalmos|Pycnonotus erythropthalmos"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9699,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/bulbul.oeil-de-feu.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09697",
+      "birdnetID": "BN09697",
+      "scientificName": "Suthora conspicillata",
+      "dutchName": "Brildiksnavelmees",
+      "englishName": "Spectacled Parrotbill",
+      "family": "Paradoxornithidae",
+      "familyEnglish": "Parrotbills and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-6D920A28",
+      "ebirdCode": "spepar2",
+      "aliases": [
+        "Sinosuthora conspicillata"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10073,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/paradoxornis.a.lunettes.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09374",
+      "birdnetID": "BN09374",
+      "scientificName": "Somateria fischeri",
+      "dutchName": "Brileider",
+      "englishName": "Spectacled Eider",
+      "family": "Anatidae",
+      "familyEnglish": "Ducks, Swans, and Geese",
+      "order": "Anseriformes",
+      "avibaseID": "avibase-7D8BF5CC",
+      "ebirdCode": "speeid",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10129,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/eider.a.lunettes.lape.4p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN10700",
+      "Vidua obtusa adult BREEDING MALE Broad-tailed Paradise Whydah. BLACK head throat back and folded wings, deep RUFOUS nape collar deep BUFF RUFOUS upper chest band pale BUFF CREAM lower breast belly, LONG very BROAD black tail plumes approximately twice body length blunt rounded ends, pale gray conical bill gray feet dark eye.",
+      "short miombo twig with two leaves entire long broad tail enclosed zoom out",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/veuve.de.chapin.pava.1p.jpg"
+    ],
+    [
+      "BN09103",
+      "Schoenicola platyurus adult Broad-tailed Grassbird. Large warbler RUFOUS BROWN upperparts crown folded wings, long broad rounded BROWN tail, BUFFY underparts WHITE throat and narrow WHITE supercilium, thick dark pointed bill pink gray legs dark eye.",
+      "two short moist Western Ghats grass stems",
+      "https://www.oiseaux.net/photos/avinash.bhagat/images/id/megalure.a.queue.large.avbh.1p.jpg"
+    ],
+    [
+      "BN01310",
+      "Buteo platypterus adult Broad-winged Hawk. Compact small hawk solid BROWN upperparts head back folded wings, WHITE underside closely REDDISH BROWN horizontal barring, short tail bold broad BLACK WHITE bands. Gray hooked bill yellow cere YELLOW bare feet dark eyes.",
+      "short woodland branch two leaves",
+      "https://www.oiseaux.net/photos/ricketdi/images/id/petite.buse.fori.1p.jpg"
+    ],
+    [
+      "BN03343",
+      "Ducula brenchleyi adult Chestnut-bellied Imperial Pigeon. Large dark pigeon PALE GRAY head neck chest, dark charcoal back folded wings and tail subtle green gloss, DEEP CHESTNUT belly and undertail, dark gray bill pink gray feet dark red brown eye.",
+      "short mature Solomon Islands hill forest branch two leaves",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/carpophage.de.brenchley.lape.1p.jpg"
+    ],
+    [
+      "BN09460",
+      "Spizella breweri adult Brewer sparrow. Small slender long tailed sparrow GRAY BROWN streaked black crown back folded wings subtly BUFF edged feathers, PALE GRAY nape pale lores plain gray buff face thin pale eyering, light gray buff UNSTREAKED underside, small pale pink horn conical bill pink gray feet dark eye.",
+      "short sagebrush twig two small leaves",
+      "https://www.oiseaux.net/photos/hans.spiecker/images/id/bruant.de.brewer.hasp.3p.jpg"
+    ],
+    [
+      "BN03711",
+      "Euphagus cyanocephalus adult breeding MALE Brewer blackbird. Entirely glossy BLACK PURPLE head GREENISH sheen body folded wings black medium tail, thin pointed BLACK bill staring PALE YELLOW eyes black feet.",
+      "small grassland ground patch two grass tufts",
+      "https://www.oiseaux.net/photos/regine.le.courtois.nivart/images/id/quiscale.de.brewer.rlcn.8p.jpg"
+    ],
+    [
+      "BN08920",
+      "Rhynchocyclus brevirostris adult Eye-ringed Flatbill. Large head OLIVE GREEN upperparts folded wings moderate tail green yellow underside, PALE GRAY face complete contrasting bright WHITISH EYE RING, broad flat short dark bill paler lower mandible. No pale wingbars, gray feet dark eye.",
+      "short humid tropical forest twig two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/tyranneau.a.bec.court.rajo.1p.jpg"
+    ],
+    [
+      "BN08974",
+      "Rubigula erythropthalmos adult Spectacled Bulbul. Dull BROWN upperparts RUFOUS BROWN folded wings rump tail contrast GRAY WASHED head breast pale gray brown throat lighter gray buff belly. BRIGHT RED iris thin ORANGE bare eyering small sharp dark bill gray feet.",
+      "short lowland forest twig two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/bulbul.oeil-de-feu.pava.1p.jpg"
+    ],
+    [
+      "BN09697",
+      "Suthora conspicillata adult Spectacled Parrotbill. Plain warm BROWN crown upperparts folded wings long rounded brown tail, lighter gray brown throat chest buff belly, conspicuous bright WHITE EYE RING, short deep pale yellow ivory PARROTBILL strongly curved upper tip pink brown feet dark eyes.",
+      "short dense bamboo stem two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/paradoxornis.a.lunettes.pava.1p.jpg"
+    ],
+    [
+      "BN09374",
+      "Somateria fischeri adult breeding MALE Spectacled Eider. OLIVE GREEN head huge WHITE oval GOGGLES bordered BLACK, BLACK throat chest belly flanks tail, WHITE back upper wing shoulders folded white coverts BLACK flight feathers, orange carrot bill with green feathering extending sides base, orange WEBBED feet pale eye. Stocky Arctic sea duck.",
+      "small Arctic coastal tundra ground patch two grass tufts",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/eider.a.lunettes.lape.4p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN10700",
+      "dutchName": "Breedstaartparadijswida",
+      "scientificName": "Vidua obtusa",
+      "role": "primary",
+      "file": "birdnet-v3-BN10700-primary.png",
+      "sha256": "9b20295df1d994732eb8017c17b72838a4860fe653590bd6bcbce712765e2765",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        58,
+        223,
+        1109,
+        1099
+      ],
+      "rightMarginFraction": 0.1156,
+      "topMarginFraction": 0.1778,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10700",
+      "dutchName": "Breedstaartparadijswida",
+      "scientificName": "Vidua obtusa",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10700-dynamic.png",
+      "sha256": "f63f88728e6bd0c0d90cdd9c3e14e59bf9a19c72f1a99d3097c17243eb8db7da",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        103,
+        138,
+        870,
+        1459
+      ],
+      "rightMarginFraction": 0.1504,
+      "topMarginFraction": 0.0898,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09103",
+      "dutchName": "Breedstaartzanger",
+      "scientificName": "Schoenicola platyurus",
+      "role": "primary",
+      "file": "birdnet-v3-BN09103-primary.png",
+      "sha256": "c526143f82b9d2a0436ca69bb63dbbfc236c228cbb8eada29a46d38e1a7390f5",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        86,
+        199,
+        1170,
+        1085
+      ],
+      "rightMarginFraction": 0.067,
+      "topMarginFraction": 0.1587,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09103",
+      "dutchName": "Breedstaartzanger",
+      "scientificName": "Schoenicola platyurus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09103-dynamic.png",
+      "sha256": "39585c2224a89875c5baa1eee94e5a8b0e4d3d327d5ba236bd04ceabc59b2649",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        68,
+        251,
+        953,
+        1418
+      ],
+      "rightMarginFraction": 0.0693,
+      "topMarginFraction": 0.1634,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01310",
+      "dutchName": "Breedvleugelbuizerd",
+      "scientificName": "Buteo platypterus",
+      "role": "primary",
+      "file": "birdnet-v3-BN01310-primary.png",
+      "sha256": "9ba7ab766bf3fe811337309c970c2f57d94fe199469254278021233304882858",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        160,
+        105,
+        1017,
+        1177
+      ],
+      "rightMarginFraction": 0.189,
+      "topMarginFraction": 0.0837,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01310",
+      "dutchName": "Breedvleugelbuizerd",
+      "scientificName": "Buteo platypterus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01310-dynamic.png",
+      "sha256": "5a9db57743bb30f6045fe267ee9472185229d2e496d5388d5485f4af123cf00c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        104,
+        190,
+        882,
+        1432
+      ],
+      "rightMarginFraction": 0.1387,
+      "topMarginFraction": 0.1237,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03343",
+      "dutchName": "Brenchleymuskaatduif",
+      "scientificName": "Ducula brenchleyi",
+      "role": "primary",
+      "file": "birdnet-v3-BN03343-primary.png",
+      "sha256": "222667fb7c80f33e2d599d789b1c71a8240fa27d1c9b40051e70af599b9bdb1b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        67,
+        207,
+        1155,
+        1071
+      ],
+      "rightMarginFraction": 0.0789,
+      "topMarginFraction": 0.1651,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03343",
+      "dutchName": "Brenchleymuskaatduif",
+      "scientificName": "Ducula brenchleyi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03343-dynamic.png",
+      "sha256": "1ab98e1c96ec604219e62f383c20ae81aa6d5e29dfbc9d49bbf55a86b27f5d27",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        92,
+        189,
+        997,
+        1333
+      ],
+      "rightMarginFraction": 0.082,
+      "topMarginFraction": 0.1305,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09460",
+      "dutchName": "Brewergors",
+      "scientificName": "Spizella breweri",
+      "role": "primary",
+      "file": "birdnet-v3-BN09460-primary.png",
+      "sha256": "807c1f2e7f8ec7d6b40c076eabbd55e387f2ecd44f99d22029b89be6a635044f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        72,
+        262,
+        1114,
+        1033
+      ],
+      "rightMarginFraction": 0.1116,
+      "topMarginFraction": 0.2089,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09460",
+      "dutchName": "Brewergors",
+      "scientificName": "Spizella breweri",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09460-dynamic.png",
+      "sha256": "34cb97c767aa5792dbfa3b55f3d59edc3c430d7add3a3479894c61409351ebfc",
+      "width": 1064,
+      "height": 1478,
+      "alphaBoundsAt8": [
+        62,
+        306,
+        977,
+        1215
+      ],
+      "rightMarginFraction": 0.0818,
+      "topMarginFraction": 0.207,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03711",
+      "dutchName": "Brewertroepiaal",
+      "scientificName": "Euphagus cyanocephalus",
+      "role": "primary",
+      "file": "birdnet-v3-BN03711-primary.png",
+      "sha256": "51aa524a1e3144962d0acef607ec35593933b8505ff4aa30d5ff0ac1d4999daa",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        59,
+        180,
+        1186,
+        1118
+      ],
+      "rightMarginFraction": 0.0542,
+      "topMarginFraction": 0.1435,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03711",
+      "dutchName": "Brewertroepiaal",
+      "scientificName": "Euphagus cyanocephalus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03711-dynamic.png",
+      "sha256": "6f41ee88f2dc09fea543a4bbadd2683bdf82c5f70847929f4b37a3e2ade4350a",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        89,
+        273,
+        999,
+        1156
+      ],
+      "rightMarginFraction": 0.1275,
+      "topMarginFraction": 0.1987,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08920",
+      "dutchName": "Brilbreedbektiran",
+      "scientificName": "Rhynchocyclus brevirostris",
+      "role": "primary",
+      "file": "birdnet-v3-BN08920-primary.png",
+      "sha256": "28f5ef1c2cd7bf8e9a385a23ce08eba9bb83544ed2e8233f950b9bf06923696e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        91,
+        197,
+        1133,
+        1063
+      ],
+      "rightMarginFraction": 0.0965,
+      "topMarginFraction": 0.1571,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08920",
+      "dutchName": "Brilbreedbektiran",
+      "scientificName": "Rhynchocyclus brevirostris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08920-dynamic.png",
+      "sha256": "ef394d15610c617951f31045d6df5438dc4de80198967e7cbe25d1588c76532e",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        67,
+        281,
+        897,
+        1397
+      ],
+      "rightMarginFraction": 0.124,
+      "topMarginFraction": 0.1829,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08974",
+      "dutchName": "Brilbuulbuul",
+      "scientificName": "Rubigula erythropthalmos",
+      "role": "primary",
+      "file": "birdnet-v3-BN08974-primary.png",
+      "sha256": "d658dc0923b92e79c8d799cbfc4a99cfc769e900c6532795549384065d4fffb0",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        87,
+        227,
+        1105,
+        1027
+      ],
+      "rightMarginFraction": 0.1188,
+      "topMarginFraction": 0.181,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08974",
+      "dutchName": "Brilbuulbuul",
+      "scientificName": "Rubigula erythropthalmos",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08974-dynamic.png",
+      "sha256": "803389407086784f962ab436afb593a24ccd5ba8e3a18d40d04c4b53c6c9838a",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        74,
+        340,
+        922,
+        1360
+      ],
+      "rightMarginFraction": 0.0996,
+      "topMarginFraction": 0.2214,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09697",
+      "dutchName": "Brildiksnavelmees",
+      "scientificName": "Suthora conspicillata",
+      "role": "primary",
+      "file": "birdnet-v3-BN09697-primary.png",
+      "sha256": "cf5fab301c5471c26c8bc330b242d8c0832ffaf2c712e8c2b0d0b7dcc59afd4c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        85,
+        246,
+        1115,
+        1049
+      ],
+      "rightMarginFraction": 0.1108,
+      "topMarginFraction": 0.1962,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09697",
+      "dutchName": "Brildiksnavelmees",
+      "scientificName": "Suthora conspicillata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09697-dynamic.png",
+      "sha256": "f0b23e7c9421955d6fcca590098fa0ee2c3242a525468e9f957c2e98037ff03e",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        69,
+        230,
+        986,
+        1326
+      ],
+      "rightMarginFraction": 0.0921,
+      "topMarginFraction": 0.1588,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09374",
+      "dutchName": "Brileider",
+      "scientificName": "Somateria fischeri",
+      "role": "primary",
+      "file": "birdnet-v3-BN09374-primary.png",
+      "sha256": "904ed108721d0f93de105a0d95685ca37251c3739e35cb9d000aea370e84dd8f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        32,
+        201,
+        1195,
+        1124
+      ],
+      "rightMarginFraction": 0.047,
+      "topMarginFraction": 0.1603,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09374",
+      "dutchName": "Brileider",
+      "scientificName": "Somateria fischeri",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09374-dynamic.png",
+      "sha256": "56bef6c4458d79d547bb17affee067503e3919dcba2205b2337987e5082bcac9",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        44,
+        194,
+        1129,
+        1222
+      ],
+      "rightMarginFraction": 0.0584,
+      "topMarginFraction": 0.1479,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
