@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN09749",
+      "birdnetID": "BN09749",
+      "scientificName": "Symposiachrus trivirgatus",
+      "dutchName": "Brilmonarch",
+      "englishName": "Spectacled Monarch",
+      "family": "Monarchidae",
+      "familyEnglish": "Monarch Flycatchers, Paradise Flycatchers, and Shrikebills",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-FDE2DC2E",
+      "ebirdCode": "spemon1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10478,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/monarque.a.lunettes.pain.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03366",
+      "birdnetID": "BN03366",
+      "scientificName": "Ducula perspicillata",
+      "dutchName": "Brilmuskaatduif",
+      "englishName": "Spectacled Imperial Pigeon",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-1F49D2C5",
+      "ebirdCode": "wheimp2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3722,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/carpophage.a.lunettes.frpe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09251",
+      "birdnetID": "BN09251",
+      "scientificName": "Setophaga americana",
+      "dutchName": "Brilparulazanger",
+      "englishName": "Northern Parula",
+      "family": "Parulidae",
+      "familyEnglish": "New World Warblers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-41062654",
+      "ebirdCode": "norpar",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10009,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/michel.lamarche/images/id/paruline.a.collier.mila.13p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09327",
+      "birdnetID": "BN09327",
+      "scientificName": "Siptornis striaticollis",
+      "dutchName": "Brilstekelstaart",
+      "englishName": "Spectacled Prickletail",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8650D477",
+      "ebirdCode": "spepri1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10080,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/david.f.belmonte/images/id/pseudosittine.a.collier.dafb.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06786",
+      "birdnetID": "BN06786",
+      "scientificName": "Onychoprion anaethetus",
+      "dutchName": "Brilstern",
+      "englishName": "Bridled Tern",
+      "family": "Laridae",
+      "familyEnglish": "Skimmers, Noddies, Terns, and Gulls",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-E6518B9D",
+      "ebirdCode": "briter1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7453,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/sterne.bridee.lape.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08188",
+      "birdnetID": "BN08188",
+      "scientificName": "Procellaria conspicillata",
+      "dutchName": "Brilstormvogel",
+      "englishName": "Spectacled Petrel",
+      "family": "Procellariidae",
+      "familyEnglish": "Petrels, Shearwaters, and Diving Petrels",
+      "order": "Procellariiformes",
+      "avibaseID": "avibase-F2ED14C9",
+      "ebirdCode": "spepet1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/jean-luc.metzker/images/id/puffin.a.lunettes.jlme.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00099",
+      "birdnetID": "BN00099",
+      "scientificName": "Actinodura ramsayi",
+      "dutchName": "Brilstreepvleugel",
+      "englishName": "Spectacled Barwing",
+      "family": "Leiothrichidae",
+      "familyEnglish": "Laughingthrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-6D30E624",
+      "ebirdCode": "spebar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 127,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/charles.lefever/images/id/actinodure.de.ramsay.chle.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01006",
+      "birdnetID": "BN01006",
+      "scientificName": "Atlapetes leucopis",
+      "dutchName": "Brilstruikgors",
+      "englishName": "White-rimmed Brushfinch",
+      "family": "Passerellidae",
+      "familyEnglish": "New World Sparrows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-1DCF89A9",
+      "ebirdCode": "wrbfin1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1140,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/tohi.bride.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02029",
+      "birdnetID": "BN02029",
+      "scientificName": "Chlorospingus flavopectus",
+      "dutchName": "Briltangare",
+      "englishName": "Common Chlorospingus",
+      "family": "Passerellidae",
+      "familyEnglish": "New World Sparrows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-D083FB4D",
+      "ebirdCode": "cobtan1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2290,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/chlorospin.des.buissons.pava.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04774",
+      "birdnetID": "BN04774",
+      "scientificName": "Hymenops perspicillatus",
+      "dutchName": "Briltiran",
+      "englishName": "Spectacled Tyrant",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-D8733C22",
+      "ebirdCode": "spetyr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5266,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/ada.clignot.frpe.2p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN09749",
+      "Symposiachrus trivirgatus adult Spectacled Monarch. SLATE GRAY crown back folded wings modestly long tail with WHITE outer corners. BLACK face MASK chin, rich RUFOUS ORANGE throat and upper breast, WHITE belly and vent, pale blue gray bill black tip gray blue feet dark eye.",
+      "short rainforest edge twig two leaves",
+      "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/monarque.a.lunettes.pain.1p.jpg"
+    ],
+    [
+      "BN03366",
+      "Ducula perspicillata adult Spectacled Imperial Pigeon. Large pigeon iridescent GREEN back folded wings tail, GRAY underparts darker GRAY head and neck bold WHITE EYE RING, dark gray bill pink gray feet dark eye.",
+      "short lowland hill forest branch two leaves",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/carpophage.a.lunettes.frpe.1p.jpg"
+    ],
+    [
+      "BN09251",
+      "Setophaga americana adult MALE Northern Parula. Small short tail warbler BLUE GRAY above head folded wings tail MOSS GREEN patch on back WHITE wingbars WHITE broken EYE ARCS, YELLOW throat chest with narrow BLACK and RUFOUS breast band WHITE belly, sharply pointed bicolored bill dark upper YELLOW lower, gray pink legs.",
+      "short mature forest twig small hanging moss tuft two leaves",
+      "https://www.oiseaux.net/photos/michel.lamarche/images/id/paruline.a.collier.mila.13p.jpg"
+    ],
+    [
+      "BN09327",
+      "Siptornis striaticollis adult Spectacled Prickletail. Small BROWN Andean cloud forest bird RUFOUS chestnut crown gray brown face partial pale eye ring short WHITE stripe BEHIND eye, BROWN upperparts folded wings moderate stiff brown prickly tail, faint PALE streaks on gray brown throat breast buff brown belly, small dark straight bill NOT upturned gray brown feet.",
+      "short cloud forest mossy branch two leaves",
+      "https://www.oiseaux.net/photos/david.f.belmonte/images/id/pseudosittine.a.collier.dafb.1p.jpg"
+    ],
+    [
+      "BN06786",
+      "Onychoprion anaethetus adult breeding Bridled Tern. GRAY BROWN back folded long pointed wings BLACK cap and eye stripe WHITE forehead long slim WHITE eyebrow, WHITE throat underside, long deeply FORKED gray tail with extensive WHITE outer edges, slim BLACK pointed bill BLACK WEBBED feet.",
+      "short naturally ended floating driftwood piece with tiny kelp strand",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/sterne.bridee.lape.3p.jpg"
+    ],
+    [
+      "BN08188",
+      "Procellaria conspicillata adult Spectacled Petrel. Large stocky uniformly DARK BROWN BLACK petrel broad WHITE SPECTACLES around eyes and white facial stripes, large PALE YELLOW ivory hooked bill dark tip nostril tubes top, dark eyes dark gray WEBBED feet long dark folded wings dark short tail.",
+      "small Inaccessible Island grassy ground patch two grass tufts",
+      "https://www.oiseaux.net/photos/jean-luc.metzker/images/id/puffin.a.lunettes.jlme.1p.jpg"
+    ],
+    [
+      "BN00099",
+      "Actinodura ramsayi adult Spectacled Barwing. Warm BROWN crown with short upright crest plain buff brown face conspicuous WHITE eye ring, warm BROWN back, folded wings strongly BLACK WHITE fine barring across chestnut panels, long barred BROWN tail, PALE warm BUFF ORANGE chest belly, short dark bill gray pink feet dark eyes.",
+      "short montane scrub branch two leaves",
+      "https://www.oiseaux.net/photos/charles.lefever/images/id/actinodure.de.ramsay.chle.1p.jpg"
+    ],
+    [
+      "BN01006",
+      "Atlapetes leucopis adult White-rimmed Brushfinch. BLACK face neck throat upperparts wings and tail, CHESTNUT crown, bold WHITE spectacles eye ring and lores, OLIVE breast belly, dark conical bill gray feet dark eyes.",
+      "short Andean cloud forest low twig two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/tohi.bride.pava.1p.jpg"
+    ],
+    [
+      "BN02029",
+      "Chlorospingus flavopectus adult Common Chlorospingus. Dull GREEN OLIVE upperparts folded wings tail gray BROWN head, bold WHITE patch BEHIND eye, WHITE throat yellow olive chest and flanks WHITISH belly, short dark bill gray pink feet dark eye. Typical Central American nominate form.",
+      "short humid evergreen forest twig two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/chlorospin.des.buissons.pava.3p.jpg"
+    ],
+    [
+      "BN04774",
+      "Hymenops perspicillatus adult MALE Spectacled Tyrant. Glossy BLACK body head folded wings tail, conspicuous YELLOW bare EYERING YELLOW ivory bill, WHITE primary wing panel visible along folded wing, black long legs feet dark eye.",
+      "short wet pasture twig with two grass stems",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/ada.clignot.frpe.2p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN09749",
+      "dutchName": "Brilmonarch",
+      "scientificName": "Symposiachrus trivirgatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN09749-primary.png",
+      "sha256": "4855ace84b516674fb8098efdc8c6ae0f27eedb3e8b8c8bcf87e1d233100d7ab",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        105,
+        197,
+        1139,
+        1047
+      ],
+      "rightMarginFraction": 0.0917,
+      "topMarginFraction": 0.1571,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09749",
+      "dutchName": "Brilmonarch",
+      "scientificName": "Symposiachrus trivirgatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09749-dynamic.png",
+      "sha256": "219999d41b7de82d33bfd53dd6a9c9e9bb4557e8d5cde2f650ae26dd7a0fcc71",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        56,
+        226,
+        929,
+        1359
+      ],
+      "rightMarginFraction": 0.0928,
+      "topMarginFraction": 0.1471,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03366",
+      "dutchName": "Brilmuskaatduif",
+      "scientificName": "Ducula perspicillata",
+      "role": "primary",
+      "file": "birdnet-v3-BN03366-primary.png",
+      "sha256": "b77cb732a4689d7b3b17bb9afc825eaa9890f5aa0ba92b74f736d916f8db828f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        83,
+        176,
+        1128,
+        1104
+      ],
+      "rightMarginFraction": 0.1005,
+      "topMarginFraction": 0.1404,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03366",
+      "dutchName": "Brilmuskaatduif",
+      "scientificName": "Ducula perspicillata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03366-dynamic.png",
+      "sha256": "0dc72057a58a5abb55602f209ac1e5dce3f876683356ba4306112a4da51d1e77",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        60,
+        314,
+        952,
+        1460
+      ],
+      "rightMarginFraction": 0.0703,
+      "topMarginFraction": 0.2044,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09251",
+      "dutchName": "Brilparulazanger",
+      "scientificName": "Setophaga americana",
+      "role": "primary",
+      "file": "birdnet-v3-BN09251-primary.png",
+      "sha256": "4f0dcf100f9e0b6c8757368731bf08cea1491e5745b9dcc72002cb56c69ecfab",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        101,
+        259,
+        1140,
+        1092
+      ],
+      "rightMarginFraction": 0.0909,
+      "topMarginFraction": 0.2065,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09251",
+      "dutchName": "Brilparulazanger",
+      "scientificName": "Setophaga americana",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09251-dynamic.png",
+      "sha256": "b04e01b614fd3c592ca3da25ab4bfd4c405f24838a954267ed5a7c57a32541bb",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        69,
+        305,
+        954,
+        1271
+      ],
+      "rightMarginFraction": 0.1215,
+      "topMarginFraction": 0.2106,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09327",
+      "dutchName": "Brilstekelstaart",
+      "scientificName": "Siptornis striaticollis",
+      "role": "primary",
+      "file": "birdnet-v3-BN09327-primary.png",
+      "sha256": "16184b4b1233e42ace9ab82c7452b42e638561e0e7ae4a1bd02d21c444ab1cf2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        94,
+        182,
+        1174,
+        1073
+      ],
+      "rightMarginFraction": 0.0638,
+      "topMarginFraction": 0.1451,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09327",
+      "dutchName": "Brilstekelstaart",
+      "scientificName": "Siptornis striaticollis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09327-dynamic.png",
+      "sha256": "178c497fb2a05288e6e3deaa1c2ef8b3934efc3acad19a258a597428abf7c23e",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        79,
+        369,
+        929,
+        1377
+      ],
+      "rightMarginFraction": 0.0928,
+      "topMarginFraction": 0.2402,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06786",
+      "dutchName": "Brilstern",
+      "scientificName": "Onychoprion anaethetus",
+      "role": "primary",
+      "file": "birdnet-v3-BN06786-primary.png",
+      "sha256": "130763d0bf44540883369c3b5d3921715625f986fd9ca99326b9b0a655d29b1b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        38,
+        333,
+        1212,
+        973
+      ],
+      "rightMarginFraction": 0.0335,
+      "topMarginFraction": 0.2656,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06786",
+      "dutchName": "Brilstern",
+      "scientificName": "Onychoprion anaethetus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06786-dynamic.png",
+      "sha256": "542b204d038cc6467a230de59af54c1ddc6571a7eb620cf7fd529a06010ebcd0",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        19,
+        451,
+        1002,
+        1174
+      ],
+      "rightMarginFraction": 0.0215,
+      "topMarginFraction": 0.2936,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08188",
+      "dutchName": "Brilstormvogel",
+      "scientificName": "Procellaria conspicillata",
+      "role": "primary",
+      "file": "birdnet-v3-BN08188-primary.png",
+      "sha256": "d3c328e875695956acfabcb2acc0100e85b34cb3d4bb6e52d7858f7bcf1abc92",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        44,
+        171,
+        1188,
+        1139
+      ],
+      "rightMarginFraction": 0.0526,
+      "topMarginFraction": 0.1364,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08188",
+      "dutchName": "Brilstormvogel",
+      "scientificName": "Procellaria conspicillata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08188-dynamic.png",
+      "sha256": "da7f3adf6027a8faae0326da98b05ea786a4a051e670d935bd1167bbc01b3d65",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        81,
+        179,
+        1105,
+        1245
+      ],
+      "rightMarginFraction": 0.0784,
+      "topMarginFraction": 0.1364,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00099",
+      "dutchName": "Brilstreepvleugel",
+      "scientificName": "Actinodura ramsayi",
+      "role": "primary",
+      "file": "birdnet-v3-BN00099-primary.png",
+      "sha256": "a4373ebd671ccfb33d989223dee5a257bd9229974f2d88bc0a7eac227538f507",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        99,
+        236,
+        1162,
+        1096
+      ],
+      "rightMarginFraction": 0.0734,
+      "topMarginFraction": 0.1882,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00099",
+      "dutchName": "Brilstreepvleugel",
+      "scientificName": "Actinodura ramsayi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00099-dynamic.png",
+      "sha256": "fd6115eda8b7f11a1ef7a1726cf95308290b7a4d63eed07dedd2836c62e486fb",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        63,
+        300,
+        919,
+        1377
+      ],
+      "rightMarginFraction": 0.1025,
+      "topMarginFraction": 0.1953,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01006",
+      "dutchName": "Brilstruikgors",
+      "scientificName": "Atlapetes leucopis",
+      "role": "primary",
+      "file": "birdnet-v3-BN01006-primary.png",
+      "sha256": "e270ead1a7b10923cc9419a15ec76355e00085264f3aa046f64aa7c3ec09edb7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        61,
+        217,
+        1061,
+        1053
+      ],
+      "rightMarginFraction": 0.1539,
+      "topMarginFraction": 0.173,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01006",
+      "dutchName": "Brilstruikgors",
+      "scientificName": "Atlapetes leucopis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01006-dynamic.png",
+      "sha256": "243f4905d3e8deb2240b7b349a004797c72081efbf80bbccdf3643bf99ecc14f",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        60,
+        324,
+        912,
+        1404
+      ],
+      "rightMarginFraction": 0.1094,
+      "topMarginFraction": 0.2109,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02029",
+      "dutchName": "Briltangare",
+      "scientificName": "Chlorospingus flavopectus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02029-primary.png",
+      "sha256": "2d25db85323667d81339d0cc4358a56cd808901ae93b640570291e2505943402",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        103,
+        243,
+        1150,
+        1034
+      ],
+      "rightMarginFraction": 0.0829,
+      "topMarginFraction": 0.1938,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02029",
+      "dutchName": "Briltangare",
+      "scientificName": "Chlorospingus flavopectus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02029-dynamic.png",
+      "sha256": "6dcf87e6d4d8d7cbc7068d6279b948ca345b3df6ed84ade4a988bc29039ec9ee",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        57,
+        220,
+        1066,
+        1217
+      ],
+      "rightMarginFraction": 0.1109,
+      "topMarginFraction": 0.1677,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04774",
+      "dutchName": "Briltiran",
+      "scientificName": "Hymenops perspicillatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN04774-primary.png",
+      "sha256": "88aee592c8117f810b6fdeb04115ae052b711d5279d7831e61d0e9cd2b8d89d6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        85,
+        124,
+        1153,
+        1144
+      ],
+      "rightMarginFraction": 0.0805,
+      "topMarginFraction": 0.0989,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04774",
+      "dutchName": "Briltiran",
+      "scientificName": "Hymenops perspicillatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04774-dynamic.png",
+      "sha256": "4e7b794f863cb9ae50755b038bdb2a8cd1fefc9ffc2ca2397ff5d8bcc59093ad",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        109,
+        128,
+        976,
+        1280
+      ],
+      "rightMarginFraction": 0.1476,
+      "topMarginFraction": 0.0932,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
