@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN08563",
+      "birdnetID": "BN08563",
+      "scientificName": "Ptilorrhoa geislerorum",
+      "dutchName": "Bruinkopjuweelbabbelaar",
+      "englishName": "Brown-headed Jewel-babbler",
+      "family": "Cinclosomatidae",
+      "familyEnglish": "Jewel-babblers and Quail-thrushes",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-0993C4AE",
+      "ebirdCode": "blujeb2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9306,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Brown-headed_jewel-babbler"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00245",
+      "birdnetID": "BN00245",
+      "scientificName": "Ailuroedus geislerorum",
+      "dutchName": "Bruinkopkatvogel",
+      "englishName": "Tan-capped Catbird",
+      "family": "Ptilonorhynchidae",
+      "familyEnglish": "Bowerbirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-52BD916C",
+      "ebirdCode": "taccat1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 255,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/jardinier.des.geisler.lape.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06079",
+      "birdnetID": "BN06079",
+      "scientificName": "Molothrus ater",
+      "dutchName": "Bruinkopkoevogel",
+      "englishName": "Brown-headed Cowbird",
+      "family": "Icteridae",
+      "familyEnglish": "New World Blackbirds, Troupials, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-1E1AB415",
+      "ebirdCode": "bnhcow",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6674,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/michel.lamarche/images/id/vacher.a.tete.brune.mila.6p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07369",
+      "birdnetID": "BN07369",
+      "scientificName": "Phaeoptila sordida",
+      "dutchName": "Bruinkopkolibrie",
+      "englishName": "Dusky Hummingbird",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-F0258298",
+      "ebirdCode": "dushum1",
+      "aliases": [
+        "Cyanomyia sordida|Cynanthus sordidus"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8040,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/colibri.sombre.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02627",
+      "birdnetID": "BN02627",
+      "scientificName": "Corvus fuscicapillus",
+      "dutchName": "Bruinkopkraai",
+      "englishName": "Brown-headed Crow",
+      "family": "Corvidae",
+      "familyEnglish": "Crows, Jays, and Magpies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-EC8ED8A4",
+      "ebirdCode": "brhcro1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2906,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/corneille.a.tete.brune.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08810",
+      "birdnetID": "BN08810",
+      "scientificName": "Rhabdornis inornatus",
+      "dutchName": "Bruinkopkruiper",
+      "englishName": "Stripe-breasted Rhabdornis",
+      "family": "Sturnidae",
+      "familyEnglish": "Rhabdornises, Starlings, and Mynas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-1FE5D5C8",
+      "ebirdCode": "stbrha1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/rhabdornis.a.tete.brune.frpe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07957",
+      "birdnetID": "BN07957",
+      "scientificName": "Poecile cinctus",
+      "dutchName": "Bruinkopmees",
+      "englishName": "Grey-headed Chickadee",
+      "family": "Paridae",
+      "familyEnglish": "Tits, Chickadees, and Titmice",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-67504FA2",
+      "ebirdCode": "gyhchi",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8684,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/mesange.lapone.lape.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02058",
+      "birdnetID": "BN02058",
+      "scientificName": "Chroicocephalus brunnicephalus",
+      "dutchName": "Bruinkopmeeuw",
+      "englishName": "Brown-headed Gull",
+      "family": "Laridae",
+      "familyEnglish": "Skimmers, Noddies, Terns, and Gulls",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-C2868E7A",
+      "ebirdCode": "bnhgul1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2337,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/catherine.et.bernard.lanneluc/images/id/mouette.du.tibet.cala.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06340",
+      "birdnetID": "BN06340",
+      "scientificName": "Myrmelastes brunneiceps",
+      "dutchName": "Bruinkopmiervogel",
+      "englishName": "Brownish-headed Antbird",
+      "family": "Thamnophilidae",
+      "familyEnglish": "Antbirds, Antshrikes, Antwrens, and Antvireos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B4F54E3D",
+      "ebirdCode": "brhant1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6947,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/david.sannier.vireon/images/id/alapi.a.tete.brune.dav1.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06088",
+      "birdnetID": "BN06088",
+      "scientificName": "Momotus mexicanus",
+      "dutchName": "Bruinkopmotmot",
+      "englishName": "Mexican Motmot",
+      "family": "Momotidae",
+      "familyEnglish": "Motmots",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-AD702A72",
+      "ebirdCode": "rucmot1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6682,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/ricketdi/images/id/motmot.a.tete.rousse.fori.3p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN08563",
+      "adult MALE Brown-headed Jewel-babbler Ptilorrhoa geislerorum dimorphic jewel babbler. Medium long tailed ground bird BLUE body back folded wings belly and tail GRAY crown white throat upper chest thin BLACK line across chest broad BLACK eye band dark bill gray legs dark eye. Not brown female",
+      "small New Guinea forest floor litter patch one fern",
+      "https://en.wikipedia.org/wiki/Brown-headed_jewel-babbler"
+    ],
+    [
+      "BN00245",
+      "adult Tan-capped Catbird Ailuroedus geislerorum. Large stocky catbird light TAN BROWN crown WHITE CHEEK throat uneven BLACK blotched moustache and narrow broken collar pale BUFF chest belly large BLACK spots joining thick streaks olive GREEN back folded wings green brown tail thick pale HORN bill pink gray feet dark eye",
+      "short New Guinea forest branch two leaves",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/jardinier.des.geisler.lape.2p.jpg"
+    ],
+    [
+      "BN06079",
+      "adult MALE Brown-headed Cowbird Molothrus ater. Stocky icterid glossy BLACK body wings short tail contrasting CHOCOLATE BROWN head thick short conical BLACK bill dark eye black legs no white wing patches",
+      "small open pasture ground patch one grass tuft",
+      "https://www.oiseaux.net/photos/michel.lamarche/images/id/vacher.a.tete.brune.mila.6p.jpg"
+    ],
+    [
+      "BN07369",
+      "adult MALE Dusky Hummingbird Phaeoptila sordida. Medium drab hummingbird dull BRONZY GREEN above dingy pale GRAY throat breast belly dark folded wings dark bronze tail modest fan closed wings bill largely RED with dark TIP tiny black feet dark eye no iridescent bright throat",
+      "short arid scrub flowering twig flowers below bird",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/colibri.sombre.rajo.1p.jpg"
+    ],
+    [
+      "BN02627",
+      "adult MALE Brown-headed Crow Corvus fuscicapillus. Large stocky crow BLACK body folded wings long black tail BROWN head and chest huge thick DARK BLACK bill clear BLUE iris black pupil black legs no bare pink face no yellow bill",
+      "short thick lowland forest branch two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/corneille.a.tete.brune.rajo.1p.jpg"
+    ],
+    [
+      "BN08810",
+      "adult Stripe-breasted Rhabdornis Rhabdornis inornatus. Medium Philippine bird GRAY crown BLACK MASK white throat and belly brown upperparts dark brown folded wings tail pale BROWN sides strongly WHITE streaked medium SHORT thick pointed dark gray bill gray legs dark eye. Crown plain gray not white streaked",
+      "short dead forest branch two leaves",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/rhabdornis.a.tete.brune.frpe.1p.jpg"
+    ],
+    [
+      "BN07957",
+      "adult Grey-headed Chickadee Poecile cinctus. Large fluffy head dark COCOA BROWN cap white cheeks large BLACK chin bib RUSTY BUFF flanks white central underside gray brown back folded wings dark long gray tail fine pale wing edges short black bill black gray feet dark eye",
+      "short lichen covered boreal pine twig one needle sprig",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/mesange.lapone.lape.1p.jpg"
+    ],
+    [
+      "BN02058",
+      "adult breeding Brown-headed Gull Chroicocephalus brunnicephalus. Milk CHOCOLATE BROWN hood paler near bill conspicuous PALE YELLOW iris dark pupil white eye arcs RED bill dark tip RED legs WHITE body pale GRAY back folded wings BLACK primary tips with small white spots webbed feet. Not dark eyed black headed gull",
+      "small high altitude lake shore patch one sedge",
+      "https://www.oiseaux.net/photos/catherine.et.bernard.lanneluc/images/id/mouette.du.tibet.cala.2p.jpg"
+    ],
+    [
+      "BN06340",
+      "adult MALE Brownish-headed Antbird Myrmelastes brunneiceps. Dull gray BROWN head charcoal GRAY BROWN body wings tail dark folded wing coverts small WHITE SPOTS dark eye black slender bill slate gray legs gray belly. No bright rufous female underside",
+      "small Andean foothill forest litter patch one bamboo sprig",
+      "https://www.oiseaux.net/photos/david.sannier.vireon/images/id/alapi.a.tete.brune.dav1.1p.jpg"
+    ],
+    [
+      "BN06088",
+      "adult Mexican Motmot Momotus mexicanus. Beautiful motmot rich rusty CHESTNUT CAP black mask bright VIOLET BLUE highlights around mask GREEN back chest belly BLUE GREEN folded wings very long BLUE GREEN tail TWO central feathers narrow NAKED shafts ending neat symmetrical RACKET TIPS thick black slightly curved serrated bill red iris gray feet",
+      "short dry forest branch two leaves",
+      "https://www.oiseaux.net/photos/ricketdi/images/id/motmot.a.tete.rousse.fori.3p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN08563",
+      "dutchName": "Bruinkopjuweelbabbelaar",
+      "scientificName": "Ptilorrhoa geislerorum",
+      "role": "primary",
+      "file": "birdnet-v3-BN08563-primary.png",
+      "sha256": "c9f729564ab505c00c9bc31d32e4016afde96803d40a3ee3fe41e967b1a7d302",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        48,
+        194,
+        1180,
+        1097
+      ],
+      "rightMarginFraction": 0.059,
+      "topMarginFraction": 0.1547,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08563",
+      "dutchName": "Bruinkopjuweelbabbelaar",
+      "scientificName": "Ptilorrhoa geislerorum",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08563-dynamic.png",
+      "sha256": "396ddca67c9e13905effcb66b0fe4c8e6d21040fdfcb83a193d0ff86cf626df9",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        39,
+        283,
+        1036,
+        1182
+      ],
+      "rightMarginFraction": 0.1359,
+      "topMarginFraction": 0.2157,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00245",
+      "dutchName": "Bruinkopkatvogel",
+      "scientificName": "Ailuroedus geislerorum",
+      "role": "primary",
+      "file": "birdnet-v3-BN00245-primary.png",
+      "sha256": "18fbf4f6af38740dd63672558b55686c058918088f231f6e6ddba4e107c987c9",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        102,
+        198,
+        1130,
+        1100
+      ],
+      "rightMarginFraction": 0.0989,
+      "topMarginFraction": 0.1579,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00245",
+      "dutchName": "Bruinkopkatvogel",
+      "scientificName": "Ailuroedus geislerorum",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00245-dynamic.png",
+      "sha256": "280f689c3d39e8d17006da7173120bfecd90fb95d2c6be2e40ecc2621a6575d0",
+      "width": 1124,
+      "height": 1399,
+      "alphaBoundsAt8": [
+        83,
+        195,
+        1018,
+        1324
+      ],
+      "rightMarginFraction": 0.0943,
+      "topMarginFraction": 0.1394,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06079",
+      "dutchName": "Bruinkopkoevogel",
+      "scientificName": "Molothrus ater",
+      "role": "primary",
+      "file": "birdnet-v3-BN06079-primary.png",
+      "sha256": "58f1808f44924a0aec37c8c27d55d0bc3bd35d55738b46a374bf44c0bb4265ec",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        76,
+        155,
+        1116,
+        1099
+      ],
+      "rightMarginFraction": 0.11,
+      "topMarginFraction": 0.1236,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06079",
+      "dutchName": "Bruinkopkoevogel",
+      "scientificName": "Molothrus ater",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06079-dynamic.png",
+      "sha256": "50bfd0bcd1d0acbba4aaa636779b7b00ae9a53d97488a86e49cc445c86655e72",
+      "width": 1122,
+      "height": 1402,
+      "alphaBoundsAt8": [
+        82,
+        254,
+        1000,
+        1174
+      ],
+      "rightMarginFraction": 0.1087,
+      "topMarginFraction": 0.1812,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07369",
+      "dutchName": "Bruinkopkolibrie",
+      "scientificName": "Phaeoptila sordida",
+      "role": "primary",
+      "file": "birdnet-v3-BN07369-primary.png",
+      "sha256": "0b6cf0900292dc13b7745cb4fabcf7342f5e8cf85e8744d09535fae0ad29baac",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        85,
+        232,
+        1187,
+        1096
+      ],
+      "rightMarginFraction": 0.0534,
+      "topMarginFraction": 0.185,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07369",
+      "dutchName": "Bruinkopkolibrie",
+      "scientificName": "Phaeoptila sordida",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07369-dynamic.png",
+      "sha256": "1c5a8ee4123b0f85f635e4f7006e75e72db5772f546ac676bd574a24e6c19aa7",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        70,
+        311,
+        886,
+        1412
+      ],
+      "rightMarginFraction": 0.1348,
+      "topMarginFraction": 0.2025,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02627",
+      "dutchName": "Bruinkopkraai",
+      "scientificName": "Corvus fuscicapillus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02627-primary.png",
+      "sha256": "c97269e2cef87cc6b899f1abe576ba41a2d8e7c97fc313294a937165b91e4fe0",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        58,
+        220,
+        1162,
+        1088
+      ],
+      "rightMarginFraction": 0.0734,
+      "topMarginFraction": 0.1754,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02627",
+      "dutchName": "Bruinkopkraai",
+      "scientificName": "Corvus fuscicapillus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02627-dynamic.png",
+      "sha256": "e8ee4d1bf0eb7656f08ba33880dbbee7b00095c8699e7416b0f8808e4da8a215",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        48,
+        326,
+        978,
+        1352
+      ],
+      "rightMarginFraction": 0.0449,
+      "topMarginFraction": 0.2122,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08810",
+      "dutchName": "Bruinkopkruiper",
+      "scientificName": "Rhabdornis inornatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN08810-primary.png",
+      "sha256": "278e58e809a3df8dc01604e8c53b8137e4b36d8a52aec7684a4da14c8f7f647c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        114,
+        203,
+        1104,
+        1076
+      ],
+      "rightMarginFraction": 0.1196,
+      "topMarginFraction": 0.1619,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08810",
+      "dutchName": "Bruinkopkruiper",
+      "scientificName": "Rhabdornis inornatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08810-dynamic.png",
+      "sha256": "4273a8cb99ffd394f6367b1d4948e5ba4165d89c63eb4f0ba537da314207e256",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        47,
+        252,
+        921,
+        1414
+      ],
+      "rightMarginFraction": 0.1006,
+      "topMarginFraction": 0.1641,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07957",
+      "dutchName": "Bruinkopmees",
+      "scientificName": "Poecile cinctus",
+      "role": "primary",
+      "file": "birdnet-v3-BN07957-primary.png",
+      "sha256": "c517e383fae6a575296fd4479b7df1c969c1000129374e0996048c34c87b9dcc",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        65,
+        265,
+        1172,
+        1018
+      ],
+      "rightMarginFraction": 0.0654,
+      "topMarginFraction": 0.2113,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07957",
+      "dutchName": "Bruinkopmees",
+      "scientificName": "Poecile cinctus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07957-dynamic.png",
+      "sha256": "fc0ba03b1820319ffa9ad902d57be6b322edc52c7803fc4d6806dcaa3cde6dff",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        53,
+        308,
+        1010,
+        1241
+      ],
+      "rightMarginFraction": 0.07,
+      "topMarginFraction": 0.2127,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02058",
+      "dutchName": "Bruinkopmeeuw",
+      "scientificName": "Chroicocephalus brunnicephalus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02058-primary.png",
+      "sha256": "9c9658d4f6b0667787da83b4dccdbf3efa096fb46b8058b5497a51defdbf9067",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        46,
+        205,
+        1166,
+        1113
+      ],
+      "rightMarginFraction": 0.0702,
+      "topMarginFraction": 0.1635,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02058",
+      "dutchName": "Bruinkopmeeuw",
+      "scientificName": "Chroicocephalus brunnicephalus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02058-dynamic.png",
+      "sha256": "8df441891fe89e51c6997b24be7a2c48f31b4891b40b26aed16ca71ab811904a",
+      "width": 1065,
+      "height": 1477,
+      "alphaBoundsAt8": [
+        45,
+        277,
+        965,
+        1319
+      ],
+      "rightMarginFraction": 0.0939,
+      "topMarginFraction": 0.1875,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06340",
+      "dutchName": "Bruinkopmiervogel",
+      "scientificName": "Myrmelastes brunneiceps",
+      "role": "primary",
+      "file": "birdnet-v3-BN06340-primary.png",
+      "sha256": "947ce993a0d7b0ab3c77280a9c85c79fe2f651e5c77124a2665ae4b0d9b83325",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        81,
+        222,
+        1166,
+        1072
+      ],
+      "rightMarginFraction": 0.0702,
+      "topMarginFraction": 0.177,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06340",
+      "dutchName": "Bruinkopmiervogel",
+      "scientificName": "Myrmelastes brunneiceps",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06340-dynamic.png",
+      "sha256": "118914bd87984aeafb52f0019586518171bf0d8417b3245e97c7373477d8853c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        34,
+        239,
+        969,
+        1374
+      ],
+      "rightMarginFraction": 0.0537,
+      "topMarginFraction": 0.1556,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06088",
+      "dutchName": "Bruinkopmotmot",
+      "scientificName": "Momotus mexicanus",
+      "role": "primary",
+      "file": "birdnet-v3-BN06088-primary.png",
+      "sha256": "eb0f98ddc46649edc55cda9ce4cd22e2b878008874ea26d19229eba9c5e4d6ce",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        241,
+        66,
+        1055,
+        1212
+      ],
+      "rightMarginFraction": 0.1587,
+      "topMarginFraction": 0.0526,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06088",
+      "dutchName": "Bruinkopmotmot",
+      "scientificName": "Momotus mexicanus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06088-dynamic.png",
+      "sha256": "a90c43592bbac53d75289177c834f7ce87ff73812beb0c805305d30f3ba450aa",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        107,
+        199,
+        888,
+        1441
+      ],
+      "rightMarginFraction": 0.1328,
+      "topMarginFraction": 0.1296,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
