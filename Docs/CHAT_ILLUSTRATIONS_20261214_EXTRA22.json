@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN00778",
+      "birdnetID": "BN00778",
+      "scientificName": "Aramides wolfi",
+      "dutchName": "Bruine bosral",
+      "englishName": "Brown Wood Rail",
+      "family": "Rallidae",
+      "familyEnglish": "Rails, Gallinules, and Coots",
+      "order": "Gruiformes",
+      "avibaseID": "avibase-56FEE337",
+      "ebirdCode": "brwrai1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 885,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/stanlilley/images/id/rale.de.wolf.sta1.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09651",
+      "birdnetID": "BN09651",
+      "scientificName": "Strix leptogrammica",
+      "dutchName": "Bruine bosuil",
+      "englishName": "Brown Wood Owl",
+      "family": "Strigidae",
+      "familyEnglish": "Owls",
+      "order": "Strigiformes",
+      "avibaseID": "avibase-8253A007",
+      "ebirdCode": "brwowl1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10397,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/patrick.derennes/images/id/chouette.leptogramme.pade.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07605",
+      "birdnetID": "BN07605",
+      "scientificName": "Phylloscopus fuscatus",
+      "dutchName": "Bruine boszanger",
+      "englishName": "Dusky Warbler",
+      "family": "Phylloscopidae",
+      "familyEnglish": "Leaf Warblers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-96819591",
+      "ebirdCode": "duswar",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8303,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.jiguet/images/id/pouillot.brun.frji.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08921",
+      "birdnetID": "BN08921",
+      "scientificName": "Rhynchocyclus fulvipectus",
+      "dutchName": "Bruine breedbektiran",
+      "englishName": "Fulvous-breasted Flatbill",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B8F480C4",
+      "ebirdCode": "fubfla1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9654,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/esteban.poveda/images/id/tyranneau.a.poitrine.fauve.espo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08289",
+      "birdnetID": "BN08289",
+      "scientificName": "Pseudoseisura lophotes",
+      "dutchName": "Bruine cachalote",
+      "englishName": "Brown Cacholote",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-68D2CBF4",
+      "ebirdCode": "brncac1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9077,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/jean-michel.fenerole/images/id/cacholote.brun.jefe.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06881",
+      "birdnetID": "BN06881",
+      "scientificName": "Ortalis vetula",
+      "dutchName": "Bruine chachalaca",
+      "englishName": "Plain Chachalaca",
+      "family": "Cracidae",
+      "familyEnglish": "Guans, Curassows, and Chachalacas",
+      "order": "Galliformes",
+      "avibaseID": "avibase-F4F49CCB",
+      "ebirdCode": "placha",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7564,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/rene.lortie/images/id/ortalide.chacamel.relo.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07113",
+      "birdnetID": "BN07113",
+      "scientificName": "Paradoxornis unicolor",
+      "dutchName": "Bruine diksnavelmees",
+      "englishName": "Brown Parrotbill",
+      "family": "Paradoxornithidae",
+      "familyEnglish": "Parrotbills and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-83BC3338",
+      "ebirdCode": "bropar1",
+      "aliases": [
+        "Cholornis unicolor"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2309,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/paradoxornis.unicolore.frpe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00020",
+      "birdnetID": "BN00020",
+      "scientificName": "Acanthiza pusilla",
+      "dutchName": "Bruine doornsnavel",
+      "englishName": "Brown Thornbill",
+      "family": "Acanthizidae",
+      "familyEnglish": "Gerygones, Thornbills, Scrubwrens, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8F6C8E9E",
+      "ebirdCode": "brotho1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 19,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/acanthize.mignon.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05739",
+      "birdnetID": "BN05739",
+      "scientificName": "Melaenornis chocolatinus",
+      "dutchName": "Bruine drongovliegenvanger",
+      "englishName": "Abyssinian Slaty Flycatcher",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-373E54E6",
+      "ebirdCode": "abyslf1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3600,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/catherine.et.bernard.lanneluc/images/id/gobemouche.chocolat.cala.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02352",
+      "birdnetID": "BN02352",
+      "scientificName": "Clytospiza monteiri",
+      "dutchName": "Bruine druppelastrild",
+      "englishName": "Brown Twinspot",
+      "family": "Estrildidae",
+      "familyEnglish": "Munias, Parrotfinches, Waxbills, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-BD7558AD",
+      "ebirdCode": "brotwi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2618,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/francois.granja/images/id/senegali.brun.frgr.3p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN00778",
+      "Aramides wolfi Adult Brown Wood Rail. Large long-legged rail warm dark BROWN body wings neck, GRAY restricted to head, yellow green bill red iris vivid PINK RED long legs toes blackish vent short dark tail.",
+      "small swamp leaf litter patch one sedge",
+      "https://www.oiseaux.net/photos/stanlilley/images/id/rale.de.wolf.sta1.1p.jpg"
+    ],
+    [
+      "BN09651",
+      "Strix leptogrammica Adult Brown Wood Owl nominate Strix leptogrammica. Rounded head NO ear tufts, deep BLACK eyes sooty around eyes pale buff facial disks with dark border, brown upperparts finely barred wings cream buff underside densely fine horizontal brown bars, pale horn bill feathered legs.",
+      "short forest branch two leaves",
+      "https://www.oiseaux.net/photos/patrick.derennes/images/id/chouette.leptogramme.pade.1p.jpg"
+    ],
+    [
+      "BN07605",
+      "Phylloscopus fuscatus Adult Dusky Warbler. Small mud BROWN upperparts pale buff gray underside tan supercilium WHITE only before eye dark eyeline, fine small dark bill pale lower base brown legs dark iris short rounded wings medium tail.",
+      "short scrub twig two leaves",
+      "https://www.oiseaux.net/photos/frederic.jiguet/images/id/pouillot.brun.frji.2p.jpg"
+    ],
+    [
+      "BN08921",
+      "Rhynchocyclus fulvipectus Adult Fulvous-breasted Flatbill. Olive green upperparts olive crown gray eyering tawny BUFF chest YELLOW belly brown folded wings pale buff wingbars, broad flattened dark bill visibly wide at base dark legs iris.",
+      "short cloud forest twig two leaves",
+      "https://www.oiseaux.net/photos/esteban.poveda/images/id/tyranneau.a.poitrine.fauve.espo.1p.jpg"
+    ],
+    [
+      "BN08289",
+      "Pseudoseisura lophotes Adult Brown Cacholote. Large rusty BROWN ovenbird with long pointed upswept RUSTY crest piercing YELLOW eyes long rusty graduated tail, gray horn stout pointed bill gray feet buff rusty throat and belly darker brown wings.",
+      "small dry woodland litter patch one grass tuft",
+      "https://www.oiseaux.net/photos/jean-michel.fenerole/images/id/cacholote.brun.jefe.3p.jpg"
+    ],
+    [
+      "BN06881",
+      "Ortalis vetula Adult Plain Chachalaca. Long neck long tail chickenlike bird olive BROWN body back wings warm BUFF belly gray brown head dark eye, small bare RED throat patch under chin gray bill sturdy gray legs tail WHITE tipped outer feathers. No crest.",
+      "short broad woodland branch two leaves",
+      "https://www.oiseaux.net/photos/rene.lortie/images/id/ortalide.chacamel.relo.3p.jpg"
+    ],
+    [
+      "BN07113",
+      "Paradoxornis unicolor Adult Brown Parrotbill Paradoxornis unicolor. Plain dark chocolate BROWN body wings long tail paler gray brown breast cheeks fine pale facial streaks strong arched BLACK eyebrow light pale gray iris very stout short curved horn YELLOW parrotlike bill gray feet.",
+      "short bamboo twig two leaves ends inside frame",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/paradoxornis.unicolore.frpe.1p.jpg"
+    ],
+    [
+      "BN00020",
+      "Acanthiza pusilla Adult Brown Thornbill Acanthiza pusilla. Tiny bird brown upperparts gray brown belly WHITE throat with fine DARK streaks, reddish BROWN forehead dark RED iris thin pointed dark bill gray brown legs fine short tail. No white eyebrow.",
+      "short Australian shrub twig two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/acanthize.mignon.pava.1p.jpg"
+    ],
+    [
+      "BN05739",
+      "Melaenornis chocolatinus Adult Abyssinian Slaty Flycatcher Melaenornis chocolatinus. Plain dark GRAY BROWN upperparts paler gray underside distinctive nearly WHITE pale iris with black pupil black bill feet dark longish tail upright flycatcher stance.",
+      "short highland woodland twig two leaves",
+      "https://www.oiseaux.net/photos/catherine.et.bernard.lanneluc/images/id/gobemouche.chocolat.cala.2p.jpg"
+    ],
+    [
+      "BN02352",
+      "Clytospiza monteiri Adult MALE Brown Twinspot Clytospiza monteiri. GRAY hood crown face neck BROWN back folded wings RED rump and upper tail coverts dark brown tail RUFous breast belly covered crisp paired WHITE twin spots, narrow RED central throat stripe, stout gray bill dark feet dark red brown eye.",
+      "small savanna ground patch one grass tuft",
+      "https://www.oiseaux.net/photos/francois.granja/images/id/senegali.brun.frgr.3p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN00778",
+      "dutchName": "Bruine bosral",
+      "scientificName": "Aramides wolfi",
+      "role": "primary",
+      "file": "birdnet-v3-BN00778-primary.png",
+      "sha256": "ae7f92771d9f220fe53d595ff3a61277b7642ee027e26aa3185b2357a96988cd",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        119,
+        166,
+        1110,
+        1150
+      ],
+      "rightMarginFraction": 0.1148,
+      "topMarginFraction": 0.1324,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00778",
+      "dutchName": "Bruine bosral",
+      "scientificName": "Aramides wolfi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00778-dynamic.png",
+      "sha256": "2808162f80cadc99bed1080ce95263dd91617c5ee184d80afca9577b05198272",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        73,
+        178,
+        1036,
+        1280
+      ],
+      "rightMarginFraction": 0.0952,
+      "topMarginFraction": 0.1295,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09651",
+      "dutchName": "Bruine bosuil",
+      "scientificName": "Strix leptogrammica",
+      "role": "primary",
+      "file": "birdnet-v3-BN09651-primary.png",
+      "sha256": "bed4b9ac7e5f54df12e9ccd315aad2d472e5509a982ce0daffc81c9d01e97e52",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        259,
+        96,
+        966,
+        1175
+      ],
+      "rightMarginFraction": 0.2297,
+      "topMarginFraction": 0.0766,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09651",
+      "dutchName": "Bruine bosuil",
+      "scientificName": "Strix leptogrammica",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09651-dynamic.png",
+      "sha256": "49e51579f5da4be80572048edb75481ff2b8a67e4a9696f42790f0e840bbc9ad",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        139,
+        201,
+        908,
+        1396
+      ],
+      "rightMarginFraction": 0.1133,
+      "topMarginFraction": 0.1309,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07605",
+      "dutchName": "Bruine boszanger",
+      "scientificName": "Phylloscopus fuscatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN07605-primary.png",
+      "sha256": "13e9d5f84272aefc2da1669ed97c660b571971d92f438c3a153174d571e4d696",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        79,
+        288,
+        1143,
+        1046
+      ],
+      "rightMarginFraction": 0.0885,
+      "topMarginFraction": 0.2297,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07605",
+      "dutchName": "Bruine boszanger",
+      "scientificName": "Phylloscopus fuscatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07605-dynamic.png",
+      "sha256": "75a297d3b551bd2607f4274eb5bb67f1fbda4d6623ac6bdb8c7b872a5ae92b69",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        57,
+        336,
+        1017,
+        1293
+      ],
+      "rightMarginFraction": 0.0635,
+      "topMarginFraction": 0.232,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08921",
+      "dutchName": "Bruine breedbektiran",
+      "scientificName": "Rhynchocyclus fulvipectus",
+      "role": "primary",
+      "file": "birdnet-v3-BN08921-primary.png",
+      "sha256": "b531c51209db1c3d341802a3dd386d9f7f363db6e6006713fa129260643650cf",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        111,
+        178,
+        1134,
+        1088
+      ],
+      "rightMarginFraction": 0.0957,
+      "topMarginFraction": 0.1419,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08921",
+      "dutchName": "Bruine breedbektiran",
+      "scientificName": "Rhynchocyclus fulvipectus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08921-dynamic.png",
+      "sha256": "5a792302d45a0cca544742bcd6e92269b6f1dc4cdbe7eaae61c302269cb3b634",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        105,
+        258,
+        901,
+        1373
+      ],
+      "rightMarginFraction": 0.1201,
+      "topMarginFraction": 0.168,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08289",
+      "dutchName": "Bruine cachalote",
+      "scientificName": "Pseudoseisura lophotes",
+      "role": "primary",
+      "file": "birdnet-v3-BN08289-primary.png",
+      "sha256": "259ad0acf1265a4f3a8622f37099c743b2b3161df600053e56ae768f5acf67e1",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        64,
+        42,
+        1176,
+        1191
+      ],
+      "rightMarginFraction": 0.0622,
+      "topMarginFraction": 0.0335,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08289",
+      "dutchName": "Bruine cachalote",
+      "scientificName": "Pseudoseisura lophotes",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08289-dynamic.png",
+      "sha256": "22c7d830851af799dd7e442322c51b1d13b211f75687548eccd859112a66363d",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        54,
+        258,
+        994,
+        1298
+      ],
+      "rightMarginFraction": 0.0847,
+      "topMarginFraction": 0.1782,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06881",
+      "dutchName": "Bruine chachalaca",
+      "scientificName": "Ortalis vetula",
+      "role": "primary",
+      "file": "birdnet-v3-BN06881-primary.png",
+      "sha256": "38a844b571bead206477696dd67ddc74b74bc045efb706c1c1935ea7f049012e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        92,
+        170,
+        1112,
+        1124
+      ],
+      "rightMarginFraction": 0.1132,
+      "topMarginFraction": 0.1356,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06881",
+      "dutchName": "Bruine chachalaca",
+      "scientificName": "Ortalis vetula",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06881-dynamic.png",
+      "sha256": "5a94ac0624152976f91234dd17660991e59b42a8e6d81d251aff97e5816b3104",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        88,
+        140,
+        1015,
+        1275
+      ],
+      "rightMarginFraction": 0.1135,
+      "topMarginFraction": 0.1019,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07113",
+      "dutchName": "Bruine diksnavelmees",
+      "scientificName": "Paradoxornis unicolor",
+      "role": "primary",
+      "file": "birdnet-v3-BN07113-primary.png",
+      "sha256": "48d7c40f6bfd88526d5535ddbc58ecc4505c71a0107a21f542186d1041a8741d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        55,
+        212,
+        1138,
+        1053
+      ],
+      "rightMarginFraction": 0.0925,
+      "topMarginFraction": 0.1691,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07113",
+      "dutchName": "Bruine diksnavelmees",
+      "scientificName": "Paradoxornis unicolor",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07113-dynamic.png",
+      "sha256": "1c3a49987c8c40744ad2fe649555dbd5b253fae129b9ea873c7e8d3bc79cd43f",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        78,
+        279,
+        953,
+        1324
+      ],
+      "rightMarginFraction": 0.0693,
+      "topMarginFraction": 0.1816,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00020",
+      "dutchName": "Bruine doornsnavel",
+      "scientificName": "Acanthiza pusilla",
+      "role": "primary",
+      "file": "birdnet-v3-BN00020-primary.png",
+      "sha256": "08ebf9765a69859249475eb25b9f6faefcd88bf96bf994d38ee9057bc3754448",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        85,
+        234,
+        1128,
+        1074
+      ],
+      "rightMarginFraction": 0.1005,
+      "topMarginFraction": 0.1866,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00020",
+      "dutchName": "Bruine doornsnavel",
+      "scientificName": "Acanthiza pusilla",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00020-dynamic.png",
+      "sha256": "019a6a745319f6738105ac3848fb0ed249130fa92fbf288e7f27c404818544e9",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        82,
+        237,
+        972,
+        1266
+      ],
+      "rightMarginFraction": 0.105,
+      "topMarginFraction": 0.1637,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05739",
+      "dutchName": "Bruine drongovliegenvanger",
+      "scientificName": "Melaenornis chocolatinus",
+      "role": "primary",
+      "file": "birdnet-v3-BN05739-primary.png",
+      "sha256": "56ff18a4eed5b5be06d04b57307ae94e1c4d1a1cda3b300a14f532f207531514",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        84,
+        150,
+        1126,
+        1097
+      ],
+      "rightMarginFraction": 0.1021,
+      "topMarginFraction": 0.1196,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05739",
+      "dutchName": "Bruine drongovliegenvanger",
+      "scientificName": "Melaenornis chocolatinus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05739-dynamic.png",
+      "sha256": "2eb07f7cd90ef8bdd9ad0ea4335c051a7c00cea05a5d5f19c0a4e2bcdf8142be",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        141,
+        190,
+        959,
+        1238
+      ],
+      "rightMarginFraction": 0.1624,
+      "topMarginFraction": 0.1383,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02352",
+      "dutchName": "Bruine druppelastrild",
+      "scientificName": "Clytospiza monteiri",
+      "role": "primary",
+      "file": "birdnet-v3-BN02352-primary.png",
+      "sha256": "10ead32b468b7bcbd614173dde2b9664f71f06834699dcb4172688df48455a6c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        105,
+        204,
+        1111,
+        1075
+      ],
+      "rightMarginFraction": 0.114,
+      "topMarginFraction": 0.1627,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02352",
+      "dutchName": "Bruine druppelastrild",
+      "scientificName": "Clytospiza monteiri",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02352-dynamic.png",
+      "sha256": "f8c17e05c5886bff2c06658863dbea1b8ecbc5522d00909d0749a521e146c927",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        56,
+        360,
+        942,
+        1207
+      ],
+      "rightMarginFraction": 0.0801,
+      "topMarginFraction": 0.2344,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
