@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN09761",
+      "birdnetID": "BN09761",
+      "scientificName": "Synallaxis cherriei",
+      "dutchName": "Bruinkeelstekelstaart",
+      "englishName": "Chestnut-throated Spinetail",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-F7040F57",
+      "ebirdCode": "chtspi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10489,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/synallaxe.a.gorge.marron.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04568",
+      "birdnetID": "BN04568",
+      "scientificName": "Hemitriccus rufigularis",
+      "dutchName": "Bruinkeeltodietiran",
+      "englishName": "Buff-throated Tody-Tyrant",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-447039A9",
+      "ebirdCode": "btttyr2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5028,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Buff-throated_tody-tyrant"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08462",
+      "birdnetID": "BN08462",
+      "scientificName": "Pteroptochos castaneus",
+      "dutchName": "Bruinkeelturco",
+      "englishName": "Chestnut-throated Huet-huet",
+      "family": "Rhinocryptidae",
+      "familyEnglish": "Tapaculos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-A52EC941",
+      "ebirdCode": "cthhue1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9223,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/simon.pla.garcia/images/tourco.a.gorge.marron.sipl.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07927",
+      "birdnetID": "BN07927",
+      "scientificName": "Ploceus xanthopterus",
+      "dutchName": "Bruinkeelwever",
+      "englishName": "Southern Brown-throated Weaver",
+      "family": "Ploceidae",
+      "familyEnglish": "Weavers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-E72166BD",
+      "ebirdCode": "sbtwea1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8654,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/tisserin.a.gorge.brune.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10016",
+      "birdnetID": "BN10016",
+      "scientificName": "Tetraophasis obscurus",
+      "dutchName": "Bruinkeelwigstaarthoen",
+      "englishName": "Chestnut-throated Monal-Partridge",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-B04F04D6",
+      "ebirdCode": "verpar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10718,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/tetraophase.de.verreaux.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00649",
+      "birdnetID": "BN00649",
+      "scientificName": "Apalis alticola",
+      "dutchName": "Bruinkopapalis",
+      "englishName": "Brown-headed Apalis",
+      "family": "Cisticolidae",
+      "familyEnglish": "Cisticolas and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-D6C2BFD2",
+      "ebirdCode": "brhapa1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 765,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/apalis.a.tete.brune.pava.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05314",
+      "birdnetID": "BN05314",
+      "scientificName": "Leucosticte australis",
+      "dutchName": "Bruinkopbergvink",
+      "englishName": "Brown-capped Rosy Finch",
+      "family": "Fringillidae",
+      "familyEnglish": "Finches, Euphonias, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-0B90527D",
+      "ebirdCode": "bcrfin",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5879,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/hans.spiecker/images/id/roselin.a.tete.brune.hasp.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05922",
+      "birdnetID": "BN05922",
+      "scientificName": "Merops leschenaulti",
+      "dutchName": "Bruinkopbijeneter",
+      "englishName": "Chestnut-headed Bee-eater",
+      "family": "Meropidae",
+      "familyEnglish": "Bee-eaters",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-F8652F4F",
+      "ebirdCode": "chbeat1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6497,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/rajneesh.suvarna/images/id/guepier.de.leschenault.rasu.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08833",
+      "birdnetID": "BN08833",
+      "scientificName": "Rhinopomastus castaneiceps",
+      "dutchName": "Bruinkopboomhop",
+      "englishName": "Forest Wood Hoopoe",
+      "family": "Phoeniculidae",
+      "familyEnglish": "Wood Hoopoes and Scimitarbills",
+      "order": "Bucerotiformes",
+      "avibaseID": "avibase-8CC7216A",
+      "ebirdCode": "forwoo1",
+      "aliases": [
+        "Phoeniculus castaneiceps"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8179,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/irrisor.a.tete.brune.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09353",
+      "birdnetID": "BN09353",
+      "scientificName": "Sitta pusilla",
+      "dutchName": "Bruinkopboomklever",
+      "englishName": "Brown-headed Nuthatch",
+      "family": "Sittidae",
+      "familyEnglish": "Nuthatches",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-AD7F307B",
+      "ebirdCode": "bnhnut",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10108,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/hans.spiecker/images/id/sittelle.a.tete.brune.hasp.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN09761",
+      "adult Chestnut-throated Spinetail Synallaxis cherriei. Mostly rich CHESTNUT head throat back folded wings dark BROWN rump underparts and long SPIKY tail slender dark pointed bill gray feet dark eye. No black throat patch",
+      "short dense bamboo twig two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/synallaxe.a.gorge.marron.rajo.1p.jpg"
+    ],
+    [
+      "BN04568",
+      "adult Buff-throated Tody-Tyrant Hemitriccus rufigularis. Tiny flycatcher grayish BUFF crown nape cinnamon BUFF face indistinct buff white EYERING OLIVE GREEN back rump folded wings tail green yellow feather edges pale CINNAMON BUFF throat breast faint GRAY streaks whitish YELLOW tinted belly gray mottled flanks PALE creamy iris black upper bill whitish tip gray cream lower bill pale gray feet",
+      "short humid cloud forest twig two leaves",
+      "https://en.wikipedia.org/wiki/Buff-throated_tody-tyrant"
+    ],
+    [
+      "BN08462",
+      "adult Chestnut-throated Huet-huet Pteroptochos castaneus. Big ground dwelling tapaculo BLUE GRAY back crown folded wings, deep CHESTNUT throat and breast dark gray belly with rusty fine bars pale EYERING black sturdy short bill huge dark gray feet long dark brown tail slightly cocked dark eye",
+      "small temperate forest litter patch one bamboo sprig",
+      "https://www.oiseaux.net/photos/simon.pla.garcia/images/tourco.a.gorge.marron.sipl.1p.jpg"
+    ],
+    [
+      "BN07927",
+      "adult breeding MALE Southern Brown-throated Weaver Ploceus xanthopterus. Small slim weaver almost entire BRIGHT YELLOW plumage CHESTNUT BROWN bib throat face around dark eye olive brown narrow streaks folded wings back yellow crown underparts tail slender black conical bill pink gray feet",
+      "short wetland reed cluster with natural ends",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/tisserin.a.gorge.brune.pava.1p.jpg"
+    ],
+    [
+      "BN10016",
+      "adult Chestnut-throated Monal-Partridge Tetraophasis obscurus. Large grouse shaped terrestrial bird peaked gray BROWN crown bright RED bare eye skin dark iris rich CHESTNUT throat gray breast dense fine BLACK spots brown folded wings flanks WHITE crescent feather edges chestnut white vent short wedge dark tail gray bill pink gray feet no brilliant pheasant colors",
+      "small alpine rocky meadow patch one grass tuft",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/tetraophase.de.verreaux.rajo.1p.jpg"
+    ],
+    [
+      "BN00649",
+      "adult Brown-headed Apalis Apalis alticola. Small slim warbler GRAY upperparts long gray tail with WHITE TIP SPOTS dark BROWN crown face white throat pale gray breast WHITE belly thin pointed black bill pink gray feet dark eye short folded gray wings no yellow breast",
+      "short montane forest twig two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/apalis.a.tete.brune.pava.2p.jpg"
+    ],
+    [
+      "BN05314",
+      "adult MALE Brown-capped Rosy Finch Leucosticte australis. Robust finch MILK CHOCOLATE BROWN body indistinct gray BROWN CROWN bright PINK highlights belly rump wing coverts tail edging dark brown folded flight feathers yellow horn conical bill dark tip dark eye brown pink legs. No black cap no broad silver head",
+      "short alpine pine twig one needle sprig",
+      "https://www.oiseaux.net/photos/hans.spiecker/images/id/roselin.a.tete.brune.hasp.1p.jpg"
+    ],
+    [
+      "BN05922",
+      "adult Chestnut-headed Bee-eater Merops leschenaulti. Slim bee eater rich CHESTNUT crown nape back of neck face black eye stripe bright YELLOW throat thin BLACK gorget chestnut lower throat band GREEN breast belly back folded wings TURQUOISE rump green brown short tail WITHOUT elongated central streamers slender BLACK curved bill dark red iris gray brown feet",
+      "short exposed forest edge twig two leaves",
+      "https://www.oiseaux.net/photos/rajneesh.suvarna/images/id/guepier.de.leschenault.rasu.1p.jpg"
+    ],
+    [
+      "BN08833",
+      "adult western Forest Wood Hoopoe Rhinopomastus castaneiceps. Slender long tailed bird BROWN HOOD glossy dark GREEN BLACK body wings long graduated tail with WHITE spots outer feathers LONG SLENDER gently downcurved DARK bill DARK legs feet dark eye no yellow bill no crest",
+      "short humid forest branch two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/irrisor.a.tete.brune.pava.1p.jpg"
+    ],
+    [
+      "BN09353",
+      "adult Brown-headed Nuthatch Sitta pusilla. Tiny compact nuthatch BROWN CAP head slate BLUE GRAY back folded wings short tail creamy OFF WHITE throat underparts pale nape spot fine pointed dark bill gray legs dark eye no broad black face mask",
+      "short pine bark snag naturally ended within canvas",
+      "https://www.oiseaux.net/photos/hans.spiecker/images/id/sittelle.a.tete.brune.hasp.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN09761",
+      "dutchName": "Bruinkeelstekelstaart",
+      "scientificName": "Synallaxis cherriei",
+      "role": "primary",
+      "file": "birdnet-v3-BN09761-primary.png",
+      "sha256": "a10cc949f03f4ee46914c32998ab78500d25738b74c31674d2870a325ce6e223",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        42,
+        238,
+        1146,
+        1039
+      ],
+      "rightMarginFraction": 0.0861,
+      "topMarginFraction": 0.1898,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09761",
+      "dutchName": "Bruinkeelstekelstaart",
+      "scientificName": "Synallaxis cherriei",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09761-dynamic.png",
+      "sha256": "95bc049fc1f9c8d81fe8a63257f2cc5dfb5aba76c478df189d7e54fbb1a6e394",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        63,
+        305,
+        932,
+        1343
+      ],
+      "rightMarginFraction": 0.0898,
+      "topMarginFraction": 0.1986,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04568",
+      "dutchName": "Bruinkeeltodietiran",
+      "scientificName": "Hemitriccus rufigularis",
+      "role": "primary",
+      "file": "birdnet-v3-BN04568-primary.png",
+      "sha256": "d48c78e05111b0f30d97fb4e8ada092167c1825a786fdffe9d468d9bbd3ce964",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        94,
+        160,
+        1079,
+        1073
+      ],
+      "rightMarginFraction": 0.1396,
+      "topMarginFraction": 0.1276,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04568",
+      "dutchName": "Bruinkeeltodietiran",
+      "scientificName": "Hemitriccus rufigularis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04568-dynamic.png",
+      "sha256": "147beeba894faffb2b45278b057b4dc6cfe0c4b5a2d9e0e7829accc0ebf41492",
+      "width": 1122,
+      "height": 1402,
+      "alphaBoundsAt8": [
+        110,
+        239,
+        1002,
+        1247
+      ],
+      "rightMarginFraction": 0.107,
+      "topMarginFraction": 0.1705,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08462",
+      "dutchName": "Bruinkeelturco",
+      "scientificName": "Pteroptochos castaneus",
+      "role": "primary",
+      "file": "birdnet-v3-BN08462-primary.png",
+      "sha256": "7628e2d3d84a58e2a65ecd55d4265241c502bb19641b811ea299d10fcdaa7c52",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        45,
+        215,
+        1197,
+        1156
+      ],
+      "rightMarginFraction": 0.0455,
+      "topMarginFraction": 0.1715,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08462",
+      "dutchName": "Bruinkeelturco",
+      "scientificName": "Pteroptochos castaneus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08462-dynamic.png",
+      "sha256": "d5ecd96f28e3c0053023a6e00f01c74bb8b72e7246978f1841498934be5bd426",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        21,
+        240,
+        970,
+        1338
+      ],
+      "rightMarginFraction": 0.0527,
+      "topMarginFraction": 0.1562,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07927",
+      "dutchName": "Bruinkeelwever",
+      "scientificName": "Ploceus xanthopterus",
+      "role": "primary",
+      "file": "birdnet-v3-BN07927-primary.png",
+      "sha256": "d28cc195fa95c524ea86120ec2d28e6fda4e6e4c9ef178d58c9ddb2847bece09",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        110,
+        151,
+        1088,
+        1126
+      ],
+      "rightMarginFraction": 0.1324,
+      "topMarginFraction": 0.1204,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07927",
+      "dutchName": "Bruinkeelwever",
+      "scientificName": "Ploceus xanthopterus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07927-dynamic.png",
+      "sha256": "d5cd99b92c1723001a8537bf393533c7c33a8c0c17bf392f47dbafe3abe7114c",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        40,
+        101,
+        989,
+        1394
+      ],
+      "rightMarginFraction": 0.0893,
+      "topMarginFraction": 0.0698,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10016",
+      "dutchName": "Bruinkeelwigstaarthoen",
+      "scientificName": "Tetraophasis obscurus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10016-primary.png",
+      "sha256": "7d1f97700f0c93c7aa5b7200ea0be32c88b53a9e21e7d92e61c91b8bbc57cd5b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        98,
+        120,
+        1096,
+        1143
+      ],
+      "rightMarginFraction": 0.126,
+      "topMarginFraction": 0.0957,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10016",
+      "dutchName": "Bruinkeelwigstaarthoen",
+      "scientificName": "Tetraophasis obscurus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10016-dynamic.png",
+      "sha256": "69592c8a3382d0cffbb66d9e3c413636cd1957bfea4b58a37eb9626ad314f4ab",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        30,
+        184,
+        1016,
+        1324
+      ],
+      "rightMarginFraction": 0.0645,
+      "topMarginFraction": 0.1271,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00649",
+      "dutchName": "Bruinkopapalis",
+      "scientificName": "Apalis alticola",
+      "role": "primary",
+      "file": "birdnet-v3-BN00649-primary.png",
+      "sha256": "56d9db289319a45b98252878546139281973aeea907526f8b9e36e67874b48f7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        79,
+        286,
+        1160,
+        1003
+      ],
+      "rightMarginFraction": 0.075,
+      "topMarginFraction": 0.2281,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00649",
+      "dutchName": "Bruinkopapalis",
+      "scientificName": "Apalis alticola",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00649-dynamic.png",
+      "sha256": "07a6e9fcb9f525eaeee9a15abaf35990d504be8563b5505bd437288d951fd691",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        72,
+        377,
+        962,
+        1265
+      ],
+      "rightMarginFraction": 0.0605,
+      "topMarginFraction": 0.2454,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05314",
+      "dutchName": "Bruinkopbergvink",
+      "scientificName": "Leucosticte australis",
+      "role": "primary",
+      "file": "birdnet-v3-BN05314-primary.png",
+      "sha256": "abb33e91f6276b4d7c9131e820a3e4475437867b404378bd8ea064e5ee5d37eb",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        76,
+        219,
+        1151,
+        1113
+      ],
+      "rightMarginFraction": 0.0821,
+      "topMarginFraction": 0.1746,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05314",
+      "dutchName": "Bruinkopbergvink",
+      "scientificName": "Leucosticte australis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05314-dynamic.png",
+      "sha256": "8b3e0f24b3f533d8e339b921f0122124a29843790f711bdc75da0c0a9dc8f74a",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        48,
+        316,
+        947,
+        1288
+      ],
+      "rightMarginFraction": 0.0752,
+      "topMarginFraction": 0.2057,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05922",
+      "dutchName": "Bruinkopbijeneter",
+      "scientificName": "Merops leschenaulti",
+      "role": "primary",
+      "file": "birdnet-v3-BN05922-primary.png",
+      "sha256": "42f4636166e5fcf407528cd7a7426845b81dc8457971fde5cfe7045474a82d68",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        118,
+        191,
+        1162,
+        1065
+      ],
+      "rightMarginFraction": 0.0734,
+      "topMarginFraction": 0.1523,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05922",
+      "dutchName": "Bruinkopbijeneter",
+      "scientificName": "Merops leschenaulti",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05922-dynamic.png",
+      "sha256": "95c9300f08573926a311a246b6ad96a21a78a6d6f12f8e90965c62f171ad9064",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        85,
+        228,
+        925,
+        1389
+      ],
+      "rightMarginFraction": 0.0967,
+      "topMarginFraction": 0.1484,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08833",
+      "dutchName": "Bruinkopboomhop",
+      "scientificName": "Rhinopomastus castaneiceps",
+      "role": "primary",
+      "file": "birdnet-v3-BN08833-primary.png",
+      "sha256": "a58e11650c50acd7d0603f400732ef5f2231d8c0c188a8c6710fb6af6f5b788e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        100,
+        206,
+        1166,
+        1117
+      ],
+      "rightMarginFraction": 0.0702,
+      "topMarginFraction": 0.1643,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08833",
+      "dutchName": "Bruinkopboomhop",
+      "scientificName": "Rhinopomastus castaneiceps",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08833-dynamic.png",
+      "sha256": "62990b9842d87b3e3564e787c480d4f91a2176a1e28fbe3bbc68c6e71779302a",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        89,
+        236,
+        915,
+        1447
+      ],
+      "rightMarginFraction": 0.1064,
+      "topMarginFraction": 0.1536,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09353",
+      "dutchName": "Bruinkopboomklever",
+      "scientificName": "Sitta pusilla",
+      "role": "primary",
+      "file": "birdnet-v3-BN09353-primary.png",
+      "sha256": "5b53f5b1062467412095d0ef8fecc3cae5469114e353d7f26ba7aa318533796a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        90,
+        272,
+        1141,
+        1073
+      ],
+      "rightMarginFraction": 0.0901,
+      "topMarginFraction": 0.2169,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09353",
+      "dutchName": "Bruinkopboomklever",
+      "scientificName": "Sitta pusilla",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09353-dynamic.png",
+      "sha256": "da06f507b482778e90ecd7c95a016e0f4973ef5546c06cf607b2f8b5c125d865",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        42,
+        331,
+        915,
+        1434
+      ],
+      "rightMarginFraction": 0.1064,
+      "topMarginFraction": 0.2155,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
