@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN05221",
+      "birdnetID": "BN05221",
+      "scientificName": "Lepidocolaptes fuscicapillus",
+      "dutchName": "Bruinkopmuisspecht",
+      "englishName": "Dusky-capped Woodcreeper",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-43AC1D66",
+      "ebirdCode": "ducwoo1",
+      "aliases": [
+        "Lepidocolaptes layardi"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5753,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/moning/images/id/grimpar.a.calotte.sombre.moni.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06560",
+      "birdnetID": "BN06560",
+      "scientificName": "Nicator gularis",
+      "dutchName": "Bruinkopnicator",
+      "englishName": "Eastern Nicator",
+      "family": "Nicatoridae",
+      "familyEnglish": "Nicators",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-7066D2F1",
+      "ebirdCode": "easnic1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7168,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/pascal.bernardin/images/id/nicator.a.tete.brune.pber.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05255",
+      "birdnetID": "BN05255",
+      "scientificName": "Leptopogon amaurocephalus",
+      "dutchName": "Bruinkopoortiran",
+      "englishName": "Sepia-capped Flycatcher",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-61EA91A8",
+      "ebirdCode": "secfly1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5829,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/pipromorphe.a.tete.brune.rajo.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08019",
+      "birdnetID": "BN08019",
+      "scientificName": "Poicephalus cryptoxanthus",
+      "dutchName": "Bruinkoppapegaai",
+      "englishName": "Brown-headed Parrot",
+      "family": "Psittacidae",
+      "familyEnglish": "African and New World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-4A039821",
+      "ebirdCode": "brhpar2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8764,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/perroquet.a.tete.brune.frpe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10131",
+      "birdnetID": "BN10131",
+      "scientificName": "Thripophaga fusciceps",
+      "dutchName": "Bruinkopstekelkruin",
+      "englishName": "Plain Softtail",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-34D1AE11",
+      "ebirdCode": "plasof1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10841,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/yannick.francois/images/id/synallaxe.terne.yafr.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00177",
+      "birdnetID": "BN00177",
+      "scientificName": "Aethomyias perspicillatus",
+      "dutchName": "Bruinkopstruiksluiper",
+      "englishName": "Buff-faced Scrubwren",
+      "family": "Acanthizidae",
+      "familyEnglish": "Gerygones, Thornbills, Scrubwrens, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-89E5A8A0",
+      "ebirdCode": "bufscr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 190,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/sericorne.farde.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06243",
+      "birdnetID": "BN06243",
+      "scientificName": "Myiarchus tyrannulus",
+      "dutchName": "Bruinkoptiran",
+      "englishName": "Brown-crested Flycatcher",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-FC9E06A0",
+      "ebirdCode": "bncfly",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6832,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/michel.giraud-audine/images/id/tyran.de.wied.miga.6p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04758",
+      "birdnetID": "BN04758",
+      "scientificName": "Hylophilus brunneiceps",
+      "dutchName": "Bruinkopvireo",
+      "englishName": "Brown-headed Greenlet",
+      "family": "Vireonidae",
+      "familyEnglish": "Shrike-babblers, Erpornis, and Vireos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-04FCFB94",
+      "ebirdCode": "brhgre1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5243,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/vireon.brunatre.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07891",
+      "birdnetID": "BN07891",
+      "scientificName": "Ploceus insignis",
+      "dutchName": "Bruinkopwever",
+      "englishName": "Brown-capped Weaver",
+      "family": "Ploceidae",
+      "familyEnglish": "Weavers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C649EA57",
+      "ebirdCode": "brcwea1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8626,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/tisserin.a.cape.brune.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00317",
+      "birdnetID": "BN00317",
+      "scientificName": "Alopochelidon fucata",
+      "dutchName": "Bruinkopzwaluw",
+      "englishName": "Tawny-headed Swallow",
+      "family": "Hirundinidae",
+      "familyEnglish": "Swallows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-355CAC4F",
+      "ebirdCode": "tahswa2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 351,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/samuel.marlin/images/id/hirondelle.fardee.sama.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN05221",
+      "adult Dusky-capped Woodcreeper Lepidocolaptes fuscicapillus. Slender long tailed woodcreeper dusky brown crown heavily narrow pale streaked head neck and underparts chestnut RUFous unmarked back folded wings and stiff tail long slender pale ivory bill slightly decurved gray feet dark eye",
+      "short upright Amazonian trunk segment entirely inside canvas",
+      "https://www.oiseaux.net/photos/moning/images/id/grimpar.a.calotte.sombre.moni.1p.jpg"
+    ],
+    [
+      "BN06560",
+      "adult Eastern Nicator Nicator gularis. Stout songbird olive GREEN back folded wings and tail bold pale YELLOW cream spots on wing coverts brownish olive crown yellow buff face pale GRAY throat breast white belly yellow flanks undertail and tail corners thick dark hooked bill gray legs",
+      "short woodland twig two leaves",
+      "https://www.oiseaux.net/photos/pascal.bernardin/images/id/nicator.a.tete.brune.pber.1p.jpg"
+    ],
+    [
+      "BN05255",
+      "adult Sepia-capped Flycatcher Leptopogon amaurocephalus. Small upright flycatcher dark SEPIA brown crown gray face with conspicuous dark EAR PATCH olive green back buff wing bars and edges pale gray buff chest cream yellowish belly slender dark bill pale base gray legs dark iris",
+      "short humid forest twig two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/pipromorphe.a.tete.brune.rajo.2p.jpg"
+    ],
+    [
+      "BN08019",
+      "adult Brown-headed Parrot Poicephalus cryptoxanthus. Compact parrot GRAY BROWN head upper neck green back folded wings belly and SHORT green tail PALE cream yellow iris bicolored bill DARK upper mandible PALE horn lower mandible gray zygodactyl feet. Yellow UNDERwing is concealed because BOTH wings folded; NO yellow shoulder no red forehead",
+      "short broadleaf woodland branch two leaves",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/perroquet.a.tete.brune.frpe.1p.jpg"
+    ],
+    [
+      "BN10131",
+      "adult Plain Softtail Thripophaga fusciceps. Slender medium furnariid plain tan BROWN head back pale buff brown throat breast belly REDDISH chestnut folded wings and long narrow ragged soft tail thickish gray bill gray feet reddish brown eye no bold eyebrow no dark throat patch",
+      "short flooded forest branch one vine leaf",
+      "https://www.oiseaux.net/photos/yannick.francois/images/id/synallaxe.terne.yafr.1p.jpg"
+    ],
+    [
+      "BN00177",
+      "adult Buff-faced Scrubwren Aethomyias perspicillatus. Tiny bird dark brown back folded wings and tail GRAY crown nape widening to half collar contrasting distinct BUFF FACE DISK surrounding dark eye pale brown underparts fine black pointed bill gray feet short rounded wings",
+      "short mossy montane twig two small leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/sericorne.farde.pava.1p.jpg"
+    ],
+    [
+      "BN06243",
+      "adult Brown-crested Flycatcher Myiarchus tyrannulus. Large flycatcher with strongly raised BROWN crest gray face throat breast pale YELLOW belly olive brown upperparts two buff white wing bars RUFous edges to folded flight feathers and tail large thick BLACK hooked bill black legs dark eye",
+      "short dry woodland twig two leaves",
+      "https://www.oiseaux.net/photos/michel.giraud-audine/images/id/tyran.de.wied.miga.6p.jpg"
+    ],
+    [
+      "BN04758",
+      "adult Brown-headed Greenlet Hylophilus brunneiceps. Small songbird BROWN cap gray face gray WHITE throat belly olive GREEN back folded wings and tail faint pale wing edges slim pointed pale horn bill dark tip gray pink legs dark eye no bold spectacle no wing bars",
+      "short white sand forest twig two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/vireon.brunatre.rajo.1p.jpg"
+    ],
+    [
+      "BN07891",
+      "adult MALE Brown-capped Weaver Ploceus insignis. Rich CHESTNUT BROWN CAP contrasting BLACK face cheek throat BLACK folded wings and tail bright YELLOW nape collar back patch breast belly black stout conical bill pale cream iris dark legs no all black female cap",
+      "short mossy montane branch two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/tisserin.a.cape.brune.rajo.1p.jpg"
+    ],
+    [
+      "BN00317",
+      "adult Tawny-headed Swallow Alopochelidon fucata. Small compact swallow tawny CINNAMON head and upper breast dark brown back folded long pointed wings and short shallow forked tail WHITE belly buff undertail dark eye short wide based black bill tiny gray legs no blue gloss",
+      "short grassland twig one grass seedhead",
+      "https://www.oiseaux.net/photos/samuel.marlin/images/id/hirondelle.fardee.sama.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN05221",
+      "dutchName": "Bruinkopmuisspecht",
+      "scientificName": "Lepidocolaptes fuscicapillus",
+      "role": "primary",
+      "file": "birdnet-v3-BN05221-primary.png",
+      "sha256": "9fe5a2bc94fd262a0c8ddb987c83bb95e3b1cc1bb3bbeb55bc86ba20c07ed949",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        131,
+        173,
+        1155,
+        1144
+      ],
+      "rightMarginFraction": 0.0789,
+      "topMarginFraction": 0.138,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05221",
+      "dutchName": "Bruinkopmuisspecht",
+      "scientificName": "Lepidocolaptes fuscicapillus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05221-dynamic.png",
+      "sha256": "0ed54c9a56ee6bd2fa740b8fe794722282eccf5d73972ca7dabc2f79b32fcd68",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        135,
+        131,
+        813,
+        1428
+      ],
+      "rightMarginFraction": 0.2061,
+      "topMarginFraction": 0.0853,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06560",
+      "dutchName": "Bruinkopnicator",
+      "scientificName": "Nicator gularis",
+      "role": "primary",
+      "file": "birdnet-v3-BN06560-primary.png",
+      "sha256": "357cd2f2bf161d8b944e86fc1b291c312313da60b073a9d1ac6d3360a8d7489d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        72,
+        156,
+        1135,
+        1098
+      ],
+      "rightMarginFraction": 0.0949,
+      "topMarginFraction": 0.1244,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06560",
+      "dutchName": "Bruinkopnicator",
+      "scientificName": "Nicator gularis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06560-dynamic.png",
+      "sha256": "e9036784903ea53e94efd3e9d97fbb6e5c4834de01be44af234002c682ec140b",
+      "width": 1168,
+      "height": 1346,
+      "alphaBoundsAt8": [
+        133,
+        202,
+        1020,
+        1285
+      ],
+      "rightMarginFraction": 0.1267,
+      "topMarginFraction": 0.1501,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05255",
+      "dutchName": "Bruinkopoortiran",
+      "scientificName": "Leptopogon amaurocephalus",
+      "role": "primary",
+      "file": "birdnet-v3-BN05255-primary.png",
+      "sha256": "7750d3b546de3246c7295d2288a126b2f29ab519ee272140e2e9d43102bd129d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        127,
+        129,
+        1055,
+        1116
+      ],
+      "rightMarginFraction": 0.1587,
+      "topMarginFraction": 0.1029,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05255",
+      "dutchName": "Bruinkopoortiran",
+      "scientificName": "Leptopogon amaurocephalus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05255-dynamic.png",
+      "sha256": "d11cf5c8a9fde7d1747895210ad893df18c2393cb71ac68ff8ea10a6489d2a89",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        103,
+        320,
+        953,
+        1350
+      ],
+      "rightMarginFraction": 0.0693,
+      "topMarginFraction": 0.2083,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08019",
+      "dutchName": "Bruinkoppapegaai",
+      "scientificName": "Poicephalus cryptoxanthus",
+      "role": "primary",
+      "file": "birdnet-v3-BN08019-primary.png",
+      "sha256": "44c8682a1e5c919ef90c3759745ce1d7d260835ab0deefc5690f80b562fbbe03",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        150,
+        164,
+        1129,
+        1096
+      ],
+      "rightMarginFraction": 0.0997,
+      "topMarginFraction": 0.1308,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08019",
+      "dutchName": "Bruinkoppapegaai",
+      "scientificName": "Poicephalus cryptoxanthus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08019-dynamic.png",
+      "sha256": "71ec453119e50a5ffd93a2f2e303c972b35ca6cfdc463931179ce936c75b2e25",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        65,
+        292,
+        973,
+        1364
+      ],
+      "rightMarginFraction": 0.0498,
+      "topMarginFraction": 0.1901,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10131",
+      "dutchName": "Bruinkopstekelkruin",
+      "scientificName": "Thripophaga fusciceps",
+      "role": "primary",
+      "file": "birdnet-v3-BN10131-primary.png",
+      "sha256": "f62f26b2005971ae6333293c0fa5ab139dd65c865bb7d59a9c369f380b92a62c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        97,
+        186,
+        1138,
+        1098
+      ],
+      "rightMarginFraction": 0.0925,
+      "topMarginFraction": 0.1483,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10131",
+      "dutchName": "Bruinkopstekelkruin",
+      "scientificName": "Thripophaga fusciceps",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10131-dynamic.png",
+      "sha256": "0f77901a849dd3bf58371c5ca443525c6e9547d0e6dd1b58f8300c5445a47b1c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        81,
+        260,
+        937,
+        1438
+      ],
+      "rightMarginFraction": 0.085,
+      "topMarginFraction": 0.1693,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00177",
+      "dutchName": "Bruinkopstruiksluiper",
+      "scientificName": "Aethomyias perspicillatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN00177-primary.png",
+      "sha256": "32e64ad6e73c54f325f42e05b8bdfe8d7517cd85743e2bf1eec0a749d1fabb0b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        64,
+        255,
+        1125,
+        1074
+      ],
+      "rightMarginFraction": 0.1029,
+      "topMarginFraction": 0.2033,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00177",
+      "dutchName": "Bruinkopstruiksluiper",
+      "scientificName": "Aethomyias perspicillatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00177-dynamic.png",
+      "sha256": "317d29aa3c99dc349adfa8e1674a79e70fe26ef0334946dbda92935db4b32f95",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        85,
+        372,
+        955,
+        1330
+      ],
+      "rightMarginFraction": 0.0674,
+      "topMarginFraction": 0.2422,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06243",
+      "dutchName": "Bruinkoptiran",
+      "scientificName": "Myiarchus tyrannulus",
+      "role": "primary",
+      "file": "birdnet-v3-BN06243-primary.png",
+      "sha256": "4c38dcf35053a49c05c680288d2f11b32f05f6f845cf79d5d8670b4724c7a91c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        89,
+        118,
+        1159,
+        1145
+      ],
+      "rightMarginFraction": 0.0758,
+      "topMarginFraction": 0.0941,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06243",
+      "dutchName": "Bruinkoptiran",
+      "scientificName": "Myiarchus tyrannulus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06243-dynamic.png",
+      "sha256": "b364dd0f6720c3405b13c25eeb3923b2f93dac687684e11c17e0d16910e6d099",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        114,
+        107,
+        986,
+        1266
+      ],
+      "rightMarginFraction": 0.1389,
+      "topMarginFraction": 0.0779,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04758",
+      "dutchName": "Bruinkopvireo",
+      "scientificName": "Hylophilus brunneiceps",
+      "role": "primary",
+      "file": "birdnet-v3-BN04758-primary.png",
+      "sha256": "2413352b7dd431a101b19e9f2a414a84c31a7214a7acd565c38b59a604652786",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        76,
+        212,
+        1171,
+        1063
+      ],
+      "rightMarginFraction": 0.0662,
+      "topMarginFraction": 0.1691,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04758",
+      "dutchName": "Bruinkopvireo",
+      "scientificName": "Hylophilus brunneiceps",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04758-dynamic.png",
+      "sha256": "248decfe3ffec659e20404968da12f23a6449d849e6b548d819af98fd88c2cc9",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        66,
+        379,
+        920,
+        1267
+      ],
+      "rightMarginFraction": 0.1016,
+      "topMarginFraction": 0.2467,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07891",
+      "dutchName": "Bruinkopwever",
+      "scientificName": "Ploceus insignis",
+      "role": "primary",
+      "file": "birdnet-v3-BN07891-primary.png",
+      "sha256": "3d82cabff9df24be9cb2fde244ac6294ee1b2518c8494fee522884cf020b6582",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        162,
+        136,
+        1125,
+        1131
+      ],
+      "rightMarginFraction": 0.1029,
+      "topMarginFraction": 0.1085,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07891",
+      "dutchName": "Bruinkopwever",
+      "scientificName": "Ploceus insignis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07891-dynamic.png",
+      "sha256": "0467a7c1f8abfbde7021c11c9bc3df59c605009cc2296ea0a0bafb1df51615aa",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        70,
+        290,
+        921,
+        1323
+      ],
+      "rightMarginFraction": 0.1006,
+      "topMarginFraction": 0.1888,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00317",
+      "dutchName": "Bruinkopzwaluw",
+      "scientificName": "Alopochelidon fucata",
+      "role": "primary",
+      "file": "birdnet-v3-BN00317-primary.png",
+      "sha256": "ce2145d9159e136d2f7df79d25350f17bfbca1b2847a058b607897ea2ced4ce8",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        82,
+        247,
+        1167,
+        1033
+      ],
+      "rightMarginFraction": 0.0694,
+      "topMarginFraction": 0.197,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00317",
+      "dutchName": "Bruinkopzwaluw",
+      "scientificName": "Alopochelidon fucata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00317-dynamic.png",
+      "sha256": "a17e6f8d6ae8957c24c6c6482fc2d9faea2686916c336b2293e33142f4481e9c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        57,
+        304,
+        920,
+        1362
+      ],
+      "rightMarginFraction": 0.1016,
+      "topMarginFraction": 0.1979,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
