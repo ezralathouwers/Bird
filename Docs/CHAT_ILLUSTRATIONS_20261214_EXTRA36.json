@@ -1,0 +1,182 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN09638",
+      "birdnetID": "BN09638",
+      "scientificName": "Streptoprocne rutila",
+      "dutchName": "Bruinkraaggierzwaluw",
+      "englishName": "Chestnut-collared Swift",
+      "family": "Apodidae",
+      "familyEnglish": "Swifts",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-50222B1F",
+      "ebirdCode": "chcswi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10388,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/steve.garvie/images/id/martinet.a.collier.roux.stga.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN09638",
+      "adult Chestnut-collared Swift Streptoprocne rutila. Slender swift soot BLACK brown body long narrow pointed wings BOTH folded sleek along body projecting beyond slightly notched SHORT tail distinctive dark RUSTY chestnut COLLAR encircling neck throat tiny black bill tiny dark clinging feet dark iris. Not a swallow no branch perching pose",
+      "clinging naturally to small upright rough broken bark piece with tiny moss ending entirely inside canvas",
+      "https://www.oiseaux.net/photos/steve.garvie/images/id/martinet.a.collier.roux.stga.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN09638",
+      "dutchName": "Bruinkraaggierzwaluw",
+      "scientificName": "Streptoprocne rutila",
+      "role": "primary",
+      "file": "birdnet-v3-BN09638-primary.png",
+      "sha256": "3c3fbb96b7860bea3496ea3e9fc906ecab40870921b2a4ee980a780185f77dc1",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        78,
+        222,
+        1193,
+        1031
+      ],
+      "rightMarginFraction": 0.0486,
+      "topMarginFraction": 0.177,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09638",
+      "dutchName": "Bruinkraaggierzwaluw",
+      "scientificName": "Streptoprocne rutila",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09638-dynamic.png",
+      "sha256": "b795b963c37cc4f5492eeb6eb25ce884cd206be629a2553581407fbee74119f7",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        188,
+        234,
+        822,
+        1387
+      ],
+      "rightMarginFraction": 0.1973,
+      "topMarginFraction": 0.1523,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ],
+  "partial": true,
+  "pendingImages": [
+    {
+      "speciesID": "birdnet-v3:BN09886",
+      "dutchName": "Bruinkraagboskalkoen",
+      "role": "primary"
+    },
+    {
+      "speciesID": "birdnet-v3:BN09886",
+      "dutchName": "Bruinkraagboskalkoen",
+      "role": "dynamic"
+    },
+    {
+      "speciesID": "birdnet-v3:BN00301",
+      "dutchName": "Bruinkruinalethe",
+      "role": "primary"
+    },
+    {
+      "speciesID": "birdnet-v3:BN00301",
+      "dutchName": "Bruinkruinalethe",
+      "role": "dynamic"
+    },
+    {
+      "speciesID": "birdnet-v3:BN07237",
+      "dutchName": "Bruinkruinjungletimalia",
+      "role": "primary"
+    },
+    {
+      "speciesID": "birdnet-v3:BN07237",
+      "dutchName": "Bruinkruinjungletimalia",
+      "role": "dynamic"
+    },
+    {
+      "speciesID": "birdnet-v3:BN08088",
+      "dutchName": "Bruinkruinkruiplijster",
+      "role": "primary"
+    },
+    {
+      "speciesID": "birdnet-v3:BN08088",
+      "dutchName": "Bruinkruinkruiplijster",
+      "role": "dynamic"
+    },
+    {
+      "speciesID": "birdnet-v3:BN03718",
+      "dutchName": "Bruinkruinorganist",
+      "role": "primary"
+    },
+    {
+      "speciesID": "birdnet-v3:BN03718",
+      "dutchName": "Bruinkruinorganist",
+      "role": "dynamic"
+    },
+    {
+      "speciesID": "birdnet-v3:BN10832",
+      "dutchName": "Bruinkruinspecht",
+      "role": "primary"
+    },
+    {
+      "speciesID": "birdnet-v3:BN10832",
+      "dutchName": "Bruinkruinspecht",
+      "role": "dynamic"
+    },
+    {
+      "speciesID": "birdnet-v3:BN00879",
+      "dutchName": "Bruinkruinstruikgors",
+      "role": "primary"
+    },
+    {
+      "speciesID": "birdnet-v3:BN00879",
+      "dutchName": "Bruinkruinstruikgors",
+      "role": "dynamic"
+    },
+    {
+      "speciesID": "birdnet-v3:BN09962",
+      "dutchName": "Bruinkruintsjagra",
+      "role": "primary"
+    },
+    {
+      "speciesID": "birdnet-v3:BN09962",
+      "dutchName": "Bruinkruintsjagra",
+      "role": "dynamic"
+    },
+    {
+      "speciesID": "birdnet-v3:BN03586",
+      "dutchName": "Bruinkruinvinkleeuwerik",
+      "role": "primary"
+    },
+    {
+      "speciesID": "birdnet-v3:BN03586",
+      "dutchName": "Bruinkruinvinkleeuwerik",
+      "role": "dynamic"
+    }
+  ],
+  "pause": {
+    "reason": "HTTP 429 usage_limit_reached",
+    "plan_type": "plus",
+    "resets_at": 1797405604,
+    "resetEuropeBrussels": "2026-12-16T08:20:04+01:00",
+    "completedImages": 2,
+    "pendingImages": 18
+  }
+}

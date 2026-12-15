@@ -18169,6 +18169,18 @@
       "bytes": 1783358,
       "archive": "/workspace/artwork-chat-20261214-extra35/Birder-reeks-143.zip",
       "member": "Birder-reeks-143/birdnet-v3-BN00317-dynamic.png"
+    },
+    {
+      "sha256": "3c3fbb96b7860bea3496ea3e9fc906ecab40870921b2a4ee980a780185f77dc1",
+      "bytes": 901246,
+      "archive": "/workspace/artwork-chat-20261214-extra36/Birder-reeks-144-deel1.zip",
+      "member": "Birder-reeks-144-deel1/birdnet-v3-BN09638-primary.png"
+    },
+    {
+      "sha256": "b795b963c37cc4f5492eeb6eb25ce884cd206be629a2553581407fbee74119f7",
+      "bytes": 1645977,
+      "archive": "/workspace/artwork-chat-20261214-extra36/Birder-reeks-144-deel1.zip",
+      "member": "Birder-reeks-144-deel1/birdnet-v3-BN09638-dynamic.png"
     }
   ],
   "lastUpdated": "2026-12-14"
