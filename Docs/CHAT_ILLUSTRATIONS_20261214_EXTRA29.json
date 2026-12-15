@@ -1,0 +1,706 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN04995",
+      "birdnetID": "BN04995",
+      "scientificName": "Ketupa zeylonensis",
+      "dutchName": "Bruine visuil",
+      "englishName": "Brown Fish Owl",
+      "family": "Strigidae",
+      "familyEnglish": "Owls",
+      "order": "Strigiformes",
+      "avibaseID": "avibase-CFDF9E89",
+      "ebirdCode": "brfowl1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5530,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/jean-michel.fenerole/images/id/ketoupa.brun.jefe.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06152",
+      "birdnetID": "BN06152",
+      "scientificName": "Muscicapa dauurica",
+      "dutchName": "Bruine vliegenvanger",
+      "englishName": "Asian Brown Flycatcher",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-585D0B1A",
+      "ebirdCode": "asbfly",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6752,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/aurelien.audevard/images/id/gobemouche.brun.auau.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10561",
+      "birdnetID": "BN10561",
+      "scientificName": "Tychaedon signata",
+      "dutchName": "Bruine waaierstaart",
+      "englishName": "Brown Scrub Robin",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-231FD09E",
+      "ebirdCode": "brsrob1",
+      "aliases": [
+        "Cercotrichas signata"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2067,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/jean-philippe.leturcq/images/id/agrobate.brun.jphl.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08278",
+      "birdnetID": "BN08278",
+      "scientificName": "Pseudoleistes virescens",
+      "dutchName": "Bruine watertroepiaal",
+      "englishName": "Brown-and-yellow Marshbird",
+      "family": "Icteridae",
+      "familyEnglish": "New World Blackbirds, Troupials, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-947E1C04",
+      "ebirdCode": "baymar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9054,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/carouge.dragon.frpe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06853",
+      "birdnetID": "BN06853",
+      "scientificName": "Oriolus szalayi",
+      "dutchName": "Bruine wielewaal",
+      "englishName": "Brown Oriole",
+      "family": "Oriolidae",
+      "familyEnglish": "Old World Orioles",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-78DA4BAF",
+      "ebirdCode": "broori1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7533,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/loriot.papou.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03154",
+      "birdnetID": "BN03154",
+      "scientificName": "Dessonornis anomalus",
+      "dutchName": "Bruinflankjanfrederik",
+      "englishName": "Olive-flanked Ground Robin",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-CB6410F3",
+      "ebirdCode": "ofrcha1",
+      "aliases": [
+        "Cossypha anomala"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2958,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/cossyphe.a.flancs.olive.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04971",
+      "birdnetID": "BN04971",
+      "scientificName": "Junco bairdi",
+      "dutchName": "Bruinflankjunco",
+      "englishName": "Baird's Junco",
+      "family": "Passerellidae",
+      "familyEnglish": "New World Sparrows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-ED47BE9D",
+      "ebirdCode": "yeejun2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5509,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/hugo.redona/images/id/junco.de.baird.hure.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10756",
+      "birdnetID": "BN10756",
+      "scientificName": "Vireolanius melitophrys",
+      "dutchName": "Bruinflankklauwiervireo",
+      "englishName": "Chestnut-sided Shrike-Vireo",
+      "family": "Vireonidae",
+      "familyEnglish": "Shrike-babblers, Erpornis, and Vireos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-2F06A9E7",
+      "ebirdCode": "cssvir1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11395,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/laval.roy/images/id/smaragdan.ceinture.laro.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10102",
+      "birdnetID": "BN10102",
+      "scientificName": "Thlypopsis pectoralis",
+      "dutchName": "Bruinflanktangare",
+      "englishName": "Brown-flanked Tanager",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8F016827",
+      "ebirdCode": "brftan1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10812,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/tangara.a.flancs.bruns.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01124",
+      "birdnetID": "BN01124",
+      "scientificName": "Batis capensis",
+      "dutchName": "Bruinflankvliegenvanger",
+      "englishName": "Cape Batis",
+      "family": "Platysteiridae",
+      "familyEnglish": "Wattle-eyes and Batises",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-9E17E8D0",
+      "ebirdCode": "capbat10",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1288,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/jacques.buvat/images/id/pririt.du.cap.jabu.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN04995",
+      "adult Brown Fish Owl Ketupa zeylonensis. Huge stocky brown owl broad HORIZONTAL EAR TUFTS yellow eyes heavy brow pale dirty WHITE BIB brown breast dense fine black vertical streaks brown patterned folded wings long unfeathered yellow gray lower legs powerful feet dark hooked bill",
+      "short thick waterside forest branch two leaves",
+      "https://www.oiseaux.net/photos/jean-michel.fenerole/images/id/ketoupa.brun.jefe.2p.jpg"
+    ],
+    [
+      "BN06152",
+      "adult Asian Brown Flycatcher Muscicapa dauurica. Small plain gray BROWN upperparts large dark eye conspicuous complete WHITE EYERING white throat and unmarked pale gray white underside slim dark broad based bill pale lower base gray legs plain brown wings and tail no wingbars no bright orange",
+      "short woodland twig two leaves",
+      "https://www.oiseaux.net/photos/aurelien.audevard/images/id/gobemouche.brun.auau.3p.jpg"
+    ],
+    [
+      "BN10561",
+      "adult Brown Scrub Robin Tychaedon signata. Large gray brown robin cool GRAY BROWN underparts whitish belly bold WHITE EYEBROW and THROAT dark eye stripe white markings on folded wing long brown tail bold WHITE TIPS gray legs slim dark bill. NO orange rump breastband flanks; not Bearded Scrub Robin",
+      "small coastal forest litter patch one fern",
+      "https://www.oiseaux.net/photos/jean-philippe.leturcq/images/id/agrobate.brun.jphl.1p.jpg"
+    ],
+    [
+      "BN08278",
+      "adult Brown-and-yellow Marshbird Pseudoleistes virescens. Large slender icterid DARK CHOCOLATE BROWN head upperparts chest folded wings long brown tail sharply defined vivid YELLOW BELLY yellow lower breast black long thin pointed bill black legs dark eye NO yellow rump NO yellow wingbar",
+      "short marsh reed cluster with natural ends",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/carouge.dragon.frpe.1p.jpg"
+    ],
+    [
+      "BN06853",
+      "adult Brown Oriole Oriolus szalayi. Brown oriole DARK BROWN head cheeks brown back wings tail PALE gray brown underparts extensive narrow DARK STREAKS dull orange reddish bill reddish brown eye dark gray legs no white moustache no bright yellow feathers",
+      "short New Guinea forest branch two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/loriot.papou.pava.1p.jpg"
+    ],
+    [
+      "BN03154",
+      "adult Olive-flanked Ground Robin Dessonornis anomalus white-breasted eastern morph as reference. Compact ground robin slate BLACKISH crown face back folded wings thin WHITE eyebrow WHITE throat and central underparts gray breast sides OLIVE BROWN flanks some RUFOUS vent rump and tail dark bill gray legs dark eye. No bright orange breast",
+      "small montane forest floor patch two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/cossyphe.a.flancs.olive.pava.1p.jpg"
+    ],
+    [
+      "BN04971",
+      "adult Baird s Junco Junco bairdi. Pale GRAY head throat chest pale belly rich RUFOUS back wing shoulders and sides brown folded wings white outer tail feathers visible along long gray brown tail YELLOW iris black pupil bill half yellow pale lower mandible and dark upper pink legs",
+      "short dry pine woodland twig one needle sprig",
+      "https://www.oiseaux.net/photos/hugo.redona/images/id/junco.de.baird.hure.1p.jpg"
+    ],
+    [
+      "BN10756",
+      "adult MALE Chestnut-sided Shrike-Vireo Vireolanius melitophrys. Large vireo OLIVE GREEN back wings tail GRAY crown bright YELLOW forehead brow BLACK eye stripe white cheek throat PALE staring iris heavy dark hooked bill broad RUSTY CHESTNUT breastband and flanks WHITE belly gray legs",
+      "short highland pine oak twig two leaves",
+      "https://www.oiseaux.net/photos/laval.roy/images/id/smaragdan.ceinture.laro.1p.jpg"
+    ],
+    [
+      "BN10102",
+      "adult Brown-flanked Tanager Thlypopsis pectoralis. Small tanager rich CHESTNUT ORANGE HOOD entire head throat upper chest cool GRAY back wings tail WHITISH belly soft BUFF BROWN flanks vent short fine gray bill dark eye gray feet. No orange lower belly",
+      "short Andean dry scrub twig two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/tangara.a.flancs.bruns.pava.1p.jpg"
+    ],
+    [
+      "BN01124",
+      "adult MALE Cape Batis Batis capensis. Tiny plump flycatcher black crown broad BLACK mask YELLOW eye WHITE eyebrow white throat broad BLACK CHEST BAND white belly CHESTNUT flanks and broad CHESTNUT STRIPE across folded gray black wing gray back white edged black tail black slim bill gray feet",
+      "short woodland twig two leaves",
+      "https://www.oiseaux.net/photos/jacques.buvat/images/id/pririt.du.cap.jabu.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN04995",
+      "dutchName": "Bruine visuil",
+      "scientificName": "Ketupa zeylonensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN04995-primary.png",
+      "sha256": "f01a2d714b1bdcbf32a0fb44b9d1d167c6643abb4f97189571fff7b2eafa50fd",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        199,
+        88,
+        977,
+        1198
+      ],
+      "rightMarginFraction": 0.2209,
+      "topMarginFraction": 0.0702,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04995",
+      "dutchName": "Bruine visuil",
+      "scientificName": "Ketupa zeylonensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04995-dynamic.png",
+      "sha256": "d306e0e2b0883abf7271577fee092062c3a0cab73488a2ec2df1603f965966f4",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        102,
+        193,
+        928,
+        1472
+      ],
+      "rightMarginFraction": 0.0938,
+      "topMarginFraction": 0.1257,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06152",
+      "dutchName": "Bruine vliegenvanger",
+      "scientificName": "Muscicapa dauurica",
+      "role": "primary",
+      "file": "birdnet-v3-BN06152-primary.png",
+      "sha256": "f84f94aa1e978b9ddffd12b8d1d61fdcccbd4e09b53ffed0450a6f43c366416b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        139,
+        196,
+        1059,
+        1087
+      ],
+      "rightMarginFraction": 0.1555,
+      "topMarginFraction": 0.1563,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06152",
+      "dutchName": "Bruine vliegenvanger",
+      "scientificName": "Muscicapa dauurica",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06152-dynamic.png",
+      "sha256": "8d98ba61ca57714bdbef4d556e10190ae086ffef3c9fca4213e4e9e1439ad490",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        94,
+        324,
+        934,
+        1311
+      ],
+      "rightMarginFraction": 0.0879,
+      "topMarginFraction": 0.2109,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10561",
+      "dutchName": "Bruine waaierstaart",
+      "scientificName": "Tychaedon signata",
+      "role": "primary",
+      "file": "birdnet-v3-BN10561-primary.png",
+      "sha256": "1bb934c549bc0c798e4282630be842490c58c99df38b8be855cb0442c19e3a9d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        62,
+        230,
+        1146,
+        1038
+      ],
+      "rightMarginFraction": 0.0861,
+      "topMarginFraction": 0.1834,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10561",
+      "dutchName": "Bruine waaierstaart",
+      "scientificName": "Tychaedon signata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10561-dynamic.png",
+      "sha256": "2bc0f74f5c59dc8cf0eded3ad167eaa4de2582ec458239dff81575c300b72eef",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        30,
+        372,
+        1019,
+        1267
+      ],
+      "rightMarginFraction": 0.0617,
+      "topMarginFraction": 0.2569,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08278",
+      "dutchName": "Bruine watertroepiaal",
+      "scientificName": "Pseudoleistes virescens",
+      "role": "primary",
+      "file": "birdnet-v3-BN08278-primary.png",
+      "sha256": "926427a56e58a10a9d8f08b8632c45b7fdc0b91ff11115443bc11ceb5ba43731",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        73,
+        179,
+        1153,
+        1099
+      ],
+      "rightMarginFraction": 0.0805,
+      "topMarginFraction": 0.1427,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08278",
+      "dutchName": "Bruine watertroepiaal",
+      "scientificName": "Pseudoleistes virescens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08278-dynamic.png",
+      "sha256": "94577588e11fb3d711763d44d4001932d02aa157604e32e54c6dbbe4a3f461e8",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        72,
+        335,
+        930,
+        1363
+      ],
+      "rightMarginFraction": 0.0918,
+      "topMarginFraction": 0.2181,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06853",
+      "dutchName": "Bruine wielewaal",
+      "scientificName": "Oriolus szalayi",
+      "role": "primary",
+      "file": "birdnet-v3-BN06853-primary.png",
+      "sha256": "a94ef996ab27839089696b86fdb4b880bc42245d09bf5df334839911e1aaabde",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        122,
+        193,
+        1124,
+        1075
+      ],
+      "rightMarginFraction": 0.1037,
+      "topMarginFraction": 0.1539,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06853",
+      "dutchName": "Bruine wielewaal",
+      "scientificName": "Oriolus szalayi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06853-dynamic.png",
+      "sha256": "5919acd9a94725a139f1c3ccfd80c03882b7f6617aad9800315e76a2564af18f",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        72,
+        267,
+        958,
+        1327
+      ],
+      "rightMarginFraction": 0.0645,
+      "topMarginFraction": 0.1738,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03154",
+      "dutchName": "Bruinflankjanfrederik",
+      "scientificName": "Dessonornis anomalus",
+      "role": "primary",
+      "file": "birdnet-v3-BN03154-primary.png",
+      "sha256": "497be1d75d09f7b4a44f1210d7701901cc9a9c694eb5339fe3ec7874c364f284",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        118,
+        214,
+        1145,
+        1097
+      ],
+      "rightMarginFraction": 0.0869,
+      "topMarginFraction": 0.1707,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03154",
+      "dutchName": "Bruinflankjanfrederik",
+      "scientificName": "Dessonornis anomalus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03154-dynamic.png",
+      "sha256": "ba4168571ad59be5347ef540db61c1b03dc3060719a2fd33918e927825b5dfcd",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        38,
+        309,
+        973,
+        1383
+      ],
+      "rightMarginFraction": 0.0498,
+      "topMarginFraction": 0.2012,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04971",
+      "dutchName": "Bruinflankjunco",
+      "scientificName": "Junco bairdi",
+      "role": "primary",
+      "file": "birdnet-v3-BN04971-primary.png",
+      "sha256": "413c5b1e87700e819d791483cebef99830f8d2fa281dd39431eaaccea91968f2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        48,
+        242,
+        1155,
+        1047
+      ],
+      "rightMarginFraction": 0.0789,
+      "topMarginFraction": 0.193,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04971",
+      "dutchName": "Bruinflankjunco",
+      "scientificName": "Junco bairdi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04971-dynamic.png",
+      "sha256": "1e97b335ee7b0f63d8c01968a0cac82b390e42bfb25f9fc743cd2c622ad3c8d1",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        56,
+        190,
+        1142,
+        1222
+      ],
+      "rightMarginFraction": 0.0475,
+      "topMarginFraction": 0.1448,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10756",
+      "dutchName": "Bruinflankklauwiervireo",
+      "scientificName": "Vireolanius melitophrys",
+      "role": "primary",
+      "file": "birdnet-v3-BN10756-primary.png",
+      "sha256": "6c5531cef507d835c1d700e2e087bee53d4707b9f2cbf83fea57e09b74e34098",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        83,
+        193,
+        1153,
+        1072
+      ],
+      "rightMarginFraction": 0.0805,
+      "topMarginFraction": 0.1539,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10756",
+      "dutchName": "Bruinflankklauwiervireo",
+      "scientificName": "Vireolanius melitophrys",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10756-dynamic.png",
+      "sha256": "f094ed987feb46cd70c66b8bdbcd6ef9e5cfcf48c17a2557f90b8fa5fd711492",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        0,
+        262,
+        1001,
+        1362
+      ],
+      "rightMarginFraction": 0.0783,
+      "topMarginFraction": 0.1809,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10102",
+      "dutchName": "Bruinflanktangare",
+      "scientificName": "Thlypopsis pectoralis",
+      "role": "primary",
+      "file": "birdnet-v3-BN10102-primary.png",
+      "sha256": "dcf76ca2e508eefd4f9cf1da8e2d25d8e50c808b044dda09d2ab329d4e790cfd",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        88,
+        218,
+        1158,
+        1044
+      ],
+      "rightMarginFraction": 0.0766,
+      "topMarginFraction": 0.1738,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10102",
+      "dutchName": "Bruinflanktangare",
+      "scientificName": "Thlypopsis pectoralis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10102-dynamic.png",
+      "sha256": "162020fa46826b3e8ad4a44e3dd1950fe078bbbd3164d0f56fb1105f949dbca9",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        65,
+        282,
+        912,
+        1300
+      ],
+      "rightMarginFraction": 0.1094,
+      "topMarginFraction": 0.1836,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01124",
+      "dutchName": "Bruinflankvliegenvanger",
+      "scientificName": "Batis capensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN01124-primary.png",
+      "sha256": "673b71fbc95c4b87897999f188a0ab224d44039a4e15c3ecfc72cdc369a9a636",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        91,
+        242,
+        1113,
+        1078
+      ],
+      "rightMarginFraction": 0.1124,
+      "topMarginFraction": 0.193,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01124",
+      "dutchName": "Bruinflankvliegenvanger",
+      "scientificName": "Batis capensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01124-dynamic.png",
+      "sha256": "cd87f5c949c5d1629ca013c516f7a26cef0c4de0bc4d10d4ccc7a174fa076887",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        68,
+        287,
+        907,
+        1265
+      ],
+      "rightMarginFraction": 0.1143,
+      "topMarginFraction": 0.1868,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
