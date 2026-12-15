@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN01053",
+      "birdnetID": "BN01053",
+      "scientificName": "Automolus cervinigularis",
+      "dutchName": "Bruinkeelbladspeurder",
+      "englishName": "Fawn-throated Foliage-gleaner",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-82B02D55",
+      "ebirdCode": "butfog9",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1198,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/anabate.de.sclater.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01799",
+      "birdnetID": "BN01799",
+      "scientificName": "Certhia discolor",
+      "dutchName": "Bruinkeelboomkruiper",
+      "englishName": "Sikkim Treecreeper",
+      "family": "Certhiidae",
+      "familyEnglish": "Treecreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B0B998E2",
+      "ebirdCode": "bnttre1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2073,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/grimpereau.discolore.frpe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03981",
+      "birdnetID": "BN03981",
+      "scientificName": "Fulvetta ludlowi",
+      "dutchName": "Bruinkeelfulvetta",
+      "englishName": "Brown-throated Fulvetta",
+      "family": "Paradoxornithidae",
+      "familyEnglish": "Parrotbills and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-47572CAC",
+      "ebirdCode": "ludful1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4374,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/fulvetta.de.ludlow.frpe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07393",
+      "birdnetID": "BN07393",
+      "scientificName": "Phaethornis squalidus",
+      "dutchName": "Bruinkeelheremietkolibrie",
+      "englishName": "Dusky-throated Hermit",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-B9A214AC",
+      "ebirdCode": "duther1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8064,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/dietmar.petrausch/images/id/ermite.terne.dpet.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00571",
+      "birdnetID": "BN00571",
+      "scientificName": "Anthreptes malacensis",
+      "dutchName": "Bruinkeelhoningzuiger",
+      "englishName": "Brown-throated Sunbird",
+      "family": "Nectariniidae",
+      "familyEnglish": "Spiderhunters and Sunbirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-7F96C52A",
+      "ebirdCode": "pltsun2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 679,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/nick.smith/images/id/souimanga.a.gorge.brune.nism.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07841",
+      "birdnetID": "BN07841",
+      "scientificName": "Platysteira cyanea",
+      "dutchName": "Bruinkeellelvliegenvanger",
+      "englishName": "Brown-throated Wattle-eye",
+      "family": "Platysteiridae",
+      "familyEnglish": "Wattle-eyes and Batises",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-E15225F1",
+      "ebirdCode": "btweye2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8589,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/cyril.laffargue/images/id/pririt.a.collier.cyla.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06209",
+      "birdnetID": "BN06209",
+      "scientificName": "Myiagra castaneigularis",
+      "dutchName": "Bruinkeelmonarch",
+      "englishName": "Chestnut-throated Flycatcher",
+      "family": "Monarchidae",
+      "familyEnglish": "Monarch Flycatchers, Paradise Flycatchers, and Shrikebills",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-9B34EDF7",
+      "ebirdCode": "chtfly1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6801,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/monarque.a.gorge.marron.lape.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03091",
+      "birdnetID": "BN03091",
+      "scientificName": "Dendrexetastes rufigula",
+      "dutchName": "Bruinkeelmuisspecht",
+      "englishName": "Cinnamon-throated Woodcreeper",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-272E0085",
+      "ebirdCode": "citwoo1",
+      "aliases": [
+        "Dendrexetastes devillei|Dendrexetastes paraensis"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3405,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/sylvain.uriot/images/id/grimpar.a.collier.syur.8p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03487",
+      "birdnetID": "BN03487",
+      "scientificName": "Emberiza caesia",
+      "dutchName": "Bruinkeelortolaan",
+      "englishName": "Cretzschmar's Bunting",
+      "family": "Emberizidae",
+      "familyEnglish": "Old World Buntings",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-A7F3E6AE",
+      "ebirdCode": "crebun2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3846,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/marc.fasol/images/id/bruant.cendrillard.mafa.4p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07981",
+      "birdnetID": "BN07981",
+      "scientificName": "Poecilotriccus plumbeiceps",
+      "dutchName": "Bruinkeelschoffelsnavel",
+      "englishName": "Ochre-faced Tody-Flycatcher",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-712D944F",
+      "ebirdCode": "ocftof1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8739,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/didier.buysse/images/id/todirostre.gorgeret.dibu.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN01053",
+      "adult Fawn-throated Foliage-gleaner Automolus cervinigularis. Stout furnariid plain DARK BROWN body wings crown rich FAWN BUFF throat prominent BUFF EYEBROW and EYERING dark eye stripe rusty brown long tail straight heavy pointed gray horn bill gray feet dark iris. No white wingbars",
+      "short low humid forest twig two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/anabate.de.sclater.rajo.1p.jpg"
+    ],
+    [
+      "BN01799",
+      "adult Sikkim Treecreeper Certhia discolor. Small treecreeper COOL DARK BROWN back with pale buff streaks mottled folded wings pale wing panel thin WHITE eyebrow moustache GRAY chest buff brown lower belly contrasting WARM RUSTY long stiff tail very slender downcurved black bill pale lower base gray legs dark eye",
+      "short upright bark snag naturally ended within canvas",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/grimpereau.discolore.frpe.1p.jpg"
+    ],
+    [
+      "BN03981",
+      "adult Brown-throated Fulvetta Fulvetta ludlowi. Small round fulvetta orange BROWN back rump flanks and long tail gray BROWN head WHITE speckled BEARD throat cheeks BLACK and WHITE folded wing panels dark small bill gray feet dark eye. No plain white throat",
+      "short Himalayan bamboo twig two leaves",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/fulvetta.de.ludlow.frpe.1p.jpg"
+    ],
+    [
+      "BN07393",
+      "adult Dusky-throated Hermit Phaethornis squalidus. Small slender hummingbird bronze GREEN BROWN above pale GRAY BUFF below prominent DARK MASK PALE EYEBROW curved LONG thin bill black above yellow orange lower base dark graduated tail with long narrow pale tipped central rectrices two tiny dark feet dark eye pale throat",
+      "short understory flowering twig flowers below bird",
+      "https://www.oiseaux.net/photos/dietmar.petrausch/images/id/ermite.terne.dpet.1p.jpg"
+    ],
+    [
+      "BN00571",
+      "adult MALE Brown-throated Sunbird Anthreptes malacensis. Medium sunbird relatively SHORT gently curved dark bill iridescent BLUE GREEN crown back shoulders dark brown face REDDISH BROWN throat bright YELLOW belly violet blue wing shoulder brown folded flight feathers blue dark tail dark eye black legs",
+      "short flowering forest twig flowers below bird",
+      "https://www.oiseaux.net/photos/nick.smith/images/id/souimanga.a.gorge.brune.nism.1p.jpg"
+    ],
+    [
+      "BN07841",
+      "adult MALE Brown-throated Wattle-eye Platysteira cyanea. Small glossy BLACK upperparts face wings tail WHITE throat broad BLACK BREAST BAND white belly conspicuous RED bare skin WATTLE above eye WHITE slash in folded wing black short broad bill gray legs dark eye. Male does not have brown throat",
+      "short dense woodland twig two leaves",
+      "https://www.oiseaux.net/photos/cyril.laffargue/images/id/pririt.a.collier.cyla.3p.jpg"
+    ],
+    [
+      "BN06209",
+      "adult MALE Chestnut-throated Flycatcher Myiagra castaneigularis. Small flycatcher vivid SKY BLUE crown cheeks dark BLUE upperparts folded wings tail rich CHESTNUT THROAT pale whitish GRAY breast belly bright RED short broad based bill dark eye black gray legs no orange belly",
+      "short mature Fijian forest twig two leaves",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/monarque.a.gorge.marron.lape.1p.jpg"
+    ],
+    [
+      "BN03091",
+      "adult Cinnamon-throated Woodcreeper Dendrexetastes rufigula. Large robust reddish BROWN woodcreeper olive BROWN underparts cinnamon buff throat fine WHITE narrow breast streaks plain brown face crown heavy rather STRAIGHT GRAY bill slightly pale base long stiff rusty BROWN tail dark eye gray feet",
+      "short upright Amazonian bark snag naturally ended inside canvas",
+      "https://www.oiseaux.net/photos/sylvain.uriot/images/id/grimpar.a.collier.syur.8p.jpg"
+    ],
+    [
+      "BN03487",
+      "adult MALE Cretzschmar s Bunting Emberiza caesia. Slate GRAY head distinct PALE EYERING rich ORANGE throat and malar stripe gray moustache rich rusty ORANGE underparts brown back with dark streaks brown folded wings pale edging rufous tail pink conical bill pink feet dark eye NO yellow throat NO green head",
+      "short dry Mediterranean scrub twig two leaves",
+      "https://www.oiseaux.net/photos/marc.fasol/images/id/bruant.cendrillard.mafa.4p.jpg"
+    ],
+    [
+      "BN07981",
+      "adult Ochre-faced Tody-Flycatcher Poecilotriccus plumbeiceps. Tiny flycatcher GRAY CROWN cinnamon BUFF face wrapping around darker brown EAR PATCH olive green back tail folded wings two YELLOWISH WINGBARS pale whitish throat belly yellowish sides broad short flat dark bill pink gray feet dark eye",
+      "short dense vine twig two leaves",
+      "https://www.oiseaux.net/photos/didier.buysse/images/id/todirostre.gorgeret.dibu.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN01053",
+      "dutchName": "Bruinkeelbladspeurder",
+      "scientificName": "Automolus cervinigularis",
+      "role": "primary",
+      "file": "birdnet-v3-BN01053-primary.png",
+      "sha256": "aad848ced8bd6d19da07edcee8372d849967eac1bff74af8047cb5092a04aa45",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        65,
+        256,
+        1194,
+        1101
+      ],
+      "rightMarginFraction": 0.0478,
+      "topMarginFraction": 0.2041,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01053",
+      "dutchName": "Bruinkeelbladspeurder",
+      "scientificName": "Automolus cervinigularis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01053-dynamic.png",
+      "sha256": "0f22e80bc50b743b08501fe5fa063a950fccc2b4dbe69a58d0e9f1ec8e80cc91",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        56,
+        261,
+        931,
+        1351
+      ],
+      "rightMarginFraction": 0.0908,
+      "topMarginFraction": 0.1699,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01799",
+      "dutchName": "Bruinkeelboomkruiper",
+      "scientificName": "Certhia discolor",
+      "role": "primary",
+      "file": "birdnet-v3-BN01799-primary.png",
+      "sha256": "b9b0640fcbf4958bb80a328d6b819a732bc7f9dfc2eb64cee26b92f3f7f4cf6c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        117,
+        201,
+        1115,
+        1158
+      ],
+      "rightMarginFraction": 0.1108,
+      "topMarginFraction": 0.1603,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01799",
+      "dutchName": "Bruinkeelboomkruiper",
+      "scientificName": "Certhia discolor",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01799-dynamic.png",
+      "sha256": "303795b64785d08ca7ceffc9dae22a406e45079b38fe4814316744c7aa96a156",
+      "width": 1064,
+      "height": 1478,
+      "alphaBoundsAt8": [
+        156,
+        160,
+        930,
+        1413
+      ],
+      "rightMarginFraction": 0.1259,
+      "topMarginFraction": 0.1083,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03981",
+      "dutchName": "Bruinkeelfulvetta",
+      "scientificName": "Fulvetta ludlowi",
+      "role": "primary",
+      "file": "birdnet-v3-BN03981-primary.png",
+      "sha256": "9efd0ef64366314810c64479c27f9130294af62720cfb1813d959ab47edfb71d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        65,
+        238,
+        1176,
+        1016
+      ],
+      "rightMarginFraction": 0.0622,
+      "topMarginFraction": 0.1898,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03981",
+      "dutchName": "Bruinkeelfulvetta",
+      "scientificName": "Fulvetta ludlowi",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03981-dynamic.png",
+      "sha256": "b5933132daf3ee758bfbbbb1b2dc3c6bd6617fe67b4b9d613398a76dd418877d",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        34,
+        329,
+        949,
+        1273
+      ],
+      "rightMarginFraction": 0.0732,
+      "topMarginFraction": 0.2142,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07393",
+      "dutchName": "Bruinkeelheremietkolibrie",
+      "scientificName": "Phaethornis squalidus",
+      "role": "primary",
+      "file": "birdnet-v3-BN07393-primary.png",
+      "sha256": "5b0645ad412efb3f54d018b74d44ccbc4a2979d60cb79ee625bfe0f8933a6b71",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        165,
+        223,
+        1178,
+        1140
+      ],
+      "rightMarginFraction": 0.0606,
+      "topMarginFraction": 0.1778,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07393",
+      "dutchName": "Bruinkeelheremietkolibrie",
+      "scientificName": "Phaethornis squalidus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07393-dynamic.png",
+      "sha256": "ad384424553f4a96e2c0f5fdbb59408d590fc0ef15f7982526cec5cd9f5fe027",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        62,
+        234,
+        888,
+        1360
+      ],
+      "rightMarginFraction": 0.1328,
+      "topMarginFraction": 0.1523,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00571",
+      "dutchName": "Bruinkeelhoningzuiger",
+      "scientificName": "Anthreptes malacensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN00571-primary.png",
+      "sha256": "cf5f7d843206f2ce4a61af8835f04dbd5e01a686754baf7570ea922c86ea79f8",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        129,
+        213,
+        1112,
+        1044
+      ],
+      "rightMarginFraction": 0.1132,
+      "topMarginFraction": 0.1699,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00571",
+      "dutchName": "Bruinkeelhoningzuiger",
+      "scientificName": "Anthreptes malacensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00571-dynamic.png",
+      "sha256": "ae3719d99b4a4dfb39b46dfe0a1ceeb38aab36665df62bb3932c26cadfc0f17c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        69,
+        319,
+        926,
+        1416
+      ],
+      "rightMarginFraction": 0.0957,
+      "topMarginFraction": 0.2077,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07841",
+      "dutchName": "Bruinkeellelvliegenvanger",
+      "scientificName": "Platysteira cyanea",
+      "role": "primary",
+      "file": "birdnet-v3-BN07841-primary.png",
+      "sha256": "11cb730dcb4d166cc59987849d7deb089e64e5b989936aba34a33b8a3be98c1f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        167,
+        214,
+        1097,
+        1071
+      ],
+      "rightMarginFraction": 0.1252,
+      "topMarginFraction": 0.1707,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07841",
+      "dutchName": "Bruinkeellelvliegenvanger",
+      "scientificName": "Platysteira cyanea",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07841-dynamic.png",
+      "sha256": "78232c76ba2c403f2ba7f2f43f70967bbe917fa76cbb5c08d77513656a1b0f1b",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        80,
+        292,
+        944,
+        1408
+      ],
+      "rightMarginFraction": 0.0781,
+      "topMarginFraction": 0.1901,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06209",
+      "dutchName": "Bruinkeelmonarch",
+      "scientificName": "Myiagra castaneigularis",
+      "role": "primary",
+      "file": "birdnet-v3-BN06209-primary.png",
+      "sha256": "3fcb8ab951228dfc1cc747953451c1ad83ae694b39b0e6f47e123931e4d26165",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        157,
+        160,
+        1106,
+        1096
+      ],
+      "rightMarginFraction": 0.118,
+      "topMarginFraction": 0.1276,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06209",
+      "dutchName": "Bruinkeelmonarch",
+      "scientificName": "Myiagra castaneigularis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06209-dynamic.png",
+      "sha256": "58205b6894b28e42ef0a99a0c11e18d9f65fe3d2a66b79f75266d1674f7fbc60",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        70,
+        304,
+        911,
+        1347
+      ],
+      "rightMarginFraction": 0.1104,
+      "topMarginFraction": 0.1979,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03091",
+      "dutchName": "Bruinkeelmuisspecht",
+      "scientificName": "Dendrexetastes rufigula",
+      "role": "primary",
+      "file": "birdnet-v3-BN03091-primary.png",
+      "sha256": "b36af6372522e0c08f46827b230cd10ee0941768eb0edb854dfcea4132b4c8f3",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        92,
+        114,
+        1188,
+        1194
+      ],
+      "rightMarginFraction": 0.0526,
+      "topMarginFraction": 0.0909,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03091",
+      "dutchName": "Bruinkeelmuisspecht",
+      "scientificName": "Dendrexetastes rufigula",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03091-dynamic.png",
+      "sha256": "014cc74831d1b219b1285cd613e000644e21110de310367c096f5c9440fc12fc",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        147,
+        155,
+        891,
+        1471
+      ],
+      "rightMarginFraction": 0.1299,
+      "topMarginFraction": 0.1009,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03487",
+      "dutchName": "Bruinkeelortolaan",
+      "scientificName": "Emberiza caesia",
+      "role": "primary",
+      "file": "birdnet-v3-BN03487-primary.png",
+      "sha256": "0ab36c2704701ef4dbf9e598f36a88a3d0a99f5724795c0a49e68853064efce2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        74,
+        259,
+        1095,
+        1081
+      ],
+      "rightMarginFraction": 0.1268,
+      "topMarginFraction": 0.2065,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03487",
+      "dutchName": "Bruinkeelortolaan",
+      "scientificName": "Emberiza caesia",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03487-dynamic.png",
+      "sha256": "f943e01961ed63897531696926088be7cf16c65edef22c5d854df62ff81a00a0",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        47,
+        275,
+        1013,
+        1301
+      ],
+      "rightMarginFraction": 0.0672,
+      "topMarginFraction": 0.1899,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07981",
+      "dutchName": "Bruinkeelschoffelsnavel",
+      "scientificName": "Poecilotriccus plumbeiceps",
+      "role": "primary",
+      "file": "birdnet-v3-BN07981-primary.png",
+      "sha256": "7a59ce5c304c17d08a33478e8d6562e87dd4b5fdf6159e785108f362e1430b0d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        91,
+        238,
+        1057,
+        1060
+      ],
+      "rightMarginFraction": 0.1571,
+      "topMarginFraction": 0.1898,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07981",
+      "dutchName": "Bruinkeelschoffelsnavel",
+      "scientificName": "Poecilotriccus plumbeiceps",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07981-dynamic.png",
+      "sha256": "b03a5033dae17a52b9fc5f5ed43ca1d493257b667cc7b63c30a43e0b41eb1f00",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        87,
+        340,
+        919,
+        1323
+      ],
+      "rightMarginFraction": 0.1025,
+      "topMarginFraction": 0.2214,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
