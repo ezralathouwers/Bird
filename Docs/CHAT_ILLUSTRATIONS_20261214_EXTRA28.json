@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN06822",
+      "birdnetID": "BN06822",
+      "scientificName": "Origma murina",
+      "dutchName": "Bruine struiksluiper",
+      "englishName": "Rusty Mouse-warbler",
+      "family": "Acanthizidae",
+      "familyEnglish": "Gerygones, Thornbills, Scrubwrens, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C53C2B2E",
+      "ebirdCode": "rumwar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3019,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/sericorne.fauve.frpe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05385",
+      "birdnetID": "BN05385",
+      "scientificName": "Locustella luteoventris",
+      "dutchName": "Bruine struikzanger",
+      "englishName": "Brown Bush Warbler",
+      "family": "Locustellidae",
+      "familyEnglish": "Grasshopper Warblers, Grassbirds, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-79094AD6",
+      "ebirdCode": "brbwar2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5975,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/locustelle.russule.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00469",
+      "birdnetID": "BN00469",
+      "scientificName": "Anas chlorotis",
+      "dutchName": "Bruine taling",
+      "englishName": "Brown Teal",
+      "family": "Anatidae",
+      "familyEnglish": "Ducks, Swans, and Geese",
+      "order": "Anseriformes",
+      "avibaseID": "avibase-DF842C45",
+      "ebirdCode": "brotea1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 536,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/sarcelle.de.nouvelle-zelande.lape.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02840",
+      "birdnetID": "BN02840",
+      "scientificName": "Crypturellus obsoletus",
+      "dutchName": "Bruine tinamoe",
+      "englishName": "Brown Tinamou",
+      "family": "Tinamidae",
+      "familyEnglish": "Tinamous",
+      "order": "Tinamiformes",
+      "avibaseID": "avibase-D624C373",
+      "ebirdCode": "brotin1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3131,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/thierry.becret/images/id/tinamou.brun.thbe.5p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05894",
+      "birdnetID": "BN05894",
+      "scientificName": "Melozone fusca",
+      "dutchName": "Bruine towie",
+      "englishName": "Canyon Towhee",
+      "family": "Passerellidae",
+      "familyEnglish": "New World Sparrows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-FE69A9C4",
+      "ebirdCode": "cantow",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6473,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/hans.spiecker/images/id/tohi.des.canyons.hasp.4p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06624",
+      "birdnetID": "BN06624",
+      "scientificName": "Nonnula brunnea",
+      "dutchName": "Bruine trappist",
+      "englishName": "Brown Nunlet",
+      "family": "Bucconidae",
+      "familyEnglish": "Puffbirds",
+      "order": "Piciformes",
+      "avibaseID": "avibase-76D78C1C",
+      "ebirdCode": "bronun1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7227,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/marc.fasol/images/id/barbacou.brun.mafa.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00376",
+      "birdnetID": "BN00376",
+      "scientificName": "Amblyornis inornata",
+      "dutchName": "Bruine tuiniervogel",
+      "englishName": "Vogelkop Bowerbird",
+      "family": "Ptilonorhynchidae",
+      "familyEnglish": "Bowerbirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-EFFD142D",
+      "ebirdCode": "vogbow2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 436,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/jardinier.brun.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03807",
+      "birdnetID": "BN03807",
+      "scientificName": "Falco berigora",
+      "dutchName": "Bruine valk",
+      "englishName": "Brown Falcon",
+      "family": "Falconidae",
+      "familyEnglish": "Falcons and Caracaras",
+      "order": "Falconiformes",
+      "avibaseID": "avibase-9F5AA09D",
+      "ebirdCode": "brofal1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4214,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/faucon.berigora.pain.13p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06608",
+      "birdnetID": "BN06608",
+      "scientificName": "Ninox theomacha",
+      "dutchName": "Bruine valkuil",
+      "englishName": "Papuan Boobook",
+      "family": "Strigidae",
+      "familyEnglish": "Owls",
+      "order": "Strigiformes",
+      "avibaseID": "avibase-0EBDC907",
+      "ebirdCode": "junhao1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7212,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/ninoxe.brune.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02423",
+      "birdnetID": "BN02423",
+      "scientificName": "Colibri delphinae",
+      "dutchName": "Bruine violetoorkolibrie",
+      "englishName": "Brown Violetear",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-A76C26A1",
+      "ebirdCode": "brvear1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2683,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/thierry.becret/images/id/colibri.de.delphine.thbe.3p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN06822",
+      "adult Rusty Mouse-warbler Origma murina New Guinea nominate. Tiny secretive bird GRAY BROWN back folded wings blackish forehead front crown WHITE chin and upper throat rich RUSTY BUFF underside slender dark bill gray legs dark eye medium brown tail. Not all white Aru race",
+      "short low forest twig two leaves",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/sericorne.fauve.frpe.1p.jpg"
+    ],
+    [
+      "BN05385",
+      "adult Brown Bush Warbler Locustella luteoventris. Plain DARK BROWN crown back folded wings tail WHITE throat GRAYISH buff belly subtle pale eyebrow dark eye fine dark bill pale lower base pink brown legs LONG brown tail held HORIZONTAL not cocked. No bright orange plumage",
+      "short scrub twig two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/locustelle.russule.rajo.1p.jpg"
+    ],
+    [
+      "BN00469",
+      "adult breeding MALE Brown Teal Anas chlorotis. Dark mottled BROWN duck head with subtle iridescent GREEN cheeks dark BROWN iris conspicuous WHITE EYERING gray bill dark tip gray WEBBED feet brown chest fine brown mottled flanks small dark green folded speculum no obvious white upperwing patches. Not red eyed chestnut teal",
+      "small New Zealand freshwater shore patch one sedge",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/sarcelle.de.nouvelle-zelande.lape.3p.jpg"
+    ],
+    [
+      "BN02840",
+      "adult Brown Tinamou Crypturellus obsoletus. Plump tailess appearing tinamou rusty CHESTNUT body dark brown back folded wings GRAY head neck narrow dark bill reddish brown eye gray legs pale bars on undertail vent. No crest no long tail",
+      "small humid forest leaf litter patch one fern",
+      "https://www.oiseaux.net/photos/thierry.becret/images/id/tinamou.brun.thbe.5p.jpg"
+    ],
+    [
+      "BN05894",
+      "adult Canyon Towhee Melozone fusca. Large stocky long tailed sparrow MATTE BROWN body reddish BROWN crown BUFF throat messy DARK streaks upper breast small dark CENTRAL SPOT orange RUFOUS undertail coverts dark gray conical bill pink gray feet dark eye. No rusty face",
+      "small dry scrub ground patch one grass tuft",
+      "https://www.oiseaux.net/photos/hans.spiecker/images/id/tohi.des.canyons.hasp.4p.jpg"
+    ],
+    [
+      "BN06624",
+      "adult Brown Nunlet Nonnula brunnea. Small round puffbird BROWN upperparts crown wings dark medium tail BUFFY underside thin ORANGE EYERING dark eye impressively LARGE long stout BLACK bill with gentle hooked tip LONG BRISTLES at base gray feet",
+      "short low rainforest branch two leaves",
+      "https://www.oiseaux.net/photos/marc.fasol/images/id/barbacou.brun.mafa.2p.jpg"
+    ],
+    [
+      "BN00376",
+      "adult MALE Vogelkop Bowerbird Amblyornis inornata. Stocky plain drab olive BROWN head upperparts folded wings paler BUFF BROWN underside dark stout bill gray feet dark iris, medium brown tail NO crest NO yellow belly. Adult male resembles female",
+      "small New Guinea forest floor patch two green leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/jardinier.brun.pava.1p.jpg"
+    ],
+    [
+      "BN03807",
+      "adult Brown Falcon Falco berigora LIGHT MORPH. Large headed falcon tan brown upperparts dark brown folded wings pale buff underside darker brown flanks DOUBLE dark face stripes moustache and eye stripe cream cheeks throat gray cere black hooked bill gray LONG UNFEATHERED lower legs feet barred brown tail dark iris",
+      "short dry woodland branch two leaves",
+      "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/faucon.berigora.pain.13p.jpg"
+    ],
+    [
+      "BN06608",
+      "adult Papuan Boobook Ninox theomacha nominate. Small rounded owl NO ear tufts dark BROWN back rich CHOCOLATE chest sparse broad WHITE streaks lower belly small white flecks back short pale eyebrows yellow iris black pupil gray horn bill yellow gray feet short brown tail",
+      "short New Guinea forest branch two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/ninoxe.brune.pava.1p.jpg"
+    ],
+    [
+      "BN02423",
+      "adult Brown Violetear Colibri delphinae. Large drab hummingbird overall GRAY BROWN broad PALE BUFF moustache DARK throat patch small iridescent VIOLET ear patch rust edged rump feathers brown tail broad BLACKISH subterminal band, fairly SHORT straight BLACK bill tiny dark feet dark eye. Wings folded ear patches not fully raised",
+      "short tropical flowering twig flowers below bird",
+      "https://www.oiseaux.net/photos/thierry.becret/images/id/colibri.de.delphine.thbe.3p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN06822",
+      "dutchName": "Bruine struiksluiper",
+      "scientificName": "Origma murina",
+      "role": "primary",
+      "file": "birdnet-v3-BN06822-primary.png",
+      "sha256": "fbceeaf91057c9a64c6db01f1578d029e6a23954a136fdc50744c7bd1af0dc81",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        73,
+        230,
+        1126,
+        1052
+      ],
+      "rightMarginFraction": 0.1021,
+      "topMarginFraction": 0.1834,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06822",
+      "dutchName": "Bruine struiksluiper",
+      "scientificName": "Origma murina",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06822-dynamic.png",
+      "sha256": "9ba3e2264ce64794756bba8b1b44eaa05a55d56e283c4b7c9e4d96a6abd02bda",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        81,
+        361,
+        998,
+        1269
+      ],
+      "rightMarginFraction": 0.1284,
+      "topMarginFraction": 0.2627,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05385",
+      "dutchName": "Bruine struikzanger",
+      "scientificName": "Locustella luteoventris",
+      "role": "primary",
+      "file": "birdnet-v3-BN05385-primary.png",
+      "sha256": "63c95912aa068522cbeb45f67a3e9ab69fbf71e15bf5d5370173daf4ee0c040b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        42,
+        359,
+        1173,
+        1026
+      ],
+      "rightMarginFraction": 0.0646,
+      "topMarginFraction": 0.2863,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05385",
+      "dutchName": "Bruine struikzanger",
+      "scientificName": "Locustella luteoventris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05385-dynamic.png",
+      "sha256": "94a22762dfe69ccfc9a8fa1799ae022ecfed8c8ad61895cb336cff9722d96d04",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        21,
+        472,
+        956,
+        1266
+      ],
+      "rightMarginFraction": 0.0664,
+      "topMarginFraction": 0.3073,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00469",
+      "dutchName": "Bruine taling",
+      "scientificName": "Anas chlorotis",
+      "role": "primary",
+      "file": "birdnet-v3-BN00469-primary.png",
+      "sha256": "8fdd5dc6314f2a27a09add63a5ae7061a9679edc02fedb8d99753edb3cbd401a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        28,
+        179,
+        1162,
+        1079
+      ],
+      "rightMarginFraction": 0.0734,
+      "topMarginFraction": 0.1427,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00469",
+      "dutchName": "Bruine taling",
+      "scientificName": "Anas chlorotis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00469-dynamic.png",
+      "sha256": "c2957b5daea573d7b6816b2f4d5fcbd74565d87a0834eb219bffdc3a9d154882",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        36,
+        327,
+        999,
+        1319
+      ],
+      "rightMarginFraction": 0.0801,
+      "topMarginFraction": 0.2258,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02840",
+      "dutchName": "Bruine tinamoe",
+      "scientificName": "Crypturellus obsoletus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02840-primary.png",
+      "sha256": "2f3a96628cd90418fd0737dd3bbbc42154da995e63a887a471eb573574eadde7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        152,
+        125,
+        1074,
+        1157
+      ],
+      "rightMarginFraction": 0.1435,
+      "topMarginFraction": 0.0997,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02840",
+      "dutchName": "Bruine tinamoe",
+      "scientificName": "Crypturellus obsoletus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02840-dynamic.png",
+      "sha256": "f77250579551eee6fa507ca258a61359e1dc9cf99d5dd0c0ff90dace56c7a65e",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        21,
+        242,
+        1051,
+        1211
+      ],
+      "rightMarginFraction": 0.1234,
+      "topMarginFraction": 0.1845,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05894",
+      "dutchName": "Bruine towie",
+      "scientificName": "Melozone fusca",
+      "role": "primary",
+      "file": "birdnet-v3-BN05894-primary.png",
+      "sha256": "3410567b5adc62afb07782fa5075dafba32a12dca03a40ccd82a5c648a8d9feb",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        88,
+        227,
+        1171,
+        1057
+      ],
+      "rightMarginFraction": 0.0662,
+      "topMarginFraction": 0.181,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05894",
+      "dutchName": "Bruine towie",
+      "scientificName": "Melozone fusca",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05894-dynamic.png",
+      "sha256": "ede6d97eed0d2fba531057e51678b900fc358a5f741fe4e5001696bf104f75f5",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        47,
+        403,
+        1020,
+        1242
+      ],
+      "rightMarginFraction": 0.0608,
+      "topMarginFraction": 0.2783,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06624",
+      "dutchName": "Bruine trappist",
+      "scientificName": "Nonnula brunnea",
+      "role": "primary",
+      "file": "birdnet-v3-BN06624-primary.png",
+      "sha256": "78bf88339a7c4b8ae3270ec7834675cda8077ba4024e26940be26e347aa56d3b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        132,
+        167,
+        1147,
+        1148
+      ],
+      "rightMarginFraction": 0.0853,
+      "topMarginFraction": 0.1332,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06624",
+      "dutchName": "Bruine trappist",
+      "scientificName": "Nonnula brunnea",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06624-dynamic.png",
+      "sha256": "01bacdb48fc1bb5f0fbd302e087453a0170512eadea271169283924624ecc5ae",
+      "width": 1102,
+      "height": 1427,
+      "alphaBoundsAt8": [
+        96,
+        323,
+        1042,
+        1308
+      ],
+      "rightMarginFraction": 0.0544,
+      "topMarginFraction": 0.2263,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00376",
+      "dutchName": "Bruine tuiniervogel",
+      "scientificName": "Amblyornis inornata",
+      "role": "primary",
+      "file": "birdnet-v3-BN00376-primary.png",
+      "sha256": "9acd461eb79f34ce5483fdf68ed74965f048f68298847c1d756f36ba50aa9323",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        79,
+        193,
+        1162,
+        1074
+      ],
+      "rightMarginFraction": 0.0734,
+      "topMarginFraction": 0.1539,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00376",
+      "dutchName": "Bruine tuiniervogel",
+      "scientificName": "Amblyornis inornata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00376-dynamic.png",
+      "sha256": "e2eeb661ba929044122a1313e75b4adfc715f215944596b7e7cd6d3d737cb8b7",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        31,
+        267,
+        1043,
+        1236
+      ],
+      "rightMarginFraction": 0.0396,
+      "topMarginFraction": 0.1844,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03807",
+      "dutchName": "Bruine valk",
+      "scientificName": "Falco berigora",
+      "role": "primary",
+      "file": "birdnet-v3-BN03807-primary.png",
+      "sha256": "55d9bb32b9066bee724f9d1b7f5b20fe73c9753e15d8714a01c61b5fbb693bda",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        125,
+        106,
+        1035,
+        1138
+      ],
+      "rightMarginFraction": 0.1746,
+      "topMarginFraction": 0.0845,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03807",
+      "dutchName": "Bruine valk",
+      "scientificName": "Falco berigora",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03807-dynamic.png",
+      "sha256": "2328ae6865cc46124e4bd35bfee475b737308593ddb101ec4d8b7be70a26e0aa",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        51,
+        166,
+        929,
+        1404
+      ],
+      "rightMarginFraction": 0.0928,
+      "topMarginFraction": 0.1081,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06608",
+      "dutchName": "Bruine valkuil",
+      "scientificName": "Ninox theomacha",
+      "role": "primary",
+      "file": "birdnet-v3-BN06608-primary.png",
+      "sha256": "c232b87a10f1fdc49e34f59ec7898b62a93db07625644ec8dd791415f177aa46",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        215,
+        144,
+        937,
+        1141
+      ],
+      "rightMarginFraction": 0.2528,
+      "topMarginFraction": 0.1148,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06608",
+      "dutchName": "Bruine valkuil",
+      "scientificName": "Ninox theomacha",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06608-dynamic.png",
+      "sha256": "ee66733e4ba2f91409262a2792b758cbd1342925afce0739f8e2cd332e569571",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        44,
+        233,
+        965,
+        1393
+      ],
+      "rightMarginFraction": 0.0576,
+      "topMarginFraction": 0.1517,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02423",
+      "dutchName": "Bruine violetoorkolibrie",
+      "scientificName": "Colibri delphinae",
+      "role": "primary",
+      "file": "birdnet-v3-BN02423-primary.png",
+      "sha256": "ac736c83a33c182bb7a7fd4e717955da57d1702f9fd1e3805fed9beeca778fe6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        117,
+        189,
+        1190,
+        1133
+      ],
+      "rightMarginFraction": 0.051,
+      "topMarginFraction": 0.1507,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02423",
+      "dutchName": "Bruine violetoorkolibrie",
+      "scientificName": "Colibri delphinae",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02423-dynamic.png",
+      "sha256": "bdee8cf44e2b6a72acf09bb866dd87efcd77d39ee33ae62d7814f97e5ce2747a",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        69,
+        236,
+        916,
+        1435
+      ],
+      "rightMarginFraction": 0.1055,
+      "topMarginFraction": 0.1536,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
