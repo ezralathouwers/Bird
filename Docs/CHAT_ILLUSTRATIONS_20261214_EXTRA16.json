@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN04247",
+      "birdnetID": "BN04247",
+      "scientificName": "Glaucis dohrnii",
+      "dutchName": "Bronsstaartheremietkolibrie",
+      "englishName": "Hook-billed Hermit",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-3593CF6A",
+      "ebirdCode": "hobher2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4668,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/dietmar.petrausch/images/id/ermite.de.dohrn.dpet.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08057",
+      "birdnetID": "BN08057",
+      "scientificName": "Polyonymus caroli",
+      "dutchName": "Bronsstaartkomeetkolibrie",
+      "englishName": "Bronze-tailed Comet",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-EA348366",
+      "ebirdCode": "brtcom1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8801,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/colibri.de.bourcier.pava.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01897",
+      "birdnetID": "BN01897",
+      "scientificName": "Chalybura urochrysia",
+      "dutchName": "Bronsstaartpluimkolibrie",
+      "englishName": "Bronze-tailed Plumeleteer",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-46979A37",
+      "ebirdCode": "brtplu1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2157,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/didier.buysse/images/id/colibri.a.queue.bronzee.dibu.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02106",
+      "birdnetID": "BN02106",
+      "scientificName": "Chrysuronia oenone",
+      "dutchName": "Bronsstaartsaffierkolibrie",
+      "englishName": "Golden-tailed Sapphire",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-1E1E7878",
+      "ebirdCode": "gotsap1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2386,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/colibri.oenone.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07422",
+      "birdnetID": "BN07422",
+      "scientificName": "Phaps chalcoptera",
+      "dutchName": "Bronsvleugelduif",
+      "englishName": "Common Bronzewing",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-8D30DDA6",
+      "ebirdCode": "combro1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8091,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/thierry.becret/images/id/colombine.lumachelle.thbe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09388",
+      "birdnetID": "BN09388",
+      "scientificName": "Speculanas specularis",
+      "dutchName": "Bronsvleugeleend",
+      "englishName": "Bronze-winged Duck",
+      "family": "Anatidae",
+      "familyEnglish": "Ducks, Swans, and Geese",
+      "order": "Anseriformes",
+      "avibaseID": "avibase-DB94B36F",
+      "ebirdCode": "speduc2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10145,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/canard.a.lunettes.lape.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05954",
+      "birdnetID": "BN05954",
+      "scientificName": "Metopidius indicus",
+      "dutchName": "Bronsvleugeljaçana",
+      "englishName": "Bronze-winged Jacana",
+      "family": "Jacanidae",
+      "familyEnglish": "Jacanas",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-CE89BE6D",
+      "ebirdCode": "brwjac1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6528,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/jacana.bronze.frpe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07740",
+      "birdnetID": "BN07740",
+      "scientificName": "Pionus chalcopterus",
+      "dutchName": "Bronsvleugelmargrietje",
+      "englishName": "Bronze-winged Parrot",
+      "family": "Psittacidae",
+      "familyEnglish": "African and New World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-3B0B6BD9",
+      "ebirdCode": "brwpar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8454,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/pione.noire.lape.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05956",
+      "birdnetID": "BN05956",
+      "scientificName": "Metriopelia aymara",
+      "dutchName": "Bronsvleugelpunaduif",
+      "englishName": "Golden-spotted Ground Dove",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-A12A84C3",
+      "ebirdCode": "gsgdov1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6530,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/didier.perrocheau/images/id/colombe.aymara.dipe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08837",
+      "birdnetID": "BN08837",
+      "scientificName": "Rhinoptilus chalcopterus",
+      "dutchName": "Bronsvleugelrenvogel",
+      "englishName": "Bronze-winged Courser",
+      "family": "Glareolidae",
+      "familyEnglish": "Coursers and Pratincoles",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-F5145338",
+      "ebirdCode": "brwcou1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9587,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/catherine.et.bernard.lanneluc/images/id/courvite.a.ailes.bronzees.cala.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN04247",
+      "Glaucis dohrnii adult Hook-billed Hermit. Dark GREEN back crown bronze green folded wings GREEN BRONZE tail with WHITE rounded tips, RUST ORANGE throat breast belly, dark cheek mask bold pale WHITE eyebrow buff malar, long GENTLY CURVED black bill pale yellowish lower mandible not sharply hooked, tiny dark feet dark eye.",
+      "short humid forest twig one heliconia leaf",
+      "https://www.oiseaux.net/photos/dietmar.petrausch/images/id/ermite.de.dohrn.dpet.1p.jpg"
+    ],
+    [
+      "BN08057",
+      "Polyonymus caroli adult MALE Bronze-tailed Comet. Glistening GREEN crown upperparts body ROSY iridescent throat gorget small WHITE spot behind eye, long deeply FORKED dark GREEN tail with BRONZY outer tips, straight narrow BLACK bill tiny dark feet dark eye. Not gray scaled female or immature.",
+      "short arid Andean twig two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/colibri.de.bourcier.pava.2p.jpg"
+    ],
+    [
+      "BN01897",
+      "Chalybura urochrysia adult MALE Bronze-tailed Plumeleteer. Entire GREEN head throat breast underside dark wings bronze RUMP and broad BRONZY PURPLE tail, very diagnostic RED FEET, slender straight BLACK bill dark eye. No white female belly.",
+      "short forest edge twig two leaves",
+      "https://www.oiseaux.net/photos/didier.buysse/images/id/colibri.a.queue.bronzee.dibu.1p.jpg"
+    ],
+    [
+      "BN02106",
+      "Chrysuronia oenone adult MALE Golden-tailed Sapphire. Metallic BLUE head face throat GREEN body and folded wings GOLDEN reddish BRONZE rump and entire TAIL, straight slender BLACK bill tiny pale pink feet dark eye. No female gray belly.",
+      "short lowland twig two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/colibri.oenone.pava.1p.jpg"
+    ],
+    [
+      "BN07422",
+      "Phaps chalcoptera adult MALE Common Bronzewing. Plump BROWN gray pigeon pale scalloped folded wings showing iridescent GREEN BRONZE patches, brown crown YELLOW forehead WHITE forehead edge WHITE stripe below eye, pale pinkish gray breast gray belly, dark bill RED PINK feet dark eye.",
+      "small dry woodland ground tuft below feet",
+      "https://www.oiseaux.net/photos/thierry.becret/images/id/colombine.lumachelle.thbe.1p.jpg"
+    ],
+    [
+      "BN09388",
+      "Speculanas specularis adult Spectacled Duck Bronze-winged Duck. BROWN dark head large WHITE oval in front eye WHITE crescent collar below cheek, warm brown scalloped breast gray brown body folded wing small metallic BRONZE PURPLE speculum bordered white, dark gray flat bill ORANGE WEBBED feet brown eye.",
+      "small Patagonian lake shore stone tiny sedge tuft",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/canard.a.lunettes.lape.1p.jpg"
+    ],
+    [
+      "BN05954",
+      "Metopidius indicus adult Bronze-winged Jacana. BLACK head long neck breast GREEN BLACK upper chest, broad WHITE eyebrow to nape bronze BROWN folded wings back, maroon rump short tail, pale yellow green bill RED frontal shield, gray green long legs and EXTREMELY LONG fine toes with natural claws, dark eye. Adult not orange white juvenile.",
+      "two small lily pads fully inside canvas supporting long toes",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/jacana.bronze.frpe.1p.jpg"
+    ],
+    [
+      "BN07740",
+      "Pionus chalcopterus adult Bronze-winged Parrot. Deep BLUE PURPLE head neck body tail, BRONZE BROWN folded wings blue primary edges, pale PINK small flecks upper throat breast, RED undertail coverts, pale YELLOW hooked bill pink bare orbital ring dark eye gray feet. Short parrot tail.",
+      "short cloud forest branch two leaves",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/pione.noire.lape.2p.jpg"
+    ],
+    [
+      "BN05956",
+      "Metriopelia aymara adult Golden-spotted Ground Dove. Small stocky uniformly earthy GRAY BROWN dove gray head pale gray throat pink brown breast, tiny GOLD YELLOW spots on folded WING COVERTS, dark short tail black bill reddish PINK feet dark eye narrow pale orbital ring. Cryptic not iridescent large pigeon.",
+      "small puna gravel tuft beneath feet",
+      "https://www.oiseaux.net/photos/didier.perrocheau/images/id/colombe.aymara.dipe.1p.jpg"
+    ],
+    [
+      "BN08837",
+      "Rhinoptilus chalcopterus adult Bronze-winged Courser. Tall long legged courser dark BROWN bronze back folded wings, dark crown WHITE supercilium and black eye stripe white cheek stripe, BROWN upper breast bordered BLACK and WHITE bands above WHITE belly, RED iris reddish bare eyering, slender RED PINK long legs, black thin pointed bill red lower base. Entire long legs and toes.",
+      "small savanna ground patch one grass tuft",
+      "https://www.oiseaux.net/photos/catherine.et.bernard.lanneluc/images/id/courvite.a.ailes.bronzees.cala.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN04247",
+      "dutchName": "Bronsstaartheremietkolibrie",
+      "scientificName": "Glaucis dohrnii",
+      "role": "primary",
+      "file": "birdnet-v3-BN04247-primary.png",
+      "sha256": "9005ef977a3747d00ad2a39f6788303da022edd1ca4e937a35dec29469a7ff90",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        101,
+        197,
+        1176,
+        1129
+      ],
+      "rightMarginFraction": 0.0622,
+      "topMarginFraction": 0.1571,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04247",
+      "dutchName": "Bronsstaartheremietkolibrie",
+      "scientificName": "Glaucis dohrnii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04247-dynamic.png",
+      "sha256": "22462bd48bfe82484ff53d14fa0b0de3bccab104430170e0951e3d6c5ffd4eb4",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        53,
+        317,
+        945,
+        1450
+      ],
+      "rightMarginFraction": 0.0771,
+      "topMarginFraction": 0.2064,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08057",
+      "dutchName": "Bronsstaartkomeetkolibrie",
+      "scientificName": "Polyonymus caroli",
+      "role": "primary",
+      "file": "birdnet-v3-BN08057-primary.png",
+      "sha256": "4f3bc68e643a0f5e04352b712fd757231fac10b1678298a2772712a2e5094485",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        95,
+        190,
+        1217,
+        1143
+      ],
+      "rightMarginFraction": 0.0295,
+      "topMarginFraction": 0.1515,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08057",
+      "dutchName": "Bronsstaartkomeetkolibrie",
+      "scientificName": "Polyonymus caroli",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08057-dynamic.png",
+      "sha256": "b6c7c5bdea3aa415b5dd1ae06e014e37ca55e8b3b83a6a228d6b94493db267d2",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        123,
+        262,
+        893,
+        1344
+      ],
+      "rightMarginFraction": 0.1279,
+      "topMarginFraction": 0.1706,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01897",
+      "dutchName": "Bronsstaartpluimkolibrie",
+      "scientificName": "Chalybura urochrysia",
+      "role": "primary",
+      "file": "birdnet-v3-BN01897-primary.png",
+      "sha256": "1d79eaa73069141b82d9c601c19d9cb414a2c71ca48ce6bac541f4d0f32118ed",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        76,
+        212,
+        1212,
+        1082
+      ],
+      "rightMarginFraction": 0.0335,
+      "topMarginFraction": 0.1691,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01897",
+      "dutchName": "Bronsstaartpluimkolibrie",
+      "scientificName": "Chalybura urochrysia",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01897-dynamic.png",
+      "sha256": "0039e0bd9bc9d6ce08f2690d49ee3f3e7b234cf244c97eb189870dea0189c2b2",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        96,
+        301,
+        926,
+        1297
+      ],
+      "rightMarginFraction": 0.0957,
+      "topMarginFraction": 0.196,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02106",
+      "dutchName": "Bronsstaartsaffierkolibrie",
+      "scientificName": "Chrysuronia oenone",
+      "role": "primary",
+      "file": "birdnet-v3-BN02106-primary.png",
+      "sha256": "4922d9dde4639c0376b5e2229ab96cd454e7c27cc848f710361ace6a0483dd4d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        135,
+        271,
+        1178,
+        1005
+      ],
+      "rightMarginFraction": 0.0606,
+      "topMarginFraction": 0.2161,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02106",
+      "dutchName": "Bronsstaartsaffierkolibrie",
+      "scientificName": "Chrysuronia oenone",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02106-dynamic.png",
+      "sha256": "230887c78abdbca7d5daa90a16ea6efd2d31a85bc66d9637fc2a09dec178ea8b",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        85,
+        339,
+        954,
+        1226
+      ],
+      "rightMarginFraction": 0.0684,
+      "topMarginFraction": 0.2207,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07422",
+      "dutchName": "Bronsvleugelduif",
+      "scientificName": "Phaps chalcoptera",
+      "role": "primary",
+      "file": "birdnet-v3-BN07422-primary.png",
+      "sha256": "a3e21ffa88b34c9c66c2e0e4499c94d4b438ad49b660b8942d61f9b9c642a6e4",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        106,
+        221,
+        1089,
+        1074
+      ],
+      "rightMarginFraction": 0.1316,
+      "topMarginFraction": 0.1762,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07422",
+      "dutchName": "Bronsvleugelduif",
+      "scientificName": "Phaps chalcoptera",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07422-dynamic.png",
+      "sha256": "e29f0aad2031d56033ebfb0dfcaf5c80b6703615769e48d7c53c88ee7b23d530",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        24,
+        385,
+        947,
+        1330
+      ],
+      "rightMarginFraction": 0.0752,
+      "topMarginFraction": 0.2507,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09388",
+      "dutchName": "Bronsvleugeleend",
+      "scientificName": "Speculanas specularis",
+      "role": "primary",
+      "file": "birdnet-v3-BN09388-primary.png",
+      "sha256": "27dcc508748d03f5155936e661147fa50771feca21c32d80d9c7a9584d036200",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        49,
+        180,
+        1142,
+        1090
+      ],
+      "rightMarginFraction": 0.0893,
+      "topMarginFraction": 0.1435,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09388",
+      "dutchName": "Bronsvleugeleend",
+      "scientificName": "Speculanas specularis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09388-dynamic.png",
+      "sha256": "d8ee1846d5305d96ecebfb79d589749e7fc8ab54599e98295e99c005182ce9e7",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        47,
+        164,
+        1146,
+        1212
+      ],
+      "rightMarginFraction": 0.0442,
+      "topMarginFraction": 0.125,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05954",
+      "dutchName": "Bronsvleugeljaçana",
+      "scientificName": "Metopidius indicus",
+      "role": "primary",
+      "file": "birdnet-v3-BN05954-primary.png",
+      "sha256": "d2f5cc52baeaaa1cdfea880b843ca3e678a2c639e5fd6c2627f557a0bd333177",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        128,
+        82,
+        1075,
+        1204
+      ],
+      "rightMarginFraction": 0.1427,
+      "topMarginFraction": 0.0654,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05954",
+      "dutchName": "Bronsvleugeljaçana",
+      "scientificName": "Metopidius indicus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05954-dynamic.png",
+      "sha256": "917aff42fd2d765b7c5cf2b54b2ea512373307d3958cd7a154b3e703a5224a79",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        26,
+        223,
+        913,
+        1375
+      ],
+      "rightMarginFraction": 0.1084,
+      "topMarginFraction": 0.1452,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07740",
+      "dutchName": "Bronsvleugelmargrietje",
+      "scientificName": "Pionus chalcopterus",
+      "role": "primary",
+      "file": "birdnet-v3-BN07740-primary.png",
+      "sha256": "8ff3326c3a207bc1c9edaf8f9181fc37a060ff56ecfd3ace8a7e8ae5cca32d4f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        153,
+        99,
+        1116,
+        1127
+      ],
+      "rightMarginFraction": 0.11,
+      "topMarginFraction": 0.0789,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07740",
+      "dutchName": "Bronsvleugelmargrietje",
+      "scientificName": "Pionus chalcopterus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07740-dynamic.png",
+      "sha256": "33cc9e947556ab9979d0b4800eaf3aefcbb1af46b6f4191ead672bad8c86121e",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        100,
+        235,
+        925,
+        1370
+      ],
+      "rightMarginFraction": 0.0967,
+      "topMarginFraction": 0.153,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05956",
+      "dutchName": "Bronsvleugelpunaduif",
+      "scientificName": "Metriopelia aymara",
+      "role": "primary",
+      "file": "birdnet-v3-BN05956-primary.png",
+      "sha256": "863e3e24fe83eb6a14e03fb22e366711f9b4e4377258eb9253d50bcdb7a11c57",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        72,
+        225,
+        1111,
+        1088
+      ],
+      "rightMarginFraction": 0.114,
+      "topMarginFraction": 0.1794,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05956",
+      "dutchName": "Bronsvleugelpunaduif",
+      "scientificName": "Metriopelia aymara",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05956-dynamic.png",
+      "sha256": "8b100e7f45e14af957c6a407dd48e30845eb3c7abdaaeb013c3ae4d77f6cf403",
+      "width": 1100,
+      "height": 1429,
+      "alphaBoundsAt8": [
+        91,
+        304,
+        965,
+        1253
+      ],
+      "rightMarginFraction": 0.1227,
+      "topMarginFraction": 0.2127,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08837",
+      "dutchName": "Bronsvleugelrenvogel",
+      "scientificName": "Rhinoptilus chalcopterus",
+      "role": "primary",
+      "file": "birdnet-v3-BN08837-primary.png",
+      "sha256": "9f31bb07b8dbd5a82c93fc35e6cc168915ee1a499ef2c2f08825ba4f7bdd99fb",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        174,
+        128,
+        962,
+        1167
+      ],
+      "rightMarginFraction": 0.2329,
+      "topMarginFraction": 0.1021,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08837",
+      "dutchName": "Bronsvleugelrenvogel",
+      "scientificName": "Rhinoptilus chalcopterus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08837-dynamic.png",
+      "sha256": "28e7bcbcf50989296b292076e15ed5adda0becab3d409961f67e3daaf81c22c2",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        75,
+        207,
+        865,
+        1351
+      ],
+      "rightMarginFraction": 0.1553,
+      "topMarginFraction": 0.1348,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
