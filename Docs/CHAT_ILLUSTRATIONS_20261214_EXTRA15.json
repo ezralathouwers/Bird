@@ -1,0 +1,706 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN06566",
+      "birdnetID": "BN06566",
+      "scientificName": "Nilaus afer",
+      "dutchName": "Broebroe",
+      "englishName": "Brubru",
+      "family": "Malaconotidae",
+      "familyEnglish": "Bushshrikes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-967545BC",
+      "ebirdCode": "brubru1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7173,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/yvonnik.lhomer/images/id/brubru.africain.yvlh.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00629",
+      "birdnetID": "BN00629",
+      "scientificName": "Antigone rubicunda",
+      "dutchName": "Brolgakraanvogel",
+      "englishName": "Brolga",
+      "family": "Gruidae",
+      "familyEnglish": "Cranes",
+      "order": "Gruiformes",
+      "avibaseID": "avibase-A4480D02",
+      "ebirdCode": "brolga1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 737,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/grue.brolga.frpe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03205",
+      "birdnetID": "BN03205",
+      "scientificName": "Dicrurus aeneus",
+      "dutchName": "Bronsdrongo",
+      "englishName": "Bronzed Drongo",
+      "family": "Dicruridae",
+      "familyEnglish": "Drongos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-DD177B0B",
+      "ebirdCode": "brodro1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3548,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/drongo.bronze.lape.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04003",
+      "birdnetID": "BN04003",
+      "scientificName": "Galbula leucogastra",
+      "dutchName": "Bronsglansvogel",
+      "englishName": "Bronzy Jacamar",
+      "family": "Galbulidae",
+      "familyEnglish": "Jacamars",
+      "order": "Piciformes",
+      "avibaseID": "avibase-EB348872",
+      "ebirdCode": "brojac1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4403,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/johann.tascon/images/id/jacamar.a.ventre.blanc.jota.7p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06466",
+      "birdnetID": "BN06466",
+      "scientificName": "Nectarinia kilimensis",
+      "dutchName": "Bronshoningzuiger",
+      "englishName": "Bronze Sunbird",
+      "family": "Nectariniidae",
+      "familyEnglish": "Spiderhunters and Sunbirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-D4F9B273",
+      "ebirdCode": "brosun1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7035,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/souimanga.bronze.pava.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05655",
+      "birdnetID": "BN05655",
+      "scientificName": "Mareca falcata",
+      "dutchName": "Bronskopeend",
+      "englishName": "Falcated Duck",
+      "family": "Anatidae",
+      "familyEnglish": "Ducks, Swans, and Geese",
+      "order": "Anseriformes",
+      "avibaseID": "avibase-978D4485",
+      "ebirdCode": "falduc",
+      "aliases": [
+        "Anas falcata"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 542,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/didier.buysse/images/id/canard.a.faucilles.dibu.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03345",
+      "birdnetID": "BN03345",
+      "scientificName": "Ducula chalconota",
+      "dutchName": "Bronsrugmuskaatduif",
+      "englishName": "Rufescent Imperial Pigeon",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-1A397CE8",
+      "ebirdCode": "rufimp1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3707,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/carpophage.brillant.lape.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07684",
+      "birdnetID": "BN07684",
+      "scientificName": "Piculus chrysochloros",
+      "dutchName": "Bronsspecht",
+      "englishName": "Golden-green Woodpecker",
+      "family": "Picidae",
+      "familyEnglish": "Woodpeckers",
+      "order": "Piciformes",
+      "avibaseID": "avibase-3EB825D5",
+      "ebirdCode": "gogwoo1",
+      "aliases": [
+        "Piculus capistratus|Piculus laemostictus|Piculus paraensis|Piculus polyzonus"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8393,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/marc.chretien/images/id/pic.vert-dore.mach.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01891",
+      "birdnetID": "BN01891",
+      "scientificName": "Chalcostigma heteropogon",
+      "dutchName": "Bronsstaartdoornsnavel",
+      "englishName": "Bronze-tailed Thornbill",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-38D52634",
+      "ebirdCode": "brttho1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2151,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/regis.cavignaux/images/id/metallure.a.queue.bronzee.rcav.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05067",
+      "birdnetID": "BN05067",
+      "scientificName": "Lamprotornis chalcurus",
+      "dutchName": "Bronsstaartglansspreeuw",
+      "englishName": "Bronze-tailed Starling",
+      "family": "Sturnidae",
+      "familyEnglish": "Rhabdornises, Starlings, and Mynas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-AEEED5D0",
+      "ebirdCode": "btgsta1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5601,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/choucador.a.queue.violette.pava.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN06566",
+      "Nilaus afer adult MALE Brubru nominate chestnut flanked form. BLACK crown face back wings tail, bold WHITE eyebrow white throat underside white checkered scapulars white wing stripe, broad CHESTNUT stripe shoulders flanks, small black hooked tip bill gray feet dark eye.",
+      "short dry savanna twig two leaves",
+      "https://www.oiseaux.net/photos/yvonnik.lhomer/images/id/brubru.africain.yvlh.1p.jpg"
+    ],
+    [
+      "BN00629",
+      "Antigone rubicunda adult Brolga crane. Very tall long neck long gray black legs PALE GRAY plumage folded wings drooping tertials, bare RED crown around eye not down neck, small RED dewlap chin, long pointed gray bill dark eye. Entire feet and elongated neck visible.",
+      "small wetland grass tuft beneath feet no landscape",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/grue.brolga.frpe.1p.jpg"
+    ],
+    [
+      "BN03205",
+      "Dicrurus aeneus adult Bronzed Drongo. Compact BLACK glossy bronze blue green head upper breast back neck, plain BLACK face belly, dark folded wings moderately FORKED black tail no streamers, small black hooked bill dark reddish eye black feet.",
+      "short forest edge twig two leaves",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/drongo.bronze.lape.2p.jpg"
+    ],
+    [
+      "BN04003",
+      "Galbula leucogastra adult MALE Bronzy Jacamar. Dark metallic greenish BLUE crown face, metallic BRONZY GREEN upperparts and breast sometimes purple gloss, BLACK chin WHITE throat WHITE belly faintly black speckled, short bronzy tail, long straight narrow BLACK needle bill dark eye dark feet. Not bright green orange bellied common jacamar.",
+      "short white sand forest bare twig two leaves",
+      "https://www.oiseaux.net/photos/johann.tascon/images/id/jacamar.a.ventre.blanc.jota.7p.jpg"
+    ],
+    [
+      "BN06466",
+      "Nectarinia kilimensis adult breeding MALE Bronze Sunbird nominate not all green Angola form. Metallic BRONZE GREEN head breast back, BLACK belly wings long elongated BLACK central tail feathers, long thin strongly curved black bill black feet dark eye NO purple plumage.",
+      "short highland flowering twig flowers closed below bird",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/souimanga.bronze.pava.3p.jpg"
+    ],
+    [
+      "BN05655",
+      "Mareca falcata adult breeding MALE Falcated Duck. Iridescent dark GREEN COPPER crested head WHITE triangular throat bordered dark green BLACK collar, finely scalloped SILVERY GRAY body long pale scapular feathers, LONG CURVED dark tertials naturally overlay FOLDED wings on back never an extra wing, black bill gray WEBBED feet dark eye.",
+      "small lake shore stone tiny sedge tuft",
+      "https://www.oiseaux.net/photos/didier.buysse/images/id/canard.a.faucilles.dibu.1p.jpg"
+    ],
+    [
+      "BN03345",
+      "Ducula chalconota adult Rufescent Imperial Pigeon. Large plump pigeon GRAY head sides neck, pale ORANGE CHEST deep RUFOUS belly, metallic BRONZE GREEN back folded wings GREEN rump, dark tail BLACK broad terminal band, gray dark bill pink red feet dark eye.",
+      "short New Guinea mountain forest branch two leaves",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/carpophage.brillant.lape.1p.jpg"
+    ],
+    [
+      "BN07684",
+      "Piculus chrysochloros adult MALE Golden-green Woodpecker nominate. Golden OLIVE GREEN back folded wings tail RED crown nape RED malar streak YELLOW face stripe, olive green throat pale YELLOW cream underparts barred DARK OLIVE, long pointed black gray bill gray zygodactyl feet dark red eye. Natural two folded wings far wing hidden.",
+      "short vertical deadwood section with naturally broken ends inside canvas",
+      "https://www.oiseaux.net/photos/marc.chretien/images/id/pic.vert-dore.mach.3p.jpg"
+    ],
+    [
+      "BN01891",
+      "Chalcostigma heteropogon adult MALE Bronze-tailed Thornbill. Dingy OLIVE GREEN crown body upperparts dusky green belly, BRONZY rump and broad longish BRONZE tail, short straight BLACK thornlike bill, long narrow iridescent GREEN throat gorget ending in PINK point, tiny dark feet dark eye. No long curved sunbird bill.",
+      "short Andean paramo twig two small leaves",
+      "https://www.oiseaux.net/photos/regis.cavignaux/images/id/metallure.a.queue.bronzee.rcav.2p.jpg"
+    ],
+    [
+      "BN05067",
+      "Lamprotornis chalcurus adult Bronze-tailed Starling. Glossy GREEN BLUE head back body wings with PURPLE ear stripe through eye PURPLE belly and PURPLE BRONZE tail, reddish ORANGE eye, BLACK pointed bill BLACK feet. Not pale yellow eyed blue eared starling.",
+      "short savanna twig two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/choucador.a.queue.violette.pava.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN06566",
+      "dutchName": "Broebroe",
+      "scientificName": "Nilaus afer",
+      "role": "primary",
+      "file": "birdnet-v3-BN06566-primary.png",
+      "sha256": "d5cd1f483164e37088dd1fcb0b824e08ba8bf8397ad3cc19bc2247df61bb5597",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        85,
+        170,
+        1120,
+        1058
+      ],
+      "rightMarginFraction": 0.1069,
+      "topMarginFraction": 0.1356,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06566",
+      "dutchName": "Broebroe",
+      "scientificName": "Nilaus afer",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06566-dynamic.png",
+      "sha256": "24563f33fed7275d4529c44103b8b10483192f0f1c593d2d22f0e41af19df513",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        82,
+        186,
+        1033,
+        1255
+      ],
+      "rightMarginFraction": 0.0978,
+      "topMarginFraction": 0.1354,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00629",
+      "dutchName": "Brolgakraanvogel",
+      "scientificName": "Antigone rubicunda",
+      "role": "primary",
+      "file": "birdnet-v3-BN00629-primary.png",
+      "sha256": "cf6ccc8e4cbfb00557caf7c171c1c21b859ae9e330a6c51990499f5200baee17",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        248,
+        63,
+        964,
+        1197
+      ],
+      "rightMarginFraction": 0.2313,
+      "topMarginFraction": 0.0502,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00629",
+      "dutchName": "Brolgakraanvogel",
+      "scientificName": "Antigone rubicunda",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00629-dynamic.png",
+      "sha256": "db762ffb87998f2c85c8afd0119f1e5387ee575b747cfabf23c90c31c823f51d",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        106,
+        118,
+        900,
+        1467
+      ],
+      "rightMarginFraction": 0.1211,
+      "topMarginFraction": 0.0768,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03205",
+      "dutchName": "Bronsdrongo",
+      "scientificName": "Dicrurus aeneus",
+      "role": "primary",
+      "file": "birdnet-v3-BN03205-primary.png",
+      "sha256": "edd9822d5af1026a7771ee07b311eb103d91dba41fb9da32b801ee2d1b7d49a1",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        114,
+        200,
+        1083,
+        1112
+      ],
+      "rightMarginFraction": 0.1364,
+      "topMarginFraction": 0.1595,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03205",
+      "dutchName": "Bronsdrongo",
+      "scientificName": "Dicrurus aeneus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03205-dynamic.png",
+      "sha256": "20827f0b540487033c4d5518061639aa9990aeed506de517479dbc51818b2348",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        83,
+        279,
+        857,
+        1381
+      ],
+      "rightMarginFraction": 0.1631,
+      "topMarginFraction": 0.1816,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04003",
+      "dutchName": "Bronsglansvogel",
+      "scientificName": "Galbula leucogastra",
+      "role": "primary",
+      "file": "birdnet-v3-BN04003-primary.png",
+      "sha256": "59bb1c6b82342322c2dd4cb3c64826512bc226b73d7739a2e92788b17ad6601d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        162,
+        216,
+        1165,
+        1082
+      ],
+      "rightMarginFraction": 0.071,
+      "topMarginFraction": 0.1722,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04003",
+      "dutchName": "Bronsglansvogel",
+      "scientificName": "Galbula leucogastra",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04003-dynamic.png",
+      "sha256": "c6b7fa47ba0befe8e32a25a36e0fc2cc715412077576d239826aef8ddfd39b27",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        76,
+        299,
+        930,
+        1388
+      ],
+      "rightMarginFraction": 0.0918,
+      "topMarginFraction": 0.1947,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06466",
+      "dutchName": "Bronshoningzuiger",
+      "scientificName": "Nectarinia kilimensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN06466-primary.png",
+      "sha256": "ca34bf535a10e8da027d42f0670bf93dc06ad17659288e3f4bbc8476445d8a51",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        55,
+        215,
+        1214,
+        1096
+      ],
+      "rightMarginFraction": 0.0319,
+      "topMarginFraction": 0.1715,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06466",
+      "dutchName": "Bronshoningzuiger",
+      "scientificName": "Nectarinia kilimensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06466-dynamic.png",
+      "sha256": "556a88dffeb59559688b39421fa2fa1574896047e870ad10febc216895c650d6",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        58,
+        232,
+        962,
+        1411
+      ],
+      "rightMarginFraction": 0.0605,
+      "topMarginFraction": 0.151,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05655",
+      "dutchName": "Bronskopeend",
+      "scientificName": "Mareca falcata",
+      "role": "primary",
+      "file": "birdnet-v3-BN05655-primary.png",
+      "sha256": "302074da0183c360f3bf060f25c7cd0c46eb3f9b848c4924474e501cfbb76b47",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        56,
+        159,
+        1170,
+        1098
+      ],
+      "rightMarginFraction": 0.067,
+      "topMarginFraction": 0.1268,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05655",
+      "dutchName": "Bronskopeend",
+      "scientificName": "Mareca falcata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05655-dynamic.png",
+      "sha256": "5792c73f244ff2e46d9cdfcd8d73d40fcc47335332b86f2928b1d8680a06f7aa",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        64,
+        188,
+        1057,
+        1242
+      ],
+      "rightMarginFraction": 0.1184,
+      "topMarginFraction": 0.1433,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03345",
+      "dutchName": "Bronsrugmuskaatduif",
+      "scientificName": "Ducula chalconota",
+      "role": "primary",
+      "file": "birdnet-v3-BN03345-primary.png",
+      "sha256": "c38c9a52e655b0c0da6e2a5163b5818ccb298ea86e646681fd9fae29a883437e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        90,
+        162,
+        1121,
+        1132
+      ],
+      "rightMarginFraction": 0.1061,
+      "topMarginFraction": 0.1292,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03345",
+      "dutchName": "Bronsrugmuskaatduif",
+      "scientificName": "Ducula chalconota",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03345-dynamic.png",
+      "sha256": "c8b2d0a6d274090e9cfd9cf7d09f85abad70989997f806500ab4d27c089470fd",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        67,
+        250,
+        941,
+        1344
+      ],
+      "rightMarginFraction": 0.0811,
+      "topMarginFraction": 0.1628,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07684",
+      "dutchName": "Bronsspecht",
+      "scientificName": "Piculus chrysochloros",
+      "role": "primary",
+      "file": "birdnet-v3-BN07684-primary.png",
+      "sha256": "6f8f1410691d90d14d5de89b6117d81bab03a7244648c411262b9eb00a102ec3",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        205,
+        152,
+        1100,
+        1160
+      ],
+      "rightMarginFraction": 0.1228,
+      "topMarginFraction": 0.1212,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07684",
+      "dutchName": "Bronsspecht",
+      "scientificName": "Piculus chrysochloros",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07684-dynamic.png",
+      "sha256": "494521c4503eaabcbd0be12d8917c833dbb63640450c85d7f23dfb2db4db9d75",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        176,
+        167,
+        879,
+        1459
+      ],
+      "rightMarginFraction": 0.1416,
+      "topMarginFraction": 0.1087,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01891",
+      "dutchName": "Bronsstaartdoornsnavel",
+      "scientificName": "Chalcostigma heteropogon",
+      "role": "primary",
+      "file": "birdnet-v3-BN01891-primary.png",
+      "sha256": "3bf84616dfd25c7ca25a6cf12cbcb83d86ecbe883f81e299013c6a134d7f755a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        82,
+        251,
+        1171,
+        1043
+      ],
+      "rightMarginFraction": 0.0662,
+      "topMarginFraction": 0.2002,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01891",
+      "dutchName": "Bronsstaartdoornsnavel",
+      "scientificName": "Chalcostigma heteropogon",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01891-dynamic.png",
+      "sha256": "e6f5917b61430a978820760d0dea27bb1c1510d8a9776bdb942f61fbf48e15c3",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        70,
+        260,
+        884,
+        1424
+      ],
+      "rightMarginFraction": 0.1367,
+      "topMarginFraction": 0.1693,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05067",
+      "dutchName": "Bronsstaartglansspreeuw",
+      "scientificName": "Lamprotornis chalcurus",
+      "role": "primary",
+      "file": "birdnet-v3-BN05067-primary.png",
+      "sha256": "5cd38ac0de32ce2c016b23d0729c1ea4de230f25ce7c80ae93257b243b13bb63",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        74,
+        187,
+        1127,
+        1095
+      ],
+      "rightMarginFraction": 0.1013,
+      "topMarginFraction": 0.1491,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05067",
+      "dutchName": "Bronsstaartglansspreeuw",
+      "scientificName": "Lamprotornis chalcurus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05067-dynamic.png",
+      "sha256": "ab6cb678b7376678b1754466267881e0f8845a5e05c34124b426ae303b141aad",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        91,
+        322,
+        918,
+        1339
+      ],
+      "rightMarginFraction": 0.1035,
+      "topMarginFraction": 0.2096,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
