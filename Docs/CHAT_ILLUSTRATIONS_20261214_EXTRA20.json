@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN08688",
+      "birdnetID": "BN08688",
+      "scientificName": "Pyrrhura calliptera",
+      "dutchName": "Bruinborstparkiet",
+      "englishName": "Flame-winged Parakeet",
+      "family": "Psittacidae",
+      "familyEnglish": "African and New World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-4F34A55C",
+      "ebirdCode": "brbpar2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9417,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/conure.a.poitrine.brune.frpe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05398",
+      "birdnetID": "BN05398",
+      "scientificName": "Lonchura castaneothorax",
+      "dutchName": "Bruinborstrietvink",
+      "englishName": "Chestnut-breasted Mannikin",
+      "family": "Estrildidae",
+      "familyEnglish": "Munias, Parrotfinches, Waxbills, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-468F5860",
+      "ebirdCode": "chbmun1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5986,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/dominique.cavey/images/id/capucin.donacole.doca.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00116",
+      "birdnetID": "BN00116",
+      "scientificName": "Aegithalos iouschistos",
+      "dutchName": "Bruinborststaartmees",
+      "englishName": "Black-browed Bushtit",
+      "family": "Aegithalidae",
+      "familyEnglish": "Tit-warblers, Bushtits, and Long-tailed Tit",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-BBE88519",
+      "ebirdCode": "bkbtit3",
+      "aliases": [
+        "Aegithalos bonvaloti|Aegithalos sharpei"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 150,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/samuel.marlin/images/id/orite.de.bonvalot.sama.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06729",
+      "birdnetID": "BN06729",
+      "scientificName": "Odontophorus speciosus",
+      "dutchName": "Bruinborsttandkwartel",
+      "englishName": "Rufous-breasted Wood Quail",
+      "family": "Odontophoridae",
+      "familyEnglish": "New World Quail",
+      "order": "Galliformes",
+      "avibaseID": "avibase-F761F6C4",
+      "ebirdCode": "rbwqua1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7354,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/tocro.a.poitrine.rousse.rajo.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06746",
+      "birdnetID": "BN06746",
+      "scientificName": "Oenanthe frenata",
+      "dutchName": "Bruinborsttapuit",
+      "englishName": "Rusty-breasted Wheatear",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-19ADEF8A",
+      "ebirdCode": "rebwhe3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7391,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/catherine.et.bernard.lanneluc/images/id/traquet.a.poitrine.rousse.cala.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04566",
+      "birdnetID": "BN04566",
+      "scientificName": "Hemitriccus obsoletus",
+      "dutchName": "Bruinborsttodietiran",
+      "englishName": "Brown-breasted Bamboo Tyrant",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-3B65A703",
+      "ebirdCode": "bnbpyt1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5026,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/herve.bourjea/images/id/todirostre.a.poitrine.brune.hebo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08206",
+      "birdnetID": "BN08206",
+      "scientificName": "Progne tapera",
+      "dutchName": "Bruinborstzwaluw",
+      "englishName": "Brown-chested Martin",
+      "family": "Hirundinidae",
+      "familyEnglish": "Swallows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-9BC43968",
+      "ebirdCode": "brcmar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8963,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/catherine.et.bernard.lanneluc/images/id/hirondelle.tapere.cala.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09043",
+      "birdnetID": "BN09043",
+      "scientificName": "Saucerottia castaneiventris",
+      "dutchName": "Bruinbuikamazilia",
+      "englishName": "Chestnut-bellied Hummingbird",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-73879DB0",
+      "ebirdCode": "chbhum1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9781,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/ariane.a.ventre.roux.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03334",
+      "birdnetID": "BN03334",
+      "scientificName": "Dubusia castaneoventris",
+      "dutchName": "Bruinbuikbergtangare",
+      "englishName": "Chestnut-bellied Mountain Tanager",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8D39D4CB",
+      "ebirdCode": "cbmtan1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3697,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/thierry.becret/images/id/tangara.a.ventre.marron.thbe.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04932",
+      "birdnetID": "BN04932",
+      "scientificName": "Iole crypta",
+      "dutchName": "Bruinbuikbuulbuul",
+      "englishName": "Buff-vented Bulbul",
+      "family": "Pycnonotidae",
+      "familyEnglish": "Bulbuls",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-88FC3084",
+      "ebirdCode": "buvbul1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5442,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/florent.lecourtier/images/id/bulbul.d.oberholser.flle.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN08688",
+      "Pyrrhura calliptera adult Flame-winged Parakeet. Mostly GREEN medium parakeet reddish BROWN neck breast with scaly pale margins gray brown crown green face, bright YELLOW forewing patch blue primary edges on folded wings, MAROON long pointed tail, pale horn hooked bill pale orbital ring gray feet dark eye. Exactly two folded wings no flame plume.",
+      "short Colombian cloud forest branch two leaves",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/conure.a.poitrine.brune.frpe.1p.jpg"
+    ],
+    [
+      "BN05398",
+      "Lonchura castaneothorax adult Chestnut-breasted Mannikin. Small brown finch BLACK face chin GRAY BROWN crown brown back folded wings short tail, warm CHESTNUT breast above distinct BLACK band contrasting WHITE belly, thick pale BLUE GRAY conical bill gray feet dark eye. Adult not plain juvenile.",
+      "short wet grass seed stalk ending naturally inside canvas",
+      "https://www.oiseaux.net/photos/dominique.cavey/images/id/capucin.donacole.doca.2p.jpg"
+    ],
+    [
+      "BN00116",
+      "Aegithalos iouschistos adult Black-browed Bushtit catalog form. Minute round headed tit black broad semicircular eyebrow cap divided by WHITE central crown stripe, black throat small patch bordered WHITE cheek, rusty ORANGE underparts pale gray cream chest, gray brown back wings LONG gray black tail, very tiny BLACK bill dark feet pale eye.",
+      "short temperate forest twig two leaves",
+      "https://www.oiseaux.net/photos/samuel.marlin/images/id/orite.de.bonvalot.sama.2p.jpg"
+    ],
+    [
+      "BN06729",
+      "Odontophorus speciosus adult Rufous-breasted Wood Quail. Plump ground quail deep CHESTNUT underparts BROWN upperparts boldly streaked and spotted WHITE, BLACK face throat finely white speckled black brown crown short crest, short dark bill orange tip gray legs dark eye short tail.",
+      "small Andean forest leaf litter patch",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/tocro.a.poitrine.rousse.rajo.2p.jpg"
+    ],
+    [
+      "BN06746",
+      "Oenanthe frenata adult Rusty-breasted Wheatear. Chunky BROWN GRAY crown back folded wings WHITE eyebrow BLACK mask clean WHITE throat CINNAMON chest underside paler belly, WHITE rump tail base thick BLACK terminal tail T pattern, black narrow bill black feet dark eye.",
+      "small mountain grassland stone tiny grass tuft",
+      "https://www.oiseaux.net/photos/catherine.et.bernard.lanneluc/images/id/traquet.a.poitrine.rousse.cala.1p.jpg"
+    ],
+    [
+      "BN04566",
+      "Hemitriccus obsoletus adult Brown-breasted Bamboo Tyrant. Tiny round flycatcher plain OLIVE BROWN crown back folded wings short tail pale BUFF breast underside, small BUFF spot IN FRONT eye dark eye small gray black bill pale lower base gray feet. No white spot or bold wingbars.",
+      "short bamboo twig two leaves",
+      "https://www.oiseaux.net/photos/herve.bourjea/images/id/todirostre.a.poitrine.brune.hebo.1p.jpg"
+    ],
+    [
+      "BN08206",
+      "Progne tapera adult Brown-chested Martin. Large lanky swallow BROWN crown back folded long pointed wings tail, WHITE pale throat and belly broad BROWN chest band fine brown central spots, short broad based black bill tiny dark feet dark eye moderately forked tail. No blue gloss.",
+      "short exposed riverside twig two leaves",
+      "https://www.oiseaux.net/photos/catherine.et.bernard.lanneluc/images/id/hirondelle.tapere.cala.1p.jpg"
+    ],
+    [
+      "BN09043",
+      "Saucerottia castaneiventris adult MALE Chestnut-bellied Hummingbird. Metallic GREEN crown throat upper chest back, reddish ORANGE CHESTNUT belly flanks no green on flanks bright RUSTY tail dark folded wings, straight medium slender RED bill with BLACK tip tiny dark feet dark eye.",
+      "short dry woodland twig two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/ariane.a.ventre.roux.rajo.1p.jpg"
+    ],
+    [
+      "BN03334",
+      "Dubusia castaneoventris adult Chestnut-bellied Mountain Tanager. BLUE SLATE crown back folded wings tail BLACK face mask, small pale whitish eyebrow area and WHITISH moustache, rich REDDISH ORANGE throat chest belly flanks, stout black bill gray feet dark eye. Bicolored no green or yellow wings.",
+      "short Andean forest branch two leaves",
+      "https://www.oiseaux.net/photos/thierry.becret/images/id/tangara.a.ventre.marron.thbe.3p.jpg"
+    ],
+    [
+      "BN04932",
+      "Iole crypta adult Buff-vented Bulbul. Dull OLIVE BROWN crown back folded wings long tail paler gray buff underparts buff undertail, long slender dark bill pale GRAY EYES gray feet no crest no bright patch no black cap.",
+      "short lowland forest twig two leaves",
+      "https://www.oiseaux.net/photos/florent.lecourtier/images/id/bulbul.d.oberholser.flle.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN08688",
+      "dutchName": "Bruinborstparkiet",
+      "scientificName": "Pyrrhura calliptera",
+      "role": "primary",
+      "file": "birdnet-v3-BN08688-primary.png",
+      "sha256": "648ce4f8d89b778f04567b7128410cc919658c4d293295ffc90cb5d20e6be645",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        101,
+        173,
+        1118,
+        1131
+      ],
+      "rightMarginFraction": 0.1085,
+      "topMarginFraction": 0.138,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08688",
+      "dutchName": "Bruinborstparkiet",
+      "scientificName": "Pyrrhura calliptera",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08688-dynamic.png",
+      "sha256": "49312058aa84b12fe3bffd6485a6024872f817ebc3fdf5d39ddac7ec9ac1e256",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        68,
+        184,
+        943,
+        1438
+      ],
+      "rightMarginFraction": 0.0791,
+      "topMarginFraction": 0.1198,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05398",
+      "dutchName": "Bruinborstrietvink",
+      "scientificName": "Lonchura castaneothorax",
+      "role": "primary",
+      "file": "birdnet-v3-BN05398-primary.png",
+      "sha256": "54597c5c5233828d47fbb7a3704ba5d704f9c4e62121b01dd2cfe3490ea8e9cf",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        98,
+        147,
+        1117,
+        1100
+      ],
+      "rightMarginFraction": 0.1093,
+      "topMarginFraction": 0.1172,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05398",
+      "dutchName": "Bruinborstrietvink",
+      "scientificName": "Lonchura castaneothorax",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05398-dynamic.png",
+      "sha256": "792ddc4dbe00de457b6139597bc43bde24ad4cff87578e9641f643216313c2f6",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        19,
+        273,
+        972,
+        1289
+      ],
+      "rightMarginFraction": 0.0508,
+      "topMarginFraction": 0.1777,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00116",
+      "dutchName": "Bruinborststaartmees",
+      "scientificName": "Aegithalos iouschistos",
+      "role": "primary",
+      "file": "birdnet-v3-BN00116-primary.png",
+      "sha256": "61851f86f21abd56df095d2efcc97509b6c752c0ee91580efc714d8453388992",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        49,
+        345,
+        1093,
+        986
+      ],
+      "rightMarginFraction": 0.1284,
+      "topMarginFraction": 0.2751,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00116",
+      "dutchName": "Bruinborststaartmees",
+      "scientificName": "Aegithalos iouschistos",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00116-dynamic.png",
+      "sha256": "6a4df9b5aadb31a691153fbd83491bec47c93666cff5a73d065d7d9ca730dec3",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        67,
+        454,
+        929,
+        1318
+      ],
+      "rightMarginFraction": 0.0928,
+      "topMarginFraction": 0.2956,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06729",
+      "dutchName": "Bruinborsttandkwartel",
+      "scientificName": "Odontophorus speciosus",
+      "role": "primary",
+      "file": "birdnet-v3-BN06729-primary.png",
+      "sha256": "2cdba9e0a26aa812e7b0ee47dad3df7f4c55a45b1b47760bca06ab6cd8748e30",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        156,
+        127,
+        1038,
+        1125
+      ],
+      "rightMarginFraction": 0.1722,
+      "topMarginFraction": 0.1013,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06729",
+      "dutchName": "Bruinborsttandkwartel",
+      "scientificName": "Odontophorus speciosus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06729-dynamic.png",
+      "sha256": "963137022897d3eeb3c55fa3cfee7b6c996f5337a213f4d1bced635ee131fb55",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        22,
+        188,
+        1040,
+        1369
+      ],
+      "rightMarginFraction": 0.0424,
+      "topMarginFraction": 0.1298,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06746",
+      "dutchName": "Bruinborsttapuit",
+      "scientificName": "Oenanthe frenata",
+      "role": "primary",
+      "file": "birdnet-v3-BN06746-primary.png",
+      "sha256": "05ea72664e7868fa4f56661db6ee481973c3faf8dadcfff7bb67628b60aa2d25",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        119,
+        178,
+        1120,
+        1093
+      ],
+      "rightMarginFraction": 0.1069,
+      "topMarginFraction": 0.1419,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06746",
+      "dutchName": "Bruinborsttapuit",
+      "scientificName": "Oenanthe frenata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06746-dynamic.png",
+      "sha256": "cdf236be0e0c0c61c126ffd146e9fc51a9e83f65c6200dc6de6837bd97b6fae7",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        104,
+        124,
+        1050,
+        1262
+      ],
+      "rightMarginFraction": 0.1243,
+      "topMarginFraction": 0.0945,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04566",
+      "dutchName": "Bruinborsttodietiran",
+      "scientificName": "Hemitriccus obsoletus",
+      "role": "primary",
+      "file": "birdnet-v3-BN04566-primary.png",
+      "sha256": "435d019caa8fa12e071170f7c8ef274011db3fbca9f1d49950ef6d5fd8a0a79a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        116,
+        137,
+        1081,
+        1123
+      ],
+      "rightMarginFraction": 0.138,
+      "topMarginFraction": 0.1093,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04566",
+      "dutchName": "Bruinborsttodietiran",
+      "scientificName": "Hemitriccus obsoletus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04566-dynamic.png",
+      "sha256": "96cf9c1d5cbdcbf8a9d39da28d08a74958045c345848a33abb9a91a594f9ae52",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        69,
+        325,
+        936,
+        1228
+      ],
+      "rightMarginFraction": 0.0859,
+      "topMarginFraction": 0.2116,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08206",
+      "dutchName": "Bruinborstzwaluw",
+      "scientificName": "Progne tapera",
+      "role": "primary",
+      "file": "birdnet-v3-BN08206-primary.png",
+      "sha256": "c38bbbfa47ecb409354395ff1ce29451103bc0b8ae9f86cef9919fa92d416731",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        145,
+        215,
+        1056,
+        1113
+      ],
+      "rightMarginFraction": 0.1579,
+      "topMarginFraction": 0.1715,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08206",
+      "dutchName": "Bruinborstzwaluw",
+      "scientificName": "Progne tapera",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08206-dynamic.png",
+      "sha256": "9e1156f5e80a86dca91da79e4d953984df5eebba3ea032b5ffcf64b908e2b40d",
+      "width": 1060,
+      "height": 1484,
+      "alphaBoundsAt8": [
+        94,
+        322,
+        937,
+        1360
+      ],
+      "rightMarginFraction": 0.116,
+      "topMarginFraction": 0.217,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09043",
+      "dutchName": "Bruinbuikamazilia",
+      "scientificName": "Saucerottia castaneiventris",
+      "role": "primary",
+      "file": "birdnet-v3-BN09043-primary.png",
+      "sha256": "62bf26efeb9cb903e014d208df6a1ac079e8ddbf29327a24b8f131636a31d0bb",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        142,
+        196,
+        1177,
+        1109
+      ],
+      "rightMarginFraction": 0.0614,
+      "topMarginFraction": 0.1563,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09043",
+      "dutchName": "Bruinbuikamazilia",
+      "scientificName": "Saucerottia castaneiventris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09043-dynamic.png",
+      "sha256": "b5f792bc7940b9aa48c7ba67c900f57534690c6d60305d48c1794be3db7747dc",
+      "width": 1166,
+      "height": 1349,
+      "alphaBoundsAt8": [
+        157,
+        237,
+        1011,
+        1184
+      ],
+      "rightMarginFraction": 0.1329,
+      "topMarginFraction": 0.1757,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03334",
+      "dutchName": "Bruinbuikbergtangare",
+      "scientificName": "Dubusia castaneoventris",
+      "role": "primary",
+      "file": "birdnet-v3-BN03334-primary.png",
+      "sha256": "7cb3fa44636b3e4676e57447963fd7d170d1322cbc362f67f260d676c862c792",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        92,
+        200,
+        1124,
+        1063
+      ],
+      "rightMarginFraction": 0.1037,
+      "topMarginFraction": 0.1595,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03334",
+      "dutchName": "Bruinbuikbergtangare",
+      "scientificName": "Dubusia castaneoventris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03334-dynamic.png",
+      "sha256": "b7d419b70bc8e6664478ad1f1b2aed31fc62179f21faa84899a01b48af1a07f9",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        52,
+        232,
+        1016,
+        1288
+      ],
+      "rightMarginFraction": 0.1127,
+      "topMarginFraction": 0.1689,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04932",
+      "dutchName": "Bruinbuikbuulbuul",
+      "scientificName": "Iole crypta",
+      "role": "primary",
+      "file": "birdnet-v3-BN04932-primary.png",
+      "sha256": "bfa0a8a934a302eba83a87556d7d699cf777754d1e2f16f0f798f3aaac098d2a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        70,
+        240,
+        1186,
+        1080
+      ],
+      "rightMarginFraction": 0.0542,
+      "topMarginFraction": 0.1914,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04932",
+      "dutchName": "Bruinbuikbuulbuul",
+      "scientificName": "Iole crypta",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04932-dynamic.png",
+      "sha256": "601791a8e5be506ac009974ba5fbb6a3274c3128ba66ac1f99647f8d8e9c5d8c",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        59,
+        328,
+        977,
+        1299
+      ],
+      "rightMarginFraction": 0.0459,
+      "topMarginFraction": 0.2135,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
