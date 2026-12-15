@@ -356,5 +356,11 @@
         "role": "dynamic"
       }
     ]
+  },
+  "completedIn": {
+    "metadata": "CHAT_ILLUSTRATIONS_20261214.json",
+    "archive": "Scripts/Birder-reeks-108-20261214.zip",
+    "completedImages": 20,
+    "originalFivePreserved": true
   }
 }
