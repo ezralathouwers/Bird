@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN01887",
+      "birdnetID": "BN01887",
+      "scientificName": "Chalcopsitta duivenbodei",
+      "dutchName": "Bruine lori",
+      "englishName": "Brown Lory",
+      "family": "Psittaculidae",
+      "familyEnglish": "Old World Parrots",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-5059CD94",
+      "ebirdCode": "brolor1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/christophe.sauveur/images/id/lori.de.duyvenbode.chsa.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04203",
+      "birdnetID": "BN04203",
+      "scientificName": "Gerygone mouki",
+      "dutchName": "Bruine mangrovezanger",
+      "englishName": "Brown Gerygone",
+      "family": "Acanthizidae",
+      "familyEnglish": "Gerygones, Thornbills, Scrubwrens, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8A475492",
+      "ebirdCode": "broger1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4626,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/gerygone.brune.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09724",
+      "birdnetID": "BN09724",
+      "scientificName": "Sylviorthorhynchus yanacensis",
+      "dutchName": "Bruine meesstekelstaart",
+      "englishName": "Tawny Tit-Spinetail",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B3FCB52F",
+      "ebirdCode": "tatspi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5782,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/synallaxe.fauve.lape.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02879",
+      "birdnetID": "BN02879",
+      "scientificName": "Curruca lugens",
+      "dutchName": "Bruine meeszanger",
+      "englishName": "Brown Parisoma",
+      "family": "Sylviidae",
+      "familyEnglish": "Sylviid Warblers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-16FEF081",
+      "ebirdCode": "brnwar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3179,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/robert.balestra/images/id/parisome.brune.roba.6p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06333",
+      "birdnetID": "BN06333",
+      "scientificName": "Myrmecocichla aethiops",
+      "dutchName": "Bruine miertapuit",
+      "englishName": "Anteater Chat",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-E09F7223",
+      "ebirdCode": "noacha1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6941,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/traquet.brun.lape.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02433",
+      "birdnetID": "BN02433",
+      "scientificName": "Colius striatus",
+      "dutchName": "Bruine muisvogel",
+      "englishName": "Speckled Mousebird",
+      "family": "Coliidae",
+      "familyEnglish": "Mousebirds",
+      "order": "Coliiformes",
+      "avibaseID": "avibase-1FDDABDB",
+      "ebirdCode": "spemou2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2693,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/robert.balestra/images/id/coliou.raye.roba.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00516",
+      "birdnetID": "BN00516",
+      "scientificName": "Anorrhinus austeni",
+      "dutchName": "Bruine neushoornvogel",
+      "englishName": "Austen's Brown Hornbill",
+      "family": "Bucerotidae",
+      "familyEnglish": "Hornbills",
+      "order": "Bucerotiformes",
+      "avibaseID": "avibase-71A029B9",
+      "ebirdCode": "brnhor1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 625,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/calao.d.austen.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00522",
+      "birdnetID": "BN00522",
+      "scientificName": "Anous stolidus",
+      "dutchName": "Bruine noddy",
+      "englishName": "Brown Noddy",
+      "family": "Laridae",
+      "familyEnglish": "Skimmers, Noddies, Terns, and Gulls",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-A070171E",
+      "ebirdCode": "brnnod",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 629,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/noddi.brun.pain.17p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02809",
+      "birdnetID": "BN02809",
+      "scientificName": "Crossoptilon mantchuricum",
+      "dutchName": "Bruine oorfazant",
+      "englishName": "Brown Eared Pheasant",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-3AE74F1C",
+      "ebirdCode": "brephe1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3091,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/arnaud.delberghe/images/id/hokki.brun.adel.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07224",
+      "birdnetID": "BN07224",
+      "scientificName": "Pelecanus occidentalis",
+      "dutchName": "Bruine pelikaan",
+      "englishName": "Brown Pelican",
+      "family": "Pelecanidae",
+      "familyEnglish": "Pelicans",
+      "order": "Pelecaniformes",
+      "avibaseID": "avibase-F59AB6B3",
+      "ebirdCode": "brnpel",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7896,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/regine.le.courtois.nivart/images/id/pelican.brun.rlcn.20p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN01887",
+      "adult Brown Lory Chalcopsitta duivenbodei. Large BROWN parrot with BLACK hooked bill yellow FOREHEAD yellow cheeks fine YELLOW neck feather edging yellow shoulders and thighs yellowish undertail, medium rounded dark tail, brown iris gray feet. No red collar or red bill",
+      "short New Guinea forest branch two leaves",
+      "https://www.oiseaux.net/photos/christophe.sauveur/images/id/lori.de.duyvenbode.chsa.1p.jpg"
+    ],
+    [
+      "BN04203",
+      "adult Brown Gerygone Gerygone mouki. Tiny thin black billed bird BROWN back crown wings GRAY face WHITE gray underside distinctive WHITE undertail and tail edging RED iris black legs short tail. No yellow gape of juvenile",
+      "short Australian rainforest twig two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/gerygone.brune.pava.1p.jpg"
+    ],
+    [
+      "BN09724",
+      "adult Tawny Tit-Spinetail Sylviorthorhynchus yanacensis. Small bright CINNAMON BUFF bird rufous brown upperparts dark streaked crown narrow pale buff eyebrow dark eye stripe, warm cinnamon underside pale chin LONG narrow spiny graduated RUFOUS tail slender pointed black bill pink gray feet dark eye",
+      "short Polylepis twig two small leaves",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/synallaxe.fauve.lape.1p.jpg"
+    ],
+    [
+      "BN02879",
+      "adult Brown Parisoma Curruca lugens. Plain dark gray BROWN crown back folded wings gray brown underparts finely dark SPECKLED pale throat, long dark tail with WHITE OUTER EDGES dark slender bill dark gray feet dark eye. No rufous cap",
+      "short acacia twig small leaf cluster",
+      "https://www.oiseaux.net/photos/robert.balestra/images/id/parisome.brune.roba.6p.jpg"
+    ],
+    [
+      "BN06333",
+      "adult MALE Anteater Chat Myrmecocichla aethiops. Chunky thrushlike bird uniform very DARK GRAY BROWN head body wings tail black bill feet dark iris, WHITE outer wing primary panels only tiny glimpse at folded wing edge mostly concealed, no white belly or crest",
+      "small savanna termite mound fragment one grass tuft",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/traquet.brun.lape.1p.jpg"
+    ],
+    [
+      "BN02433",
+      "adult Speckled Mousebird Colius striatus. Dumpy gray BROWN body soft long scruffy very LONG tapered tail fine brown streaks neck breast BLACKISH face shaggy GRAY BROWN crest pale gray upper bill black lower bill pink RED short legs dark eye, both folded wings",
+      "short fruiting bush branch two leaves",
+      "https://www.oiseaux.net/photos/robert.balestra/images/id/coliou.raye.roba.2p.jpg"
+    ],
+    [
+      "BN00516",
+      "adult MALE Austens Brown Hornbill Anorrhinus austeni. Dark BROWN back folded wings long brown tail WHITE tips outer tail feathers, WHITE face warm light ORANGE BROWN underparts cream yellow long downcurved bill with SMALL low casque, bare BLUE GRAY eye skin brown eye dark feet. One unified upper bill casque not a second beak",
+      "short thick forest branch two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/calao.d.austen.pava.1p.jpg"
+    ],
+    [
+      "BN00522",
+      "adult Brown Noddy Anous stolidus. Solid DARK BROWN tern white SILVERY cap blending gray nape contrasting dark face slender straight BLACK bill black feet dark iris pointed long folded wings dark wedge shaped tail, no white belly",
+      "small tropical rocky ledge one shell no sea background",
+      "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/noddi.brun.pain.17p.jpg"
+    ],
+    [
+      "BN02809",
+      "adult MALE Brown Eared Pheasant Crossoptilon mantchuricum. Thickset ground bird gray BROWN body black velvety crown bare BLOOD RED face pair long upswept WHITE ear plumes from below eye, frosty GRAY WHITE rump long layered pale gray tail DARK tipped, pale horn bill RED legs stout toes. Ears are feathers no ears shaped like mammal",
+      "small rocky woodland ground patch one grass tuft",
+      "https://www.oiseaux.net/photos/arnaud.delberghe/images/id/hokki.brun.adel.3p.jpg"
+    ],
+    [
+      "BN07224",
+      "adult breeding Atlantic Brown Pelican Pelecanus occidentalis nominate. Large gray BROWN body silvery streaked folded wing coverts long neck WHITE head pale yellowish crown CHESTNUT BROWN hindneck WHITE front neck, very LONG gray bill with broad folded throat POUCH dark gray webbed feet pale eye. Exactly ONE bill and pouch not duplicated mandibles",
+      "small coastal rocky ground patch one shell no background sea",
+      "https://www.oiseaux.net/photos/regine.le.courtois.nivart/images/id/pelican.brun.rlcn.20p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN01887",
+      "dutchName": "Bruine lori",
+      "scientificName": "Chalcopsitta duivenbodei",
+      "role": "primary",
+      "file": "birdnet-v3-BN01887-primary.png",
+      "sha256": "d378df63055b58a3fa13e6360935a20012295b7eb1b55f13bbbf26ee3a28592c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        100,
+        151,
+        1124,
+        1111
+      ],
+      "rightMarginFraction": 0.1037,
+      "topMarginFraction": 0.1204,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01887",
+      "dutchName": "Bruine lori",
+      "scientificName": "Chalcopsitta duivenbodei",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01887-dynamic.png",
+      "sha256": "01004ebed6cb783e349d78d7a328392b9f3cbb9166e4902d780fbefae13fa9b6",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        116,
+        239,
+        942,
+        1406
+      ],
+      "rightMarginFraction": 0.0801,
+      "topMarginFraction": 0.1556,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04203",
+      "dutchName": "Bruine mangrovezanger",
+      "scientificName": "Gerygone mouki",
+      "role": "primary",
+      "file": "birdnet-v3-BN04203-primary.png",
+      "sha256": "4197cd6b10a9d95ff954cebae6dd272dd85f65e24cedf95be5ec18ce2252faf0",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        92,
+        285,
+        1176,
+        1056
+      ],
+      "rightMarginFraction": 0.0622,
+      "topMarginFraction": 0.2273,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04203",
+      "dutchName": "Bruine mangrovezanger",
+      "scientificName": "Gerygone mouki",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04203-dynamic.png",
+      "sha256": "3d0308e18eb2e9e167cf2a4e8ec657108c4b74e33579d550e112f9418acf92e9",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        101,
+        244,
+        1077,
+        1240
+      ],
+      "rightMarginFraction": 0.1018,
+      "topMarginFraction": 0.186,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09724",
+      "dutchName": "Bruine meesstekelstaart",
+      "scientificName": "Sylviorthorhynchus yanacensis",
+      "role": "primary",
+      "file": "birdnet-v3-BN09724-primary.png",
+      "sha256": "60327da746166408f1468deda52c45a8d963b52b5396f20b7826a533ab711f43",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        58,
+        252,
+        1175,
+        1009
+      ],
+      "rightMarginFraction": 0.063,
+      "topMarginFraction": 0.201,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09724",
+      "dutchName": "Bruine meesstekelstaart",
+      "scientificName": "Sylviorthorhynchus yanacensis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09724-dynamic.png",
+      "sha256": "b652448ad236994e9a77f16b68c58d7e5d3605d27a5bc5aa34abd6a01b7f030a",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        70,
+        313,
+        954,
+        1414
+      ],
+      "rightMarginFraction": 0.0684,
+      "topMarginFraction": 0.2038,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02879",
+      "dutchName": "Bruine meeszanger",
+      "scientificName": "Curruca lugens",
+      "role": "primary",
+      "file": "birdnet-v3-BN02879-primary.png",
+      "sha256": "4c1141b70f4b44fdb85a7acc4e262fc6bd01d45a97b274b0b148154be931f0fc",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        59,
+        258,
+        1193,
+        1020
+      ],
+      "rightMarginFraction": 0.0486,
+      "topMarginFraction": 0.2057,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02879",
+      "dutchName": "Bruine meeszanger",
+      "scientificName": "Curruca lugens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02879-dynamic.png",
+      "sha256": "7c3bf5adc16cc38ab1f9a448ba67f04a1736f0e4d2abe2119d77d938ba0531c0",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        66,
+        353,
+        987,
+        1325
+      ],
+      "rightMarginFraction": 0.0361,
+      "topMarginFraction": 0.2298,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06333",
+      "dutchName": "Bruine miertapuit",
+      "scientificName": "Myrmecocichla aethiops",
+      "role": "primary",
+      "file": "birdnet-v3-BN06333-primary.png",
+      "sha256": "53237138ebd1897ce927ff4abf34329cc0c346c0a9e6326373df48e7cf3a34f8",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        106,
+        173,
+        1156,
+        1125
+      ],
+      "rightMarginFraction": 0.0781,
+      "topMarginFraction": 0.138,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06333",
+      "dutchName": "Bruine miertapuit",
+      "scientificName": "Myrmecocichla aethiops",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06333-dynamic.png",
+      "sha256": "2264326e60fb1a695cfee37e3f400feb01066aff6d6d10fead766bbda3d637a2",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        95,
+        157,
+        1078,
+        1275
+      ],
+      "rightMarginFraction": 0.0585,
+      "topMarginFraction": 0.1143,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02433",
+      "dutchName": "Bruine muisvogel",
+      "scientificName": "Colius striatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02433-primary.png",
+      "sha256": "e46bd6cf56f5bce520eac2b680047d1de748eef8509f3ddfe8ea1012ca6686d9",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        84,
+        116,
+        1155,
+        1197
+      ],
+      "rightMarginFraction": 0.0789,
+      "topMarginFraction": 0.0925,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02433",
+      "dutchName": "Bruine muisvogel",
+      "scientificName": "Colius striatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02433-dynamic.png",
+      "sha256": "68a67564abb1185ddc0dbca4b2de057b85f83866f3225cc72c00e12656017be3",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        98,
+        161,
+        909,
+        1485
+      ],
+      "rightMarginFraction": 0.1123,
+      "topMarginFraction": 0.1048,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00516",
+      "dutchName": "Bruine neushoornvogel",
+      "scientificName": "Anorrhinus austeni",
+      "role": "primary",
+      "file": "birdnet-v3-BN00516-primary.png",
+      "sha256": "effe90b667234e419b087b9c33b1b6be4018f16645aeac574c4c40208a0296c7",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        138,
+        148,
+        1172,
+        1172
+      ],
+      "rightMarginFraction": 0.0654,
+      "topMarginFraction": 0.118,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00516",
+      "dutchName": "Bruine neushoornvogel",
+      "scientificName": "Anorrhinus austeni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00516-dynamic.png",
+      "sha256": "29f4ac950d580e0551e6c465a33457b379f7a0c03b1f5cbf827e7544440ac3bd",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        69,
+        207,
+        923,
+        1398
+      ],
+      "rightMarginFraction": 0.0986,
+      "topMarginFraction": 0.1348,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00522",
+      "dutchName": "Bruine noddy",
+      "scientificName": "Anous stolidus",
+      "role": "primary",
+      "file": "birdnet-v3-BN00522-primary.png",
+      "sha256": "05c461ea2beaf15792412a23c6b6d04f07d9f45cdb09601f969a6bb213682971",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        55,
+        285,
+        1195,
+        1033
+      ],
+      "rightMarginFraction": 0.047,
+      "topMarginFraction": 0.2273,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00522",
+      "dutchName": "Bruine noddy",
+      "scientificName": "Anous stolidus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00522-dynamic.png",
+      "sha256": "d69fdc9e8639a1fb41cc77f132cd8e49e0cd98ebe223956553034796110e7f16",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        27,
+        401,
+        991,
+        1318
+      ],
+      "rightMarginFraction": 0.0322,
+      "topMarginFraction": 0.2611,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02809",
+      "dutchName": "Bruine oorfazant",
+      "scientificName": "Crossoptilon mantchuricum",
+      "role": "primary",
+      "file": "birdnet-v3-BN02809-primary.png",
+      "sha256": "e1935512e1d2c718a74a34a381fdaf5ca74b926fa82ba1c12e0204880ba666af",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        35,
+        250,
+        1189,
+        1097
+      ],
+      "rightMarginFraction": 0.0518,
+      "topMarginFraction": 0.1994,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02809",
+      "dutchName": "Bruine oorfazant",
+      "scientificName": "Crossoptilon mantchuricum",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02809-dynamic.png",
+      "sha256": "94bb20445b2b615a89d1c45939da359c2d870a2db51d15a81058009bc94e514e",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        16,
+        181,
+        988,
+        1365
+      ],
+      "rightMarginFraction": 0.0352,
+      "topMarginFraction": 0.1178,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07224",
+      "dutchName": "Bruine pelikaan",
+      "scientificName": "Pelecanus occidentalis",
+      "role": "primary",
+      "file": "birdnet-v3-BN07224-primary.png",
+      "sha256": "ab58964bc4fa5211b7a68672d0f8614e477e48e3fc9d38d7d954391240196ba6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        86,
+        75,
+        1099,
+        1216
+      ],
+      "rightMarginFraction": 0.1236,
+      "topMarginFraction": 0.0598,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07224",
+      "dutchName": "Bruine pelikaan",
+      "scientificName": "Pelecanus occidentalis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07224-dynamic.png",
+      "sha256": "625f774b6910a83a352299256b5d11a7d7926637e1c8d1c62984594d07b4ec41",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        64,
+        149,
+        937,
+        1449
+      ],
+      "rightMarginFraction": 0.085,
+      "topMarginFraction": 0.097,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
