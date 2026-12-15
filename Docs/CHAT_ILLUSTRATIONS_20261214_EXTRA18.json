@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN09008",
+      "birdnetID": "BN09008",
+      "scientificName": "Saltator grandis",
+      "dutchName": "Bruin-grijze saltator",
+      "englishName": "Cinnamon-bellied Saltator",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-6CE7B032",
+      "ebirdCode": "grasal2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9743,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/saltator.du.mexique.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08790",
+      "birdnetID": "BN08790",
+      "scientificName": "Ramsayornis modestus",
+      "dutchName": "Bruin-witte honingeter",
+      "englishName": "Brown-backed Honeyeater",
+      "family": "Meliphagidae",
+      "familyEnglish": "Honeyeaters",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8C34DEDF",
+      "ebirdCode": "brbhon1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9500,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/meliphage.modeste.pain.6p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07879",
+      "birdnetID": "BN07879",
+      "scientificName": "Ploceus castaneofuscus",
+      "dutchName": "Bruin-zwarte wever",
+      "englishName": "Chestnut-and-black Weaver",
+      "family": "Ploceidae",
+      "familyEnglish": "Weavers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-3F347626",
+      "ebirdCode": "viewea2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/tisserin.noir.et.marron.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01003",
+      "birdnetID": "BN01003",
+      "scientificName": "Atlapetes fulviceps",
+      "dutchName": "Bruinbaardstruikgors",
+      "englishName": "Fulvous-headed Brushfinch",
+      "family": "Passerellidae",
+      "familyEnglish": "New World Sparrows",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-280F5CC1",
+      "ebirdCode": "fhbfin1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1137,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/tohi.a.tete.rousse.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06633",
+      "birdnetID": "BN06633",
+      "scientificName": "Notharchus ordii",
+      "dutchName": "Bruinbandbaardkoekoek",
+      "englishName": "Brown-banded Puffbird",
+      "family": "Bucconidae",
+      "familyEnglish": "Puffbirds",
+      "order": "Piciformes",
+      "avibaseID": "avibase-6CA1819D",
+      "ebirdCode": "brbpuf1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7236,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/tamatia.de.cassin.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01490",
+      "birdnetID": "BN01490",
+      "scientificName": "Campephilus pollens",
+      "dutchName": "Bruinbandspecht",
+      "englishName": "Powerful Woodpecker",
+      "family": "Picidae",
+      "familyEnglish": "Woodpeckers",
+      "order": "Piciformes",
+      "avibaseID": "avibase-7AD8B036",
+      "ebirdCode": "powwoo1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1750,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/pic.puissant.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00217",
+      "birdnetID": "BN00217",
+      "scientificName": "Agelaius humeralis",
+      "dutchName": "Bruinboegtroepiaal",
+      "englishName": "Tawny-shouldered Blackbird",
+      "family": "Icteridae",
+      "familyEnglish": "New World Blackbirds, Troupials, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-0A232F2A",
+      "ebirdCode": "tasbla",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 232,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.leviez/images/id/petit.carouge.frle.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10602",
+      "birdnetID": "BN10602",
+      "scientificName": "Upucerthia validirostris",
+      "dutchName": "Bruinborstaardkruiper",
+      "englishName": "Buff-breasted Earthcreeper",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-6A152726",
+      "ebirdCode": "bubear2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11268,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/didier.perrocheau/images/id/upucerthie.fauve.dipe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01903",
+      "birdnetID": "BN01903",
+      "scientificName": "Chamaetylas poliocephala",
+      "dutchName": "Bruinborstalethe",
+      "englishName": "Brown-chested Alethe",
+      "family": "Muscicapidae",
+      "familyEnglish": "Chats, Old World Flycatchers, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8B7A6FE9",
+      "ebirdCode": "brcale1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2163,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/nathalie.santa.maria/images/id/alethe.a.poitrine.brune.nasa.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08006",
+      "birdnetID": "BN08006",
+      "scientificName": "Pogonornis melanopterus",
+      "dutchName": "Bruinborstbaardvogel",
+      "englishName": "Brown-breasted Barbet",
+      "family": "Lybiidae",
+      "familyEnglish": "African Barbets",
+      "order": "Piciformes",
+      "avibaseID": "avibase-724266B4",
+      "ebirdCode": "brbbar1",
+      "aliases": [
+        "Lybius melanopterus"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6096,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/catherine.et.bernard.lanneluc/images/id/barbican.a.poitrine.brune.cala.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN09008",
+      "Saltator grandis adult Cinnamon-bellied Saltator NOMINATE. Deep brownish GRAY crown head back wings tail bold broad WHITE supercilium, WHITE pale buff chin throat bordered gray BLACK side stripes, GRAY chest flanks with buff wash, CINNAMON BUFF belly vent undertail, thick BLACK conical bill leaden gray feet brown eye. No golden green back.",
+      "short forest edge twig two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/saltator.du.mexique.pava.1p.jpg"
+    ],
+    [
+      "BN08790",
+      "Ramsayornis modestus adult Brown-backed Honeyeater. Small plain BROWN crown back folded wings and tail, mostly WHITE throat underside with subtle BROWN scalloping chest, thin clear WHITE line under eye, slender pale PINK bill dark tip pink gray feet dark eye. Adult not heavily streaked juvenile.",
+      "short flowering coastal twig two leaves",
+      "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/meliphage.modeste.pain.6p.jpg"
+    ],
+    [
+      "BN07879",
+      "Ploceus castaneofuscus adult breeding MALE Chestnut-and-black Weaver. BLACK head throat chest folded wings tail, rich CHESTNUT back and BELLY lower flanks, bright pale YELLOW iris, thick BLACK conical bill pink brown feet. Male no brown female plumage.",
+      "short wet scrub twig two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/tisserin.noir.et.marron.pava.1p.jpg"
+    ],
+    [
+      "BN01003",
+      "Atlapetes fulviceps adult Fulvous-headed Brushfinch. RUFOUS ORANGE head crown ear coverts and brown malar border, bright YELLOW lores and malar stripe throat underparts, OLIVE GRAY back dark gray folded wings tail, black short conical bill gray feet dark eye. No black cap.",
+      "short Andean scrub twig two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/tohi.a.tete.rousse.pava.1p.jpg"
+    ],
+    [
+      "BN06633",
+      "Notharchus ordii adult Brown-banded Puffbird. Large chunky big headed BLACK WHITE puffbird BLACK crown upperparts tail folded wings, broad WHITE neck cheek collar no white eyebrow above eye, broad BROWN breast band contrasting WHITE throat belly with faint gray flanks, massive BLACK pointed bill gray feet dark eye.",
+      "short sandy forest branch two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/tamatia.de.cassin.rajo.1p.jpg"
+    ],
+    [
+      "BN01490",
+      "Campephilus pollens adult MALE Powerful Woodpecker. Large BLACK woodpecker vivid RED crest rear crown black face strong WHITE stripe side face down neck broad WHITE V back, CINNAMON belly densely barred BLACK, stout pale gray chisel bill gray zygodactyl feet pale eye. Exactly two folded wings far wing hidden.",
+      "short deadwood section with naturally broken ends inside canvas",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/pic.puissant.pava.1p.jpg"
+    ],
+    [
+      "BN00217",
+      "Agelaius humeralis adult Tawny-shouldered Blackbird. BLACK plumage head breast belly back tail folded wings except small TAWNY YELLOW ORANGE shoulder epaulet at near wing root, long pointed BLACK bill black feet dark eye. No red patch.",
+      "short cultivated field twig two leaves",
+      "https://www.oiseaux.net/photos/frederic.leviez/images/id/petit.carouge.frle.2p.jpg"
+    ],
+    [
+      "BN10602",
+      "Upucerthia validirostris adult Buff-breasted Earthcreeper. Plain BUFFY BROWN upperparts crown folded wings tail warm buff brown underside faint pale eyebrow pale buff throat subtle streaks, long strongly arched dark gray bill gray feet dark eye. No bold white throat or eyebrow.",
+      "small Andean rocky gravel patch one grass tuft",
+      "https://www.oiseaux.net/photos/didier.perrocheau/images/id/upucerthie.fauve.dipe.1p.jpg"
+    ],
+    [
+      "BN01903",
+      "Chamaetylas poliocephala adult Brown-chested Alethe matching references. Gray crown face with dark eye stripe bright WHITE eyebrow and white throat, reddish BROWN back folded wings tail, pale brown washed chest bright WHITE belly undersides, bright PINK legs black narrow bill dark eye. No crest.",
+      "small forest leaf litter patch beneath feet",
+      "https://www.oiseaux.net/photos/nathalie.santa.maria/images/id/alethe.a.poitrine.brune.nasa.3p.jpg"
+    ],
+    [
+      "BN08006",
+      "Pogonornis melanopterus adult Brown-breasted Barbet. Large chunky RED head face crown throat, broad BROWN breast band white belly white rump BLACK back folded wings longish black tail, very chunky PALE HORN bill black bristles gray feet dark eye. Brown breast not black.",
+      "short moist woodland branch two leaves",
+      "https://www.oiseaux.net/photos/catherine.et.bernard.lanneluc/images/id/barbican.a.poitrine.brune.cala.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN09008",
+      "dutchName": "Bruin-grijze saltator",
+      "scientificName": "Saltator grandis",
+      "role": "primary",
+      "file": "birdnet-v3-BN09008-primary.png",
+      "sha256": "d63615b3d50244ff58258546715361f2076d951690560d69521fdf3c03e114de",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        58,
+        140,
+        1205,
+        1131
+      ],
+      "rightMarginFraction": 0.0391,
+      "topMarginFraction": 0.1116,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09008",
+      "dutchName": "Bruin-grijze saltator",
+      "scientificName": "Saltator grandis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09008-dynamic.png",
+      "sha256": "c67b38c89a32b2367d7e00f34ef007a3bca00bb9c1ba0b5b0cb49738f1e67adf",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        52,
+        153,
+        953,
+        1411
+      ],
+      "rightMarginFraction": 0.0693,
+      "topMarginFraction": 0.0996,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08790",
+      "dutchName": "Bruin-witte honingeter",
+      "scientificName": "Ramsayornis modestus",
+      "role": "primary",
+      "file": "birdnet-v3-BN08790-primary.png",
+      "sha256": "ea824df5b0998672a1ad0a987f3224c26445b131211bc8829122c8d146a5435b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        106,
+        231,
+        1115,
+        1068
+      ],
+      "rightMarginFraction": 0.1108,
+      "topMarginFraction": 0.1842,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08790",
+      "dutchName": "Bruin-witte honingeter",
+      "scientificName": "Ramsayornis modestus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08790-dynamic.png",
+      "sha256": "779d61cc02d7043bdec5dca17f85176735f0fcf519c14da8cc491098ac33a760",
+      "width": 1060,
+      "height": 1484,
+      "alphaBoundsAt8": [
+        80,
+        230,
+        932,
+        1287
+      ],
+      "rightMarginFraction": 0.1208,
+      "topMarginFraction": 0.155,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07879",
+      "dutchName": "Bruin-zwarte wever",
+      "scientificName": "Ploceus castaneofuscus",
+      "role": "primary",
+      "file": "birdnet-v3-BN07879-primary.png",
+      "sha256": "d9008155a9152f9ca46a170083278c111a5987019728801b8acbfd6de60b1f8c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        110,
+        196,
+        1076,
+        1089
+      ],
+      "rightMarginFraction": 0.1419,
+      "topMarginFraction": 0.1563,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07879",
+      "dutchName": "Bruin-zwarte wever",
+      "scientificName": "Ploceus castaneofuscus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07879-dynamic.png",
+      "sha256": "71a853e65b059c43086011fa7c680e3d7580e23d8bbdd6de17cba16aa8252a3e",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        91,
+        289,
+        911,
+        1410
+      ],
+      "rightMarginFraction": 0.1104,
+      "topMarginFraction": 0.1882,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01003",
+      "dutchName": "Bruinbaardstruikgors",
+      "scientificName": "Atlapetes fulviceps",
+      "role": "primary",
+      "file": "birdnet-v3-BN01003-primary.png",
+      "sha256": "0d86f80bd7574ba5ac033f3df87f12cf7b72a901c050d32ee12b053ce5eaac9f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        75,
+        245,
+        1146,
+        1102
+      ],
+      "rightMarginFraction": 0.0861,
+      "topMarginFraction": 0.1954,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01003",
+      "dutchName": "Bruinbaardstruikgors",
+      "scientificName": "Atlapetes fulviceps",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01003-dynamic.png",
+      "sha256": "0fc9b8f0fe575c3667aca15461c7a57a3eef2f571bddd66059ef9265cb128755",
+      "width": 1047,
+      "height": 1503,
+      "alphaBoundsAt8": [
+        42,
+        337,
+        945,
+        1416
+      ],
+      "rightMarginFraction": 0.0974,
+      "topMarginFraction": 0.2242,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06633",
+      "dutchName": "Bruinbandbaardkoekoek",
+      "scientificName": "Notharchus ordii",
+      "role": "primary",
+      "file": "birdnet-v3-BN06633-primary.png",
+      "sha256": "59c76abf1ae57cd11ec3b793904a4ad7cf89584a601e391d7ad1b370d4211a82",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        105,
+        227,
+        1085,
+        1122
+      ],
+      "rightMarginFraction": 0.1348,
+      "topMarginFraction": 0.181,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06633",
+      "dutchName": "Bruinbandbaardkoekoek",
+      "scientificName": "Notharchus ordii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06633-dynamic.png",
+      "sha256": "77f9de23a9155e401adea775ffa08efc7506c37cdf08537cd68944514c609bfc",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        129,
+        73,
+        1064,
+        1252
+      ],
+      "rightMarginFraction": 0.1126,
+      "topMarginFraction": 0.0556,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01490",
+      "dutchName": "Bruinbandspecht",
+      "scientificName": "Campephilus pollens",
+      "role": "primary",
+      "file": "birdnet-v3-BN01490-primary.png",
+      "sha256": "697dd07dac56655bcd6537779788e5cacc37b200ce8ecef3892c62e9b0e114e0",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        234,
+        53,
+        1063,
+        1220
+      ],
+      "rightMarginFraction": 0.1523,
+      "topMarginFraction": 0.0423,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01490",
+      "dutchName": "Bruinbandspecht",
+      "scientificName": "Campephilus pollens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01490-dynamic.png",
+      "sha256": "d92d468a275917fa2a191c11d54dbd93a8247a02934df865f3b366d7ca67a124",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        99,
+        227,
+        824,
+        1465
+      ],
+      "rightMarginFraction": 0.1953,
+      "topMarginFraction": 0.1478,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00217",
+      "dutchName": "Bruinboegtroepiaal",
+      "scientificName": "Agelaius humeralis",
+      "role": "primary",
+      "file": "birdnet-v3-BN00217-primary.png",
+      "sha256": "a85ef48da971c2231bbff9b994df1f76c94f852aeda2fb2c7691578c02ecc585",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        77,
+        175,
+        1180,
+        1083
+      ],
+      "rightMarginFraction": 0.059,
+      "topMarginFraction": 0.1396,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00217",
+      "dutchName": "Bruinboegtroepiaal",
+      "scientificName": "Agelaius humeralis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00217-dynamic.png",
+      "sha256": "f4cb525ad3e1e013459af258f57e73e5a4509529edb371e1c9f2f03c82d4348d",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        66,
+        256,
+        949,
+        1400
+      ],
+      "rightMarginFraction": 0.0732,
+      "topMarginFraction": 0.1667,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10602",
+      "dutchName": "Bruinborstaardkruiper",
+      "scientificName": "Upucerthia validirostris",
+      "role": "primary",
+      "file": "birdnet-v3-BN10602-primary.png",
+      "sha256": "325fdbcc7c79b0ae6cd5d33a94443c909806e5b5f98800c4e8b832a70bb3c59d",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        111,
+        189,
+        1161,
+        1085
+      ],
+      "rightMarginFraction": 0.0742,
+      "topMarginFraction": 0.1507,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10602",
+      "dutchName": "Bruinborstaardkruiper",
+      "scientificName": "Upucerthia validirostris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10602-dynamic.png",
+      "sha256": "733e00437bb0ac065c6bb6b81207bb4c296725a4aafb5d5fd888e3fe853d6ee3",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        72,
+        367,
+        911,
+        1280
+      ],
+      "rightMarginFraction": 0.1104,
+      "topMarginFraction": 0.2389,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01903",
+      "dutchName": "Bruinborstalethe",
+      "scientificName": "Chamaetylas poliocephala",
+      "role": "primary",
+      "file": "birdnet-v3-BN01903-primary.png",
+      "sha256": "1340c6a5b39e07530121417b22ab08b2b273f02facee4bfc76efa1a68356ef1b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        82,
+        122,
+        1156,
+        1136
+      ],
+      "rightMarginFraction": 0.0781,
+      "topMarginFraction": 0.0973,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01903",
+      "dutchName": "Bruinborstalethe",
+      "scientificName": "Chamaetylas poliocephala",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01903-dynamic.png",
+      "sha256": "6b59cd767d0934796202c37977e3233aea9f32e047047a727a42ddf8e7c90d66",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        42,
+        266,
+        1087,
+        1269
+      ],
+      "rightMarginFraction": 0.0507,
+      "topMarginFraction": 0.1936,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08006",
+      "dutchName": "Bruinborstbaardvogel",
+      "scientificName": "Pogonornis melanopterus",
+      "role": "primary",
+      "file": "birdnet-v3-BN08006-primary.png",
+      "sha256": "7049c0e26ca23769da0b44c051b65440f8c57076805221ef1f9a3f2dc341810e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        115,
+        114,
+        1118,
+        1162
+      ],
+      "rightMarginFraction": 0.1085,
+      "topMarginFraction": 0.0909,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08006",
+      "dutchName": "Bruinborstbaardvogel",
+      "scientificName": "Pogonornis melanopterus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08006-dynamic.png",
+      "sha256": "d8c886cbf053120d7774d5f30294e2eb374a1d0529ccf35cf39e48db31d05a4e",
+      "width": 1136,
+      "height": 1385,
+      "alphaBoundsAt8": [
+        91,
+        163,
+        1042,
+        1320
+      ],
+      "rightMarginFraction": 0.0827,
+      "topMarginFraction": 0.1177,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
