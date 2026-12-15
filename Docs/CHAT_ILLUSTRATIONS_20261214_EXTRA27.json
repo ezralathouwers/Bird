@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN01468",
+      "birdnetID": "BN01468",
+      "scientificName": "Calyptorhynchus lathami",
+      "dutchName": "Bruine raafkaketoe",
+      "englishName": "Glossy Black Cockatoo",
+      "family": "Cacatuidae",
+      "familyEnglish": "Cockatoos",
+      "order": "Psittaciformes",
+      "avibaseID": "avibase-D090A8A4",
+      "ebirdCode": "glbcoc1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1732,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/vincent.perrin/images/id/cacatoes.de.latham.vipe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07067",
+      "birdnetID": "BN07067",
+      "scientificName": "Padda fuscata",
+      "dutchName": "Bruine rijstvogel",
+      "englishName": "Timor Sparrow",
+      "family": "Estrildidae",
+      "familyEnglish": "Munias, Parrotfinches, Waxbills, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-BBD0A638",
+      "ebirdCode": "timspa4",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/jacques.lede/images/id/padda.de.timor.jale.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06282",
+      "birdnetID": "BN06282",
+      "scientificName": "Myiophobus fasciatus",
+      "dutchName": "Bruine roesttiran",
+      "englishName": "Bran-colored Flycatcher",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-0402B179",
+      "ebirdCode": "brcfly1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6870,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/moucherolle.fascie.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01633",
+      "birdnetID": "BN01633",
+      "scientificName": "Carpodacus edwardsii",
+      "dutchName": "Bruine roodmus",
+      "englishName": "Dark-rumped Rosefinch",
+      "family": "Fringillidae",
+      "familyEnglish": "Finches, Euphonias, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-9C8F0B66",
+      "ebirdCode": "darros1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1894,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/roselin.d.edwards.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02362",
+      "birdnetID": "BN02362",
+      "scientificName": "Cnipodectes subbrunneus",
+      "dutchName": "Bruine schroefvleugeltiran",
+      "englishName": "Brownish Twistwing",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8D786D76",
+      "ebirdCode": "brofly1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2627,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/marc.fasol/images/id/tyranneau.brun.mafa.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02125",
+      "birdnetID": "BN02125",
+      "scientificName": "Cinclocerthia ruficauda",
+      "dutchName": "Bruine sidderspotlijster",
+      "englishName": "Brown Trembler",
+      "family": "Mimidae",
+      "familyEnglish": "Mockingbirds and Thrashers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-9E532090",
+      "ebirdCode": "brotre1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2420,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/regine.le.courtois.nivart/images/id/trembleur.brun.rlcn.4p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03556",
+      "birdnetID": "BN03556",
+      "scientificName": "Epimachus meyeri",
+      "dutchName": "Bruine sikkelsnavel",
+      "englishName": "Brown Sicklebill",
+      "family": "Paradisaeidae",
+      "familyEnglish": "Birds-of-paradise",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-6117EEE5",
+      "ebirdCode": "brosic1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3948,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/paradisier.de.meyer.frpe.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02235",
+      "birdnetID": "BN02235",
+      "scientificName": "Circaetus cinereus",
+      "dutchName": "Bruine slangenarend",
+      "englishName": "Brown Snake Eagle",
+      "family": "Accipitridae",
+      "familyEnglish": "Kites, Old World Vultures, Eagles, and Hawks",
+      "order": "Accipitriformes",
+      "avibaseID": "avibase-6904D83F",
+      "ebirdCode": "brseag1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2514,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/dietmar.petrausch/images/id/circaete.brun.dpet.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05942",
+      "birdnetID": "BN05942",
+      "scientificName": "Mesitornis unicolor",
+      "dutchName": "Bruine steltral",
+      "englishName": "Brown Mesite",
+      "family": "Mesitornithidae",
+      "familyEnglish": "Mesites",
+      "order": "Mesitornithiformes",
+      "avibaseID": "avibase-9963109A",
+      "ebirdCode": "bromes1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6516,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/mesite.unicolore.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08187",
+      "birdnetID": "BN08187",
+      "scientificName": "Procellaria cinerea",
+      "dutchName": "Bruine stormvogel",
+      "englishName": "Grey Petrel",
+      "family": "Procellariidae",
+      "familyEnglish": "Petrels, Shearwaters, and Diving Petrels",
+      "order": "Procellariiformes",
+      "avibaseID": "avibase-843C1B86",
+      "ebirdCode": "grapet",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": null,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/puffin.gris.lape.2p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN01468",
+      "adult MALE Glossy Black Cockatoo Calyptorhynchus lathami. Smaller brown BLACK cockatoo plain BROWN head neck black body wings long tail with bright RED tail panels, massive bulbous DARK GRAY BLACK hooked bill short modest crest gray feet dark eye. No yellow female face patches",
+      "short sheoak branch one small cone and needle cluster",
+      "https://www.oiseaux.net/photos/vincent.perrin/images/id/cacatoes.de.latham.vipe.1p.jpg"
+    ],
+    [
+      "BN07067",
+      "adult Timor Sparrow Padda fuscata. Warm BROWN back folded wings brown chest BAND above CREAM belly BLACK crown cap BLACK throat broad bold WHITE CHEEK patch silvery GRAY heavy conical bill pink gray feet dark eye. No red bill and no gray body of Java sparrow",
+      "short dry woodland twig two leaves",
+      "https://www.oiseaux.net/photos/jacques.lede/images/id/padda.de.timor.jale.1p.jpg"
+    ],
+    [
+      "BN06282",
+      "adult Bran-colored Flycatcher Myiophobus fasciatus nominate. Small BROWN upperparts crown dark brown wings TAN wingbars PALE cream underside with fine BROWN streaking on BREAST lack of strong face marks, medium dark tail dark bill pale lower base gray brown feet dark eye",
+      "short forest edge twig two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/moucherolle.fascie.rajo.1p.jpg"
+    ],
+    [
+      "BN01633",
+      "adult MALE Dark-rumped Rosefinch Carpodacus edwardsii. Dark dusky PINK plumage dark brown folded wings dark brown rump lighter blossom PINK belly bright pale PINK eyebrow above dark eye dark thick conical bill pink brown legs brown tail. No bright red rump",
+      "small montane scrub ground patch one grass tuft",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/roselin.d.edwards.pava.1p.jpg"
+    ],
+    [
+      "BN02362",
+      "adult MALE Brownish Twistwing Cnipodectes subbrunneus. Medium flycatcher BROWN crown back pale WHITISH YELLOW underside brighter RUSTY edging folded wing feathers tail pale BROWN iris broad dark bill pale lower base gray feet. Both wings folded naturally do NOT show twisted open wings",
+      "short understory forest twig two leaves",
+      "https://www.oiseaux.net/photos/marc.fasol/images/id/tyranneau.brun.mafa.1p.jpg"
+    ],
+    [
+      "BN02125",
+      "adult Brown Trembler Cinclocerthia ruficauda. Warm BROWN upperparts paler BUFF BROWN underside gray brown head bright YELLOW iris heavy long gently decurved dark bill long warm brown tail cocked slightly, gray feet. Both wings naturally FOLDED no drooping extra wing",
+      "short Caribbean scrub twig two leaves",
+      "https://www.oiseaux.net/photos/regine.le.courtois.nivart/images/id/trembleur.brun.rlcn.4p.jpg"
+    ],
+    [
+      "BN03556",
+      "adult FEMALE Brown Sicklebill Epimachus meyeri. BROWN upperparts RUFOUS crown BLACK face throat, finely barred buff brown breast belly, PALE BLUE eye long strongly decurved BLACK sickle bill long dark brown graduated tail, gray feet. No male iridescent black body or display fans",
+      "short New Guinea montane branch two leaves",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/paradisier.de.meyer.frpe.3p.jpg"
+    ],
+    [
+      "BN02235",
+      "adult Brown Snake Eagle Circaetus cinereus. Uniform dark BROWN eagle large angular head fierce YELLOW iris heavy gray black hooked bill gray cere bare PALE GRAY legs feet, long brown tail with pale gray WHITE bands dark folded wings slightly pale edged coverts. No white chest",
+      "short stout savanna branch two leaves",
+      "https://www.oiseaux.net/photos/dietmar.petrausch/images/id/circaete.brun.dpet.1p.jpg"
+    ],
+    [
+      "BN05942",
+      "adult Brown Mesite Mesitornis unicolor. Plain reddish BROWN ground bird longish neck small head medium slender brown tail pale BUFF BROWN underside narrow pale eyebrow short slightly downcurved dark bill gray brown legs dark iris. No crest no bright colors",
+      "small Madagascar forest leaf litter patch one fern",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/mesite.unicolore.rajo.1p.jpg"
+    ],
+    [
+      "BN08187",
+      "adult Grey Petrel Procellaria cinerea. Chunky silvery GRAY BROWN upperparts crown back folded wings dark gray tail, WHITE belly pale GRAY throat, short stout pale YELLOWISH bill with DARK contours nostril TUBES on top dark tip dark eye gray feet webbed. Both wings FOLDED no literal M pattern",
+      "small subantarctic rocky patch one grass tuft no sea background",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/puffin.gris.lape.2p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN01468",
+      "dutchName": "Bruine raafkaketoe",
+      "scientificName": "Calyptorhynchus lathami",
+      "role": "primary",
+      "file": "birdnet-v3-BN01468-primary.png",
+      "sha256": "f7cac106ef6e81c391d53e7ed43d90fe3b0edaf43d200befe29fa62bb846f5cb",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        133,
+        148,
+        1095,
+        1154
+      ],
+      "rightMarginFraction": 0.1268,
+      "topMarginFraction": 0.118,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01468",
+      "dutchName": "Bruine raafkaketoe",
+      "scientificName": "Calyptorhynchus lathami",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01468-dynamic.png",
+      "sha256": "f89cfaf68647b2951811a6b576e03f7ed948ed7ad9b484e0c59253f7df31c171",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        94,
+        151,
+        950,
+        1439
+      ],
+      "rightMarginFraction": 0.0723,
+      "topMarginFraction": 0.0983,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07067",
+      "dutchName": "Bruine rijstvogel",
+      "scientificName": "Padda fuscata",
+      "role": "primary",
+      "file": "birdnet-v3-BN07067-primary.png",
+      "sha256": "02924f448f17ab97229250f8d14a4416c416efa19356f221460d70b0b5ce5b6a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        84,
+        227,
+        1097,
+        1075
+      ],
+      "rightMarginFraction": 0.1252,
+      "topMarginFraction": 0.181,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07067",
+      "dutchName": "Bruine rijstvogel",
+      "scientificName": "Padda fuscata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07067-dynamic.png",
+      "sha256": "e924612cf0620c0da64d9d8a020de648ca52ccf3f8163539b3301640bbd405fb",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        61,
+        316,
+        965,
+        1405
+      ],
+      "rightMarginFraction": 0.0576,
+      "topMarginFraction": 0.2057,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06282",
+      "dutchName": "Bruine roesttiran",
+      "scientificName": "Myiophobus fasciatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN06282-primary.png",
+      "sha256": "e375c42bebf5a6cdfc9f21f77d9ba03a09fe55809137c42ed8cc42b4149fcc8a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        122,
+        182,
+        1077,
+        1079
+      ],
+      "rightMarginFraction": 0.1411,
+      "topMarginFraction": 0.1451,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06282",
+      "dutchName": "Bruine roesttiran",
+      "scientificName": "Myiophobus fasciatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06282-dynamic.png",
+      "sha256": "d1c8f192bfbf78620963e8a2914b88f1854a22c34ac1bf020673ae2066875c46",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        74,
+        308,
+        906,
+        1270
+      ],
+      "rightMarginFraction": 0.1152,
+      "topMarginFraction": 0.2005,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01633",
+      "dutchName": "Bruine roodmus",
+      "scientificName": "Carpodacus edwardsii",
+      "role": "primary",
+      "file": "birdnet-v3-BN01633-primary.png",
+      "sha256": "2269c04ceaa61c68cdb67e737f4a6fcf34ed3c9911e436f9619fbebf82adf97f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        145,
+        234,
+        1100,
+        1085
+      ],
+      "rightMarginFraction": 0.1228,
+      "topMarginFraction": 0.1866,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01633",
+      "dutchName": "Bruine roodmus",
+      "scientificName": "Carpodacus edwardsii",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01633-dynamic.png",
+      "sha256": "991cbb8c0f9d6b8d5495c0c8f4de5ac808d8145e6c9a88a84a6ed95ec8fd053f",
+      "width": 1060,
+      "height": 1484,
+      "alphaBoundsAt8": [
+        49,
+        317,
+        972,
+        1275
+      ],
+      "rightMarginFraction": 0.083,
+      "topMarginFraction": 0.2136,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02362",
+      "dutchName": "Bruine schroefvleugeltiran",
+      "scientificName": "Cnipodectes subbrunneus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02362-primary.png",
+      "sha256": "76abd886e5325a6e3b9c361a81d62678a00224dd3ebd03e1b94161f192bdfd67",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        97,
+        132,
+        1153,
+        1108
+      ],
+      "rightMarginFraction": 0.0805,
+      "topMarginFraction": 0.1053,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02362",
+      "dutchName": "Bruine schroefvleugeltiran",
+      "scientificName": "Cnipodectes subbrunneus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02362-dynamic.png",
+      "sha256": "7b0b3f4bf0b9e9ad95bfc32f8db0c516fa17fa236f5c4f47200a47c86d97dffc",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        63,
+        225,
+        960,
+        1434
+      ],
+      "rightMarginFraction": 0.0625,
+      "topMarginFraction": 0.1465,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02125",
+      "dutchName": "Bruine sidderspotlijster",
+      "scientificName": "Cinclocerthia ruficauda",
+      "role": "primary",
+      "file": "birdnet-v3-BN02125-primary.png",
+      "sha256": "68228beb684f51b49a99970a27b876e489f7abee0a8267b11939ac92bbc0aa37",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        22,
+        266,
+        1186,
+        1043
+      ],
+      "rightMarginFraction": 0.0542,
+      "topMarginFraction": 0.2121,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02125",
+      "dutchName": "Bruine sidderspotlijster",
+      "scientificName": "Cinclocerthia ruficauda",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02125-dynamic.png",
+      "sha256": "2ea0db5c99b86fbe33e03dbfd677a685a4434c9714f936e979cbe7b449891a22",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        45,
+        334,
+        977,
+        1320
+      ],
+      "rightMarginFraction": 0.0459,
+      "topMarginFraction": 0.2174,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03556",
+      "dutchName": "Bruine sikkelsnavel",
+      "scientificName": "Epimachus meyeri",
+      "role": "primary",
+      "file": "birdnet-v3-BN03556-primary.png",
+      "sha256": "0b0b282fcc2d073b4c62b6ca9104ed33b9bec72847c6705c59f106c0a5dc9271",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        59,
+        232,
+        1215,
+        1075
+      ],
+      "rightMarginFraction": 0.0311,
+      "topMarginFraction": 0.185,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03556",
+      "dutchName": "Bruine sikkelsnavel",
+      "scientificName": "Epimachus meyeri",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03556-dynamic.png",
+      "sha256": "f282acedb32f65967bff8d27c4a41a57863d43c27317589a135d54c43acc0cda",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        114,
+        260,
+        925,
+        1332
+      ],
+      "rightMarginFraction": 0.0967,
+      "topMarginFraction": 0.1693,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02235",
+      "dutchName": "Bruine slangenarend",
+      "scientificName": "Circaetus cinereus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02235-primary.png",
+      "sha256": "263fe03323fd5a628f8b51e01f6f68aa848f8d6b2baba19f080acdef5fec89e9",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        82,
+        110,
+        1130,
+        1178
+      ],
+      "rightMarginFraction": 0.0989,
+      "topMarginFraction": 0.0877,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02235",
+      "dutchName": "Bruine slangenarend",
+      "scientificName": "Circaetus cinereus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02235-dynamic.png",
+      "sha256": "97f73ff0f1935d1e10edc0ac75609ee29d30de4ddfee112b3acc7042c1f8a829",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        77,
+        179,
+        879,
+        1431
+      ],
+      "rightMarginFraction": 0.1416,
+      "topMarginFraction": 0.1165,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05942",
+      "dutchName": "Bruine steltral",
+      "scientificName": "Mesitornis unicolor",
+      "role": "primary",
+      "file": "birdnet-v3-BN05942-primary.png",
+      "sha256": "ece80a494e76cd8d43ffb66d86c2f2b24a68064fe0609a507c6ca2b16157738e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        94,
+        159,
+        1151,
+        1107
+      ],
+      "rightMarginFraction": 0.0821,
+      "topMarginFraction": 0.1268,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05942",
+      "dutchName": "Bruine steltral",
+      "scientificName": "Mesitornis unicolor",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05942-dynamic.png",
+      "sha256": "2bd2a2582173d38a37372aa894a004fb553f22ccfb7845ee38edf4e62855811b",
+      "width": 1160,
+      "height": 1356,
+      "alphaBoundsAt8": [
+        33,
+        325,
+        1064,
+        1224
+      ],
+      "rightMarginFraction": 0.0828,
+      "topMarginFraction": 0.2397,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08187",
+      "dutchName": "Bruine stormvogel",
+      "scientificName": "Procellaria cinerea",
+      "role": "primary",
+      "file": "birdnet-v3-BN08187-primary.png",
+      "sha256": "51ed2605d50d7ec84fba6fc8a76f60dbb595c999cefb56d37c5f06abefa8e343",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        88,
+        208,
+        1145,
+        1126
+      ],
+      "rightMarginFraction": 0.0869,
+      "topMarginFraction": 0.1659,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08187",
+      "dutchName": "Bruine stormvogel",
+      "scientificName": "Procellaria cinerea",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08187-dynamic.png",
+      "sha256": "a97d7980db568ce09a2dbdcd325010d40b5893ef6a0010dac511c3b033f1f283",
+      "width": 1093,
+      "height": 1438,
+      "alphaBoundsAt8": [
+        32,
+        258,
+        1030,
+        1259
+      ],
+      "rightMarginFraction": 0.0576,
+      "topMarginFraction": 0.1794,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
