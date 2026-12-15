@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN00925",
+      "birdnetID": "BN00925",
+      "scientificName": "Asemospiza obscura",
+      "dutchName": "Bruine grondvink",
+      "englishName": "Dull-colored Grassquit",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-E83C7E46",
+      "ebirdCode": "ducgra2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1053,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/didier.perrocheau/images/id/cici.obscur.dipe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09854",
+      "birdnetID": "BN09854",
+      "scientificName": "Tachyspiza fasciata",
+      "dutchName": "Bruine havik",
+      "englishName": "Brown Goshawk",
+      "family": "Accipitridae",
+      "familyEnglish": "Kites, Old World Vultures, Eagles, and Hawks",
+      "order": "Accipitriformes",
+      "avibaseID": "avibase-6024AA3F",
+      "ebirdCode": "brogos1",
+      "aliases": [
+        "Accipiter fasciatus"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 35,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/autour.australien.pava.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08218",
+      "birdnetID": "BN08218",
+      "scientificName": "Prunella fulvescens",
+      "dutchName": "Bruine heggenmus",
+      "englishName": "Brown Accentor",
+      "family": "Prunellidae",
+      "familyEnglish": "Accentors",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-AEBE407C",
+      "ebirdCode": "broacc1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8977,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/aurelien.audevard/images/id/accenteur.brun.auau.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN00568",
+      "birdnetID": "BN00568",
+      "scientificName": "Anthreptes gabonicus",
+      "dutchName": "Bruine honingzuiger",
+      "englishName": "Mangrove Sunbird",
+      "family": "Nectariniidae",
+      "familyEnglish": "Spiderhunters and Sunbirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-C13861D6",
+      "ebirdCode": "mobsun1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 676,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/cyril.laffargue/images/id/souimanga.brun.cyla.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02403",
+      "birdnetID": "BN02403",
+      "scientificName": "Coeligena wilsoni",
+      "dutchName": "Bruine incakolibrie",
+      "englishName": "Brown Inca",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-F2DABE41",
+      "ebirdCode": "broinc2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2664,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/inca.brun.lape.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09072",
+      "birdnetID": "BN09072",
+      "scientificName": "Scenopoeetes dentirostris",
+      "dutchName": "Bruine katvogel",
+      "englishName": "Tooth-billed Bowerbird",
+      "family": "Ptilonorhynchidae",
+      "familyEnglish": "Bowerbirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-BE1B01A5",
+      "ebirdCode": "tobcat2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9811,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/jardinier.a.bec.dente.pain.8p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05123",
+      "birdnetID": "BN05123",
+      "scientificName": "Lanius cristatus",
+      "dutchName": "Bruine klauwier",
+      "englishName": "Brown Shrike",
+      "family": "Laniidae",
+      "familyEnglish": "Shrikes",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-E4968582",
+      "ebirdCode": "brnshr",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5655,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/aurelien.audevard/images/id/pie-grieche.brune.auau.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05111",
+      "birdnetID": "BN05111",
+      "scientificName": "Lanio fulvus",
+      "dutchName": "Bruine klauwiertangare",
+      "englishName": "Fulvous Shrike-Tanager",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-FD883BFD",
+      "ebirdCode": "fustan1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5643,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/maxime.dechelle/images/id/tangara.mordore.maxd.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05575",
+      "birdnetID": "BN05575",
+      "scientificName": "Macropygia emiliana",
+      "dutchName": "Bruine koekoeksduif",
+      "englishName": "Ruddy Cuckoo-Dove",
+      "family": "Columbidae",
+      "familyEnglish": "Doves and Pigeons",
+      "order": "Columbiformes",
+      "avibaseID": "avibase-4254A9CB",
+      "ebirdCode": "rucdov1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6157,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/jean-michel.fenerole/images/id/phasianelle.rousse.jefe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05281",
+      "birdnetID": "BN05281",
+      "scientificName": "Leucippus fallax",
+      "dutchName": "Bruine kolibrie",
+      "englishName": "Buffy Hummingbird",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-ACCC88A9",
+      "ebirdCode": "bufhum1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5856,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/colibri.trompeur.rajo.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN00925",
+      "adult Dull-colored Grassquit Asemospiza obscura. Entirely medium dull BROWN plain head body wings tail slightly paler gray brown underside NO distinctive markings short thick conical bill BLACK upper PALE pink gray lower mandible brown feet dark eye",
+      "short forest edge twig two leaves",
+      "https://www.oiseaux.net/photos/didier.perrocheau/images/id/cici.obscur.dipe.1p.jpg"
+    ],
+    [
+      "BN09854",
+      "adult Brown Goshawk Tachyspiza fasciata. Strong heavy build heavy brow gray crown face SLATE GRAY back wings long rounded barred gray tail, cream underparts finely horizontally barred ORANGE RUSTY, yellow iris yellow cere heavy YELLOW legs toes hooked black bill. Not immature streaked chest",
+      "short strong eucalyptus branch two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/autour.australien.pava.2p.jpg"
+    ],
+    [
+      "BN08218",
+      "adult Brown Accentor Prunella fulvescens. BROWN crown upperparts dark streaked mantle dark brown wings pale edges, WHITE supercilium broader behind eye bold BLACKISH BROWN mask ear coverts pale yellow buff breast and belly pale throat thin dark pointed bill pink brown feet dark eye",
+      "small rocky alpine ground patch sparse grass",
+      "https://www.oiseaux.net/photos/aurelien.audevard/images/id/accenteur.brun.auau.3p.jpg"
+    ],
+    [
+      "BN00568",
+      "adult Mangrove Sunbird Anthreptes gabonicus. Plain gray BROWN upperparts dingy GRAY WHITE underside distinctive bright WHITE spectacles around eye, relatively stout SHORT BLACK bill nearly straight only slight curve gray feet dark eye, no metallic bright colors",
+      "short mangrove twig two leaves",
+      "https://www.oiseaux.net/photos/cyril.laffargue/images/id/souimanga.brun.cyla.2p.jpg"
+    ],
+    [
+      "BN02403",
+      "adult MALE Brown Inca Coeligena wilsoni. Plain BROWN bronze head body upperparts dull GREEN bronze back folded wings brown tail striking WHITE patches on SIDES OF NECK small inconspicuous PURPLE throat patch, very long straight BLACK bill tiny dark feet dark eye",
+      "short Andean flowering twig tubular flowers below bird",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/inca.brun.lape.1p.jpg"
+    ],
+    [
+      "BN09072",
+      "adult MALE Tooth-billed Bowerbird Scenopoeetes dentirostris. Chunky medium bird DARK BROWN upperparts pale CREAM underside with blurry broad BROWN streaks, heavy dark bill with subtle toothlike notch at cutting edge not giant teeth, dark eye gray feet medium brown tail",
+      "small rainforest floor patch two fresh green leaves",
+      "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/jardinier.a.bec.dente.pain.8p.jpg"
+    ],
+    [
+      "BN05123",
+      "adult MALE Brown Shrike Lanius cristatus nominate. Warm BROWN crown back wings RUFOUS BROWN rump long tail slender BLACK eye MASK pale cream eyebrow WHITE throat BUFF breast flanks pale belly, strong hooked BLACK bill dark feet dark eye",
+      "short open country twig two leaves",
+      "https://www.oiseaux.net/photos/aurelien.audevard/images/id/pie-grieche.brune.auau.1p.jpg"
+    ],
+    [
+      "BN05111",
+      "adult MALE Fulvous Shrike-Tanager Lanio fulvus. Rich BURNT ORANGE body belly back rump BLACK hood crown face throat BLACK folded wings dark tail heavy black hooked bill dark feet iris, small pale shoulder edge. Not female",
+      "short lowland rainforest branch two leaves",
+      "https://www.oiseaux.net/photos/maxime.dechelle/images/id/tangara.mordore.maxd.2p.jpg"
+    ],
+    [
+      "BN05575",
+      "adult MALE Ruddy Cuckoo-Dove Macropygia emiliana. Slender long-tailed dove rusty BROWN body wings tail paler GINGERY head reddish neck subtle fine dark barring neck breast, dark bill pink legs pale gray eye with reddish orbital skin. No blue gray head",
+      "short forest branch two leaves",
+      "https://www.oiseaux.net/photos/jean-michel.fenerole/images/id/phasianelle.rousse.jefe.1p.jpg"
+    ],
+    [
+      "BN05281",
+      "adult Buffy Hummingbird Leucippus fallax. Pale GREEN bronze upperparts warm BUFF chin throat breast belly WHITE undertail central belly, dull WHITE spot behind eye, rounded dark tail boldly WHITE TIPPED, medium straight black bill reddish lower base tiny dark feet dark eye",
+      "short dry forest flowering twig flowers below bird",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/colibri.trompeur.rajo.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN00925",
+      "dutchName": "Bruine grondvink",
+      "scientificName": "Asemospiza obscura",
+      "role": "primary",
+      "file": "birdnet-v3-BN00925-primary.png",
+      "sha256": "e7d4b6f172982543d521b60e344796498318273691fd655a4eab9398809f21ce",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        120,
+        228,
+        1100,
+        1085
+      ],
+      "rightMarginFraction": 0.1228,
+      "topMarginFraction": 0.1818,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00925",
+      "dutchName": "Bruine grondvink",
+      "scientificName": "Asemospiza obscura",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00925-dynamic.png",
+      "sha256": "cfd1553a1d82aa7e57536c954c78e0faf37378928ec08607313342d8ee8adca8",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        65,
+        290,
+        921,
+        1367
+      ],
+      "rightMarginFraction": 0.1006,
+      "topMarginFraction": 0.1888,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09854",
+      "dutchName": "Bruine havik",
+      "scientificName": "Tachyspiza fasciata",
+      "role": "primary",
+      "file": "birdnet-v3-BN09854-primary.png",
+      "sha256": "dc4370f338f14c5a9ce8473f6ef0df6b402551b52df52dd24ab8cd7259587b13",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        108,
+        129,
+        1116,
+        1163
+      ],
+      "rightMarginFraction": 0.11,
+      "topMarginFraction": 0.1029,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09854",
+      "dutchName": "Bruine havik",
+      "scientificName": "Tachyspiza fasciata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09854-dynamic.png",
+      "sha256": "df5077e51fb9efdecffc7f273a82f760573fccd07c32cb5531f8e3838cc5b4ae",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        79,
+        190,
+        883,
+        1453
+      ],
+      "rightMarginFraction": 0.1377,
+      "topMarginFraction": 0.1237,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08218",
+      "dutchName": "Bruine heggenmus",
+      "scientificName": "Prunella fulvescens",
+      "role": "primary",
+      "file": "birdnet-v3-BN08218-primary.png",
+      "sha256": "e2eb63057735cfac09d6d577074e883a4da2e6733b712ea5765bdc52e4cfc48a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        81,
+        246,
+        1101,
+        1070
+      ],
+      "rightMarginFraction": 0.122,
+      "topMarginFraction": 0.1962,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08218",
+      "dutchName": "Bruine heggenmus",
+      "scientificName": "Prunella fulvescens",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08218-dynamic.png",
+      "sha256": "71a5114a0396f44801f8be2170ee52b6d80fd634993bc11b029b7494e257e7d9",
+      "width": 1199,
+      "height": 1312,
+      "alphaBoundsAt8": [
+        91,
+        255,
+        1080,
+        1225
+      ],
+      "rightMarginFraction": 0.0992,
+      "topMarginFraction": 0.1944,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00568",
+      "dutchName": "Bruine honingzuiger",
+      "scientificName": "Anthreptes gabonicus",
+      "role": "primary",
+      "file": "birdnet-v3-BN00568-primary.png",
+      "sha256": "0c3ab14ac14c7ceead58cafc0fb6fccc127531a6a5e3f86b9f6a5a2eb3cf2242",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        76,
+        168,
+        1161,
+        1066
+      ],
+      "rightMarginFraction": 0.0742,
+      "topMarginFraction": 0.134,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00568",
+      "dutchName": "Bruine honingzuiger",
+      "scientificName": "Anthreptes gabonicus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00568-dynamic.png",
+      "sha256": "a9fa8e43fe437ac66dbf2fe5fcf7d2f2e44648eb7ba354b3020a6b9d1671949b",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        90,
+        215,
+        969,
+        1306
+      ],
+      "rightMarginFraction": 0.1077,
+      "topMarginFraction": 0.1485,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02403",
+      "dutchName": "Bruine incakolibrie",
+      "scientificName": "Coeligena wilsoni",
+      "role": "primary",
+      "file": "birdnet-v3-BN02403-primary.png",
+      "sha256": "4c8691ececdb9c35ee448c0d4003db54d745c7fd85ece3de4955983cd22a61eb",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        103,
+        229,
+        1196,
+        1124
+      ],
+      "rightMarginFraction": 0.0463,
+      "topMarginFraction": 0.1826,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02403",
+      "dutchName": "Bruine incakolibrie",
+      "scientificName": "Coeligena wilsoni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02403-dynamic.png",
+      "sha256": "fa24fa6deb2576e86930c3fb01be733cec7732eaea20f354abf6546274d6229a",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        90,
+        275,
+        926,
+        1292
+      ],
+      "rightMarginFraction": 0.0957,
+      "topMarginFraction": 0.179,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09072",
+      "dutchName": "Bruine katvogel",
+      "scientificName": "Scenopoeetes dentirostris",
+      "role": "primary",
+      "file": "birdnet-v3-BN09072-primary.png",
+      "sha256": "31cf694c57a8bb718df8dde718d82383d30d30a77d755074d148ac0d02c7712e",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        88,
+        171,
+        1129,
+        1104
+      ],
+      "rightMarginFraction": 0.0997,
+      "topMarginFraction": 0.1364,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09072",
+      "dutchName": "Bruine katvogel",
+      "scientificName": "Scenopoeetes dentirostris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09072-dynamic.png",
+      "sha256": "8ab1ad093197b5a55e03469657668993bdd07bcc67714ab349b1544b8b5cde06",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        81,
+        180,
+        1057,
+        1275
+      ],
+      "rightMarginFraction": 0.0769,
+      "topMarginFraction": 0.131,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05123",
+      "dutchName": "Bruine klauwier",
+      "scientificName": "Lanius cristatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN05123-primary.png",
+      "sha256": "211995da351298d0a2befbdbe6c91c0660415e4de88d1d4d7c7a6235ef8291ec",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        84,
+        151,
+        1173,
+        1097
+      ],
+      "rightMarginFraction": 0.0646,
+      "topMarginFraction": 0.1204,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05123",
+      "dutchName": "Bruine klauwier",
+      "scientificName": "Lanius cristatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05123-dynamic.png",
+      "sha256": "000f9dd9d6a79120bce36be027c06bd092a36e21c8cce1565a90299d7cb58814",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        50,
+        277,
+        909,
+        1328
+      ],
+      "rightMarginFraction": 0.1123,
+      "topMarginFraction": 0.1803,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05111",
+      "dutchName": "Bruine klauwiertangare",
+      "scientificName": "Lanio fulvus",
+      "role": "primary",
+      "file": "birdnet-v3-BN05111-primary.png",
+      "sha256": "65cad5a1dfe4afc95371c8d809295989944da49a4aeb7b0f9c98ac09630d1157",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        59,
+        189,
+        1150,
+        1047
+      ],
+      "rightMarginFraction": 0.0829,
+      "topMarginFraction": 0.1507,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05111",
+      "dutchName": "Bruine klauwiertangare",
+      "scientificName": "Lanio fulvus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05111-dynamic.png",
+      "sha256": "34d58bb3f077be55966fc0ca2a38cf86f02702e07b172b8b8d89ec9ccb33a73c",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        92,
+        256,
+        949,
+        1281
+      ],
+      "rightMarginFraction": 0.1262,
+      "topMarginFraction": 0.1768,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05575",
+      "dutchName": "Bruine koekoeksduif",
+      "scientificName": "Macropygia emiliana",
+      "role": "primary",
+      "file": "birdnet-v3-BN05575-primary.png",
+      "sha256": "2fae4d28520f1ffe068fb174898faa941c18edfabd1e8657d1c80da72f07d105",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        61,
+        202,
+        1232,
+        1079
+      ],
+      "rightMarginFraction": 0.0175,
+      "topMarginFraction": 0.1611,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05575",
+      "dutchName": "Bruine koekoeksduif",
+      "scientificName": "Macropygia emiliana",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05575-dynamic.png",
+      "sha256": "85f8759533d6b5ff554225fdc3ff7357d762e717942717fe18278dbc5498365a",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        95,
+        206,
+        923,
+        1400
+      ],
+      "rightMarginFraction": 0.0986,
+      "topMarginFraction": 0.1341,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05281",
+      "dutchName": "Bruine kolibrie",
+      "scientificName": "Leucippus fallax",
+      "role": "primary",
+      "file": "birdnet-v3-BN05281-primary.png",
+      "sha256": "51138cbb121c11805044b7a9dc5969947d4a62f6daff84c682b002022b4a8800",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        130,
+        247,
+        1159,
+        1047
+      ],
+      "rightMarginFraction": 0.0758,
+      "topMarginFraction": 0.197,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05281",
+      "dutchName": "Bruine kolibrie",
+      "scientificName": "Leucippus fallax",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05281-dynamic.png",
+      "sha256": "f5a1c5a7cef774671bb09fff3e5a0b807955c07d5d1d092b35205f6584fcbfe7",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        34,
+        337,
+        914,
+        1445
+      ],
+      "rightMarginFraction": 0.1074,
+      "topMarginFraction": 0.2194,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
