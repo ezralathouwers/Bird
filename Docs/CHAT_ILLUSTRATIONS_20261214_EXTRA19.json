@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN00790",
+      "birdnetID": "BN00790",
+      "scientificName": "Arborophila brunneopectus",
+      "dutchName": "Bruinborstbospatrijs",
+      "englishName": "Bar-backed Partridge",
+      "family": "Phasianidae",
+      "familyEnglish": "Partridges, Pheasants, Grouse, and allies",
+      "order": "Galliformes",
+      "avibaseID": "avibase-B05BB149",
+      "ebirdCode": "babpar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 914,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/catherine.et.bernard.lanneluc/images/id/torqueole.a.poitrine.brune.cala.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04512",
+      "birdnetID": "BN04512",
+      "scientificName": "Heliodoxa rubinoides",
+      "dutchName": "Bruinborstbriljantkolibrie",
+      "englishName": "Fawn-breasted Brilliant",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-06B7366C",
+      "ebirdCode": "fabbri1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4972,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/didier.perrocheau/images/id/brillant.rubinoide.dipe.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08637",
+      "birdnetID": "BN08637",
+      "scientificName": "Pycnonotus xanthorrhous",
+      "dutchName": "Bruinborstbuulbuul",
+      "englishName": "Brown-breasted Bulbul",
+      "family": "Pycnonotidae",
+      "familyEnglish": "Bulbuls",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-0604A8C5",
+      "ebirdCode": "brbbul1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9379,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/nick.smith/images/id/bulbul.a.poitrine.brune.nism.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN07702",
+      "birdnetID": "BN07702",
+      "scientificName": "Picumnus nebulosus",
+      "dutchName": "Bruinborstdwergspecht",
+      "englishName": "Mottled Piculet",
+      "family": "Picidae",
+      "familyEnglish": "Woodpeckers",
+      "order": "Piciformes",
+      "avibaseID": "avibase-2F1E9B61",
+      "ebirdCode": "motpic1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8411,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/adrian.antunez/images/id/picumne.strie.adan.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06990",
+      "birdnetID": "BN06990",
+      "scientificName": "Pachycephala homeyeri",
+      "dutchName": "Bruinborstfluiter",
+      "englishName": "White-vented Whistler",
+      "family": "Pachycephalidae",
+      "familyEnglish": "Whistlers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-FB40EA21",
+      "ebirdCode": "whvwhi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7679,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/siffleur.de.blasius.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04438",
+      "birdnetID": "BN04438",
+      "scientificName": "Halcyon gularis",
+      "dutchName": "Bruinborstijsvogel",
+      "englishName": "Brown-breasted Kingfisher",
+      "family": "Alcedinidae",
+      "familyEnglish": "Kingfishers",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-8B9E43C7",
+      "ebirdCode": "bnbkin1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4887,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/martin-chasseur.a.poitrine.brune.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10661",
+      "birdnetID": "BN10661",
+      "scientificName": "Vanellus superciliosus",
+      "dutchName": "Bruinborstkievit",
+      "englishName": "Brown-chested Lapwing",
+      "family": "Charadriidae",
+      "familyEnglish": "Plovers and Lapwings",
+      "order": "Charadriiformes",
+      "avibaseID": "avibase-881C954D",
+      "ebirdCode": "brclap1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11326,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/francois.granja/images/id/vanneau.a.poitrine.chataine.frgr.4p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02155",
+      "birdnetID": "BN02155",
+      "scientificName": "Cinclosoma castaneothorax",
+      "dutchName": "Bruinborstkwartellijster",
+      "englishName": "Chestnut-breasted Quail-thrush",
+      "family": "Cinclosomatidae",
+      "familyEnglish": "Jewel-babblers and Quail-thrushes",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-476F7031",
+      "ebirdCode": "cbqthr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2446,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/steve.murray/images/id/cinclosome.a.poitrine.cannelle.stmu.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06367",
+      "birdnetID": "BN06367",
+      "scientificName": "Myrmothera simplex",
+      "dutchName": "Bruinborstmierpitta",
+      "englishName": "Tepui Antpitta",
+      "family": "Grallariidae",
+      "familyEnglish": "Antpittas",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-FEBA3A57",
+      "ebirdCode": "tepant1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6966,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Tepui_antpitta"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06562",
+      "birdnetID": "BN06562",
+      "scientificName": "Nigrita bicolor",
+      "dutchName": "Bruinborstnigrita",
+      "englishName": "Chestnut-breasted Nigrita",
+      "family": "Estrildidae",
+      "familyEnglish": "Munias, Parrotfinches, Waxbills, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-AD1CBF5A",
+      "ebirdCode": "chbneg1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7170,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/robert.balestra/images/id/nigrette.a.ventre.roux.roba.1p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN00790",
+      "Arborophila brunneopectus adult Bar-backed Partridge. Plump small partridge earth BUFF BROWN body fine dark barring BACK, black edged WHITE scaling FLANKS warm BUFF chest belly, BLACK throat white cheeks broad pale WHITE brow extending neck reddish bare eye ring patch gray crown fine dark speckles black small bill RED legs dark eye short tail.",
+      "small dry forest leaf litter patch beneath feet",
+      "https://www.oiseaux.net/photos/catherine.et.bernard.lanneluc/images/id/torqueole.a.poitrine.brune.cala.1p.jpg"
+    ],
+    [
+      "BN04512",
+      "Heliodoxa rubinoides adult MALE Fawn-breasted Brilliant. GREEN upperparts crown folded wings tail, warm FAWN BUFF underparts with fine green spotting flanks, isolated small PINK throat spot, fairly long BLACK bill slightly downturned tip tiny dark feet dark eye. No large pink bib.",
+      "short Andean cloud forest twig two leaves",
+      "https://www.oiseaux.net/photos/didier.perrocheau/images/id/brillant.rubinoide.dipe.2p.jpg"
+    ],
+    [
+      "BN08637",
+      "Pycnonotus xanthorrhous adult Brown-breasted Bulbul. Large dull BROWN back wings long tail BLACK crown cap white throat, light BROWN chest vested patch pale cream belly dull ORANGE YELLOW undertail, dark bill dark feet dark eye. No white cheek patch or white rump.",
+      "short scrub twig two leaves",
+      "https://www.oiseaux.net/photos/nick.smith/images/id/bulbul.a.poitrine.brune.nism.1p.jpg"
+    ],
+    [
+      "BN07702",
+      "Picumnus nebulosus adult MALE Mottled Piculet. Tiny woodpecker WARM BUFF BROWN back collar folded wings, BLACK crown with fine WHITE spots small RED forehead, gray speckled face BUFF belly with DARK streaks and mottles tiny short tail black gray fine chisel bill gray zygodactyl feet dark eye.",
+      "short bamboo deadwood segment naturally finished within canvas",
+      "https://www.oiseaux.net/photos/adrian.antunez/images/id/picumne.strie.adan.3p.jpg"
+    ],
+    [
+      "BN06990",
+      "Pachycephala homeyeri adult White-vented Whistler. Warm BROWN crown back folded wings longish brown tail, WHITE throat belly undertail cinnamon wash shoulder sides forming diffuse incomplete vest breast band, gray brown bill gray feet dark eye. No bright male yellow plumage.",
+      "short Philippine forest twig two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/siffleur.de.blasius.pava.1p.jpg"
+    ],
+    [
+      "BN04438",
+      "Halcyon gularis adult Brown-breasted Kingfisher Philippines. Large kingfisher CHOCOLATE BROWN hood and underside upper back WHITE throat patch, brilliant BLUE back folded wings and tail BLACK shoulder wing patches, bright RED long thick pointed bill RED feet dark eye. No orange underside.",
+      "short lowland forest edge branch two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/martin-chasseur.a.poitrine.brune.pava.1p.jpg"
+    ],
+    [
+      "BN10661",
+      "Vanellus superciliosus adult Brown-chested Lapwing. Large long legged shorebird GRAY hood and nape BLACK crown with pale eyebrow warm RUFOUS forehead above bill and deep CHESTNUT broad chest band below gray hood, WHITE belly BROWN back folded wings black tail, small YELLOW facial wattles near bill gray black bill long gray legs toes yellowish dark eye. No crest.",
+      "small grassland patch beneath feet",
+      "https://www.oiseaux.net/photos/francois.granja/images/id/vanneau.a.poitrine.chataine.frgr.4p.jpg"
+    ],
+    [
+      "BN02155",
+      "Cinclosoma castaneothorax adult MALE Chestnut-breasted Quail-thrush. Terrestrial GRAY BROWN back BLACK WHITE wing markings, pale eyebrow WHITE moustache BLACK throat patch rich RED BROWN CHEST continuing flanks BLACK belt above WHITE belly speckled undertail long gray brown tail, dark narrow bill gray feet dark eye.",
+      "small stony open woodland ground tuft",
+      "https://www.oiseaux.net/photos/steve.murray/images/id/cinclosome.a.poitrine.cannelle.stmu.1p.jpg"
+    ],
+    [
+      "BN06367",
+      "Myrmothera simplex adult nominate Tepui Antpitta. Rotund almost TAILLESS long legged bird CHESTNUT BROWN face crown back folded wings tiny tail, small WHITE spot BEHIND eye gray lores WHITE chin throat, OLIVE GRAY breast flanks WHITE belly center TAWNY crissum, short BLACK bill pink white lower base medium GRAY legs dark brown eye.",
+      "small mossy tepui rock and leaf litter",
+      "https://en.wikipedia.org/wiki/Tepui_antpitta"
+    ],
+    [
+      "BN06562",
+      "Nigrita bicolor adult Chestnut-breasted Nigrita. Small stocky finch dark RED CHESTNUT face throat breast belly and underside, GRAY crown back folded wings and short gray tail, black small conical bill gray dark feet dark eye. No white underparts.",
+      "short forest edge twig two leaves",
+      "https://www.oiseaux.net/photos/robert.balestra/images/id/nigrette.a.ventre.roux.roba.1p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN00790",
+      "dutchName": "Bruinborstbospatrijs",
+      "scientificName": "Arborophila brunneopectus",
+      "role": "primary",
+      "file": "birdnet-v3-BN00790-primary.png",
+      "sha256": "6b0d5164b510c516dbd97f65fce00d2272370411b2558d02b5b9cf83ae26dd5b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        104,
+        157,
+        1066,
+        1167
+      ],
+      "rightMarginFraction": 0.1499,
+      "topMarginFraction": 0.1252,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00790",
+      "dutchName": "Bruinborstbospatrijs",
+      "scientificName": "Arborophila brunneopectus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00790-dynamic.png",
+      "sha256": "fdbc842ceb5b28d0389c2f4a1ae22a5ad04f3d337f79a50dedd443d2f7dcf4d2",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        41,
+        185,
+        949,
+        1352
+      ],
+      "rightMarginFraction": 0.0732,
+      "topMarginFraction": 0.1204,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04512",
+      "dutchName": "Bruinborstbriljantkolibrie",
+      "scientificName": "Heliodoxa rubinoides",
+      "role": "primary",
+      "file": "birdnet-v3-BN04512-primary.png",
+      "sha256": "f07695cd6853e938bb2d329ba542602d91cf1fb0fc5c7a6084030889879551fe",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        147,
+        237,
+        1172,
+        1072
+      ],
+      "rightMarginFraction": 0.0654,
+      "topMarginFraction": 0.189,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04512",
+      "dutchName": "Bruinborstbriljantkolibrie",
+      "scientificName": "Heliodoxa rubinoides",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04512-dynamic.png",
+      "sha256": "4f2f19431450e6be7ed7f9406b6aa963965b3499845039e4cb653057d5092690",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        103,
+        408,
+        917,
+        1406
+      ],
+      "rightMarginFraction": 0.1045,
+      "topMarginFraction": 0.2656,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08637",
+      "dutchName": "Bruinborstbuulbuul",
+      "scientificName": "Pycnonotus xanthorrhous",
+      "role": "primary",
+      "file": "birdnet-v3-BN08637-primary.png",
+      "sha256": "3080671e532b012a204265ad0ab2434a647eb2cb60a618219fbb84e5c93a1a94",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        102,
+        202,
+        1175,
+        1107
+      ],
+      "rightMarginFraction": 0.063,
+      "topMarginFraction": 0.1611,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08637",
+      "dutchName": "Bruinborstbuulbuul",
+      "scientificName": "Pycnonotus xanthorrhous",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08637-dynamic.png",
+      "sha256": "e7a24ab87926d9650c2b3660589facf00854d21e381a81eeb55f96d42b782fbf",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        90,
+        298,
+        910,
+        1335
+      ],
+      "rightMarginFraction": 0.1113,
+      "topMarginFraction": 0.194,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07702",
+      "dutchName": "Bruinborstdwergspecht",
+      "scientificName": "Picumnus nebulosus",
+      "role": "primary",
+      "file": "birdnet-v3-BN07702-primary.png",
+      "sha256": "97c145a24a5f045313afe1bfc24a5c81545fd7b8921cea22f9d606bb83a05f57",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        257,
+        177,
+        1083,
+        1091
+      ],
+      "rightMarginFraction": 0.1364,
+      "topMarginFraction": 0.1411,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07702",
+      "dutchName": "Bruinborstdwergspecht",
+      "scientificName": "Picumnus nebulosus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07702-dynamic.png",
+      "sha256": "468cb46f432c0d246cbfa0748f0bd20aa5b52f673e6392357b757b2e7aa35313",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        49,
+        215,
+        863,
+        1449
+      ],
+      "rightMarginFraction": 0.1572,
+      "topMarginFraction": 0.14,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06990",
+      "dutchName": "Bruinborstfluiter",
+      "scientificName": "Pachycephala homeyeri",
+      "role": "primary",
+      "file": "birdnet-v3-BN06990-primary.png",
+      "sha256": "55c4ef980cb55c668775189da0e1add2c2012ac92a4c8364bf4ea3659b68cc05",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        99,
+        159,
+        1222,
+        1101
+      ],
+      "rightMarginFraction": 0.0255,
+      "topMarginFraction": 0.1268,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06990",
+      "dutchName": "Bruinborstfluiter",
+      "scientificName": "Pachycephala homeyeri",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06990-dynamic.png",
+      "sha256": "1418b9dfe596f01974d980b0ca2e2575c86e200305efe7572dd0b606ec9750cc",
+      "width": 1064,
+      "height": 1478,
+      "alphaBoundsAt8": [
+        84,
+        226,
+        1002,
+        1338
+      ],
+      "rightMarginFraction": 0.0583,
+      "topMarginFraction": 0.1529,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04438",
+      "dutchName": "Bruinborstijsvogel",
+      "scientificName": "Halcyon gularis",
+      "role": "primary",
+      "file": "birdnet-v3-BN04438-primary.png",
+      "sha256": "7bcc9d1681d69330448e8b883a3ab371aa93ff7ce3d80d1e731579c27fd3d327",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        104,
+        180,
+        1146,
+        1135
+      ],
+      "rightMarginFraction": 0.0861,
+      "topMarginFraction": 0.1435,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04438",
+      "dutchName": "Bruinborstijsvogel",
+      "scientificName": "Halcyon gularis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04438-dynamic.png",
+      "sha256": "77a40c13f1ea2d7d497d3e32787c73ac38cf78323c3ca361d6ce389f5d2c0b08",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        18,
+        304,
+        956,
+        1441
+      ],
+      "rightMarginFraction": 0.0664,
+      "topMarginFraction": 0.1979,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10661",
+      "dutchName": "Bruinborstkievit",
+      "scientificName": "Vanellus superciliosus",
+      "role": "primary",
+      "file": "birdnet-v3-BN10661-primary.png",
+      "sha256": "22e8eb9b49c5434aa7e76306e1cb439537c454d886dbd9510437d4b1088e5571",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        169,
+        98,
+        1064,
+        1168
+      ],
+      "rightMarginFraction": 0.1515,
+      "topMarginFraction": 0.0781,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10661",
+      "dutchName": "Bruinborstkievit",
+      "scientificName": "Vanellus superciliosus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10661-dynamic.png",
+      "sha256": "67bce5757e1666de6d8f1362ead3cb34f43fa4dade70581cbd2968beeaeac2e6",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        60,
+        223,
+        918,
+        1405
+      ],
+      "rightMarginFraction": 0.1035,
+      "topMarginFraction": 0.1452,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02155",
+      "dutchName": "Bruinborstkwartellijster",
+      "scientificName": "Cinclosoma castaneothorax",
+      "role": "primary",
+      "file": "birdnet-v3-BN02155-primary.png",
+      "sha256": "1bb7aeef70695e6038e43fc2cbef7ff202e96ff3d527e859b942fc5f0c0f37b9",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        81,
+        207,
+        1123,
+        1053
+      ],
+      "rightMarginFraction": 0.1045,
+      "topMarginFraction": 0.1651,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02155",
+      "dutchName": "Bruinborstkwartellijster",
+      "scientificName": "Cinclosoma castaneothorax",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02155-dynamic.png",
+      "sha256": "383a4c16e32632a75cc7eb15f08598f20bfc1af31ce6a100121727700c824166",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        17,
+        292,
+        971,
+        1330
+      ],
+      "rightMarginFraction": 0.0518,
+      "topMarginFraction": 0.1901,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06367",
+      "dutchName": "Bruinborstmierpitta",
+      "scientificName": "Myrmothera simplex",
+      "role": "primary",
+      "file": "birdnet-v3-BN06367-primary.png",
+      "sha256": "f2c8b87379b0acc00df19c553143e81de9d937249fff1bbe4cb3fda7e819f1fe",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        262,
+        76,
+        994,
+        1165
+      ],
+      "rightMarginFraction": 0.2073,
+      "topMarginFraction": 0.0606,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06367",
+      "dutchName": "Bruinborstmierpitta",
+      "scientificName": "Myrmothera simplex",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06367-dynamic.png",
+      "sha256": "926ee34178d58771403b15285b487e158260ed5097495dbe7992c366ce1855de",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        32,
+        318,
+        1000,
+        1447
+      ],
+      "rightMarginFraction": 0.0234,
+      "topMarginFraction": 0.207,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06562",
+      "dutchName": "Bruinborstnigrita",
+      "scientificName": "Nigrita bicolor",
+      "role": "primary",
+      "file": "birdnet-v3-BN06562-primary.png",
+      "sha256": "af0d16aa58af2d39c0c632845951b81c59940a78acbc1ad10d54a35bdbc1c865",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        83,
+        209,
+        1075,
+        1104
+      ],
+      "rightMarginFraction": 0.1427,
+      "topMarginFraction": 0.1667,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06562",
+      "dutchName": "Bruinborstnigrita",
+      "scientificName": "Nigrita bicolor",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06562-dynamic.png",
+      "sha256": "5c99abc425158d8cebd412c092ef23341fa7fafce1662cd485dcba3cda440341",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        68,
+        371,
+        961,
+        1350
+      ],
+      "rightMarginFraction": 0.0615,
+      "topMarginFraction": 0.2415,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
