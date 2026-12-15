@@ -1,0 +1,704 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN00852",
+      "birdnetID": "BN00852",
+      "scientificName": "Argya fulva",
+      "dutchName": "Bruingele babbelaar",
+      "englishName": "Fulvous Babbler",
+      "family": "Leiothrichidae",
+      "familyEnglish": "Laughingthrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-3EFD8DF0",
+      "ebirdCode": "fulcha1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 972,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/gerard.vigo/images/id/craterope.fauve.gevi.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01679",
+      "birdnetID": "BN01679",
+      "scientificName": "Catamenia inornata",
+      "dutchName": "Bruingrijze catamenia",
+      "englishName": "Plain-colored Seedeater",
+      "family": "Thraupidae",
+      "familyEnglish": "Tanagers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-830AC9D2",
+      "ebirdCode": "plcsee1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1938,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/francois.granja/images/id/catamenie.terne.frgr.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01268",
+      "birdnetID": "BN01268",
+      "scientificName": "Bucco macrodactylus",
+      "dutchName": "Bruinkapbaardkoekoek",
+      "englishName": "Chestnut-capped Puffbird",
+      "family": "Bucconidae",
+      "familyEnglish": "Puffbirds",
+      "order": "Piciformes",
+      "avibaseID": "avibase-C22326DF",
+      "ebirdCode": "chcpuf1",
+      "aliases": [
+        "Cyphos macrodactylus"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1486,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/didier.buysse/images/id/tamatia.macrodactyle.dibu.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04433",
+      "birdnetID": "BN04433",
+      "scientificName": "Halcyon albiventris",
+      "dutchName": "Bruinkapijsvogel",
+      "englishName": "Brown-hooded Kingfisher",
+      "family": "Alcedinidae",
+      "familyEnglish": "Kingfishers",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-C5D3CB2A",
+      "ebirdCode": "brhkin1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 4882,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/martin-chasseur.a.tete.brune.pava.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10336",
+      "birdnetID": "BN10336",
+      "scientificName": "Trochalopteron austeni",
+      "dutchName": "Bruinkaplijstergaai",
+      "englishName": "Brown-capped Laughingthrush",
+      "family": "Leiothrichidae",
+      "familyEnglish": "Laughingthrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-93675AD5",
+      "ebirdCode": "brclau1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11042,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/thet.zaw.naing/images/id/garrulaxe.d.austen.thza.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05238",
+      "birdnetID": "BN05238",
+      "scientificName": "Leptasthenura fuliginiceps",
+      "dutchName": "Bruinkapmeesstekelstaart",
+      "englishName": "Brown-capped Tit-Spinetail",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-9FCDF434",
+      "ebirdCode": "bctspi1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5775,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/marc.fasol/images/id/synallaxe.a.tete.brune.mafa.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN06358",
+      "birdnetID": "BN06358",
+      "scientificName": "Myrmoderus ruficauda",
+      "dutchName": "Bruinkapmiervogel",
+      "englishName": "Scalloped Antbird",
+      "family": "Thamnophilidae",
+      "familyEnglish": "Antbirds, Antshrikes, Antwrens, and Antvireos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8926D22A",
+      "ebirdCode": "scaant3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6939,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/thomaz.de.carvalho.callado/images/id/alapi.barbu.thde.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02092",
+      "birdnetID": "BN02092",
+      "scientificName": "Chrysomus ruficapillus",
+      "dutchName": "Bruinkaptroepiaal",
+      "englishName": "Chestnut-capped Blackbird",
+      "family": "Icteridae",
+      "familyEnglish": "New World Blackbirds, Troupials, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-7D94C902",
+      "ebirdCode": "chcbla2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2373,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/jacques.buvat/images/id/carouge.a.calotte.rousse.jabu.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08303",
+      "birdnetID": "BN08303",
+      "scientificName": "Psilopogon corvinus",
+      "dutchName": "Bruinkeelbaardvogel",
+      "englishName": "Brown-throated Barbet",
+      "family": "Megalaimidae",
+      "familyEnglish": "Asian Barbets",
+      "order": "Piciformes",
+      "avibaseID": "avibase-2A5A8428",
+      "ebirdCode": "brtbar1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9090,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/lars.petersson/images/id/barbu.corbin.lape.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09130",
+      "birdnetID": "BN09130",
+      "scientificName": "Sclerurus mexicanus",
+      "dutchName": "Bruinkeelbladkrabber",
+      "englishName": "Tawny-throated Leaftosser",
+      "family": "Furnariidae",
+      "familyEnglish": "Ovenbirds and Woodcreepers",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-179D87DA",
+      "ebirdCode": "tatlea1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9885,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/sclerure.a.gorge.rousse.rajo.2p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN00852",
+      "adult Fulvous Babbler Argya fulva. Small slim long tailed babbler warm SANDY BUFF BROWN body unstreaked back wings white pale throat warmer fulvous sides pale cream belly dark eye short dark bill YELLOW lower base gray legs long graduated brown tail short folded wings",
+      "small desert scrub ground patch one grass tuft",
+      "https://www.oiseaux.net/photos/gerard.vigo/images/id/craterope.fauve.gevi.1p.jpg"
+    ],
+    [
+      "BN01679",
+      "adult MALE Plain-colored Seedeater Catamenia inornata. Small finch overall SLATE GRAY very fine darker upperpart streaks stout PINKISH conical bill RUSTY undertail coverts dark gray folded wings no broad white patch gray tail pink gray legs dark eye",
+      "short high Andean scrub twig two leaves",
+      "https://www.oiseaux.net/photos/francois.granja/images/id/catamenie.terne.frgr.2p.jpg"
+    ],
+    [
+      "BN01268",
+      "adult Chestnut-capped Puffbird Bucco macrodactylus. Small round puffbird CHESTNUT CAP and brown back BLACK MASK broad buff eyebrow buff pale collar BLACK single BREAST BAND creamy WHITE below reddish brown folded wings tail large stout BLACK bill with gentle hooked tip dark eye gray feet",
+      "short low rainforest branch two leaves",
+      "https://www.oiseaux.net/photos/didier.buysse/images/id/tamatia.macrodactyle.dibu.1p.jpg"
+    ],
+    [
+      "BN04433",
+      "adult Brown-hooded Kingfisher Halcyon albiventris. Medium kingfisher GRAY BROWN streaked head WHITE collar throat and belly buff chest dark BROWN back shoulders turquoise BLUE folded flight feathers and tail strong RED bill DARK TIP red feet dark eye. No chestnut belly",
+      "short woodland branch two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/martin-chasseur.a.tete.brune.pava.3p.jpg"
+    ],
+    [
+      "BN10336",
+      "adult Brown-capped Laughingthrush Trochalopteron austeni. Chunky BROWN bird brown cap ear coverts back, extensive narrow WHITE TIPPED scale pattern throat breast belly and mantle feathers WHITE tips to dark folded wing feathers and long brown floppy tail, dark bill gray legs dark eye. NOT gray headed",
+      "short dense forest twig two leaves",
+      "https://www.oiseaux.net/photos/thet.zaw.naing/images/id/garrulaxe.d.austen.thza.1p.jpg"
+    ],
+    [
+      "BN05238",
+      "adult Brown-capped Tit-Spinetail Leptasthenura fuliginiceps. Tiny brown bird ERECT pointed dark BROWN CREST gray brown face pale eyebrow cool GRAY underparts rusty BROWN wings shoulders long narrow stiff spiny BROWN tail, slender dark bill gray legs dark eye",
+      "short Polylepis woodland twig two leaves",
+      "https://www.oiseaux.net/photos/marc.fasol/images/id/synallaxe.a.tete.brune.mafa.2p.jpg"
+    ],
+    [
+      "BN06358",
+      "adult MALE Scalloped Antbird Myrmoderus ruficauda. Medium antbird BLACK HEAD and BIB charcoal BLACK back and upper breast with pale buff fine SCALLOPED edges, rusty CHESTNUT wings with BUFF SPOTS on folded coverts rusty flanks belly and broad rufous tail, slim black bill pink gray legs dark eye",
+      "small humid forest floor litter patch one fern",
+      "https://www.oiseaux.net/photos/thomaz.de.carvalho.callado/images/id/alapi.barbu.thde.1p.jpg"
+    ],
+    [
+      "BN02092",
+      "adult MALE Chestnut-capped Blackbird Chrysomus ruficapillus. Medium icterid almost entirely glossy BLACK plumage with rich CHESTNUT forehead crown and THROAT no orange neck collar dark eye black sharp slim bill black legs folded black wings medium black tail",
+      "short marsh reed cluster with natural ends",
+      "https://www.oiseaux.net/photos/jacques.buvat/images/id/carouge.a.calotte.rousse.jabu.1p.jpg"
+    ],
+    [
+      "BN08303",
+      "adult Brown-throated Barbet Psilopogon corvinus. Large stocky barbet from western Java leaf GREEN body wings and tail dark EARTH BROWN entire head throat and upper breast dark thick heavy bill bristles dark eye gray feet. No red no yellow head markings",
+      "short Javan forest branch two leaves",
+      "https://www.oiseaux.net/photos/lars.petersson/images/id/barbu.corbin.lape.2p.jpg"
+    ],
+    [
+      "BN09130",
+      "adult Tawny-throated Leaftosser Sclerurus mexicanus. Compact dark rusty BROWN forest bird long SLENDER dark slightly downcurved bill rich tawny RUFOUS throat and breast darker brown belly wings rust rump short stiff brown tail dark eye gray feet no pale eyebrow",
+      "small forest floor leaf litter patch one fern",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/sclerure.a.gorge.rousse.rajo.2p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN00852",
+      "dutchName": "Bruingele babbelaar",
+      "scientificName": "Argya fulva",
+      "role": "primary",
+      "file": "birdnet-v3-BN00852-primary.png",
+      "sha256": "30e05f35ce4e4d7c84acd8b801f53abdfa3d44aa330f24f2f5c43ad17cecf97a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        77,
+        245,
+        1177,
+        1039
+      ],
+      "rightMarginFraction": 0.0614,
+      "topMarginFraction": 0.1954,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN00852",
+      "dutchName": "Bruingele babbelaar",
+      "scientificName": "Argya fulva",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN00852-dynamic.png",
+      "sha256": "ab380315bf4c8aff378974bd2b02f3dd71a10d5afb448254c92831d833936bab",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        56,
+        378,
+        940,
+        1218
+      ],
+      "rightMarginFraction": 0.082,
+      "topMarginFraction": 0.2461,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01679",
+      "dutchName": "Bruingrijze catamenia",
+      "scientificName": "Catamenia inornata",
+      "role": "primary",
+      "file": "birdnet-v3-BN01679-primary.png",
+      "sha256": "ab90d2af2f37eaac48de7dac2fa982047d9edceba0156c31ebb5f046249c7e6c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        77,
+        199,
+        1135,
+        1122
+      ],
+      "rightMarginFraction": 0.0949,
+      "topMarginFraction": 0.1587,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01679",
+      "dutchName": "Bruingrijze catamenia",
+      "scientificName": "Catamenia inornata",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01679-dynamic.png",
+      "sha256": "7a67a48f17f9f1ea6f02762693d15aaf58b47e1fb393111fa5e2e666086637a6",
+      "width": 1024,
+      "height": 1535,
+      "alphaBoundsAt8": [
+        59,
+        334,
+        943,
+        1421
+      ],
+      "rightMarginFraction": 0.0791,
+      "topMarginFraction": 0.2176,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01268",
+      "dutchName": "Bruinkapbaardkoekoek",
+      "scientificName": "Bucco macrodactylus",
+      "role": "primary",
+      "file": "birdnet-v3-BN01268-primary.png",
+      "sha256": "a173d05e372a869ec8037512bbad13a8198c22cd952e941e4135ecbcdfff7f6b",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        140,
+        121,
+        1085,
+        1158
+      ],
+      "rightMarginFraction": 0.1348,
+      "topMarginFraction": 0.0965,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01268",
+      "dutchName": "Bruinkapbaardkoekoek",
+      "scientificName": "Bucco macrodactylus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01268-dynamic.png",
+      "sha256": "b5a878d070555370c3e69db34823408df6cd51028897b15bcb2944e8ecab978f",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        68,
+        259,
+        967,
+        1373
+      ],
+      "rightMarginFraction": 0.0557,
+      "topMarginFraction": 0.1686,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04433",
+      "dutchName": "Bruinkapijsvogel",
+      "scientificName": "Halcyon albiventris",
+      "role": "primary",
+      "file": "birdnet-v3-BN04433-primary.png",
+      "sha256": "11b8b634edc70a6faad3935efbd5baf0744ba269e2692129958a43b44e0dff13",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        114,
+        188,
+        1113,
+        1138
+      ],
+      "rightMarginFraction": 0.1124,
+      "topMarginFraction": 0.1499,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04433",
+      "dutchName": "Bruinkapijsvogel",
+      "scientificName": "Halcyon albiventris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04433-dynamic.png",
+      "sha256": "0846daa3bbbea02e0dc7cc3029263b67def4d7d1f02563010cc1862a51adc479",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        57,
+        248,
+        945,
+        1348
+      ],
+      "rightMarginFraction": 0.0771,
+      "topMarginFraction": 0.1615,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10336",
+      "dutchName": "Bruinkaplijstergaai",
+      "scientificName": "Trochalopteron austeni",
+      "role": "primary",
+      "file": "birdnet-v3-BN10336-primary.png",
+      "sha256": "35e4bc2fc4cbed9f07e8407a4871713197e82c3b32394b8ea84e45ffc3607bfb",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        126,
+        193,
+        1139,
+        1115
+      ],
+      "rightMarginFraction": 0.0917,
+      "topMarginFraction": 0.1539,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10336",
+      "dutchName": "Bruinkaplijstergaai",
+      "scientificName": "Trochalopteron austeni",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10336-dynamic.png",
+      "sha256": "3e8ee18f0dad836b79cb5c56b64b2acd6dc146c1f1c2aeab801b3ed0628a4d64",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        52,
+        247,
+        1036,
+        1234
+      ],
+      "rightMarginFraction": 0.046,
+      "topMarginFraction": 0.1706,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05238",
+      "dutchName": "Bruinkapmeesstekelstaart",
+      "scientificName": "Leptasthenura fuliginiceps",
+      "role": "primary",
+      "file": "birdnet-v3-BN05238-primary.png",
+      "sha256": "bd9a9251b643ee3555b739d5d3e487f76b5a53cd477a02f0a26845f7c9062905",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        56,
+        155,
+        1173,
+        1058
+      ],
+      "rightMarginFraction": 0.0646,
+      "topMarginFraction": 0.1236,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05238",
+      "dutchName": "Bruinkapmeesstekelstaart",
+      "scientificName": "Leptasthenura fuliginiceps",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05238-dynamic.png",
+      "sha256": "8157a78203b40906af1ac907a4d70846a4361fa7c6c223b2655b3b48c8e71f93",
+      "width": 1087,
+      "height": 1447,
+      "alphaBoundsAt8": [
+        70,
+        236,
+        1029,
+        1306
+      ],
+      "rightMarginFraction": 0.0534,
+      "topMarginFraction": 0.1631,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06358",
+      "dutchName": "Bruinkapmiervogel",
+      "scientificName": "Myrmoderus ruficauda",
+      "role": "primary",
+      "file": "birdnet-v3-BN06358-primary.png",
+      "sha256": "8d837ee539893a517246325d90e936c1b22930c43db425811ddadf57e976d297",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        40,
+        225,
+        1201,
+        1069
+      ],
+      "rightMarginFraction": 0.0423,
+      "topMarginFraction": 0.1794,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN06358",
+      "dutchName": "Bruinkapmiervogel",
+      "scientificName": "Myrmoderus ruficauda",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN06358-dynamic.png",
+      "sha256": "b4efca94c639572514342693543662091b76f5ec748f093360bfca3ecd5d36ef",
+      "width": 1111,
+      "height": 1415,
+      "alphaBoundsAt8": [
+        43,
+        317,
+        1024,
+        1247
+      ],
+      "rightMarginFraction": 0.0783,
+      "topMarginFraction": 0.224,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02092",
+      "dutchName": "Bruinkaptroepiaal",
+      "scientificName": "Chrysomus ruficapillus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02092-primary.png",
+      "sha256": "de410f4b47d03ce928776aa62840051b11fce5989c2ebeca8637340eb1c67857",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        83,
+        127,
+        1187,
+        1133
+      ],
+      "rightMarginFraction": 0.0534,
+      "topMarginFraction": 0.1013,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02092",
+      "dutchName": "Bruinkaptroepiaal",
+      "scientificName": "Chrysomus ruficapillus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02092-dynamic.png",
+      "sha256": "acef352a6ff6dd99cf850af7f48f267fa56e1d05bf8e9b0f58cbeafd8479c4c6",
+      "width": 1145,
+      "height": 1374,
+      "alphaBoundsAt8": [
+        46,
+        206,
+        1052,
+        1244
+      ],
+      "rightMarginFraction": 0.0812,
+      "topMarginFraction": 0.1499,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08303",
+      "dutchName": "Bruinkeelbaardvogel",
+      "scientificName": "Psilopogon corvinus",
+      "role": "primary",
+      "file": "birdnet-v3-BN08303-primary.png",
+      "sha256": "59f9889768a6855b4b9f9e37f447c62eb9f30c9dc7a0ad65fd440ea202fc2b0a",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        112,
+        171,
+        1163,
+        1142
+      ],
+      "rightMarginFraction": 0.0726,
+      "topMarginFraction": 0.1364,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08303",
+      "dutchName": "Bruinkeelbaardvogel",
+      "scientificName": "Psilopogon corvinus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08303-dynamic.png",
+      "sha256": "806db6e7a97e589e5d500af4be674ea491f69c07918c5bc9e90376a35649e193",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        58,
+        313,
+        917,
+        1398
+      ],
+      "rightMarginFraction": 0.1045,
+      "topMarginFraction": 0.2038,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09130",
+      "dutchName": "Bruinkeelbladkrabber",
+      "scientificName": "Sclerurus mexicanus",
+      "role": "primary",
+      "file": "birdnet-v3-BN09130-primary.png",
+      "sha256": "ffa33d8da4f4f8e96051ceb30ff106623b9c9057077c9217d4633536cc327cd4",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        94,
+        187,
+        1136,
+        1104
+      ],
+      "rightMarginFraction": 0.0941,
+      "topMarginFraction": 0.1491,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09130",
+      "dutchName": "Bruinkeelbladkrabber",
+      "scientificName": "Sclerurus mexicanus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09130-dynamic.png",
+      "sha256": "44a867c74f4732e7282b80565bf9648dde402297b242f15f6b005876b495fef2",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        38,
+        386,
+        939,
+        1300
+      ],
+      "rightMarginFraction": 0.083,
+      "topMarginFraction": 0.2513,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
