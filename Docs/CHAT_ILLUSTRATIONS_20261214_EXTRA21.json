@@ -1,0 +1,702 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN07396",
+      "birdnetID": "BN07396",
+      "scientificName": "Phaethornis subochraceus",
+      "dutchName": "Bruinbuikheremietkolibrie",
+      "englishName": "Buff-bellied Hermit",
+      "family": "Trochilidae",
+      "familyEnglish": "Hummingbirds",
+      "order": "Apodiformes",
+      "avibaseID": "avibase-4D3CD91A",
+      "ebirdCode": "bubher1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8067,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/patrick.derennes/images/id/ermite.ocre.pade.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02176",
+      "birdnetID": "BN02176",
+      "scientificName": "Cinnyris bouvieri",
+      "dutchName": "Bruinbuikhoningzuiger",
+      "englishName": "Orange-tufted Sunbird",
+      "family": "Nectariniidae",
+      "familyEnglish": "Spiderhunters and Sunbirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-693FC6FD",
+      "ebirdCode": "ortsun3",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2467,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/patrick.l.hoir/images/id/souimanga.de.bouvier.palh.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10456",
+      "birdnetID": "BN10456",
+      "scientificName": "Turdus fulviventris",
+      "dutchName": "Bruinbuiklijster",
+      "englishName": "Chestnut-bellied Thrush",
+      "family": "Turdidae",
+      "familyEnglish": "Thrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-27399961",
+      "ebirdCode": "chbthr2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11150,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/merle.a.ventre.fauve.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03560",
+      "birdnetID": "BN03560",
+      "scientificName": "Epinecrophylla gutturalis",
+      "dutchName": "Bruinbuikmiersluiper",
+      "englishName": "Brown-bellied Stipplethroat",
+      "family": "Thamnophilidae",
+      "familyEnglish": "Antbirds, Antshrikes, Antwrens, and Antvireos",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-4D816F31",
+      "ebirdCode": "brbant2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3953,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/richard.parsemain/images/id/myrmidon.a.ventre.brun.ripa.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02529",
+      "birdnetID": "BN02529",
+      "scientificName": "Contopus caribaeus",
+      "dutchName": "Bruinbuikpiewie",
+      "englishName": "Cuban Pewee",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8FB6981F",
+      "ebirdCode": "cubpew1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2797,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/jean-michel.fenerole/images/id/moucherolle.tete-fou.jefe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN08860",
+      "birdnetID": "BN08860",
+      "scientificName": "Rhipidura hyperythra",
+      "dutchName": "Bruinbuikwaaierstaart",
+      "englishName": "Chestnut-bellied Fantail",
+      "family": "Rhipiduridae",
+      "familyEnglish": "Fantails and Silktails",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-907B59B7",
+      "ebirdCode": "chbfan1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 9607,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/rhipidure.a.ventre.roux.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05017",
+      "birdnetID": "BN05017",
+      "scientificName": "Lagonosticta nitidula",
+      "dutchName": "Bruine amarant",
+      "englishName": "Brown Firefinch",
+      "family": "Estrildidae",
+      "familyEnglish": "Munias, Parrotfinches, Waxbills, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-995975D1",
+      "ebirdCode": "brnfir1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5561,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/amarante.nitidule.rajo.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01455",
+      "birdnetID": "BN01455",
+      "scientificName": "Caloramphus fuliginosus",
+      "dutchName": "Bruine baardvogel",
+      "englishName": "Bornean Brown Barbet",
+      "family": "Megalaimidae",
+      "familyEnglish": "Asian Barbets",
+      "order": "Piciformes",
+      "avibaseID": "avibase-F1D6E36C",
+      "ebirdCode": "brnbar2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1718,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/catherine.et.bernard.lanneluc/images/id/barbu.fuligineux.cala.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09337",
+      "birdnetID": "BN09337",
+      "scientificName": "Sitta castanea",
+      "dutchName": "Bruine boomklever",
+      "englishName": "Indian Nuthatch",
+      "family": "Sittidae",
+      "familyEnglish": "Nuthatches",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-434FA927",
+      "ebirdCode": "chbnut2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 10092,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/sittelle.a.ventre.marron.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03076",
+      "birdnetID": "BN03076",
+      "scientificName": "Dasyornis brachypterus",
+      "dutchName": "Bruine borstelvogel",
+      "englishName": "Eastern Bristlebird",
+      "family": "Dasyornithidae",
+      "familyEnglish": "Bristlebirds",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-68FB5B90",
+      "ebirdCode": "easbri1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3385,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/dasyorne.brun.pain.2p.jpg"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN07396",
+      "Phaethornis subochraceus adult Buff-bellied Hermit. Small dull hummingbird GREENISH back crown wings dark cheek mask pale BUFF eyebrow malar RUSTY BUFF belly pale throat, long dark tail WHITE tipped with elongated central pair, curved long black bill yellow lower mandible tiny dark feet dark eye. Rump green not rusty.",
+      "short dry forest twig two leaves",
+      "https://www.oiseaux.net/photos/patrick.derennes/images/id/ermite.ocre.pade.1p.jpg"
+    ],
+    [
+      "BN02176",
+      "Cinnyris bouvieri adult breeding MALE Orange-tufted Sunbird. Sparkling GREEN head back DARK PURPLE forehead broad patch, PURPLE and RED transverse BREAST bands dark BROWN BLACK belly, small ORANGE tufts concealed at folded wing front edge, dark wings tail long strongly decurved BLACK bill black feet dark eye.",
+      "short open woodland flowering twig flowers below bird",
+      "https://www.oiseaux.net/photos/patrick.l.hoir/images/id/souimanga.de.bouvier.palh.1p.jpg"
+    ],
+    [
+      "BN10456",
+      "Turdus fulviventris adult Chestnut-bellied Thrush. DARK GRAY BLACK hood crown face throat upper breast, SLATE GRAY back folded wings tail, rich CHESTNUT belly flanks undertail, YELLOW bill YELLOW eyering brown eye brown gray feet. Adult not mottled young.",
+      "short Andean fruiting branch two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/merle.a.ventre.fauve.pava.1p.jpg"
+    ],
+    [
+      "BN03560",
+      "Epinecrophylla gutturalis adult MALE Brown-bellied Stipplethroat. Tiny round antwren OLIVE BROWN crown back dark brown folded wings with small pale BUFF WHITE spots on covert tips, brown belly sides blackish throat densely speckled WHITE, pale GRAY EYE slender dark gray bill gray feet short brown tail.",
+      "short understory twig two curled dead leaves",
+      "https://www.oiseaux.net/photos/richard.parsemain/images/id/myrmidon.a.ventre.brun.ripa.2p.jpg"
+    ],
+    [
+      "BN02529",
+      "Contopus caribaeus adult Cuban Pewee. Small gray olive flycatcher dark slightly crested crown GRAY head back brown gray folded wings two narrow pale wingbars pale BUFF GRAY chest buff belly WHITE crescent BEHIND eye, short broad dark bill pale yellow lower mandible dark feet dark eye medium tail.",
+      "short Cuban scrub twig two leaves",
+      "https://www.oiseaux.net/photos/jean-michel.fenerole/images/id/moucherolle.tete-fou.jefe.1p.jpg"
+    ],
+    [
+      "BN08860",
+      "Rhipidura hyperythra adult Chestnut-bellied Fantail. GRAY crown back folded wings long gently fanned dark tail with pale outer tips, WHITE eyebrow and malar white throat upper chest, RUFOUS belly pale dotted WINGBARS black tiny bill black feet dark eye. BOTH wings folded not far wing only.",
+      "short New Guinea forest twig two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/rhipidure.a.ventre.roux.pava.1p.jpg"
+    ],
+    [
+      "BN05017",
+      "Lagonosticta nitidula adult MALE Brown Firefinch. Dark GRAY BROWN crown back folded wings tail rump, extensive dull RED face throat upper chest fading dusky BROWN belly with fine WHITE spots sides, RED bill darker culmen dark feet reddish eye. RUMP BROWN never red or pink.",
+      "small wet woodland ground patch tiny grass tuft",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/amarante.nitidule.rajo.2p.jpg"
+    ],
+    [
+      "BN01455",
+      "Caloramphus fuliginosus adult MALE Bornean Brown Barbet. Chunky strange barbet plain dark BROWN crown back wings tail WHITISH lower underside dirty ORANGISH throat chest, massive DARK GRAY bill bristles bright RED legs dark eye. Male not pale billed female.",
+      "short Borneo canopy branch two leaves",
+      "https://www.oiseaux.net/photos/catherine.et.bernard.lanneluc/images/id/barbu.fuligineux.cala.1p.jpg"
+    ],
+    [
+      "BN09337",
+      "Sitta castanea adult MALE Indian Nuthatch. PALE GRAY crown nape upper mantle darker BLUE GRAY back folded wings short tail, strong BLACK eye stripe broad to neck contrasting WHITE throat, deep BRICK RED underparts flanks no white scallops vent, small straight pointed BLACK GRAY bill gray feet dark eye.",
+      "short vertical bark segment ends naturally inside canvas",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/sittelle.a.ventre.marron.pava.1p.jpg"
+    ],
+    [
+      "BN03076",
+      "Dasyornis brachypterus adult Eastern Bristlebird. Mottled GRAY BROWN upperparts pale GRAY BUFF underside pale throat faint pale supercilium reddish BROWN folded wings LONG GRADUATED RUSTY BROWN tail, RED iris black bristles at bill base fine dark bill gray brown feet. Terrestrial rounded wings no crest.",
+      "small heathland leaf litter patch one grass tuft",
+      "https://www.oiseaux.net/photos/patrick.ingremeau/images/id/dasyorne.brun.pain.2p.jpg"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN07396",
+      "dutchName": "Bruinbuikheremietkolibrie",
+      "scientificName": "Phaethornis subochraceus",
+      "role": "primary",
+      "file": "birdnet-v3-BN07396-primary.png",
+      "sha256": "f5e81ea634e0ab44c7e651e477ca90fd908c4ad72af0fb3fa8e5c36f38f561ac",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        177,
+        228,
+        1185,
+        1148
+      ],
+      "rightMarginFraction": 0.055,
+      "topMarginFraction": 0.1818,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07396",
+      "dutchName": "Bruinbuikheremietkolibrie",
+      "scientificName": "Phaethornis subochraceus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07396-dynamic.png",
+      "sha256": "944489fdb56d795dc07fd23bac87bf6c7d8be4f3652546242dc53afa5e944097",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        66,
+        300,
+        861,
+        1315
+      ],
+      "rightMarginFraction": 0.1592,
+      "topMarginFraction": 0.1953,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02176",
+      "dutchName": "Bruinbuikhoningzuiger",
+      "scientificName": "Cinnyris bouvieri",
+      "role": "primary",
+      "file": "birdnet-v3-BN02176-primary.png",
+      "sha256": "c41ccc6500c83df2c8d08acff38911e492bcb07c8f587b1ada484b44070a5771",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        114,
+        208,
+        1187,
+        1104
+      ],
+      "rightMarginFraction": 0.0534,
+      "topMarginFraction": 0.1659,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02176",
+      "dutchName": "Bruinbuikhoningzuiger",
+      "scientificName": "Cinnyris bouvieri",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02176-dynamic.png",
+      "sha256": "f286ae06634ed3d74b319d6e8955e80d6d330d54a3be5bfc6ce8e7ceb839467b",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        67,
+        240,
+        998,
+        1345
+      ],
+      "rightMarginFraction": 0.081,
+      "topMarginFraction": 0.1657,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10456",
+      "dutchName": "Bruinbuiklijster",
+      "scientificName": "Turdus fulviventris",
+      "role": "primary",
+      "file": "birdnet-v3-BN10456-primary.png",
+      "sha256": "984ccf2eb451241d562b42e8b1b379ceb74b33f17689963ef85a014243341c9c",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        76,
+        212,
+        1180,
+        1099
+      ],
+      "rightMarginFraction": 0.059,
+      "topMarginFraction": 0.1691,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10456",
+      "dutchName": "Bruinbuiklijster",
+      "scientificName": "Turdus fulviventris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10456-dynamic.png",
+      "sha256": "da62a08bb6593b9e62aefbc3ee3791f7b1b0f4975c7ee429992d2fc11746570c",
+      "width": 1165,
+      "height": 1350,
+      "alphaBoundsAt8": [
+        66,
+        222,
+        1065,
+        1188
+      ],
+      "rightMarginFraction": 0.0858,
+      "topMarginFraction": 0.1644,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03560",
+      "dutchName": "Bruinbuikmiersluiper",
+      "scientificName": "Epinecrophylla gutturalis",
+      "role": "primary",
+      "file": "birdnet-v3-BN03560-primary.png",
+      "sha256": "08e777fcc58966bb8f70e1b2cc25ec157a12ad1ac560a814e8ebc339d72601f2",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        108,
+        230,
+        1109,
+        1073
+      ],
+      "rightMarginFraction": 0.1156,
+      "topMarginFraction": 0.1834,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03560",
+      "dutchName": "Bruinbuikmiersluiper",
+      "scientificName": "Epinecrophylla gutturalis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03560-dynamic.png",
+      "sha256": "e19ed4556881fdd09a9f3655cdaadb7ca5d96f7d3c7f53a5c21a6cdea027230b",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        47,
+        242,
+        870,
+        1347
+      ],
+      "rightMarginFraction": 0.1504,
+      "topMarginFraction": 0.1576,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02529",
+      "dutchName": "Bruinbuikpiewie",
+      "scientificName": "Contopus caribaeus",
+      "role": "primary",
+      "file": "birdnet-v3-BN02529-primary.png",
+      "sha256": "9e9a677c2ea908811f2cd278f153885d74d689826f9a2558bd87dcfef86116bc",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        111,
+        159,
+        1062,
+        1117
+      ],
+      "rightMarginFraction": 0.1531,
+      "topMarginFraction": 0.1268,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02529",
+      "dutchName": "Bruinbuikpiewie",
+      "scientificName": "Contopus caribaeus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02529-dynamic.png",
+      "sha256": "25abd5ba5323ad3bb9acf6496194bee185af06c9e15ab7094964ce7829637d36",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        112,
+        274,
+        863,
+        1340
+      ],
+      "rightMarginFraction": 0.1572,
+      "topMarginFraction": 0.1784,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08860",
+      "dutchName": "Bruinbuikwaaierstaart",
+      "scientificName": "Rhipidura hyperythra",
+      "role": "primary",
+      "file": "birdnet-v3-BN08860-primary.png",
+      "sha256": "79fc72a5bbc70e97a6e92037a923a534d2746cf6c5c520c4812ce9d229452544",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        59,
+        274,
+        1189,
+        994
+      ],
+      "rightMarginFraction": 0.0518,
+      "topMarginFraction": 0.2185,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN08860",
+      "dutchName": "Bruinbuikwaaierstaart",
+      "scientificName": "Rhipidura hyperythra",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN08860-dynamic.png",
+      "sha256": "b273d5165259897693aef327b0d812d80908d00e454ea027056727ef0d00df2f",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        48,
+        370,
+        947,
+        1296
+      ],
+      "rightMarginFraction": 0.0752,
+      "topMarginFraction": 0.2409,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05017",
+      "dutchName": "Bruine amarant",
+      "scientificName": "Lagonosticta nitidula",
+      "role": "primary",
+      "file": "birdnet-v3-BN05017-primary.png",
+      "sha256": "3f3c0703e10787a54a4c814906005ae085d19916b64818bafa4d5ec4079cd85f",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        87,
+        188,
+        1119,
+        1098
+      ],
+      "rightMarginFraction": 0.1077,
+      "topMarginFraction": 0.1499,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05017",
+      "dutchName": "Bruine amarant",
+      "scientificName": "Lagonosticta nitidula",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05017-dynamic.png",
+      "sha256": "591fcfe05e7873e8ac8a50578d679777c5453f25be2bdcfd3580f9dc6a1408b5",
+      "width": 1135,
+      "height": 1386,
+      "alphaBoundsAt8": [
+        60,
+        280,
+        1075,
+        1303
+      ],
+      "rightMarginFraction": 0.0529,
+      "topMarginFraction": 0.202,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01455",
+      "dutchName": "Bruine baardvogel",
+      "scientificName": "Caloramphus fuliginosus",
+      "role": "primary",
+      "file": "birdnet-v3-BN01455-primary.png",
+      "sha256": "9b1ad65fad54de804edc08c82f0c8f9ae0cd8eb3fa68e264876df3cb87353ba6",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        92,
+        189,
+        1168,
+        1106
+      ],
+      "rightMarginFraction": 0.0686,
+      "topMarginFraction": 0.1507,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01455",
+      "dutchName": "Bruine baardvogel",
+      "scientificName": "Caloramphus fuliginosus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01455-dynamic.png",
+      "sha256": "b2747c551b62621616b9bbf1953ecfba6c8d492b914569e7ab3cbf40d210b451",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        86,
+        250,
+        932,
+        1426
+      ],
+      "rightMarginFraction": 0.0898,
+      "topMarginFraction": 0.1628,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09337",
+      "dutchName": "Bruine boomklever",
+      "scientificName": "Sitta castanea",
+      "role": "primary",
+      "file": "birdnet-v3-BN09337-primary.png",
+      "sha256": "1eebb8104462ebe0d7aac14fdba388d6a1cfcf6206d9008850511599ad744df4",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        76,
+        301,
+        1173,
+        1071
+      ],
+      "rightMarginFraction": 0.0646,
+      "topMarginFraction": 0.24,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09337",
+      "dutchName": "Bruine boomklever",
+      "scientificName": "Sitta castanea",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09337-dynamic.png",
+      "sha256": "66cfeb608bf9ec1c6cd339bb95a5ad67aa68356a135bbe1401c7015a033745fc",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        78,
+        304,
+        1007,
+        1368
+      ],
+      "rightMarginFraction": 0.0727,
+      "topMarginFraction": 0.2099,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03076",
+      "dutchName": "Bruine borstelvogel",
+      "scientificName": "Dasyornis brachypterus",
+      "role": "primary",
+      "file": "birdnet-v3-BN03076-primary.png",
+      "sha256": "de42ded49668fbc0cf16acb7afeb3b9bf6d432298b99a9f88717ab8a60388c49",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        55,
+        225,
+        1216,
+        1050
+      ],
+      "rightMarginFraction": 0.0303,
+      "topMarginFraction": 0.1794,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03076",
+      "dutchName": "Bruine borstelvogel",
+      "scientificName": "Dasyornis brachypterus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03076-dynamic.png",
+      "sha256": "4ecaa3690887fbf94767500b58988523365b5dbfbb1805d9c0c337a43b06450d",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        55,
+        400,
+        978,
+        1236
+      ],
+      "rightMarginFraction": 0.0449,
+      "topMarginFraction": 0.2604,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
