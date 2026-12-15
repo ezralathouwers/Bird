@@ -1,0 +1,706 @@
+{
+  "createdWith": "ChatGPT image generation",
+  "apiScriptUsed": false,
+  "ownerAccepted": false,
+  "installationReady": false,
+  "selection": [
+    {
+      "id": "birdnet-v3:BN07833",
+      "birdnetID": "BN07833",
+      "scientificName": "Platyrinchus saturatus",
+      "dutchName": "Bruinkopbreedbektiran",
+      "englishName": "Cinnamon-crested Spadebill",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-38DF7456",
+      "ebirdCode": "cicspa1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 8582,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/loic.epelboin/images/id/platyrhynque.a.cimier.orange.loep.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN10917",
+      "birdnetID": "BN10917",
+      "scientificName": "Zosterops atriceps",
+      "dutchName": "Bruinkopbrilvogel",
+      "englishName": "Cream-throated White-eye",
+      "family": "Zosteropidae",
+      "familyEnglish": "White-eyes, Yuhinas, and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-B59EF5FB",
+      "ebirdCode": "crtwhe1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 11566,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/zosterops.a.gorge.creme.rajo.3p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN09704",
+      "birdnetID": "BN09704",
+      "scientificName": "Suthora webbiana",
+      "dutchName": "Bruinkopdiksnavelmees",
+      "englishName": "Vinous-throated Parrotbill",
+      "family": "Paradoxornithidae",
+      "familyEnglish": "Parrotbills and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-32709919",
+      "ebirdCode": "vitpar1",
+      "aliases": [
+        "Sinosuthora webbiana|Paradoxornis webbianus"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 7779,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/dora.zarzavatsaki/images/id/paradoxornis.de.webb.doza.2p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04950",
+      "birdnetID": "BN04950",
+      "scientificName": "Ispidina lecontei",
+      "dutchName": "Bruinkopdwergijsvogel",
+      "englishName": "African Dwarf Kingfisher",
+      "family": "Alcedinidae",
+      "familyEnglish": "Kingfishers",
+      "order": "Coraciiformes",
+      "avibaseID": "avibase-9BE54916",
+      "ebirdCode": "dwakin1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5475,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/frederic.pelsy/images/id/martin-pecheur.a.tete.rousse.frpe.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN01695",
+      "birdnetID": "BN01695",
+      "scientificName": "Catharus occidentalis",
+      "dutchName": "Bruinkopdwerglijster",
+      "englishName": "Russet Nightingale-Thrush",
+      "family": "Turdidae",
+      "familyEnglish": "Thrushes and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-EFA53F7D",
+      "ebirdCode": "runthr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 1954,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/raphael.jordan/images/id/grive.roussatre.rajo.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN03579",
+      "birdnetID": "BN03579",
+      "scientificName": "Eremomela turneri",
+      "dutchName": "Bruinkoperemomela",
+      "englishName": "Turner's Eremomela",
+      "family": "Cisticolidae",
+      "familyEnglish": "Cisticolas and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-7D340BF9",
+      "ebirdCode": "turere1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3980,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/eremomele.de.turner.pava.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05877",
+      "birdnetID": "BN05877",
+      "scientificName": "Melophus bruniceps",
+      "dutchName": "Bruinkopgors",
+      "englishName": "Red-headed Bunting",
+      "family": "Emberizidae",
+      "familyEnglish": "Old World Buntings",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-DBF8D184",
+      "ebirdCode": "rehbun1",
+      "aliases": [
+        "Emberiza bruniceps"
+      ],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 3843,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/aurelien.audevard/images/id/bruant.a.tete.rousse.auau.4p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN02287",
+      "birdnetID": "BN02287",
+      "scientificName": "Cisticola fulvicapilla",
+      "dutchName": "Bruinkopgraszanger",
+      "englishName": "Neddicky",
+      "family": "Cisticolidae",
+      "familyEnglish": "Cisticolas and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-8220168F",
+      "ebirdCode": "pipcis2",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 2558,
+      "referenceURLs": [
+        "https://www.oiseaux.net/photos/dietmar.petrausch/images/id/cisticole.a.couronne.rousse.dpet.1p.jpg"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN05867",
+      "birdnetID": "BN05867",
+      "scientificName": "Melithreptus brevirostris",
+      "dutchName": "Bruinkophoningeter",
+      "englishName": "Brown-headed Honeyeater",
+      "family": "Meliphagidae",
+      "familyEnglish": "Honeyeaters",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-08DADC05",
+      "ebirdCode": "brhhon1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 6450,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Brown-headed_honeyeater"
+      ]
+    },
+    {
+      "id": "birdnet-v3:BN04925",
+      "birdnetID": "BN04925",
+      "scientificName": "Inezia subflava",
+      "dutchName": "Bruinkopinezia",
+      "englishName": "Amazonian Inezia",
+      "family": "Tyrannidae",
+      "familyEnglish": "Tyrant Flycatchers and allies",
+      "order": "Passeriformes",
+      "avibaseID": "avibase-DA9DCEC1",
+      "ebirdCode": "amatyr1",
+      "aliases": [],
+      "extinction": null,
+      "checklistSpecies": true,
+      "soundIndex": 5431,
+      "referenceURLs": [
+        "https://en.wikipedia.org/wiki/Amazonian_inezia"
+      ]
+    }
+  ],
+  "directions": [
+    [
+      "BN07833",
+      "adult Cinnamon-crested Spadebill Platyrinchus saturatus. Tiny round flycatcher plain BROWN crown back folded wings yellowish WHITE throat belly broad FLAT SPATULATE black bill pale lower base dark eye pale buff orbital skin short brown tail pink gray feet tiny semi concealed chestnut crown patch mostly hidden. No bold facial stripes",
+      "short low rainforest twig two leaves",
+      "https://www.oiseaux.net/photos/loic.epelboin/images/id/platyrhynque.a.cimier.orange.loep.1p.jpg"
+    ],
+    [
+      "BN10917",
+      "adult Cream-throated White-eye Zosterops atriceps. Tiny warbler GREENISH olive back folded wings grayish BROWN head dark forehead pale WHITE EYERING gray white underparts CREAM throat YELLOW undertail gray olive tail fine dark bill gray legs dark eye. No yellow belly",
+      "short Halmahera forest twig two leaves",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/zosterops.a.gorge.creme.rajo.3p.jpg"
+    ],
+    [
+      "BN09704",
+      "adult Vinous-throated Parrotbill Suthora webbiana. Round head very long tail warm orange BROWN crown back gray VINACEOUS pink throat chest buff brown belly richer RUFOUS folded wing patch long dark brown graduated tail short thick rounded pale horn parrot like bill dark eye pink gray legs",
+      "short reed scrub twig two leaves",
+      "https://www.oiseaux.net/photos/dora.zarzavatsaki/images/id/paradoxornis.de.webb.doza.2p.jpg"
+    ],
+    [
+      "BN04950",
+      "adult African Dwarf Kingfisher Ispidina lecontei. Tiny kingfisher ORANGE CROWN and nape dark forehead purple EAR PATCH bordered WHITE below WHITE throat orange belly dark BLUE back folded wings very short dark blue tail long ORANGE straight bill orange feet dark eye. NOT blue crowned African pygmy kingfisher",
+      "short shaded forest twig two leaves",
+      "https://www.oiseaux.net/photos/frederic.pelsy/images/id/martin-pecheur.a.tete.rousse.frpe.1p.jpg"
+    ],
+    [
+      "BN01695",
+      "adult Russet Nightingale-Thrush Catharus occidentalis. Small thrush olive BROWN back wings tail RUFOUS BROWN crown faint pale eyering GRAY face throat breast lightly mottled streaked white gray belly bill blackish upper PALE PINK lower with DARK TIP pink legs dark eye. Not bright orange bill",
+      "small highland pine oak litter patch one leaf sprig",
+      "https://www.oiseaux.net/photos/raphael.jordan/images/id/grive.roussatre.rajo.1p.jpg"
+    ],
+    [
+      "BN03579",
+      "adult Turner s Eremomela Eremomela turneri. Tiny warbler GRAY upperparts narrow RUFOUS FOREHEAD patch white throat underparts distinct BLACK CHEST BAND gray folded wings medium gray tail white outer edges slender black bill gray feet dark eye. No large full rufous crown",
+      "short rainforest edge twig two leaves",
+      "https://www.oiseaux.net/photos/paul.van.giersbergen/images/id/eremomele.de.turner.pava.1p.jpg"
+    ],
+    [
+      "BN05877",
+      "adult breeding MALE Red-headed Bunting Melophus bruniceps also Emberiza bruniceps. Stocky long tailed bunting rusty RED entire head throat bright YELLOW body belly nape olive brown back with dark streaks brown folded wings pale edging long brown tail gray pale stout conical bill pink legs dark eye. No crest",
+      "short dry scrub twig two leaves",
+      "https://www.oiseaux.net/photos/aurelien.audevard/images/id/bruant.a.tete.rousse.auau.4p.jpg"
+    ],
+    [
+      "BN02287",
+      "adult Neddicky Cisticola fulvicapilla southern gray-bellied morph. Small plain cisticola RUFOUS CAP gray face throat underside gray brown back plain unstreaked brown folded wings medium buff brown tail subtly graduated thin horn bill pink gray feet pale brown iris",
+      "short fynbos scrub twig two leaves",
+      "https://www.oiseaux.net/photos/dietmar.petrausch/images/id/cisticole.a.couronne.rousse.dpet.1p.jpg"
+    ],
+    [
+      "BN05867",
+      "adult Brown-headed Honeyeater Melithreptus brevirostris. Small honeyeater olive BROWN back folded wings BROWN head nape throat buff pale belly creamy bare skin above eye dull WHITE crescent rear nape band short slightly curved black bill dark iris ORANGE legs feet gray brown tail. No blue juvenile eye skin no yellow bill",
+      "short eucalyptus twig two leaves",
+      "https://en.wikipedia.org/wiki/Brown-headed_honeyeater"
+    ],
+    [
+      "BN04925",
+      "adult Amazonian Inezia Inezia subflava nominate. Small long tailed flycatcher brown OLIVE crown back rump WHITE eyebrow and broken WHITE EYERING spectacles dusky eye line dark folded wings two WHITE wingbars whitish chin bright YELLOW underside gray dusky vest on breast sides olive tail with white edges tips pale GRAY OLIVE iris thin BLACK bill slate gray legs",
+      "short river island shrub twig two leaves",
+      "https://en.wikipedia.org/wiki/Amazonian_inezia"
+    ]
+  ],
+  "images": [
+    {
+      "speciesID": "birdnet-v3:BN07833",
+      "dutchName": "Bruinkopbreedbektiran",
+      "scientificName": "Platyrinchus saturatus",
+      "role": "primary",
+      "file": "birdnet-v3-BN07833-primary.png",
+      "sha256": "20e4304db89f7e344eab4f22a52510f4004ea4edf2da3a43e8514dbf735ef222",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        113,
+        182,
+        1097,
+        1102
+      ],
+      "rightMarginFraction": 0.1252,
+      "topMarginFraction": 0.1451,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN07833",
+      "dutchName": "Bruinkopbreedbektiran",
+      "scientificName": "Platyrinchus saturatus",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN07833-dynamic.png",
+      "sha256": "537135a107a4cf9f3e571af2be9bb424d430c1dcf1fb7e335c9bb28baff337db",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        71,
+        244,
+        921,
+        1468
+      ],
+      "rightMarginFraction": 0.1006,
+      "topMarginFraction": 0.1589,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10917",
+      "dutchName": "Bruinkopbrilvogel",
+      "scientificName": "Zosterops atriceps",
+      "role": "primary",
+      "file": "birdnet-v3-BN10917-primary.png",
+      "sha256": "7bbb410e9ab800a56488e0cc75a03ec8a971c6cbc4b41c749aede47adc069464",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        49,
+        259,
+        1173,
+        1075
+      ],
+      "rightMarginFraction": 0.0646,
+      "topMarginFraction": 0.2065,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN10917",
+      "dutchName": "Bruinkopbrilvogel",
+      "scientificName": "Zosterops atriceps",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN10917-dynamic.png",
+      "sha256": "41ebc7fc36729a9feebf4f1152dd3e2b5e3e51be5483926c5002bbe1e4fcd91b",
+      "width": 1086,
+      "height": 1448,
+      "alphaBoundsAt8": [
+        70,
+        302,
+        968,
+        1305
+      ],
+      "rightMarginFraction": 0.1087,
+      "topMarginFraction": 0.2086,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09704",
+      "dutchName": "Bruinkopdiksnavelmees",
+      "scientificName": "Suthora webbiana",
+      "role": "primary",
+      "file": "birdnet-v3-BN09704-primary.png",
+      "sha256": "0b51910c8067847b5a913793acdb805b9aed6a4bdcf78f5a1974377e4b4d46b9",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        66,
+        288,
+        1169,
+        1026
+      ],
+      "rightMarginFraction": 0.0678,
+      "topMarginFraction": 0.2297,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN09704",
+      "dutchName": "Bruinkopdiksnavelmees",
+      "scientificName": "Suthora webbiana",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN09704-dynamic.png",
+      "sha256": "c0519f1f0103954db790867834032f6f9b4a1e162b69bbde212825162531d200",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        90,
+        259,
+        1007,
+        1376
+      ],
+      "rightMarginFraction": 0.0166,
+      "topMarginFraction": 0.1686,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04950",
+      "dutchName": "Bruinkopdwergijsvogel",
+      "scientificName": "Ispidina lecontei",
+      "role": "primary",
+      "file": "birdnet-v3-BN04950-primary.png",
+      "sha256": "3de152d0843b714a8ccc01c7093d82721d14a5c0e1b66119159ff2fd17b99dda",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        210,
+        192,
+        1181,
+        1056
+      ],
+      "rightMarginFraction": 0.0582,
+      "topMarginFraction": 0.1531,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04950",
+      "dutchName": "Bruinkopdwergijsvogel",
+      "scientificName": "Ispidina lecontei",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04950-dynamic.png",
+      "sha256": "20ab66eb4a8cc2a1cba65b99d3cf885e003c39940865a65dc279a2a2dbb040c7",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        59,
+        293,
+        924,
+        1203
+      ],
+      "rightMarginFraction": 0.0977,
+      "topMarginFraction": 0.1908,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01695",
+      "dutchName": "Bruinkopdwerglijster",
+      "scientificName": "Catharus occidentalis",
+      "role": "primary",
+      "file": "birdnet-v3-BN01695-primary.png",
+      "sha256": "48385f7aa7b3c8f69b13d463b299bc43dd3fbc858f88ac036dcde1ff88aad8b4",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        108,
+        176,
+        1135,
+        1103
+      ],
+      "rightMarginFraction": 0.0949,
+      "topMarginFraction": 0.1404,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN01695",
+      "dutchName": "Bruinkopdwerglijster",
+      "scientificName": "Catharus occidentalis",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN01695-dynamic.png",
+      "sha256": "bbc22d1a4d4757702bed9b33a8e324e3f83e56fae2aeac02d1343d2045cadae0",
+      "width": 1122,
+      "height": 1402,
+      "alphaBoundsAt8": [
+        55,
+        369,
+        1006,
+        1273
+      ],
+      "rightMarginFraction": 0.1034,
+      "topMarginFraction": 0.2632,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03579",
+      "dutchName": "Bruinkoperemomela",
+      "scientificName": "Eremomela turneri",
+      "role": "primary",
+      "file": "birdnet-v3-BN03579-primary.png",
+      "sha256": "28589e45feeb18e814f62555c249475e76457475bb1da3fcac686e6f60d4a322",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        48,
+        250,
+        1179,
+        1059
+      ],
+      "rightMarginFraction": 0.0598,
+      "topMarginFraction": 0.1994,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN03579",
+      "dutchName": "Bruinkoperemomela",
+      "scientificName": "Eremomela turneri",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN03579-dynamic.png",
+      "sha256": "2a473dfbc78afca46901fd7972763d012b5e0c5298cc44e6664c8b9003cd94c9",
+      "width": 1137,
+      "height": 1383,
+      "alphaBoundsAt8": [
+        116,
+        289,
+        995,
+        1246
+      ],
+      "rightMarginFraction": 0.1249,
+      "topMarginFraction": 0.209,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05877",
+      "dutchName": "Bruinkopgors",
+      "scientificName": "Melophus bruniceps",
+      "role": "primary",
+      "file": "birdnet-v3-BN05877-primary.png",
+      "sha256": "21fd9a81c0641228d1c395ca37cdf60986034939863b94ce96dc7573474520e5",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        81,
+        195,
+        1172,
+        1032
+      ],
+      "rightMarginFraction": 0.0654,
+      "topMarginFraction": 0.1555,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05877",
+      "dutchName": "Bruinkopgors",
+      "scientificName": "Melophus bruniceps",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05877-dynamic.png",
+      "sha256": "75984fbf704647428fb3d33dee01875995bcb637af0cd2054d47ad3bd4612a30",
+      "width": 1068,
+      "height": 1473,
+      "alphaBoundsAt8": [
+        62,
+        269,
+        917,
+        1313
+      ],
+      "rightMarginFraction": 0.1414,
+      "topMarginFraction": 0.1826,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02287",
+      "dutchName": "Bruinkopgraszanger",
+      "scientificName": "Cisticola fulvicapilla",
+      "role": "primary",
+      "file": "birdnet-v3-BN02287-primary.png",
+      "sha256": "1434b1f30d1f7338ac60b3688cba9b32894ccabb3448c1b4b5ab3ffcd4b91334",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        79,
+        194,
+        1156,
+        1062
+      ],
+      "rightMarginFraction": 0.0781,
+      "topMarginFraction": 0.1547,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN02287",
+      "dutchName": "Bruinkopgraszanger",
+      "scientificName": "Cisticola fulvicapilla",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN02287-dynamic.png",
+      "sha256": "76154d2c0d309ba8bf673d105ee79fbff888af83c661232f3e9b939aec9a5750",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        57,
+        312,
+        900,
+        1405
+      ],
+      "rightMarginFraction": 0.1211,
+      "topMarginFraction": 0.2031,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05867",
+      "dutchName": "Bruinkophoningeter",
+      "scientificName": "Melithreptus brevirostris",
+      "role": "primary",
+      "file": "birdnet-v3-BN05867-primary.png",
+      "sha256": "5befad9475049e9a62933eec8ed9216b012073101d92d5c9b7a79834248373c9",
+      "width": 1254,
+      "height": 1254,
+      "alphaBoundsAt8": [
+        108,
+        195,
+        1170,
+        1065
+      ],
+      "rightMarginFraction": 0.067,
+      "topMarginFraction": 0.1555,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN05867",
+      "dutchName": "Bruinkophoningeter",
+      "scientificName": "Melithreptus brevirostris",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN05867-dynamic.png",
+      "sha256": "4e75e11ce70c52921d417e473ca0e2e8f0e5d81929c5c0795ba7f697f51f7aa1",
+      "width": 1024,
+      "height": 1536,
+      "alphaBoundsAt8": [
+        87,
+        288,
+        911,
+        1406
+      ],
+      "rightMarginFraction": 0.1104,
+      "topMarginFraction": 0.1875,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04925",
+      "dutchName": "Bruinkopinezia",
+      "scientificName": "Inezia subflava",
+      "role": "primary",
+      "file": "birdnet-v3-BN04925-primary.png",
+      "sha256": "229bf5724999a6eab31884b257b3434368b4e825b9299eaeaa997203e869d480",
+      "width": 1263,
+      "height": 1246,
+      "alphaBoundsAt8": [
+        124,
+        177,
+        1095,
+        1064
+      ],
+      "rightMarginFraction": 0.133,
+      "topMarginFraction": 0.1421,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    },
+    {
+      "speciesID": "birdnet-v3:BN04925",
+      "dutchName": "Bruinkopinezia",
+      "scientificName": "Inezia subflava",
+      "role": "dynamic",
+      "file": "birdnet-v3-BN04925-dynamic.png",
+      "sha256": "2ec920667daed54fe81f2c5cfd54a7100d084d01048ad353f037a965127f96ef",
+      "width": 1108,
+      "height": 1420,
+      "alphaBoundsAt8": [
+        101,
+        247,
+        1032,
+        1278
+      ],
+      "rightMarginFraction": 0.0686,
+      "topMarginFraction": 0.1739,
+      "generatedWith": "ChatGPT image generation",
+      "ownerAccepted": false,
+      "installationReady": false,
+      "anatomyReviewPending": true
+    }
+  ]
+}
