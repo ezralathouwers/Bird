@@ -75,7 +75,6 @@ struct DiscoverView: View {
                     .fixedSize(horizontal: false, vertical: true)
                     CatalogResultsScroll(resetKey: queryKey + filter.rawValue) {
                         LazyVStack(alignment: .leading, spacing: 20) {
-                            NatureDiscoveryCard()
                             nearbyContent
                         }.padding(.horizontal, 20).padding(.bottom, 114)
                     }
@@ -103,13 +102,20 @@ struct DiscoverView: View {
                 .padding(.leading, 9).padding(.top, 8)
         }
         .overlay(alignment: .topTrailing) {
-            Button { showSearch.toggle() } label: {
-                Group {
-                    if showSearch { Image(systemName: "xmark").font(.system(size: 22, weight: .ultraLight)) }
-                    else { FineSearchMark().stroke(style: FieldGuideTheme.navigationStroke).frame(width: 22, height: 22) }
-                }.frame(width: 44, height: 44)
-                    .background(FieldGuideTheme.searchControlBackground, in: Circle())
-            }.accessibilityLabel(showSearch ? "Sluit soortenzoeker" : "Zoek alle vogelsoorten")
+            HStack(spacing: 8) {
+                NavigationLink { NatureGuideView() } label: {
+                    Image(systemName: "leaf").font(.system(size: 22, weight: .ultraLight))
+                        .frame(width: 44, height: 44)
+                        .background(FieldGuideTheme.searchControlBackground, in: Circle())
+                }.buttonStyle(.plain).accessibilityLabel("Natuurverbanden")
+                Button { showSearch.toggle() } label: {
+                    Group {
+                        if showSearch { Image(systemName: "xmark").font(.system(size: 22, weight: .ultraLight)) }
+                        else { FineSearchMark().stroke(style: FieldGuideTheme.navigationStroke).frame(width: 22, height: 22) }
+                    }.frame(width: 44, height: 44)
+                        .background(FieldGuideTheme.searchControlBackground, in: Circle())
+                }.accessibilityLabel(showSearch ? "Sluit soortenzoeker" : "Zoek alle vogelsoorten")
+            }.foregroundStyle(FieldGuideTheme.mutedIcon)
                 .padding(.trailing, 20).padding(.top, 8)
         }
         .onChange(of: showSearch) { _, shown in

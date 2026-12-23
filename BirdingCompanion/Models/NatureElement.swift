@@ -46,6 +46,9 @@ struct NatureElement: Codable, Equatable, Sendable, Identifiable {
     let relations: [NatureRelation]
     let sources: [NatureSource]
     var artworkName: String { id.replacingOccurrences(of: ":", with: "-") }
+    var leafArtworkName: String { artworkName + "-leaf" }
+    var dynamicArtworkName: String { artworkName + "-dynamic" }
+    var overviewArtworkNames: [String] { [dynamicArtworkName, artworkName] }
 }
 
 enum NatureSeenFilter: String, CaseIterable {
