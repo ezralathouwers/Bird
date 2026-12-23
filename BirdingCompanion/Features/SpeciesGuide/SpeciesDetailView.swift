@@ -40,6 +40,7 @@ struct SpeciesDetailView: View {
                                 .clipShape(RoundedRectangle(cornerRadius: 16))
                                 .padding(.horizontal, 20)
                             SpeciesFacts(species: species, viewportHeight: viewport.size.height).padding(.horizontal, 20)
+                            BirdNatureRelations(species: species).padding(.horizontal, 20)
                         }
                         .padding(.top, 12).padding(.bottom, 24)
                         .anchorPreference(key: InformationContentBounds.self, value: .bounds) { $0 }

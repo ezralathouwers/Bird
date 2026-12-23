@@ -1,0 +1,132 @@
+[
+  {
+    "id": "nature:quercus-robur",
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-quercus-robur.imageset/illustration.png",
+    "sha256": "e1dbe3d5380ef1e0cffc653ecf4ae9a1388568f6250780c863d5d89d5e74cbfb",
+    "generatedWith": "ChatGPT image generator",
+    "independentBotanicalReview": false,
+    "alphaBounds": [
+      57,
+      58,
+      1092,
+      1197
+    ]
+  },
+  {
+    "id": "nature:salix-caprea",
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-salix-caprea.imageset/illustration.png",
+    "sha256": "913775f5cb663f6cd9d533d1600b65af0cc7692670dd4480a9c48b089d33128b",
+    "generatedWith": "ChatGPT image generator",
+    "independentBotanicalReview": false,
+    "alphaBounds": [
+      82,
+      89,
+      1172,
+      1134
+    ]
+  },
+  {
+    "id": "nature:betula-pendula",
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-betula-pendula.imageset/illustration.png",
+    "sha256": "4b96f9b54f73d5608e681b2d1171d38b1c9e998769273ea582e07444f3dd5a86",
+    "generatedWith": "ChatGPT image generator",
+    "independentBotanicalReview": false,
+    "alphaBounds": [
+      139,
+      90,
+      1095,
+      1160
+    ]
+  },
+  {
+    "id": "nature:alnus-glutinosa",
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-alnus-glutinosa.imageset/illustration.png",
+    "sha256": "4d8a615dca30038a260a0ea8f7f281802b0928dab1515758baad67983f7f9622",
+    "generatedWith": "ChatGPT image generator",
+    "independentBotanicalReview": false,
+    "alphaBounds": [
+      67,
+      88,
+      1101,
+      1110
+    ]
+  },
+  {
+    "id": "nature:fagus-sylvatica",
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-fagus-sylvatica.imageset/illustration.png",
+    "sha256": "f5472f5b0c0cb31649c993e9f3da9172a8e49e20ba3193260fbb0e9431139849",
+    "generatedWith": "ChatGPT image generator",
+    "independentBotanicalReview": false,
+    "alphaBounds": [
+      51,
+      49,
+      1187,
+      1213
+    ]
+  },
+  {
+    "id": "nature:crataegus-monogyna",
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-crataegus-monogyna.imageset/illustration.png",
+    "sha256": "7fbd1d38dd694fd202de0ef72bfa85f2c70263d4bd39f7245a40c7ae151edfb3",
+    "generatedWith": "ChatGPT image generator",
+    "independentBotanicalReview": false,
+    "alphaBounds": [
+      66,
+      50,
+      1042,
+      1174
+    ]
+  },
+  {
+    "id": "nature:prunus-spinosa",
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-prunus-spinosa.imageset/illustration.png",
+    "sha256": "9e680b6482f3b229e5d8ef8473846b2905394d69abddbce302ceb89299c87691",
+    "generatedWith": "ChatGPT image generator",
+    "independentBotanicalReview": false,
+    "alphaBounds": [
+      51,
+      100,
+      1203,
+      1176
+    ]
+  },
+  {
+    "id": "nature:sambucus-nigra",
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-sambucus-nigra.imageset/illustration.png",
+    "sha256": "308d89443deb82d4cef6078889c5d5a45b352758fcb7fa333efed2594fdc1ea3",
+    "generatedWith": "ChatGPT image generator",
+    "independentBotanicalReview": false,
+    "alphaBounds": [
+      23,
+      21,
+      1216,
+      1234
+    ]
+  },
+  {
+    "id": "nature:sorbus-aucuparia",
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-sorbus-aucuparia.imageset/illustration.png",
+    "sha256": "dd88f7111ad89735a2bb9bbf0ef7ccb6ac9d00cca32be52b06152aeb160dbb28",
+    "generatedWith": "ChatGPT image generator",
+    "independentBotanicalReview": false,
+    "alphaBounds": [
+      103,
+      66,
+      1154,
+      1150
+    ]
+  },
+  {
+    "id": "nature:hedera-helix",
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-hedera-helix.imageset/illustration.png",
+    "sha256": "a0e3fa876ee803ddaa1c27d3d4051dcc61b8ab1b5fff21a7aaa94656597ac16c",
+    "generatedWith": "ChatGPT image generator",
+    "independentBotanicalReview": false,
+    "alphaBounds": [
+      45,
+      78,
+      1159,
+      1173
+    ]
+  }
+]

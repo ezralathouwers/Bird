@@ -3307,3 +3307,70 @@ final class LocationNameRepairTests: XCTestCase {
         XCTAssertTrue(persistence.preserved)
     }
 }
+
+@MainActor
+final class NatureProgressTests: XCTestCase {
+    private func persistence() -> JSONObservationPersistence {
+        let folder = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
+        addTeardownBlock { try? FileManager.default.removeItem(at: folder) }
+        return JSONObservationPersistence(url: folder.appendingPathComponent("history.json"))
+    }
+    func testSeenStatusSurvivesBirdSavesRestartAndBackup() throws {
+        let disk = persistence(), id = "nature:quercus-robur"
+        let store = ObservationStore(persistence: disk)
+        let first = Date(timeIntervalSince1970: 1_700_000_000)
+        try store.setNatureSeen(id: id, seen: true, at: first)
+        try store.setNatureSeen(id: id, seen: true, at: first.addingTimeInterval(60))
+        XCTAssertEqual(store.natureSeen.count, 1)
+        XCTAssertEqual(store.natureSeen.first?.seenAt, first)
+        let bird = Observation(speciesID: "test-bird", taxonomyVersion: "test", observedAt: Date(),
+                               locationName: "Bos", count: 1, notes: "", status: .confirmed)
+        try store.save(bird)
+        let opened = ObservationStore(persistence: disk)
+        XCTAssertEqual(opened.seenNatureIDs, [id])
+        XCTAssertEqual(opened.observations, [bird])
+        let backup = try BackupCodec.encode(payload: opened.exportArchiveData())
+        XCTAssertEqual(try BackupCodec.decode(backup).archive.natureSeen, store.natureSeen)
+        try opened.setNatureSeen(id: id, seen: false)
+        XCTAssertTrue(ObservationStore(persistence: disk).natureSeen.isEmpty)
+        XCTAssertEqual(opened.observations, [bird])
+    }
+    func testLegacyRestoreKeepsNatureButNewBackupCanClearIt() throws {
+        let store = ObservationStore(persistence: persistence())
+        try store.setNatureSeen(id: "nature:salix-caprea", seen: true)
+        let legacy = BirdingArchive(observations: [], sessions: [])
+        try store.restoreArchive(legacy, expectedRevision: store.revision)
+        XCTAssertEqual(store.natureSeen.count, 1)
+        let explicitEmpty = BirdingArchive(observations: [], sessions: [], natureSeen: [])
+        try store.restoreArchive(explicitEmpty, expectedRevision: store.revision)
+        XCTAssertTrue(store.natureSeen.isEmpty)
+    }
+    func testInvalidProgressIsRejectedAndSaveFailureDoesNotPublish() throws {
+        let record = NatureSeenRecord(id: "nature:quercus-robur", seenAt: Date())
+        XCTAssertThrowsError(try NatureSeenRecord.validate([record, record]))
+        XCTAssertThrowsError(try NatureSeenRecord.validate([NatureSeenRecord(id: "birdnet-v3:BN1", seenAt: Date())]))
+        let store = ObservationStore(persistence: NatureFailingPersistence())
+        let before = store.revision
+        XCTAssertThrowsError(try store.setNatureSeen(id: record.id, seen: true))
+        XCTAssertTrue(store.natureSeen.isEmpty)
+        XCTAssertEqual(before, store.revision)
+    }
+    func testSearchFiltersAndLinksUseCatalogIDs() {
+        XCTAssertEqual(NatureCatalog.elements.count, 10)
+        let seen: Set<String> = ["nature:quercus-robur"]
+        XCTAssertEqual(NatureCatalog.results(query: "oak", filter: .seen, seenIDs: seen).map(\.id), Array(seen))
+        XCTAssertTrue(NatureCatalog.results(query: "Quercus robur", filter: .unseen, seenIDs: seen).isEmpty)
+        XCTAssertEqual(NatureCatalog.results(query: "wilg", filter: .all, seenIDs: []).count, 1)
+        let birdIDs = Set(SpeciesGuideCatalog.species.map(\.id))
+        for plant in NatureCatalog.elements {
+            for relation in plant.relations { XCTAssertTrue(birdIDs.contains(relation.speciesID)) }
+        }
+    }
+}
+private struct NatureFailingPersistence: ObservationPersistence {
+    func load() throws -> [Observation] { [] }
+    func save(_ observations: [Observation]) throws { throw CocoaError(.fileWriteOutOfSpace) }
+    func save(_ observations: [Observation], sessions: [BirdSession], goals: [BirdGoal], dataFixes: [String], natureSeen: [NatureSeenRecord]) throws {
+        throw CocoaError(.fileWriteOutOfSpace)
+    }
+}

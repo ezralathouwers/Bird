@@ -1,0 +1,793 @@
+[
+  {
+    "id": "nature:quercus-robur",
+    "dutchName": "Zomereik",
+    "englishName": "English oak",
+    "scientificName": "Quercus robur",
+    "aliases": [
+      "eik",
+      "eiken"
+    ],
+    "category": "Boom",
+    "summary": "Een oude zomereik biedt insecten, eikels en holtes: verschillende voedselbronnen en nestplekken in één boom.",
+    "recognition": [
+      "Bladeren met afgeronde lobben en een heel korte bladsteel.",
+      "Eikels staan aan een lange gezamenlijke steel.",
+      "Winterknoppen zitten in groepjes aan het uiteinde van de twijg."
+    ],
+    "confusion": "Wintereik heeft doorgaans langere bladstelen en vrijwel ongesteelde eikels.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Zoek tussen het jonge blad naar rupsen en foeragerende mezen."
+      },
+      {
+        "title": "Najaar",
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "detail": "Rijpe eikels trekken voedselverzamelaars aan."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN04086",
+        "kind": "Voedsel",
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "detail": "De gaai verzamelt eikels en verstopt ze als wintervoorraad."
+      },
+      {
+        "speciesID": "sample-cyanistes-caeruleus",
+        "kind": "Insecten",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Pimpelmezen zoeken rupsen en andere ongewervelden tussen het blad."
+      },
+      {
+        "speciesID": "birdnet-v3:BN03860",
+        "kind": "Nestplaats",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Bonte vliegenvangers kunnen bestaande holtes in oudere eiken gebruiken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · English oak",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/english-oak/"
+      }
+    ]
+  },
+  {
+    "id": "nature:salix-caprea",
+    "dutchName": "Boswilg",
+    "englishName": "Goat willow",
+    "scientificName": "Salix caprea",
+    "aliases": [
+      "wilg",
+      "katjes"
+    ],
+    "category": "Boom of struik",
+    "summary": "Vroeg bloeiende wilgen bieden voedsel aan insecten, die op hun beurt vogels aantrekken.",
+    "recognition": [
+      "Brede ovale bladeren, met een grijsviltige onderkant.",
+      "De katjes verschijnen meestal vóór het blad.",
+      "Mannelijke katjes zijn eerst zilvergrijs en worden geel door het stuifmeel."
+    ],
+    "confusion": "Wilgen kruisen gemakkelijk; gebruik meerdere kenmerken om boswilg te onderscheiden.",
+    "seasons": [
+      {
+        "title": "Vroege lente",
+        "months": [
+          2,
+          3,
+          4
+        ],
+        "detail": "Bloeiende katjes zijn een goede plek om naar insecten en insectenetende vogels te kijken."
+      },
+      {
+        "title": "Lente en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Het blad draagt rupsen en andere kleine ongewervelden."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN07599",
+        "kind": "Insecten",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Tjiftjaffen zoeken kleine insecten op twijgen en tussen het blad; bloeiende wilgen kunnen geschikte foerageerplekken zijn."
+      },
+      {
+        "speciesID": "sample-parus-major",
+        "kind": "Insecten",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Koolmezen zoeken ongewervelden op het blad en de takken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · Goat willow",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/goat-willow/"
+      }
+    ]
+  },
+  {
+    "id": "nature:betula-pendula",
+    "dutchName": "Ruwe berk",
+    "englishName": "Silver birch",
+    "scientificName": "Betula pendula",
+    "aliases": [
+      "berk",
+      "berken"
+    ],
+    "category": "Boom",
+    "summary": "Berk ondersteunt veel insecten en levert kleine zaden voor zaadetende vogels.",
+    "recognition": [
+      "Witte bast met donkere tekening; oude stammen zijn onderaan donker en gegroefd.",
+      "Driehoekige, scherp getande bladeren.",
+      "Jonge twijgen hangen vaak af en voelen door kleine wratjes ruw aan."
+    ],
+    "confusion": "Zachte berk heeft behaarde jonge twijgen; tussenvormen komen voor.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Mezen zoeken insecten en rupsen in het luchtige bladerdak."
+      },
+      {
+        "title": "Najaar en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kleine zaden kunnen groepen zaadetende vogels aantrekken."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN09448",
+        "kind": "Zaden",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "detail": "Sijzen peuteren de kleine zaden uit de vruchtkatjes."
+      },
+      {
+        "speciesID": "birdnet-v3:BN01973",
+        "kind": "Zaden",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Groenlingen kunnen berkzaden eten."
+      },
+      {
+        "speciesID": "sample-dendrocopos-major",
+        "kind": "Nestplaats",
+        "months": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "detail": "Grote bonte spechten kunnen een nestholte uithakken in geschikt, verzwakt berkenhout."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · Silver birch",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/silver-birch/"
+      }
+    ]
+  },
+  {
+    "id": "nature:alnus-glutinosa",
+    "dutchName": "Zwarte els",
+    "englishName": "Black alder",
+    "scientificName": "Alnus glutinosa",
+    "aliases": [
+      "els",
+      "elzen",
+      "elzenproppen"
+    ],
+    "category": "Boom",
+    "summary": "Elzen langs natte oevers bieden zaden in de winter en insecten tijdens het groeiseizoen.",
+    "recognition": [
+      "Ronde tot omgekeerd eivormige bladeren met een afgeplatte of ingedeukte top.",
+      "Kleine houtige elzenproppen blijven vaak lang hangen.",
+      "Lange mannelijke katjes hangen naast de veel kleinere vrouwelijke bloeiwijzen."
+    ],
+    "confusion": "Grauwe els heeft doorgaans een spitsere bladtop en een grijzige bladonderkant.",
+    "seasons": [
+      {
+        "title": "Winter",
+        "months": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "detail": "Let op sijzen die hangend aan de elzenproppen naar zaden zoeken."
+      },
+      {
+        "title": "Lente en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Op het blad leven rupsen en andere ongewervelden."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN09448",
+        "kind": "Zaden",
+        "months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "detail": "De kleine zaden in de elzenproppen zijn een belangrijke voedselbron voor sijzen."
+      },
+      {
+        "speciesID": "birdnet-v3:BN01623",
+        "kind": "Zaden",
+        "months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "detail": "Putters kunnen zaden uit de vruchtkatjes halen."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · Black alder",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/alder/"
+      }
+    ]
+  },
+  {
+    "id": "nature:fagus-sylvatica",
+    "dutchName": "Beuk",
+    "englishName": "European beech",
+    "scientificName": "Fagus sylvatica",
+    "aliases": [
+      "beuken",
+      "beukennootjes"
+    ],
+    "category": "Boom",
+    "summary": "Beukennootjes zijn in goede zaadjaren aantrekkelijk voor vogels; oudere bomen bieden ook nestholtes.",
+    "recognition": [
+      "Gladde grijze stam, ook bij vrij oude bomen.",
+      "Ovale bladeren met een golvende, vrijwel ongetande rand.",
+      "Lange smalle spitse winterknoppen en driekantige nootjes in een stekelig napje."
+    ],
+    "confusion": "Haagbeuk heeft duidelijk dubbel gezaagde bladeren en een meer geribbelde stam.",
+    "seasons": [
+      {
+        "title": "Voorjaar",
+        "months": [
+          4,
+          5
+        ],
+        "detail": "Jong blad heeft een fijne haarfranje langs de rand."
+      },
+      {
+        "title": "Najaar en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "In mastjaren liggen er veel beukennootjes onder de bomen."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN03948",
+        "kind": "Zaden",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Vinken zoeken gevallen beukennootjes en ander zaad op de bosbodem."
+      },
+      {
+        "speciesID": "birdnet-v3:BN03950",
+        "kind": "Zaden",
+        "months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "detail": "Kepen kunnen in de winter in grote groepen op beukennootjes afkomen."
+      },
+      {
+        "speciesID": "birdnet-v3:BN03323",
+        "kind": "Nestplaats",
+        "months": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "detail": "Zwarte spechten hakken hun nestholte vaak in een forse beuk met een vrije aanvliegroute."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia · Fagus sylvatica",
+        "url": "https://en.wikipedia.org/wiki/Fagus_sylvatica"
+      }
+    ]
+  },
+  {
+    "id": "nature:crataegus-monogyna",
+    "dutchName": "Eenstijlige meidoorn",
+    "englishName": "Common hawthorn",
+    "scientificName": "Crataegus monogyna",
+    "aliases": [
+      "meidoorn",
+      "haagdoorn"
+    ],
+    "category": "Struik of kleine boom",
+    "summary": "Een dichte meidoornhaag geeft beschutting en nestgelegenheid. In het najaar leveren de rode vruchten voedsel.",
+    "recognition": [
+      "Diep ingesneden gelobde bladeren en scherpe doorns.",
+      "Witte bloemen staan in groepjes; meestal één stijl per bloem.",
+      "Rode vruchten met doorgaans één pit."
+    ],
+    "confusion": "Tweestijlige meidoorn heeft meestal minder diep ingesneden blad en meerdere stijlen; kruisingen komen voor.",
+    "seasons": [
+      {
+        "title": "Late lente",
+        "months": [
+          5,
+          6
+        ],
+        "detail": "Bloemen trekken insecten aan; blijf op afstand van mogelijke nesten."
+      },
+      {
+        "title": "Najaar en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1
+        ],
+        "detail": "Lijsters eten de rode vruchten zolang die beschikbaar zijn."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN10466",
+        "kind": "Vruchten",
+        "months": [
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Koperwieken eten meidoornvruchten tijdens trek en overwintering."
+      },
+      {
+        "speciesID": "birdnet-v3:BN10505",
+        "kind": "Vruchten",
+        "months": [
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kramsvogels foerageren op vruchtdragende hagen."
+      },
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Beschutting en nestplaats",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Merels kunnen nestelen in een dichte meidoornhaag."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · Common hawthorn",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/hawthorn/"
+      }
+    ]
+  },
+  {
+    "id": "nature:prunus-spinosa",
+    "dutchName": "Sleedoorn",
+    "englishName": "Blackthorn",
+    "scientificName": "Prunus spinosa",
+    "aliases": [
+      "sleepruim",
+      "sleebessen"
+    ],
+    "category": "Struik",
+    "summary": "Sleedoorn vormt dichte, doornige struwelen. De vroege bloei helpt insecten; het struweel geeft vogels dekking.",
+    "recognition": [
+      "Witte bloemen verschijnen meestal vóór het blad.",
+      "Korte donkere twijgen met stevige doorns.",
+      "Ovale getande bladeren en blauwzwarte pruimpjes met een waslaag."
+    ],
+    "confusion": "Meidoorn heeft gelobde bladeren en bloeit doorgaans nadat het blad is verschenen.",
+    "seasons": [
+      {
+        "title": "Vroege lente",
+        "months": [
+          3,
+          4
+        ],
+        "detail": "De witte bloei is al van ver zichtbaar."
+      },
+      {
+        "title": "Najaar",
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "detail": "Rijpe sleepruimen en het dichte struweel zijn interessant voor vogels."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Merels kunnen rijpe sleepruimen eten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN08222",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Heggenmussen gebruiken dicht laag struweel als dekking en zoeken er kleine ongewervelden."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · Blackthorn",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/blackthorn/"
+      }
+    ]
+  },
+  {
+    "id": "nature:sambucus-nigra",
+    "dutchName": "Gewone vlier",
+    "englishName": "Black elder",
+    "scientificName": "Sambucus nigra",
+    "aliases": [
+      "vlier",
+      "vlierbessen"
+    ],
+    "category": "Struik of kleine boom",
+    "summary": "Rijpe vlierbessen zijn een voedselbron voor veel vogels, vooral in de nazomer en vroege herfst.",
+    "recognition": [
+      "Tegenoverstaande samengestelde bladeren, meestal met vijf tot zeven getande deelblaadjes.",
+      "Brede vlakke schermen met kleine roomwitte bloemen.",
+      "Trossen rijpe paarszwarte bessen aan vaak roodachtige steeltjes."
+    ],
+    "confusion": "Kruidvlier heeft rechtopstaande vruchtstanden en geen blijvend verhout skelet. Deze gids is geen eetbaarheidsgids.",
+    "seasons": [
+      {
+        "title": "Late lente en vroege zomer",
+        "months": [
+          5,
+          6
+        ],
+        "detail": "De roomwitte bloemschermen trekken insecten aan."
+      },
+      {
+        "title": "Nazomer en herfst",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Bekijk rijpe bessentrossen op afstand om etende vogels niet te verstoren."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Bessen",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Merels eten rijpe vlierbessen en verspreiden de zaden."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09710",
+        "kind": "Bessen",
+        "months": [
+          8,
+          9
+        ],
+        "detail": "Tuinfluiters eten in de nazomer naast insecten ook bessen, waaronder vlierbessen."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · Black elder",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/elder/"
+      }
+    ]
+  },
+  {
+    "id": "nature:sorbus-aucuparia",
+    "dutchName": "Wilde lijsterbes",
+    "englishName": "Rowan",
+    "scientificName": "Sorbus aucuparia",
+    "aliases": [
+      "lijsterbes",
+      "lijsterbessen"
+    ],
+    "category": "Boom",
+    "summary": "De oranje tot rode vruchttrossen zijn een opvallende voedselbron voor lijsters en soms pestvogels.",
+    "recognition": [
+      "Geveerde bladeren met veel tegenoverstaande, scherp getande deelblaadjes en één eindblaadje.",
+      "Dichte trossen roomwitte bloemen.",
+      "Oranjerode vruchten in nazomer en herfst."
+    ],
+    "confusion": "Es heeft andere knoppen en gevleugelde zaden; gewone vlier heeft minder deelblaadjes en zwarte bessen.",
+    "seasons": [
+      {
+        "title": "Lente",
+        "months": [
+          5,
+          6
+        ],
+        "detail": "De bloemen worden door insecten bezocht."
+      },
+      {
+        "title": "Nazomer en winter",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1
+        ],
+        "detail": "Vruchtetende vogels bezoeken de trossen; de beschikbaarheid verschilt per jaar."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Merels eten de vruchten en verspreiden de zaden."
+      },
+      {
+        "speciesID": "birdnet-v3:BN10504",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "detail": "Zanglijsters vullen hun dieet aan met de vruchten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN01180",
+        "kind": "Vruchten",
+        "months": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Pestvogels kunnen tijdens onregelmatige winterinvasies op vruchtrijke lijsterbessen afkomen."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · Rowan",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/rowan/"
+      }
+    ]
+  },
+  {
+    "id": "nature:hedera-helix",
+    "dutchName": "Klimop",
+    "englishName": "Common ivy",
+    "scientificName": "Hedera helix",
+    "aliases": [
+      "hedera"
+    ],
+    "category": "Wintergroene klimplant",
+    "summary": "Klimop biedt jaarrond dekking, laat in het jaar bloemen voor insecten en in de late winter vruchten voor vogels.",
+    "recognition": [
+      "Jonge klimmende scheuten hebben gelobde bladeren en hechtworteltjes.",
+      "Bloeiende volwassen scheuten hebben meestal ongelobde bladeren.",
+      "Groengele bloembolletjes in de herfst; donkere vruchten rijpen later."
+    ],
+    "confusion": "Klimop is geen parasiet: de hechtwortels dienen om te klimmen. De vruchten zijn geen voedsel voor mensen.",
+    "seasons": [
+      {
+        "title": "Herfst",
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "detail": "De late bloemen zijn belangrijk voor insecten."
+      },
+      {
+        "title": "Late winter en vroege lente",
+        "months": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "detail": "Rijpe donkere vruchten helpen besseneters wanneer veel andere vruchten op zijn."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "detail": "Merels eten rijpe klimopvruchten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN02475",
+        "kind": "Vruchten",
+        "months": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "detail": "Houtduiven eten de rijpe vruchten van volwassen klimop."
+      },
+      {
+        "speciesID": "sample-erithacus-rubecula",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Roodborsten kunnen dichte klimop gebruiken als dekking en nestplek."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia · Hedera helix",
+        "url": "https://en.wikipedia.org/wiki/Hedera_helix"
+      }
+    ]
+  }
+]

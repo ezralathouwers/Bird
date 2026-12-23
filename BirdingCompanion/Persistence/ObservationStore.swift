@@ -8,12 +8,19 @@ protocol ObservationPersistence {
     func loadSessions() throws -> [BirdSession]
     func loadGoals() throws -> [BirdGoal]
     func loadDataFixes() throws -> [String]
+    func loadNatureSeen() throws -> [NatureSeenRecord]
+    func save(_ observations: [Observation], sessions: [BirdSession], goals: [BirdGoal], dataFixes: [String], natureSeen: [NatureSeenRecord]) throws
     func save(_ observations: [Observation], sessions: [BirdSession], goals: [BirdGoal], dataFixes: [String]) throws
     func save(_ observations: [Observation], sessions: [BirdSession], goals: [BirdGoal]) throws
     func save(_ observations: [Observation], sessions: [BirdSession]) throws
 }
 
 extension ObservationPersistence {
+    func loadNatureSeen() throws -> [NatureSeenRecord] { [] }
+    func save(_ observations: [Observation], sessions: [BirdSession], goals: [BirdGoal], dataFixes: [String], natureSeen: [NatureSeenRecord]) throws {
+        guard natureSeen.isEmpty else { throw BackupError.unsupported }
+        try save(observations, sessions: sessions, goals: goals, dataFixes: dataFixes)
+    }
     func preserveBeforeRestore() throws { throw BackupError.unsupported }
     func loadGoals() throws -> [BirdGoal] { [] }
     func loadDataFixes() throws -> [String] { [] }
@@ -57,6 +64,7 @@ struct JSONObservationPersistence: ObservationPersistence {
     func loadSessions() throws -> [BirdSession] { try archive().sessions }
     func loadGoals() throws -> [BirdGoal] { try archive().goals ?? [] }
     func loadDataFixes() throws -> [String] { try archive().appliedDataFixes ?? [] }
+    func loadNatureSeen() throws -> [NatureSeenRecord] { try archive().natureSeen ?? [] }
     func save(_ observations: [Observation]) throws {
         try save(observations, sessions: archive().sessions)
     }
@@ -67,10 +75,14 @@ struct JSONObservationPersistence: ObservationPersistence {
         try save(observations, sessions: sessions, goals: goals, dataFixes: loadDataFixes())
     }
     func save(_ observations: [Observation], sessions: [BirdSession], goals: [BirdGoal], dataFixes: [String]) throws {
+        try save(observations, sessions: sessions, goals: goals, dataFixes: dataFixes, natureSeen: loadNatureSeen())
+    }
+    func save(_ observations: [Observation], sessions: [BirdSession], goals: [BirdGoal], dataFixes: [String], natureSeen: [NatureSeenRecord]) throws {
+        try NatureSeenRecord.validate(natureSeen)
         try FileManager.default.createDirectory(at: url.deletingLastPathComponent(), withIntermediateDirectories: true)
         // The migration receipt and adjusted records share one atomic write.
         try JSONEncoder().encode(BirdingArchive(observations: observations, sessions: sessions, goals: goals,
-            appliedDataFixes: dataFixes.isEmpty ? nil : dataFixes)).write(to: url, options: .atomic)
+            appliedDataFixes: dataFixes.isEmpty ? nil : dataFixes, natureSeen: natureSeen)).write(to: url, options: .atomic)
     }
 }
 
@@ -83,6 +95,7 @@ final class ObservationStore: ObservableObject {
     @Published private(set) var observations: [Observation] = []
     @Published private(set) var goals: [BirdGoal] = []
     @Published private(set) var sessions: [BirdSession] = []
+    @Published private(set) var natureSeen: [NatureSeenRecord] = []
     @Published private(set) var loadError: String?
     @Published private(set) var revision = UUID()
     private(set) var historyReplacementID = UUID()
@@ -101,6 +114,9 @@ final class ObservationStore: ObservableObject {
             let loadedGoals = try persistence.loadGoals()
             for goal in loadedGoals { try goal.validate() }
             guard Set(loadedGoals.map(\.id)).count == loadedGoals.count else { throw GoalError.duplicateID }
+            let loadedNature = try persistence.loadNatureSeen()
+            try NatureSeenRecord.validate(loadedNature)
+            natureSeen = loadedNature
             appliedDataFixes = try persistence.loadDataFixes()
             observations = loaded
             sessions = loadedSessions
@@ -388,7 +404,10 @@ final class ObservationStore: ObservableObject {
         try BackupCodec.validate(archive)
         // Preserve even an unreadable source file before replacing it.
         try persistence.preserveBeforeRestore()
-        try persistence.save(archive.observations, sessions: archive.sessions, goals: archive.goals ?? [], dataFixes: archive.appliedDataFixes ?? [])
+        // Old backups did not contain nature progress: retain it on this device.
+        let restoredNature = archive.natureSeen ?? natureSeen
+        try persistence.save(archive.observations, sessions: archive.sessions, goals: archive.goals ?? [], dataFixes: archive.appliedDataFixes ?? [], natureSeen: restoredNature)
+        natureSeen = restoredNature
         observations = archive.observations; sessions = archive.sessions; goals = archive.goals ?? []
         appliedDataFixes = archive.appliedDataFixes ?? []
         loadError = nil; historyReplacementID = UUID(); revision = UUID()
@@ -411,7 +430,7 @@ final class ObservationStore: ObservableObject {
         guard loadError == nil else { throw CocoaError(.fileReadCorruptFile) }
         let encoder = JSONEncoder(); encoder.outputFormatting = [.prettyPrinted, .sortedKeys]
         return try encoder.encode(BirdingArchive(observations: observations, sessions: sessions, goals: goals,
-            appliedDataFixes: appliedDataFixes.isEmpty ? nil : appliedDataFixes))
+            appliedDataFixes: appliedDataFixes.isEmpty ? nil : appliedDataFixes, natureSeen: natureSeen))
     }
 
     func addGoal(_ goal: BirdGoal) throws {
@@ -443,6 +462,21 @@ final class ObservationStore: ObservableObject {
         let updated = goals.filter { $0.id != id }
         try persistence.save(observations, sessions: sessions, goals: updated)
         goals = updated; revision = UUID()
+    }
+
+    var seenNatureIDs: Set<String> { Set(natureSeen.map(\.id)) }
+
+    func setNatureSeen(id: String, seen: Bool, at date: Date = Date()) throws {
+        guard loadError == nil else { throw CocoaError(.fileReadCorruptFile) }
+        guard NatureCatalog.elements.contains(where: { $0.id == id }), date.timeIntervalSince1970.isFinite else {
+            throw CocoaError(.coderInvalidValue)
+        }
+        guard seenNatureIDs.contains(id) != seen else { return }
+        var updated = natureSeen.filter { $0.id != id }
+        if seen { updated.append(NatureSeenRecord(id: id, seenAt: date)) }
+        try persistence.save(observations, sessions: sessions, goals: goals, dataFixes: appliedDataFixes, natureSeen: updated)
+        natureSeen = updated
+        revision = UUID()
     }
 
     func logStatus(for speciesID: String) -> SpeciesLogStatus {

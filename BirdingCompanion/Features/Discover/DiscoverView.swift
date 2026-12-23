@@ -75,6 +75,7 @@ struct DiscoverView: View {
                     .fixedSize(horizontal: false, vertical: true)
                     CatalogResultsScroll(resetKey: queryKey + filter.rawValue) {
                         LazyVStack(alignment: .leading, spacing: 20) {
+                            NatureDiscoveryCard()
                             nearbyContent
                         }.padding(.horizontal, 20).padding(.bottom, 114)
                     }

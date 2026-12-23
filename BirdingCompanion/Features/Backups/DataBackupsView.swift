@@ -18,7 +18,7 @@ struct DataBackupsView: View {
                 VStack(alignment: .leading, spacing: 24) {
                     Text("Bewaar je geschiedenis")
                         .font(FieldGuideTheme.sans(24, relativeTo: .title2))
-                    Text("Je back-up bevat alle waarnemingen, sessies en doelstellingen. Kies een map in iCloud Drive om ze ook buiten deze iPhone te bewaren.")
+                    Text("Je back-up bevat alle waarnemingen, sessies, doelstellingen en gezien-statussen van bomen en struiken. Kies een map in iCloud Drive om ze ook buiten deze iPhone te bewaren.")
                     VStack(alignment: .leading, spacing: 12) {
                         Text("Back-upmap").font(FieldGuideTheme.sans(17, relativeTo: .headline))
                         Text(backups.folderName ?? "Nog geen map gekozen").foregroundStyle(FieldGuideTheme.taupe)
@@ -119,7 +119,7 @@ private struct BackupRestorePreview: View {
     @Environment(\.dismiss) private var dismiss
     @State private var confirm = false
     private var needsFolder: Bool {
-        !backups.hasFolder && (!store.observations.isEmpty || !store.sessions.isEmpty || !store.goals.isEmpty)
+        !backups.hasFolder && (!store.observations.isEmpty || !store.sessions.isEmpty || !store.goals.isEmpty || !store.natureSeen.isEmpty)
     }
     var body: some View {
         VStack(spacing: 0) {
@@ -130,7 +130,12 @@ private struct BackupRestorePreview: View {
                     Text("\(preview.archive.observations.count) \(preview.archive.observations.count == 1 ? "waarneming" : "waarnemingen")")
                     Text("\(preview.archive.sessions.count) \(preview.archive.sessions.count == 1 ? "sessie" : "sessies")")
                     Text("\(preview.archive.goals?.count ?? 0) \(preview.archive.goals?.count == 1 ? "doelstelling" : "doelstellingen")")
-                    Text("Herstellen vervangt alle huidige gegevens door deze back-up. Gegevens worden niet samengevoegd.")
+                    if let nature = preview.archive.natureSeen {
+                        Text("\(nature.count) geziene bomen en struiken")
+                    } else {
+                        Text("Deze oudere back-up bevat geen natuurstatussen. Je huidige natuurstatussen blijven behouden.")
+                    }
+                    Text("Herstellen vervangt je vogelgeschiedenis en, indien aanwezig, je natuurstatussen door deze back-up.")
                     Text("Eerst wordt een veiligheidskopie van de huidige gegevens gemaakt. Je oorspronkelijke lokale bestand blijft ook als herstelkopie bewaard.")
                         .font(FieldGuideTheme.sans(14))
                     if needsFolder { Text("Kies op het vorige scherm eerst een back-upmap voor je huidige gegevens.") }
@@ -147,7 +152,7 @@ private struct BackupRestorePreview: View {
             .confirmationDialog("Huidige geschiedenis vervangen?", isPresented: $confirm, titleVisibility: .visible) {
                 Button("Vervang en herstel", role: .destructive) { Task { await restore() } }
                 Button("Annuleren", role: .cancel) {}
-            } message: { Text("Alle huidige waarnemingen, sessies en doelstellingen worden vervangen door de getoonde back-up.") }
+            } message: { Text("Je vogelgeschiedenis wordt vervangen. Natuurstatussen worden vervangen als ze in de back-up staan; bij oudere back-ups blijven ze behouden.") }
     }
 }
 

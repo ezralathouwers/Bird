@@ -128,6 +128,7 @@ struct BirdingArchive: Codable, Equatable, Sendable {
     var sessions: [BirdSession]
     var goals: [BirdGoal]? = nil
     var appliedDataFixes: [String]? = nil
+    var natureSeen: [NatureSeenRecord]? = nil
 }
 
 struct SessionLogLocation: Sendable {

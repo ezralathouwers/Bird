@@ -1,0 +1,78 @@
+import Foundation
+
+struct NatureSeenRecord: Codable, Equatable, Sendable, Identifiable {
+    let id: String
+    let seenAt: Date
+
+    static func validate(_ records: [NatureSeenRecord]) throws {
+        guard Set(records.map(\.id)).count == records.count else { throw CocoaError(.fileReadCorruptFile) }
+        for record in records {
+            guard record.id.range(of: "^nature:[a-z0-9-]{1,100}$", options: .regularExpression) != nil,
+                  record.seenAt.timeIntervalSince1970.isFinite else { throw CocoaError(.fileReadCorruptFile) }
+        }
+    }
+}
+
+struct NatureSource: Codable, Equatable, Sendable {
+    let title: String
+    let url: URL
+}
+
+struct NatureSeason: Codable, Equatable, Sendable {
+    let title: String
+    let months: [Int]
+    let detail: String
+}
+
+struct NatureRelation: Codable, Equatable, Sendable, Identifiable {
+    let speciesID: String
+    let kind: String
+    let months: [Int]
+    let detail: String
+    var id: String { speciesID + ":" + kind }
+}
+
+struct NatureElement: Codable, Equatable, Sendable, Identifiable {
+    let id: String
+    let dutchName: String
+    let englishName: String
+    let scientificName: String
+    let aliases: [String]
+    let category: String
+    let summary: String
+    let recognition: [String]
+    let confusion: String
+    let seasons: [NatureSeason]
+    let relations: [NatureRelation]
+    let sources: [NatureSource]
+    var artworkName: String { id.replacingOccurrences(of: ":", with: "-") }
+}
+
+enum NatureSeenFilter: String, CaseIterable {
+    case all = "Alles", seen = "Gezien", unseen = "Nog niet gezien"
+}
+
+enum NatureCatalog {
+    static let elements: [NatureElement] = {
+        guard let url = Bundle.main.url(forResource: "NatureElements", withExtension: "json"),
+              let data = try? Data(contentsOf: url),
+              let entries = try? JSONDecoder().decode([NatureElement].self, from: data),
+              Set(entries.map(\.id)).count == entries.count else { return [] }
+        return entries.sorted { $0.dutchName.localizedStandardCompare($1.dutchName) == .orderedAscending }
+    }()
+
+    static func results(query: String, filter: NatureSeenFilter, seenIDs: Set<String>,
+                        in elements: [NatureElement] = NatureCatalog.elements) -> [NatureElement] {
+        let needle = query.trimmingCharacters(in: .whitespacesAndNewlines)
+        return elements.filter { plant in
+            let seen = seenIDs.contains(plant.id)
+            guard filter == .all || (filter == .seen ? seen : !seen) else { return false }
+            return needle.isEmpty || ([plant.dutchName, plant.englishName, plant.scientificName] + plant.aliases)
+                .contains { $0.range(of: needle, options: [.caseInsensitive, .diacriticInsensitive]) != nil }
+        }
+    }
+
+    static func forBird(_ id: String) -> [NatureElement] {
+        elements.filter { $0.relations.contains { $0.speciesID == id } }
+    }
+}

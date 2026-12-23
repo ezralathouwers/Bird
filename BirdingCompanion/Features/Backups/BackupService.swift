@@ -38,6 +38,7 @@ enum BackupCodec {
         guard archive.version == 2 || archive.version == 3 else { throw BackupError.unsupported }
         try ObservationStore.validateArchive(observations: archive.observations, sessions: archive.sessions)
         for log in archive.observations where !log.observedAt.timeIntervalSince1970.isFinite { throw BackupError.invalid }
+        try NatureSeenRecord.validate(archive.natureSeen ?? [])
         let goals = archive.goals ?? []
         guard Set(goals.map(\.id)).count == goals.count else { throw BackupError.invalid }
         for goal in goals {
@@ -232,7 +233,7 @@ final class BackupController: ObservableObject {
         guard store.activeSession == nil else { throw BackupError.activeSession }
         isBusy = true; message = nil
         defer { isBusy = false; schedule(store: store) }
-        let hasData = !store.observations.isEmpty || !store.sessions.isEmpty || !store.goals.isEmpty
+        let hasData = !store.observations.isEmpty || !store.sessions.isEmpty || !store.goals.isEmpty || !store.natureSeen.isEmpty
         if hasData, store.loadError == nil {
             guard let bookmark else { throw BackupError.folderRequired }
             let payload = try store.exportArchiveData()
