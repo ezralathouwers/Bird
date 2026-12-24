@@ -1,0 +1,182 @@
+[
+  {
+    "id": "food:insects",
+    "name": "Insecten en rupsen",
+    "summary": "Insecten en hun larven zijn voor veel zangvogels belangrijk, vooral tijdens de broedtijd. Ook luchtjagers vangen vliegende insecten.",
+    "speciesIDs": [
+      "sample-cyanistes-caeruleus",
+      "sample-parus-major",
+      "birdnet-v3:BN08800",
+      "birdnet-v3:BN04673",
+      "birdnet-v3:BN00728",
+      "birdnet-v3:BN05437"
+    ],
+    "icon": "insect",
+    "sources": [
+      {
+        "title": "BTO · Vogelkennis",
+        "url": "https://www.bto.org/learn"
+      }
+    ]
+  },
+  {
+    "id": "food:spiders",
+    "name": "Spinnen",
+    "summary": "Kleine spinnen worden tussen bladeren, naalden en takken gevangen. Het aanbod verschilt per seizoen en leefomgeving.",
+    "speciesIDs": [
+      "sample-cyanistes-caeruleus",
+      "sample-parus-major",
+      "birdnet-v3:BN08800",
+      "birdnet-v3:BN06452",
+      "birdnet-v3:BN07294"
+    ],
+    "icon": "spider",
+    "sources": [
+      {
+        "title": "BTO · Vogelkennis",
+        "url": "https://www.bto.org/learn"
+      }
+    ]
+  },
+  {
+    "id": "food:earthworms",
+    "name": "Regenwormen",
+    "summary": "Vogels zoeken regenwormen op of in de bodem. Vochtige, zachte grond maakt deze prooien beter bereikbaar.",
+    "speciesIDs": [
+      "sample-turdus-merula",
+      "birdnet-v3:BN10504",
+      "sample-erithacus-rubecula",
+      "birdnet-v3:BN06658",
+      "birdnet-v3:BN05344"
+    ],
+    "icon": "worm",
+    "sources": [
+      {
+        "title": "BTO · Vogelkennis",
+        "url": "https://www.bto.org/learn"
+      }
+    ]
+  },
+  {
+    "id": "food:snails",
+    "name": "Slakken",
+    "summary": "Vooral lijsters eten huisjesslakken; zanglijsters slaan de huisjes soms stuk op een vaste steen.",
+    "speciesIDs": [
+      "birdnet-v3:BN10504",
+      "sample-turdus-merula"
+    ],
+    "icon": "snail",
+    "sources": [
+      {
+        "title": "BTO · Vogelkennis",
+        "url": "https://www.bto.org/learn"
+      }
+    ]
+  },
+  {
+    "id": "food:seeds",
+    "name": "Zaden",
+    "summary": "Gras-, kruiden- en boomzaden vormen voedsel voor veel vinkachtigen en sommige mezen. Snavelvorm en zaadgrootte bepalen wat een vogel kan verwerken.",
+    "speciesIDs": [
+      "birdnet-v3:BN01623",
+      "birdnet-v3:BN01973",
+      "birdnet-v3:BN03948",
+      "birdnet-v3:BN03950",
+      "birdnet-v3:BN08684",
+      "birdnet-v3:BN07294"
+    ],
+    "icon": "seed",
+    "sources": [
+      {
+        "title": "BTO · Vogelkennis",
+        "url": "https://www.bto.org/learn"
+      }
+    ]
+  },
+  {
+    "id": "food:nuts",
+    "name": "Noten en eikels",
+    "summary": "Deze energierijke vruchten worden gegeten of verstopt als voorraad. Spechten en boomklevers kunnen harde schalen openen.",
+    "speciesIDs": [
+      "birdnet-v3:BN04086",
+      "birdnet-v3:BN09339",
+      "sample-dendrocopos-major"
+    ],
+    "icon": "nut",
+    "sources": [
+      {
+        "title": "BTO · Vogelkennis",
+        "url": "https://www.bto.org/learn"
+      }
+    ]
+  },
+  {
+    "id": "food:fruit",
+    "name": "Bessen en fruit",
+    "summary": "Rijpe vruchten leveren snel beschikbare energie, vooral in nazomer, herfst en winter. Niet elk voedsel voor vogels is eetbaar voor mensen.",
+    "speciesIDs": [
+      "sample-turdus-merula",
+      "birdnet-v3:BN10504",
+      "birdnet-v3:BN10466",
+      "birdnet-v3:BN10505"
+    ],
+    "icon": "fruit",
+    "sources": [
+      {
+        "title": "BTO · Vogelkennis",
+        "url": "https://www.bto.org/learn"
+      }
+    ]
+  },
+  {
+    "id": "food:fish",
+    "name": "Vis",
+    "summary": "Viseters vangen prooien in helder of ondiep water. De geschikte visgrootte en vangstwijze verschillen sterk per vogel.",
+    "speciesIDs": [
+      "sample-alcedo-atthis",
+      "birdnet-v3:BN00812"
+    ],
+    "icon": "fish",
+    "sources": [
+      {
+        "title": "BTO · Vogelkennis",
+        "url": "https://www.bto.org/learn"
+      }
+    ]
+  },
+  {
+    "id": "food:small-mammals",
+    "name": "Kleine zoogdieren",
+    "summary": "Muizen en woelmuizen zijn belangrijke prooien voor verschillende roofvogels en uilen. Beschikbaarheid schommelt sterk.",
+    "speciesIDs": [
+      "birdnet-v3:BN03838",
+      "birdnet-v3:BN10586",
+      "birdnet-v3:BN01300"
+    ],
+    "icon": "mammal",
+    "sources": [
+      {
+        "title": "BTO · Vogelkennis",
+        "url": "https://www.bto.org/learn"
+      }
+    ]
+  },
+  {
+    "id": "food:aquatic-invertebrates",
+    "name": "Waterongewervelden",
+    "summary": "Onder meer schelpdieren, kreeftachtigen en waterinsecten vormen voedsel in water, slik en ondiepe oevers.",
+    "speciesIDs": [
+      "birdnet-v3:BN04423",
+      "birdnet-v3:BN06658",
+      "birdnet-v3:BN05344",
+      "birdnet-v3:BN00483"
+    ],
+    "icon": "water",
+    "sources": [
+      {
+        "title": "BTO · Vogelkennis",
+        "url": "https://www.bto.org/learn"
+      }
+    ]
+  }
+]

@@ -799,5 +799,1052 @@
       }
     ],
     "distributionSummary": "Van nature in Europa en aangrenzende delen van West-Azië en Noord-Afrika. In België en Nederland inheems, in bossen, hagen en op beschaduwde muren en bomen."
+  },
+  {
+    "id": "nature:corylus-avellana",
+    "dutchName": "Hazelaar",
+    "englishName": "Hazel",
+    "scientificName": "Corylus avellana",
+    "aliases": [],
+    "category": "Struik",
+    "summary": "Hazelnoten vormen een energierijke voorraad voor vogels die harde vruchten kunnen openen. Het dichte struikgewas biedt daarnaast dekking.",
+    "recognition": [
+      "Brede, vrijwel ronde bladeren met een hartvormige voet en dubbel gezaagde rand.",
+      "Gele mannelijke katjes hangen vaak al in de winter aan de kale twijgen.",
+      "Hazelnoten zitten in een ingesneden groen omhulsel."
+    ],
+    "confusion": "Een iep heeft doorgaans een duidelijk scheve bladvoet; hazelaar heeft een rondere bladvorm.",
+    "seasons": [
+      {
+        "title": "Winter en lente",
+        "months": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "detail": "De hangende katjes vallen op vóór het blad uitloopt."
+      },
+      {
+        "title": "Nazomer en herfst",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Rijpe noten worden verzameld of ter plaatse opengehakt."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN09339",
+        "kind": "Noten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Klemt hazelnoten in een spleet en hakt ze open."
+      },
+      {
+        "speciesID": "sample-dendrocopos-major",
+        "kind": "Noten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan noten vastzetten en met de snavel openwerken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · Hazel",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/hazel/"
+      }
+    ],
+    "distributionSummary": "Van nature in Europa en aangrenzend West-Azië. In België en Nederland inheems in hagen, bosranden en lichte bossen.",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.29,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.29,
+        "y": 0,
+        "width": 0.39999999999999997,
+        "height": 1
+      },
+      "study": {
+        "x": 0.69,
+        "y": 0,
+        "width": 0.31000000000000005,
+        "height": 1
+      }
+    }
+  },
+  {
+    "id": "nature:carpinus-betulus",
+    "dutchName": "Haagbeuk",
+    "englishName": "Hornbeam",
+    "scientificName": "Carpinus betulus",
+    "aliases": [],
+    "category": "Boom",
+    "summary": "Haagbeuk levert kleine zaden en vormt, als boom of geschoren haag, dichte beschutting voor vogels.",
+    "recognition": [
+      "Ovale, spitse bladeren met opvallende rechte zijnerven en dubbel gezaagde rand.",
+      "De grijze stam is vaak gegroefd en lijkt uit spierbundels te bestaan.",
+      "Kleine nootjes hangen aan drielobbige schutbladen."
+    ],
+    "confusion": "Beuk heeft een veel gladdere, minder sterk gezaagde bladrand en vruchten in een stekelig napje.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Bladeren en twijgen herbergen kleine ongewervelden."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "De nootjes zijn voedsel voor zaadetende vogels."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN01973",
+        "kind": "Zaden",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Eet onder meer de kleine nootjes van haagbeuk."
+      },
+      {
+        "speciesID": "birdnet-v3:BN08684",
+        "kind": "Zaden",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Zoekt zaden en knoppen aan bomen en struiken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · Hornbeam",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/hornbeam/"
+      }
+    ],
+    "distributionSummary": "Van nature in delen van Europa en West-Azië. In België en Nederland inheems en ook veel aangeplant als haag.",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.24,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.24,
+        "y": 0,
+        "width": 0.44999999999999996,
+        "height": 1
+      },
+      "study": {
+        "x": 0.69,
+        "y": 0,
+        "width": 0.31000000000000005,
+        "height": 1
+      }
+    }
+  },
+  {
+    "id": "nature:ilex-aquifolium",
+    "dutchName": "Hulst",
+    "englishName": "Holly",
+    "scientificName": "Ilex aquifolium",
+    "aliases": [],
+    "category": "Boom of struik",
+    "summary": "Wintergroen hulstblad biedt dekking. De rode vruchten van vrouwelijke planten blijven soms tot diep in de winter hangen.",
+    "recognition": [
+      "Glanzende, leerachtige groenblijvende bladeren; veel bladeren hebben stekelige tanden.",
+      "Oudere of hoge takken kunnen vrijwel ongestekelde bladeren hebben.",
+      "Vrouwelijke planten dragen rode, ronde vruchten."
+    ],
+    "confusion": "De vruchten zijn voedsel voor vogels, maar geen eetbare bessen voor mensen.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Dichte takken bieden beschutting en nestgelegenheid."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Lijsters eten de rode vruchten, vaak pas later in het seizoen."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Eet de rijpe hulstvruchten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN10505",
+        "kind": "Vruchten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan in de winter op vruchtdragende hulst afkomen."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · Holly",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/holly/"
+      }
+    ],
+    "distributionSummary": "Van nature in West- en Zuid-Europa en aangrenzende streken. In België en Nederland inheems in bossen en hagen; ook een tuinplant.",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.25,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.25,
+        "y": 0,
+        "width": 0.462890625,
+        "height": 1
+      },
+      "study": {
+        "x": 0.712890625,
+        "y": 0,
+        "width": 0.287109375,
+        "height": 1
+      }
+    }
+  },
+  {
+    "id": "nature:rosa-canina",
+    "dutchName": "Hondsroos",
+    "englishName": "Dog rose",
+    "scientificName": "Rosa canina",
+    "aliases": [],
+    "category": "Struik",
+    "summary": "Rozenbottels en een wirwar van stekelige takken maken hondsroos interessant voor vogels die voedsel en dekking zoeken.",
+    "recognition": [
+      "Boogvormige takken met stevige, vaak haakvormige stekels.",
+      "Samengestelde bladeren, meestal met vijf tot zeven getande deelblaadjes.",
+      "Lichtroze tot witte bloemen en later rode, langwerpige bottels."
+    ],
+    "confusion": "Wilde rozen zijn onderling lastig te onderscheiden; één blad of bottel volstaat niet altijd voor een zekere determinatie.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          5,
+          6,
+          7
+        ],
+        "detail": "Bloemen trekken insecten; de struik biedt dekking."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1
+        ],
+        "detail": "Vogels eten bottels of de zaden erin."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN01973",
+        "kind": "Zaden",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Haalt zaden uit rozenbottels."
+      },
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan het vruchtvlees van rijpe bottels eten."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · Dog rose",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/dog-rose/"
+      }
+    ],
+    "distributionSummary": "Van nature in Europa en aangrenzende delen van West-Azië en Noord-Afrika. In België en Nederland inheems in hagen en struwelen.",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.2526041666666667,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.2526041666666667,
+        "y": 0,
+        "width": 0.4573958333333333,
+        "height": 1
+      },
+      "study": {
+        "x": 0.71,
+        "y": 0,
+        "width": 0.29000000000000004,
+        "height": 1
+      }
+    }
+  },
+  {
+    "id": "nature:rubus-fruticosus",
+    "dutchName": "Gewone braam",
+    "englishName": "Bramble",
+    "scientificName": "Rubus fruticosus agg.",
+    "aliases": [],
+    "category": "Struik",
+    "summary": "Braamstruweel combineert insectenrijke bloemen, sappige vruchten en veilige schuilplaatsen. Gewone braam is hier een verzamelnaam voor nauw verwante braamsoorten.",
+    "recognition": [
+      "Lange, vaak boogvormige scheuten met stekels.",
+      "Bladeren bestaan meestal uit drie of vijf getande deelblaadjes.",
+      "Witte tot roze bloemen en samengestelde vruchten die van rood naar zwart verkleuren."
+    ],
+    "confusion": "Bramen vormen een complex van veel kleine soorten; deze gids behandelt ze samen als Rubus fruticosus-groep.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Bloemen trekken insecten; dichte takken bieden dekking."
+      },
+      {
+        "title": "Nazomer en herfst",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Rijpe bramen trekken vruchtenetende vogels."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Eet rijpe bramen."
+      },
+      {
+        "speciesID": "birdnet-v3:BN08222",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Zoekt voedsel en beschutting onder dicht struikgewas."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · Bramble",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/bramble/"
+      }
+    ],
+    "distributionSummary": "Braamstruwelen komen in een groot deel van Europa voor. In België en Nederland groeien veel inheemse braamsoorten in bosranden, bermen en hagen.",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.245,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.245,
+        "y": 0,
+        "width": 0.49,
+        "height": 1
+      },
+      "study": {
+        "x": 0.735,
+        "y": 0,
+        "width": 0.265,
+        "height": 1
+      }
+    }
+  },
+  {
+    "id": "nature:fraxinus-excelsior",
+    "dutchName": "Gewone es",
+    "englishName": "Ash",
+    "scientificName": "Fraxinus excelsior",
+    "aliases": [],
+    "category": "Boom",
+    "summary": "De open kroon van een es herbergt insecten. De gevleugelde zaden kunnen in trossen tot in de winter blijven hangen.",
+    "recognition": [
+      "Tegenoverstaande samengestelde bladeren met meestal zeven tot dertien deelblaadjes.",
+      "Opvallend zwarte winterknoppen.",
+      "Langwerpige, gevleugelde zaden hangen in trossen."
+    ],
+    "confusion": "Gewone lijsterbes heeft ook geveerde bladeren, maar geen tegenoverstaande zwarte knoppen of zulke gevleugelde zaden.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Tussen het blad zoeken vogels naar kleine ongewervelden."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Zaadtrossen kunnen voedsel bieden als ander aanbod schaarser wordt."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN08684",
+        "kind": "Zaden",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan de zaden uit essenvruchten halen."
+      },
+      {
+        "speciesID": "sample-cyanistes-caeruleus",
+        "kind": "Insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Zoekt ongewervelden tussen het blad en aan fijne twijgen."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · Ash",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/ash/"
+      }
+    ],
+    "distributionSummary": "Van nature in een groot deel van Europa en aangrenzend West-Azië. In België en Nederland inheems, vaak op vochtige, voedselrijke grond.",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.263671875,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.263671875,
+        "y": 0,
+        "width": 0.44632812499999996,
+        "height": 1
+      },
+      "study": {
+        "x": 0.71,
+        "y": 0,
+        "width": 0.29000000000000004,
+        "height": 1
+      }
+    }
+  },
+  {
+    "id": "nature:acer-pseudoplatanus",
+    "dutchName": "Gewone esdoorn",
+    "englishName": "Sycamore",
+    "scientificName": "Acer pseudoplatanus",
+    "aliases": [],
+    "category": "Boom",
+    "summary": "Esdoornblad draagt veel kleine ongewervelden. De brede kroon en oudere stammen bieden dekking en soms holtes.",
+    "recognition": [
+      "Grote bladeren met vijf spitse, grof getande lobben, tegenover elkaar aan de twijg.",
+      "Paarsgewijs gevleugelde vruchten staan meestal onder een vrij scherpe hoek.",
+      "Oudere schors kan in onregelmatige platen afschilferen."
+    ],
+    "confusion": "Noorse esdoorn heeft vaak scherper gepunte lobben en breder uiteenstaande vruchtvleugels.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Mezen zoeken insecten en spinnen in de kroon."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Gevleugelde zaden vallen; oudere bomen blijven schuilplekken bieden."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-parus-major",
+        "kind": "Insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Zoekt insecten en larven aan blad en twijgen."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09339",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Gebruikt onder meer oudere bomen met geschikte holtes."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · Sycamore",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/sycamore/"
+      }
+    ],
+    "distributionSummary": "Van nature vooral in Midden- en Zuid-Europa. In België en Nederland veel aangeplant en verwilderd; de inheemse status verschilt per streek.",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.33,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.33,
+        "y": 0,
+        "width": 0.35000000000000003,
+        "height": 1
+      },
+      "study": {
+        "x": 0.68,
+        "y": 0,
+        "width": 0.31999999999999995,
+        "height": 1
+      }
+    }
+  },
+  {
+    "id": "nature:acer-campestre",
+    "dutchName": "Veldesdoorn",
+    "englishName": "Field maple",
+    "scientificName": "Acer campestre",
+    "aliases": [],
+    "category": "Boom of struik",
+    "summary": "Veldesdoorn groeit als kleine boom of dichte haag. Blad en twijgen dragen insecten; de vertakking biedt beschutting.",
+    "recognition": [
+      "Kleine bladeren met meestal vijf afgeronde lobben, tegenoverstaand.",
+      "De twee vruchtvleugels staan ongeveer in elkaars verlengde.",
+      "Jonge takken kunnen kurklijsten hebben."
+    ],
+    "confusion": "Gewone esdoorn heeft doorgaans veel grotere, scherper getande bladeren.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "De kroon biedt kleine ongewervelden aan insecteneters."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Zaden rijpen; dichte hagen blijven nuttige schuilplekken."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-cyanistes-caeruleus",
+        "kind": "Insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Foerageert tussen bladeren en dunne twijgen."
+      },
+      {
+        "speciesID": "birdnet-v3:BN08222",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Gebruikt dichte hagen als dekking."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · Field maple",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/field-maple/"
+      }
+    ],
+    "distributionSummary": "Van nature in een groot deel van Europa en aangrenzende streken. In België en Nederland inheems, vooral op rijkere gronden; ook veel in hagen.",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.27,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.27,
+        "y": 0,
+        "width": 0.42661458333333335,
+        "height": 1
+      },
+      "study": {
+        "x": 0.6966145833333334,
+        "y": 0,
+        "width": 0.30338541666666663,
+        "height": 1
+      }
+    }
+  },
+  {
+    "id": "nature:pinus-sylvestris",
+    "dutchName": "Grove den",
+    "englishName": "Scots pine",
+    "scientificName": "Pinus sylvestris",
+    "aliases": [],
+    "category": "Boom",
+    "summary": "Dennenappels bevatten voedzame zaden. Schors, naalden en takken bieden bovendien een leefplek aan kleine ongewervelden.",
+    "recognition": [
+      "Blauwgroene naalden staan per twee bijeen.",
+      "Oranje tot roodbruine schors bovenaan de stam bij oudere bomen.",
+      "Kleine tot middelgrote houtige kegels met stevige schubben."
+    ],
+    "confusion": "Andere dennensoorten verschillen onder meer in naaldlengte, aantal naalden per bundel en kegelvorm.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Mezen zoeken kleine insecten en spinnen tussen de naalden."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Spechten kunnen kegels vastklemmen om de zaden eruit te halen."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-dendrocopos-major",
+        "kind": "Zaden",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Werkt dennenkegels open in een vaste spechtensmidse."
+      },
+      {
+        "speciesID": "birdnet-v3:BN05437",
+        "kind": "Insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Foerageert vaak in naaldbomen en gebruikt er ook zaden."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · Scots pine",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/scots-pine/"
+      }
+    ],
+    "distributionSummary": "Van nature in een brede zone van Europa tot Azië. In België en Nederland veel aangeplant, vooral op zandgronden; de lokale historische verspreiding is niet overal eenduidig.",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.29,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.29,
+        "y": 0,
+        "width": 0.39000000000000007,
+        "height": 1
+      },
+      "study": {
+        "x": 0.68,
+        "y": 0,
+        "width": 0.31999999999999995,
+        "height": 1
+      }
+    }
+  },
+  {
+    "id": "nature:picea-abies",
+    "dutchName": "Fijnspar",
+    "englishName": "Norway spruce",
+    "scientificName": "Picea abies",
+    "aliases": [],
+    "category": "Boom",
+    "summary": "Fijnspar biedt jaarrond dekking. De hangende kegels leveren kleine zaden, terwijl naalden en twijgen insecten en spinnen herbergen.",
+    "recognition": [
+      "Korte, scherpe naalden staan afzonderlijk rondom de twijg.",
+      "Lange kegels hangen naar beneden.",
+      "Een meestal kegelvormige kroon met takken in kransen."
+    ],
+    "confusion": "Zilversparren hebben doorgaans plattere naalden en rechtopstaande kegels die aan de boom uiteenvallen.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Goudhanen en mezen zoeken kleine ongewervelden tussen de naalden."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Zaden en dichte dekking zijn ook in de winter van belang."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN08800",
+        "kind": "Insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Zoekt zeer kleine insecten en spinnen aan naalden en twijgen."
+      },
+      {
+        "speciesID": "birdnet-v3:BN07294",
+        "kind": "Zaden",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Eet kleine zaden en ongewervelden in naaldbomen."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · Norway spruce",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/norway-spruce/"
+      }
+    ],
+    "distributionSummary": "Van nature in Noord-, Midden- en Oost-Europa. In België en Nederland vooral aangeplant, ook buiten het natuurlijke verspreidingsgebied.",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.29,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.29,
+        "y": 0,
+        "width": 0.42,
+        "height": 1
+      },
+      "study": {
+        "x": 0.71,
+        "y": 0,
+        "width": 0.29000000000000004,
+        "height": 1
+      }
+    }
   }
 ]

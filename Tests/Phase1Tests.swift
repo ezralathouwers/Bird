@@ -3356,7 +3356,7 @@ final class NatureProgressTests: XCTestCase {
         XCTAssertEqual(before, store.revision)
     }
     func testSearchFiltersAndLinksUseCatalogIDs() {
-        XCTAssertEqual(NatureCatalog.elements.count, 10)
+        XCTAssertEqual(NatureCatalog.elements.count, 20)
         let seen: Set<String> = ["nature:quercus-robur"]
         XCTAssertEqual(NatureCatalog.results(query: "oak", filter: .seen, seenIDs: seen).map(\.id), Array(seen))
         XCTAssertTrue(NatureCatalog.results(query: "Quercus robur", filter: .unseen, seenIDs: seen).isEmpty)
@@ -3367,6 +3367,28 @@ final class NatureProgressTests: XCTestCase {
         }
     }
 }
+final class NatureContextTests: XCTestCase {
+    func testFoodTypesStaySeparateFromSeenPlantRecords() {
+        XCTAssertEqual(NatureContextCatalog.foods.count, 10)
+        XCTAssertTrue(NatureContextCatalog.foods.allSatisfy { $0.id.hasPrefix("food:") })
+        XCTAssertTrue(NatureContextCatalog.foods(for: "sample-alcedo-atthis").contains { $0.id == "food:fish" })
+        XCTAssertFalse(NatureContextCatalog.foods(for: "sample-turdus-merula").contains { $0.id == "food:fish" })
+        XCTAssertTrue(NatureContextCatalog.matches("BESSEN", values: ["Bessen en fruit"]))
+        XCTAssertFalse(NatureContextCatalog.matches("vis", values: ["Noten en eikels"]))
+    }
+    func testAtlasRegionsStayWithinSourceAndTwoPageCarouselWrapsBothWays() {
+        XCTAssertEqual(NatureCatalog.elements.filter { $0.artworkRegions != nil }.count, 10)
+        for plant in NatureCatalog.elements {
+            if let regions = plant.artworkRegions {
+                XCTAssertTrue(regions.leaf.isValid && regions.dynamic.isValid && regions.study.isValid)
+            }
+        }
+        XCTAssertEqual(SpeciesArtworkPaging.index(after: 0, offset: -1, count: 2), 1)
+        XCTAssertEqual(SpeciesArtworkPaging.index(after: 1, offset: 1, count: 2), 0)
+        XCTAssertNil(SpeciesArtworkPaging.index(after: 0, offset: 1, count: 1))
+    }
+}
+
 private struct NatureFailingPersistence: ObservationPersistence {
     func load() throws -> [Observation] { [] }
     func save(_ observations: [Observation]) throws { throw CocoaError(.fileWriteOutOfSpace) }

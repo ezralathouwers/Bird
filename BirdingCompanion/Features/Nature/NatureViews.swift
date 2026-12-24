@@ -6,6 +6,7 @@ struct NatureGuideView: View {
     @Environment(\.dismiss) private var dismiss
     @State private var query = ""
     @State private var showSearch = false
+    @State private var category: NatureCategory = .plants
     @FocusState private var searchFocused: Bool
     private var results: [NatureElement] {
         NatureCatalog.results(query: query, filter: .all, seenIDs: store.seenNatureIDs)
@@ -13,33 +14,55 @@ struct NatureGuideView: View {
     var body: some View {
         VStack(spacing: 0) {
             CenteredPageHeader(title: "Natuurverbanden") { dismiss() }
-            VStack(alignment: .leading, spacing: 14) {
-                Text("Bomen en struiken").font(FieldGuideTheme.sans(28, relativeTo: .title))
-                    .accessibilityAddTraits(.isHeader)
-                Group {
-                    if store.loadError == nil {
-                        Text("België en Nederland · \(NatureCatalog.elements.filter { store.seenNatureIDs.contains($0.id) }.count) van \(NatureCatalog.elements.count) gezien")
-                    } else {
-                        Text("België en Nederland · Gezien-status niet beschikbaar")
+            VStack(alignment: .leading, spacing: 20) {
+                HStack(spacing: 8) {
+                    ForEach(NatureCategory.allCases, id: \.self) { choice in
+                        Button { category = choice; query = "" } label: {
+                            NatureCategoryMark(category: choice).stroke(style: FieldGuideTheme.navigationStroke)
+                                .frame(width: 22, height: 22).frame(width: 44, height: 44)
+                                .foregroundStyle(category == choice ? FieldGuideTheme.ivory : FieldGuideTheme.charcoal)
+                                .background(category == choice ? FieldGuideTheme.charcoal : FieldGuideTheme.beige, in: Circle())
+                        }.buttonStyle(.plain).accessibilityLabel(choice.label)
+                            .accessibilityAddTraits(category == choice ? [.isSelected] : [])
                     }
-                }.font(FieldGuideTheme.sans(14))
+                    Spacer(minLength: 0)
+                }
                 if showSearch {
-                    BirdTextField("Zoek een boom of struik", text: $query)
+                    BirdTextField("Zoek in " + category.label.lowercased(), text: $query)
                         .modifier(RoundedSearchField()).autocorrectionDisabled()
-                        .focused($searchFocused)
-                        .accessibilityLabel("Zoek op Nederlandse, Engelse of wetenschappelijke naam")
+                        .focused($searchFocused).accessibilityLabel("Zoek in " + category.label.lowercased())
                 }
             }.padding(20)
-            CatalogResultsScroll(resetKey: query) {
+            CatalogResultsScroll(resetKey: category.rawValue + query) {
                 LazyVStack(alignment: .leading, spacing: 0) {
                     if let error = store.loadError { Text(error).padding(.bottom, 16) }
-                    if NatureCatalog.elements.isEmpty { Text("De natuurgids kon niet worden geladen.") }
-                    else if results.isEmpty { Text("Geen bomen of struiken gevonden voor deze keuze.") }
-                    ForEach(results) { plant in
-                        NavigationLink { NatureElementView(element: plant) } label: {
-                            NatureElementRow(element: plant)
-                        }.buttonStyle(.plain)
-                        Divider()
+                    switch category {
+                    case .plants:
+                        if NatureCatalog.elements.isEmpty { Text("De natuurgids kon niet worden geladen.") }
+                        else if results.isEmpty { Text("Geen bomen of struiken gevonden.") }
+                        ForEach(results) { plant in
+                            NavigationLink { NatureElementView(element: plant) } label: {
+                                NatureElementRow(element: plant)
+                            }.buttonStyle(.plain)
+                            Divider()
+                        }
+                    case .food:
+                        if NatureContextCatalog.foods.isEmpty { Text("De voedingsgids kon niet worden geladen.") }
+                        let foods = NatureContextCatalog.foods.filter { NatureContextCatalog.matches(query, values: [$0.name, $0.summary]) }
+                        if !NatureContextCatalog.foods.isEmpty && foods.isEmpty { Text("Geen voedseltypes gevonden.") }
+                        ForEach(foods) { food in
+                            NatureFoodRow(food: food)
+                            Divider()
+                        }
+                    case .habitats:
+                        if let error = HabitatSceneCatalog.loadError { Text(error) }
+                        let scenes = HabitatSceneCatalog.scenes.filter { NatureContextCatalog.matches(query, values: [$0.name, $0.group]) }
+                            .sorted { $0.name.localizedStandardCompare($1.name) == .orderedAscending }
+                        if HabitatSceneCatalog.loadError == nil && scenes.isEmpty { Text("Geen leefomgevingen gevonden.") }
+                        ForEach(scenes) { scene in
+                            NatureHabitatRow(scene: scene)
+                            Divider()
+                        }
                     }
                 }.padding(.horizontal, 20).padding(.bottom, 114)
             }
@@ -54,7 +77,7 @@ struct NatureGuideView: View {
                         .background(FieldGuideTheme.searchControlBackground, in: Circle())
                 }.buttonStyle(.plain).foregroundStyle(FieldGuideTheme.mutedIcon)
                     .padding(.trailing, 20).padding(.top, 8)
-                    .accessibilityLabel(showSearch ? "Sluit plantenzoeker" : "Zoek een boom of struik")
+                    .accessibilityLabel(showSearch ? "Sluit zoeker" : "Zoek in " + category.label.lowercased())
             }
             .onChange(of: showSearch) { _, shown in
                 searchFocused = shown
@@ -80,6 +103,131 @@ struct NatureAcornMark: Shape {
         p.addCurve(to: point(12, 22), control1: point(5, 17), control2: point(8, 20))
         p.addCurve(to: point(19, 11), control1: point(16, 20), control2: point(19, 17))
         return p
+    }
+}
+
+// Each mark uses the same shared stroke, including all interior details.
+private struct NatureCategoryMark: Shape {
+    let category: NatureCategory
+    func path(in rect: CGRect) -> Path {
+        var p = Path()
+        func q(_ x: CGFloat, _ y: CGFloat) -> CGPoint {
+            CGPoint(x: rect.minX + x * rect.width / 24, y: rect.minY + y * rect.height / 24)
+        }
+        func line(_ x1: CGFloat, _ y1: CGFloat, _ x2: CGFloat, _ y2: CGFloat) {
+            p.move(to: q(x1, y1)); p.addLine(to: q(x2, y2))
+        }
+        switch category {
+        case .plants:
+            p.move(to: q(5, 19)); p.addCurve(to: q(20, 3), control1: q(1, 8), control2: q(12, 3))
+            p.addCurve(to: q(5, 19), control1: q(22, 14), control2: q(15, 23))
+            line(3, 22, 18, 5)
+            line(8, 16, 7, 10); line(11, 12, 11, 7); line(11, 12, 17, 13); line(8, 16, 14, 17)
+        case .food:
+            p.addEllipse(in: CGRect(x: q(8, 8).x, y: q(8, 8).y, width: rect.width / 3, height: rect.height * 13 / 24))
+            p.addEllipse(in: CGRect(x: q(9, 3).x, y: q(9, 3).y, width: rect.width / 4, height: rect.height * 5 / 24))
+            line(12, 8, 12, 21); line(10, 4, 7, 1); line(14, 4, 17, 1)
+            for y in [CGFloat(10), 14, 18] {
+                line(8, y, 4, y - 2); line(4, y - 2, 2, y)
+                line(16, y, 20, y - 2); line(20, y - 2, 22, y)
+            }
+        case .habitats:
+            p.move(to: q(2, 20)); p.addLine(to: q(9, 7)); p.addLine(to: q(15, 17)); p.addLine(to: q(18, 12)); p.addLine(to: q(23, 20))
+            line(2, 20, 23, 20); line(6, 12, 9, 14); line(9, 14, 11, 11)
+            p.addEllipse(in: CGRect(x: q(16, 3).x, y: q(16, 3).y, width: rect.width * 4 / 24, height: rect.height * 4 / 24))
+        }
+        return p
+    }
+}
+
+private struct NatureFoodMark: View {
+    let kind: String
+    var body: some View {
+        Group {
+            if kind == "insect" { NatureCategoryMark(category: .food).stroke(style: FieldGuideTheme.navigationStroke) }
+            else if kind == "nut" { NatureAcornMark().stroke(style: FieldGuideTheme.navigationStroke) }
+            else { FineFoodMark(kind: kind).stroke(style: FieldGuideTheme.navigationStroke) }
+        }.frame(width: 28, height: 28).frame(width: 64, height: 64).accessibilityHidden(true)
+    }
+}
+
+private struct FineFoodMark: Shape {
+    let kind: String
+    func path(in rect: CGRect) -> Path {
+        var p = Path()
+        func q(_ x: CGFloat, _ y: CGFloat) -> CGPoint {
+            CGPoint(x: rect.minX + x * rect.width / 24, y: rect.minY + y * rect.height / 24)
+        }
+        func line(_ a: CGPoint, _ b: CGPoint) { p.move(to: a); p.addLine(to: b) }
+        func ellipse(_ x: CGFloat, _ y: CGFloat, _ w: CGFloat, _ h: CGFloat) {
+            p.addEllipse(in: CGRect(x: q(x,y).x, y: q(x,y).y, width: w * rect.width / 24, height: h * rect.height / 24))
+        }
+        switch kind {
+        case "fish":
+            p.move(to: q(2, 12)); p.addQuadCurve(to: q(17, 12), control: q(9, 2))
+            p.addQuadCurve(to: q(2, 12), control: q(9, 22))
+            p.move(to: q(17, 12)); p.addLines([q(22, 7),q(22, 17),q(17, 12)])
+            ellipse(5, 10, 1, 1)
+        case "mammal":
+            ellipse(4, 9, 13, 9); ellipse(15, 7, 7, 7); ellipse(16, 5, 4, 4)
+            line(q(21, 12),q(23, 12))
+            p.move(to: q(4, 14)); p.addCurve(to: q(2, 22), control1: q(-1, 13), control2: q(0, 20))
+        case "fruit":
+            ellipse(3, 10, 8, 8); ellipse(11, 10, 8, 8); ellipse(7, 15, 8, 8)
+            line(q(7, 10),q(12, 3)); line(q(15, 10),q(12, 3))
+            p.move(to: q(12, 4)); p.addQuadCurve(to: q(21, 2), control: q(17, -1))
+            p.addQuadCurve(to: q(12, 4), control: q(18, 8))
+        case "seed":
+            p.move(to: q(7, 20)); p.addCurve(to: q(17, 3), control1: q(0, 13), control2: q(11, 1))
+            p.addCurve(to: q(7, 20), control1: q(25, 10), control2: q(14, 23))
+            p.move(to: q(7, 20)); p.addQuadCurve(to: q(17, 3), control: q(16, 14))
+        case "worm":
+            p.move(to: q(3, 19)); p.addCurve(to: q(12, 13), control1: q(0, 9), control2: q(13, 24))
+            p.addCurve(to: q(21, 5), control1: q(10, 0), control2: q(22, 17))
+        case "snail":
+            ellipse(5, 5, 13, 13)
+            p.move(to: q(11, 9)); p.addCurve(to: q(11, 15), control1: q(17, 9), control2: q(14, 18))
+            p.addCurve(to: q(11, 12), control1: q(8, 14), control2: q(9, 10))
+            p.move(to: q(3, 19)); p.addLines([q(20, 19),q(22, 14),q(19, 13)])
+            line(q(22, 14),q(23, 10)); line(q(19, 14),q(18, 10))
+        case "water":
+            p.move(to: q(12, 2)); p.addCurve(to: q(20, 15), control1: q(15, 7), control2: q(20, 10))
+            p.addCurve(to: q(4, 15), control1: q(20, 25), control2: q(4, 25))
+            p.addCurve(to: q(12, 2), control1: q(4, 10), control2: q(9, 7))
+            line(q(8, 16),q(16, 16))
+        default:
+            ellipse(8, 9, 8, 10); ellipse(10, 5, 4, 4)
+            for y in [CGFloat(9),12,15,18] {
+                line(q(8,y),q(3,y - 2)); line(q(16,y),q(21,y - 2))
+            }
+        }
+        return p
+    }
+}
+
+private struct NatureFoodRow: View {
+    let food: NatureFood
+    var body: some View {
+        HStack(spacing: 12) {
+            NatureFoodMark(kind: food.icon)
+            VStack(alignment: .leading, spacing: 6) {
+                SerifText(food.name, size: 16, relativeTo: .body)
+                Text(food.summary).font(FieldGuideTheme.sans(12, relativeTo: .caption))
+            }.fixedSize(horizontal: false, vertical: true).frame(maxWidth: .infinity, alignment: .leading)
+        }.frame(maxWidth: .infinity, minHeight: 64, alignment: .leading).padding(.vertical, 6)
+    }
+}
+
+private struct NatureHabitatRow: View {
+    let scene: HabitatScene
+    var body: some View {
+        HStack(spacing: 12) {
+            SessionHabitatArtwork(scene: scene, transparentPaper: true).frame(width: 64, height: 64)
+            VStack(alignment: .leading, spacing: 6) {
+                SerifText(scene.name, size: 16, relativeTo: .body)
+                Text(scene.group).font(FieldGuideTheme.sans(12, relativeTo: .caption))
+            }.fixedSize(horizontal: false, vertical: true).frame(maxWidth: .infinity, alignment: .leading)
+        }.frame(maxWidth: .infinity, minHeight: 64, alignment: .leading).padding(.vertical, 6)
     }
 }
 
@@ -300,8 +448,10 @@ struct NatureTabStrip: View {
 struct BirdNatureRelations: View {
     let species: Species
     private var plants: [NatureElement] { NatureCatalog.forBird(species.id) }
+    private var foods: [NatureFood] { NatureContextCatalog.foods(for: species.id) }
+    private var habitats: [HabitatScene] { NatureContextCatalog.habitats(for: species.id) }
     var body: some View {
-        if !plants.isEmpty {
+        if !plants.isEmpty || !foods.isEmpty || !habitats.isEmpty {
             VStack(alignment: .leading, spacing: 0) {
                 ForEach(plants) { plant in
                     Divider()
@@ -309,6 +459,14 @@ struct BirdNatureRelations: View {
                         NatureElementRow(element: plant, subtitle: plant.relations
                             .filter { $0.speciesID == species.id }.map(\.kind).joined(separator: " · "))
                     }.buttonStyle(.plain)
+                }
+                ForEach(foods) { food in
+                    Divider()
+                    NatureFoodRow(food: food)
+                }
+                ForEach(habitats) { scene in
+                    Divider()
+                    NatureHabitatRow(scene: scene)
                 }
             }
         }
@@ -322,43 +480,204 @@ private struct NatureHeaderBounds: PreferenceKey {
     }
 }
 
-private struct NatureArtworkPager: View {
+private enum NatureArtworkRole: String {
+    case leaf, dynamic, study
+}
+
+@MainActor
+private enum NatureArtworkCache {
+    private static let cache: NSCache<NSString, UIImage> = {
+        let cache = NSCache<NSString, UIImage>()
+        cache.totalCostLimit = 32 * 1024 * 1024
+        return cache
+    }()
+    static func image(for element: NatureElement, role: NatureArtworkRole) -> UIImage? {
+        let key = (element.id + ":" + role.rawValue) as NSString
+        if let image = cache.object(forKey: key) { return image }
+        let image: UIImage?
+        if let regions = element.artworkRegions,
+           let atlas = UIImage(named: element.artworkName + "-atlas")?.cgImage {
+            let region: HabitatArtworkRegion
+            switch role {
+            case .leaf: region = regions.leaf
+            case .dynamic: region = regions.dynamic
+            case .study: region = regions.study
+            }
+            guard region.isValid else { return nil }
+            let rect = CGRect(x: region.x * Double(atlas.width), y: region.y * Double(atlas.height),
+                              width: region.width * Double(atlas.width), height: region.height * Double(atlas.height)).integral
+            image = atlas.cropping(to: rect).map { crop in
+                // Materialize the subimage before scanning alpha: a CGImage
+                // crop can otherwise keep its parent's data-provider stride.
+                let size = CGSize(width: crop.width, height: crop.height)
+                let format = UIGraphicsImageRendererFormat()
+                format.scale = 1; format.opaque = false
+                let raster = UIGraphicsImageRenderer(size: size, format: format).image { _ in
+                    UIImage(cgImage: crop).draw(at: .zero)
+                }
+                return UIImage(cgImage: trimmed(raster.cgImage ?? crop))
+            }
+        } else {
+            let name: String
+            switch role {
+            case .leaf: name = element.leafArtworkName
+            case .dynamic: name = element.dynamicArtworkName
+            case .study: name = element.artworkName
+            }
+            image = UIImage(named: name)
+        }
+        if let image { cache.setObject(image, forKey: key, cost: Int(image.size.width * image.size.height * 4)) }
+        return image
+    }
+    // Atlas regions are a display operation only: the source PNG stays intact.
+    // Remove empty panel space so a compound leaf has the same apparent size as
+    // existing leaf masters. The positive padding keeps fine tips visible.
+    private static func trimmed(_ source: CGImage) -> CGImage {
+        let width = source.width, height = source.height
+        guard source.bitsPerPixel == 32, source.bitsPerComponent == 8,
+              let data = source.dataProvider?.data, let bytes = CFDataGetBytePtr(data),
+              CFDataGetLength(data) >= source.bytesPerRow * height else { return source }
+        let alpha: Int
+        switch source.alphaInfo {
+        case .first, .premultipliedFirst: alpha = 0
+        case .last, .premultipliedLast: alpha = 3
+        default: return source
+        }
+        let offset = source.bitmapInfo.contains(.byteOrder32Little) ? 3 - alpha : alpha
+        var left = width, right = -1, top = height, bottom = -1
+        for y in 0..<height {
+            for x in 0..<width where bytes[y * source.bytesPerRow + x * 4 + offset] > 8 {
+                left = min(left, x); right = max(right, x)
+                top = min(top, y); bottom = max(bottom, y)
+            }
+        }
+        guard right >= left, bottom >= top else { return source }
+        let rect = CGRect(x: max(0, left - 12), y: max(0, top - 12),
+                          width: min(width, right + 13) - max(0, left - 12),
+                          height: min(height, bottom + 13) - max(0, top - 12))
+        return source.cropping(to: rect) ?? source
+    }
+}
+
+private struct NatureArtworkPager: UIViewControllerRepresentable {
     let element: NatureElement
     @Binding var page: Int
     let topOverlap: CGFloat
-    private var slides: [String] {
-        element.overviewArtworkNames.filter { UIImage(named: $0) != nil }
+    func makeCoordinator() -> Coordinator { Coordinator(self) }
+    func makeUIViewController(context: Context) -> UIPageViewController {
+        let controller = UIPageViewController(transitionStyle: .scroll, navigationOrientation: .horizontal)
+        controller.view.backgroundColor = .clear
+        controller.view.clipsToBounds = true
+        for scroll in controller.view.subviews.compactMap({ $0 as? UIScrollView }) {
+            scroll.contentInsetAdjustmentBehavior = .never
+        }
+        controller.delegate = context.coordinator
+        context.coordinator.configure()
+        controller.dataSource = context.coordinator.controllers.count > 1 ? context.coordinator : nil
+        let index = min(max(0, page), context.coordinator.controllers.count - 1)
+        controller.setViewControllers([context.coordinator.controllers[index]], direction: .forward, animated: false)
+        return controller
     }
+    func updateUIViewController(_ controller: UIPageViewController, context: Context) {
+        let coordinator = context.coordinator
+        coordinator.parent = self
+        if coordinator.elementID != element.id {
+            coordinator.configure()
+            controller.dataSource = coordinator.controllers.count > 1 ? coordinator : nil
+            controller.setViewControllers([coordinator.controllers[0]], direction: .forward, animated: false)
+        }
+        coordinator.updateOverlap(topOverlap)
+        guard !coordinator.transitioning,
+              let visible = controller.viewControllers?.first,
+              let current = coordinator.controllers.firstIndex(where: { $0 === visible }) else { return }
+        let target = min(max(0, page), coordinator.controllers.count - 1)
+        if current != target {
+            controller.setViewControllers([coordinator.controllers[target]], direction: target > current ? .forward : .reverse, animated: false)
+        }
+    }
+    @MainActor
+    final class Coordinator: NSObject, UIPageViewControllerDataSource, UIPageViewControllerDelegate {
+        var parent: NatureArtworkPager
+        var elementID = ""
+        var controllers: [UIHostingController<NatureArtworkSlide>] = []
+        var transitioning = false
+        init(_ parent: NatureArtworkPager) { self.parent = parent }
+        func configure() {
+            elementID = parent.element.id
+            transitioning = false
+            let roles = [NatureArtworkRole.dynamic, .study].filter { NatureArtworkCache.image(for: parent.element, role: $0) != nil }
+            let slides: [NatureArtworkRole] = roles.isEmpty ? [.dynamic] : roles
+            controllers = slides.enumerated().map { index, role in
+                let hosted = UIHostingController(rootView: NatureArtworkSlide(element: parent.element, role: role,
+                    index: index, total: slides.count, topOverlap: parent.topOverlap, onAdjust: { [weak self] offset in
+                        guard let self, let next = SpeciesArtworkPaging.index(after: index, offset: offset, count: self.controllers.count) else { return }
+                        self.parent.page = next
+                    }))
+                hosted.view.backgroundColor = .clear
+                hosted.safeAreaRegions = []
+                return hosted
+            }
+        }
+        func updateOverlap(_ overlap: CGFloat) {
+            for controller in controllers where controller.rootView.topOverlap != overlap {
+                var slide = controller.rootView
+                slide.topOverlap = overlap
+                controller.rootView = slide
+            }
+        }
+        func pageViewController(_ pageViewController: UIPageViewController, viewControllerBefore viewController: UIViewController) -> UIViewController? {
+            adjacent(viewController, offset: -1)
+        }
+        func pageViewController(_ pageViewController: UIPageViewController, viewControllerAfter viewController: UIViewController) -> UIViewController? {
+            adjacent(viewController, offset: 1)
+        }
+        private func adjacent(_ controller: UIViewController, offset: Int) -> UIViewController? {
+            guard let current = controllers.firstIndex(where: { $0 === controller }),
+                  let next = SpeciesArtworkPaging.index(after: current, offset: offset, count: controllers.count) else { return nil }
+            return controllers[next]
+        }
+        func pageViewController(_ pageViewController: UIPageViewController, willTransitionTo pendingViewControllers: [UIViewController]) {
+            transitioning = true
+        }
+        func pageViewController(_ pageViewController: UIPageViewController, didFinishAnimating finished: Bool,
+                                previousViewControllers: [UIViewController], transitionCompleted completed: Bool) {
+            transitioning = false
+            guard let visible = pageViewController.viewControllers?.first,
+                  let index = controllers.firstIndex(where: { $0 === visible }) else { return }
+            if parent.page != index { parent.page = index }
+        }
+    }
+}
+
+private struct NatureArtworkSlide: View {
+    let element: NatureElement
+    let role: NatureArtworkRole
+    let index: Int
+    let total: Int
+    var topOverlap: CGFloat
+    let onAdjust: (Int) -> Void
     var body: some View {
         GeometryReader { geometry in
-            if slides.isEmpty {
-                ArtworkPlaceholder(hero: true, accessibilityDescription: "Illustratie van \(element.dutchName) ontbreekt")
-            } else {
-                TabView(selection: $page) {
-                    ForEach(Array(slides.enumerated()), id: \.element) { index, name in
-                        let viewport = CGSize(width: geometry.size.width, height: max(0, geometry.size.height - topOverlap))
-                        let fitted = SpeciesArtworkLayout.size(image: UIImage(named: name)?.size ?? .zero,
-                                                              viewport: viewport, horizontalBleed: false)
-                        let requestedRise: CGFloat = name.hasSuffix("-dynamic") ? 50 : 200
-                        // The canvas extends behind the header, as on bird pages.
-                        // Clamp only at the page top so short screens cannot crop the crown.
-                        let rise = min(requestedRise, max(0, geometry.size.height - 32 - fitted.height))
-                        Image(name).resizable().scaledToFit()
-                            .frame(width: fitted.width, height: fitted.height)
-                            .frame(width: geometry.size.width, height: geometry.size.height, alignment: .bottom)
-                            .offset(y: -32 - rise)
-                            .tag(index)
-                            .accessibilityLabel("\(name.hasSuffix("-dynamic") ? "Volledige plant" : "Tak met bladeren en vruchten of bloesem") van \(element.dutchName), afbeelding \(index + 1) van \(slides.count)")
-                    }
-                }.tabViewStyle(.page(indexDisplayMode: .never))
-                    .accessibilityHint(slides.count > 1 ? "Veeg naar links of rechts voor de andere illustratie" : "")
+            if let image = NatureArtworkCache.image(for: element, role: role) {
+                let viewport = CGSize(width: geometry.size.width, height: max(0, geometry.size.height - topOverlap))
+                let fitted = SpeciesArtworkLayout.size(image: image.size, viewport: viewport, horizontalBleed: false)
+                let requestedRise: CGFloat = role == .dynamic ? 50 : 100
+                let rise = min(requestedRise, max(0, geometry.size.height - 32 - fitted.height))
+                Image(uiImage: image).resizable().scaledToFit()
+                    .frame(width: fitted.width, height: fitted.height)
+                    .frame(width: geometry.size.width, height: geometry.size.height, alignment: .bottom)
+                    .offset(y: -32 - rise)
+                    .accessibilityLabel("\(role == .dynamic ? "Volledige plant" : "Tak met bladeren en vruchten of bloesem") van \(element.dutchName), afbeelding \(index + 1) van \(total)")
+                    .accessibilityHint(total > 1 ? "Veeg naar links of rechts; de afbeeldingen lopen door" : "")
                     .accessibilityAdjustableAction { direction in
-                        guard slides.count > 1 else { return }
-                        if direction == .increment { page = (page + 1) % slides.count }
-                        else if direction == .decrement { page = (page - 1 + slides.count) % slides.count }
+                        guard total > 1 else { return }
+                        if direction == .increment { onAdjust(1) }
+                        else if direction == .decrement { onAdjust(-1) }
                     }
+            } else {
+                ArtworkPlaceholder(hero: true, accessibilityDescription: "Illustratie van \(element.dutchName) ontbreekt")
             }
-        }.id(element.id)
+        }
     }
 }
 
@@ -367,14 +686,16 @@ private struct NatureArtwork: View {
     let size: CGFloat
     var body: some View {
         Group {
-            if let element, UIImage(named: element.leafArtworkName) != nil {
-                Image(element.leafArtworkName).resizable().scaledToFit()
+            if let element, let image = NatureArtworkCache.image(for: element, role: .leaf) {
+                Image(uiImage: image).resizable().scaledToFit()
             } else {
-                Image(systemName: "leaf").font(.system(size: 30, weight: .ultraLight))
+                NatureCategoryMark(category: .plants).stroke(style: FieldGuideTheme.navigationStroke).padding(18)
             }
         }.frame(width: size, height: size).accessibilityLabel("Blad van \(element?.dutchName ?? "een plant")")
     }
 }
+
+
 
 private struct NatureImageSearch: UIViewControllerRepresentable {
     let url: URL
@@ -387,6 +708,8 @@ struct NatureSourceCredits: View {
         VStack(alignment: .leading, spacing: 20) {
             Text("Bomen en struiken").font(FieldGuideTheme.sans(20, relativeTo: .title3))
             Text("Natuurverbanden: oorspronkelijke Nederlandse samenvattingen met onderstaande plantbronnen. Botanische illustraties rechtstreeks gemaakt met de ChatGPT-beeldgenerator; geen externe foto's overgenomen.")
+            Text("Voedseltypes: algemene voedingsverbanden voor de genoemde vogels; het dieet verschilt per seizoen, leeftijd en plaats.")
+            Link("BTO · Vogelkennis", destination: URL(string: "https://www.bto.org/learn")!).frame(minHeight: 44)
             ForEach(NatureCatalog.elements) { plant in
                 VStack(alignment: .leading, spacing: 6) {
                     Text(plant.dutchName).font(FieldGuideTheme.sans(17, relativeTo: .headline))

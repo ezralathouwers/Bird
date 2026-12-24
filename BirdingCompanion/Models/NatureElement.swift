@@ -32,6 +32,12 @@ struct NatureRelation: Codable, Equatable, Sendable, Identifiable {
     var id: String { speciesID + ":" + kind }
 }
 
+struct NatureArtworkRegions: Codable, Equatable, Sendable {
+    let leaf: HabitatArtworkRegion
+    let dynamic: HabitatArtworkRegion
+    let study: HabitatArtworkRegion
+}
+
 struct NatureElement: Codable, Equatable, Sendable, Identifiable {
     let id: String
     let dutchName: String
@@ -41,6 +47,7 @@ struct NatureElement: Codable, Equatable, Sendable, Identifiable {
     let category: String
     let summary: String
     let distributionSummary: String?
+    let artworkRegions: NatureArtworkRegions?
     let recognition: [String]
     let confusion: String
     let seasons: [NatureSeason]
@@ -78,5 +85,51 @@ enum NatureCatalog {
 
     static func forBird(_ id: String) -> [NatureElement] {
         elements.filter { $0.relations.contains { $0.speciesID == id } }
+    }
+}
+
+
+enum NatureCategory: String, CaseIterable {
+    case plants, food, habitats
+    var label: String {
+        switch self {
+        case .plants: "Bomen en struiken"
+        case .food: "Voeding"
+        case .habitats: "Leefomgevingen"
+        }
+    }
+}
+
+struct NatureFood: Codable, Sendable, Identifiable {
+    let id: String
+    let name: String
+    let summary: String
+    let speciesIDs: [String]
+    let icon: String
+    let sources: [NatureSource]
+}
+
+enum NatureContextCatalog {
+    static let foods: [NatureFood] = {
+        guard let url = Bundle.main.url(forResource: "NatureFoods", withExtension: "json"),
+              let data = try? Data(contentsOf: url),
+              let foods = try? JSONDecoder().decode([NatureFood].self, from: data),
+              Set(foods.map(\.id)).count == foods.count,
+              foods.allSatisfy({ food in food.speciesIDs.allSatisfy { SpeciesGuideCatalog.species(id: $0) != nil } }) else { return [] }
+        return foods.sorted { $0.name.localizedStandardCompare($1.name) == .orderedAscending }
+    }()
+    static func foods(for speciesID: String) -> [NatureFood] {
+        foods.filter { $0.speciesIDs.contains(speciesID) }
+    }
+    static func habitats(for speciesID: String) -> [HabitatScene] {
+        guard let assignment = HabitatSceneCatalog.assignments.first(where: { $0.speciesID == speciesID }),
+              ["source-derived", "source-checked"].contains(assignment.reviewStatus) else { return [] }
+        return ([assignment.primarySceneID] + assignment.secondarySceneIDs).compactMap { id in
+            HabitatSceneCatalog.scenes.first { $0.id == id }
+        }
+    }
+    static func matches(_ query: String, values: [String]) -> Bool {
+        let needle = query.trimmingCharacters(in: .whitespacesAndNewlines)
+        return needle.isEmpty || values.contains { $0.range(of: needle, options: [.caseInsensitive, .diacriticInsensitive]) != nil }
     }
 }

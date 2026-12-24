@@ -408,5 +408,395 @@
       812,
       1486
     ]
+  },
+  {
+    "id": "nature:corylus-avellana",
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-corylus-avellana-atlas.imageset/illustration.png",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.29,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.29,
+        "y": 0,
+        "width": 0.39999999999999997,
+        "height": 1
+      },
+      "study": {
+        "x": 0.69,
+        "y": 0,
+        "width": 0.31000000000000005,
+        "height": 1
+      }
+    },
+    "sha256": "d8f5f131905469204a5c86bebdbdcb7b191f171c2a8c89d09b6ed5088f676df9",
+    "generatedWith": "ChatGPT image generator",
+    "independentBotanicalReview": false,
+    "alphaBounds": [
+      43,
+      117,
+      1505,
+      892
+    ]
+  },
+  {
+    "id": "nature:carpinus-betulus",
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-carpinus-betulus-atlas.imageset/illustration.png",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.24,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.24,
+        "y": 0,
+        "width": 0.44999999999999996,
+        "height": 1
+      },
+      "study": {
+        "x": 0.69,
+        "y": 0,
+        "width": 0.31000000000000005,
+        "height": 1
+      }
+    },
+    "sha256": "ef27625b0818974fc93793aa9227d8809a051f99b5b5e6ed8829fa44f3a33263",
+    "generatedWith": "ChatGPT image generator",
+    "independentBotanicalReview": false,
+    "alphaBounds": [
+      52,
+      89,
+      1490,
+      956
+    ]
+  },
+  {
+    "id": "nature:rubus-fruticosus",
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-rubus-fruticosus-atlas.imageset/illustration.png",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.245,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.245,
+        "y": 0,
+        "width": 0.49,
+        "height": 1
+      },
+      "study": {
+        "x": 0.735,
+        "y": 0,
+        "width": 0.265,
+        "height": 1
+      }
+    },
+    "sha256": "d5ec008bf463c9efc7ce8911973593773dfd429af5b1a09c48f0f63e8a38186a",
+    "generatedWith": "ChatGPT image generator",
+    "independentBotanicalReview": false,
+    "alphaBounds": [
+      10,
+      74,
+      1526,
+      961
+    ]
+  },
+  {
+    "id": "nature:acer-pseudoplatanus",
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-acer-pseudoplatanus-atlas.imageset/illustration.png",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.33,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.33,
+        "y": 0,
+        "width": 0.35000000000000003,
+        "height": 1
+      },
+      "study": {
+        "x": 0.68,
+        "y": 0,
+        "width": 0.31999999999999995,
+        "height": 1
+      }
+    },
+    "sha256": "c98089a5a3bbd73e389f1348b6d9ec95b52423afa71a7d888a8af7c4f12889a8",
+    "generatedWith": "ChatGPT image generator",
+    "independentBotanicalReview": false,
+    "alphaBounds": [
+      40,
+      118,
+      1512,
+      922
+    ]
+  },
+  {
+    "id": "nature:pinus-sylvestris",
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-pinus-sylvestris-atlas.imageset/illustration.png",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.29,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.29,
+        "y": 0,
+        "width": 0.39000000000000007,
+        "height": 1
+      },
+      "study": {
+        "x": 0.68,
+        "y": 0,
+        "width": 0.31999999999999995,
+        "height": 1
+      }
+    },
+    "sha256": "5974ae02575b47a6a934aeda55b482075613bbdf7f01d60298f93faac751ce2c",
+    "generatedWith": "ChatGPT image generator",
+    "independentBotanicalReview": false,
+    "alphaBounds": [
+      16,
+      12,
+      1470,
+      995
+    ]
+  },
+  {
+    "id": "nature:picea-abies",
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-picea-abies-atlas.imageset/illustration.png",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.29,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.29,
+        "y": 0,
+        "width": 0.42,
+        "height": 1
+      },
+      "study": {
+        "x": 0.71,
+        "y": 0,
+        "width": 0.29000000000000004,
+        "height": 1
+      }
+    },
+    "sha256": "5f35cc22f74846f6123c0aee4f65e9dfc8d27c9efb8d072d71282731e430e446",
+    "generatedWith": "ChatGPT image generator",
+    "independentBotanicalReview": false,
+    "alphaBounds": [
+      38,
+      14,
+      1511,
+      1005
+    ]
+  },
+  {
+    "id": "nature:ilex-aquifolium",
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-ilex-aquifolium-atlas.imageset/illustration.png",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.25,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.25,
+        "y": 0,
+        "width": 0.462890625,
+        "height": 1
+      },
+      "study": {
+        "x": 0.712890625,
+        "y": 0,
+        "width": 0.287109375,
+        "height": 1
+      }
+    },
+    "sha256": "68598e31f5c3983a2fcdd6e0547ee6f08b0d3e1c3c1d474ec53e75cf73857729",
+    "generatedWith": "ChatGPT image generator",
+    "independentBotanicalReview": false,
+    "alphaBounds": [
+      26,
+      34,
+      1524,
+      986
+    ]
+  },
+  {
+    "id": "nature:acer-campestre",
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-acer-campestre-atlas.imageset/illustration.png",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.27,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.27,
+        "y": 0,
+        "width": 0.42661458333333335,
+        "height": 1
+      },
+      "study": {
+        "x": 0.6966145833333334,
+        "y": 0,
+        "width": 0.30338541666666663,
+        "height": 1
+      }
+    },
+    "sha256": "0915da0071996f22f4b1fa6b82d7738f64ba57527046648ccc8f3492931978a6",
+    "generatedWith": "ChatGPT image generator",
+    "independentBotanicalReview": false,
+    "alphaBounds": [
+      27,
+      77,
+      1502,
+      956
+    ]
+  },
+  {
+    "id": "nature:rosa-canina",
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-rosa-canina-atlas.imageset/illustration.png",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.2526041666666667,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.2526041666666667,
+        "y": 0,
+        "width": 0.4573958333333333,
+        "height": 1
+      },
+      "study": {
+        "x": 0.71,
+        "y": 0,
+        "width": 0.29000000000000004,
+        "height": 1
+      }
+    },
+    "sha256": "e8e97406bfaf6ced6c9f98e1b65fd3fbb41a9fcdf3d31dd80719bda5b1326c60",
+    "generatedWith": "ChatGPT image generator",
+    "independentBotanicalReview": false,
+    "alphaBounds": [
+      12,
+      47,
+      1493,
+      960
+    ]
+  },
+  {
+    "id": "nature:fraxinus-excelsior",
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-fraxinus-excelsior-atlas.imageset/illustration.png",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.263671875,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.263671875,
+        "y": 0,
+        "width": 0.44632812499999996,
+        "height": 1
+      },
+      "study": {
+        "x": 0.71,
+        "y": 0,
+        "width": 0.29000000000000004,
+        "height": 1
+      }
+    },
+    "sha256": "fa64dd3cc6bf902c2e69d9048c6372551f4428cdd4ea9d4f3f755a0bc09159c4",
+    "generatedWith": "ChatGPT image generator",
+    "independentBotanicalReview": false,
+    "alphaBounds": [
+      10,
+      11,
+      1487,
+      1009
+    ]
   }
 ]

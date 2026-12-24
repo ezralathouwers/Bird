@@ -1,6 +1,6 @@
 import Foundation
 
-struct HabitatArtworkRegion: Codable, Sendable {
+struct HabitatArtworkRegion: Codable, Equatable, Sendable {
     let x: Double
     let y: Double
     let width: Double
