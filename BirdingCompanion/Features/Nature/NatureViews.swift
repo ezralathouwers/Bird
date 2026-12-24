@@ -1,4 +1,6 @@
 import SwiftUI
+import UIKit
+import CoreFoundation
 import SafariServices
 
 struct NatureGuideView: View {
