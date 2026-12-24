@@ -40,6 +40,7 @@ struct NatureElement: Codable, Equatable, Sendable, Identifiable {
     let aliases: [String]
     let category: String
     let summary: String
+    let distributionSummary: String?
     let recognition: [String]
     let confusion: String
     let seasons: [NatureSeason]

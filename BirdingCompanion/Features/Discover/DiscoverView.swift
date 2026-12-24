@@ -104,7 +104,7 @@ struct DiscoverView: View {
         .overlay(alignment: .topTrailing) {
             HStack(spacing: 8) {
                 NavigationLink { NatureGuideView() } label: {
-                    Image(systemName: "leaf").font(.system(size: 22, weight: .ultraLight))
+                    NatureAcornMark().stroke(style: FieldGuideTheme.navigationStroke).frame(width: 24, height: 24)
                         .frame(width: 44, height: 44)
                         .background(FieldGuideTheme.searchControlBackground, in: Circle())
                 }.buttonStyle(.plain).accessibilityLabel("Natuurverbanden")

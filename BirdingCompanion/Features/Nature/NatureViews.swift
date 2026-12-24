@@ -5,6 +5,8 @@ struct NatureGuideView: View {
     @EnvironmentObject private var store: ObservationStore
     @Environment(\.dismiss) private var dismiss
     @State private var query = ""
+    @State private var showSearch = false
+    @FocusState private var searchFocused: Bool
     private var results: [NatureElement] {
         NatureCatalog.results(query: query, filter: .all, seenIDs: store.seenNatureIDs)
     }
@@ -21,9 +23,12 @@ struct NatureGuideView: View {
                         Text("België en Nederland · Gezien-status niet beschikbaar")
                     }
                 }.font(FieldGuideTheme.sans(14))
-                BirdTextField("Zoek een boom of struik", text: $query)
-                    .modifier(RoundedSearchField()).autocorrectionDisabled()
-                    .accessibilityLabel("Zoek op Nederlandse, Engelse of wetenschappelijke naam")
+                if showSearch {
+                    BirdTextField("Zoek een boom of struik", text: $query)
+                        .modifier(RoundedSearchField()).autocorrectionDisabled()
+                        .focused($searchFocused)
+                        .accessibilityLabel("Zoek op Nederlandse, Engelse of wetenschappelijke naam")
+                }
             }.padding(20)
             CatalogResultsScroll(resetKey: query) {
                 LazyVStack(alignment: .leading, spacing: 0) {
@@ -40,6 +45,41 @@ struct NatureGuideView: View {
             }
         }.background(FieldGuideTheme.ivory).foregroundStyle(FieldGuideTheme.charcoal)
             .toolbar(.hidden, for: .navigationBar)
+            .overlay(alignment: .topTrailing) {
+                Button { showSearch.toggle() } label: {
+                    Group {
+                        if showSearch { Image(systemName: "xmark").font(.system(size: 22, weight: .ultraLight)) }
+                        else { FineSearchMark().stroke(style: FieldGuideTheme.navigationStroke).frame(width: 22, height: 22) }
+                    }.frame(width: 44, height: 44)
+                        .background(FieldGuideTheme.searchControlBackground, in: Circle())
+                }.buttonStyle(.plain).foregroundStyle(FieldGuideTheme.mutedIcon)
+                    .padding(.trailing, 20).padding(.top, 8)
+                    .accessibilityLabel(showSearch ? "Sluit plantenzoeker" : "Zoek een boom of struik")
+            }
+            .onChange(of: showSearch) { _, shown in
+                searchFocused = shown
+                if !shown { query = "" }
+            }
+    }
+}
+
+// One outline stroke keeps the cap, nut and stalk at the same line weight.
+struct NatureAcornMark: Shape {
+    func path(in rect: CGRect) -> Path {
+        var p = Path()
+        let sx = rect.width / 24, sy = rect.height / 24
+        func point(_ x: CGFloat, _ y: CGFloat) -> CGPoint {
+            CGPoint(x: rect.minX + x * sx, y: rect.minY + y * sy)
+        }
+        p.move(to: point(12, 6))
+        p.addQuadCurve(to: point(15, 2), control: point(11, 3))
+        p.move(to: point(4, 11))
+        p.addCurve(to: point(20, 11), control1: point(4, 4), control2: point(20, 4))
+        p.addLine(to: point(4, 11))
+        p.move(to: point(5, 11))
+        p.addCurve(to: point(12, 22), control1: point(5, 17), control2: point(8, 20))
+        p.addCurve(to: point(19, 11), control1: point(16, 20), control2: point(19, 17))
+        return p
     }
 }
 
@@ -49,15 +89,18 @@ private struct NatureElementRow: View {
     @EnvironmentObject private var store: ObservationStore
     var body: some View {
         HStack(spacing: 12) {
-            NatureArtwork(element: element, size: 70)
-            VStack(alignment: .leading, spacing: 4) {
-                Text(element.dutchName).font(FieldGuideTheme.sans(18))
-                Text(subtitle ?? element.scientificName).font(FieldGuideTheme.sans(13)).foregroundStyle(FieldGuideTheme.taupe)
-            }.frame(maxWidth: .infinity, alignment: .leading)
+            NatureArtwork(element: element, size: 64)
+            VStack(alignment: .leading, spacing: 6) {
+                SerifText(element.dutchName, size: 16, relativeTo: .body)
+                Text(subtitle ?? element.scientificName).font(FieldGuideTheme.sans(12, relativeTo: .caption))
+            }.fixedSize(horizontal: false, vertical: true)
+                .frame(maxWidth: .infinity, alignment: .leading)
             SpeciesLogBadge(status: store.loadError != nil ? .unavailable : store.seenNatureIDs.contains(element.id) ? .logged : .notLogged,
-                            speciesName: element.dutchName, diameter: 26)
+                            speciesName: element.dutchName, diameter: 22)
+                .frame(width: 44, height: 44)
                 .accessibilityLabel(store.loadError != nil ? "Status onbekend" : store.seenNatureIDs.contains(element.id) ? "Gezien" : "Nog niet gezien")
-        }.padding(.vertical, 12).frame(minHeight: 72).contentShape(Rectangle())
+        }.frame(maxWidth: .infinity, minHeight: 64, alignment: .leading)
+            .padding(.vertical, 6).contentShape(Rectangle())
     }
 }
 
@@ -69,6 +112,7 @@ struct NatureElementView: View {
     let element: NatureElement
     @EnvironmentObject private var store: ObservationStore
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @State private var tab: NatureTab = .overview
     @State private var artworkPage = 0
     @State private var showImages = false
@@ -82,10 +126,11 @@ struct NatureElementView: View {
     var body: some View {
         VStack(spacing: 0) {
             header.fixedSize(horizontal: false, vertical: true)
+                .anchorPreference(key: NatureHeaderBounds.self, value: .bounds) { $0 }
             Group {
                 switch tab {
                 case .overview:
-                    NatureArtworkPager(element: element, page: $artworkPage)
+                    Color.clear.allowsHitTesting(false)
                 case .information:
                     CatalogResultsScroll(resetKey: element.id + "-information") {
                         information.padding(20).padding(.bottom, 104)
@@ -96,7 +141,16 @@ struct NatureElementView: View {
                     }
                 }
             }.frame(maxWidth: .infinity, maxHeight: .infinity)
-        }.background(FieldGuideTheme.ivory).foregroundStyle(FieldGuideTheme.charcoal)
+        }
+        .backgroundPreferenceValue(NatureHeaderBounds.self) { bounds in
+            if tab == .overview {
+                GeometryReader { canvas in
+                    let headerHeight = bounds.map { canvas[$0].maxY } ?? 0
+                    NatureArtworkPager(element: element, page: $artworkPage, topOverlap: headerHeight)
+                }
+            }
+        }
+        .background(FieldGuideTheme.ivory).foregroundStyle(FieldGuideTheme.charcoal)
             .navigationTitle("").navigationBarBackButtonHidden(true)
             .toolbar(.hidden, for: .navigationBar)
             .sheet(isPresented: $showImages) {
@@ -135,62 +189,70 @@ struct NatureElementView: View {
             }
             NatureTabStrip(selection: $tab).padding(.top, 8)
         }.padding(.horizontal, 20).padding(.top, 4).padding(.bottom, 4)
-            .background(FieldGuideTheme.ivory)
+            .background(tab == .overview ? Color.clear : FieldGuideTheme.ivory)
     }
     private var information: some View {
         VStack(alignment: .leading, spacing: 24) {
-            Text(element.scientificName).italic()
-            Text("\(element.category) · België en Nederland").font(FieldGuideTheme.sans(13))
+            VStack(alignment: .leading, spacing: 6) {
+                Text(element.scientificName).font(FieldGuideTheme.sans(22, relativeTo: .title2)).italic()
+                Text(element.category).font(FieldGuideTheme.sans(13, relativeTo: .caption))
+            }
             Text(element.summary)
             if let first = store.natureSeen.first(where: { $0.id == element.id }) {
                 Text("Gemarkeerd op \(first.seenAt.formatted(date: .abbreviated, time: .omitted))")
                     .font(FieldGuideTheme.sans(13))
             }
             if let loadError = store.loadError { Text(loadError) }
-                    section("Herkennen") {
-                        ForEach(element.recognition, id: \.self) { Text("• " + $0) }
-                        Text(element.confusion).font(FieldGuideTheme.sans(14)).foregroundStyle(FieldGuideTheme.taupe)
-                    }
-                    section("Door het jaar") {
-                        ForEach(element.seasons, id: \.title) { season in
-                            VStack(alignment: .leading, spacing: 5) {
-                                Text(season.title).font(FieldGuideTheme.sans(17, relativeTo: .headline))
-                                Text(season.detail)
-                            }
-                        }
-                        Text("Periodes zijn indicatief voor België en Nederland en verschuiven met het weer.")
-                            .font(FieldGuideTheme.sans(13))
-                    }
+            VStack(alignment: .leading, spacing: 10) {
+                ForEach(Array((element.recognition + [element.confusion]).filter { !$0.isEmpty }.enumerated()), id: \.offset) { _, tip in
+                    Text(tip).frame(maxWidth: .infinity, alignment: .leading)
+                        .padding(14).background(FieldGuideTheme.beige, in: RoundedRectangle(cornerRadius: 12))
+                }
+            }
+            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), alignment: .topLeading),
+                                     count: dynamicTypeSize.isAccessibilitySize ? 1 : 2),
+                      alignment: .leading, spacing: 20) {
+                ForEach(element.seasons, id: \.title) { season in
+                    VStack(alignment: .leading, spacing: 8) {
+                        Text(season.title.uppercased()).font(FieldGuideTheme.sans(12, relativeTo: .caption))
+                            .tracking(1.1).accessibilityAddTraits(.isHeader)
+                        Text(season.detail)
+                    }.frame(maxWidth: .infinity, alignment: .topLeading)
+                }
+            }
+            if let distribution = element.distributionSummary {
+                Text(distribution).frame(maxWidth: .infinity, alignment: .leading)
+            }
         }.font(FieldGuideTheme.sans(16))
     }
     private var birds: some View {
-        VStack(alignment: .leading, spacing: 24) {
-                    section("Welke vogels vind je hierbij?") {
-                        Text("Deze verbanden helpen je gericht zoeken; ze voorspellen niet welke vogels er nu aanwezig zijn.")
-                            .font(FieldGuideTheme.sans(13))
-                        ForEach(element.relations) { relation in
-                            if let bird = SpeciesGuideCatalog.species.first(where: { $0.id == relation.speciesID }) {
-                                NavigationLink { SpeciesDetailView(species: bird) } label: {
-                                    HStack(alignment: .top, spacing: 12) {
-                                        PrimaryBirdArtwork(species: bird).frame(width: 56, height: 56)
-                                        VStack(alignment: .leading, spacing: 5) {
-                                            Text(bird.dutchName).font(FieldGuideTheme.sans(18))
-                                            Text(relation.kind.uppercased()).font(FieldGuideTheme.sans(11))
-                                            Text(relation.detail).font(FieldGuideTheme.sans(14))
-                                        }.frame(maxWidth: .infinity, alignment: .leading)
-                                        Image(systemName: "chevron.right").font(.system(size: 14, weight: .light))
-                                    }.padding(.vertical, 8).contentShape(Rectangle())
-                                }.buttonStyle(.plain)
-                            }
-                        }
-                    }
-        }.font(FieldGuideTheme.sans(16))
-    }
-    private func section<Content: View>(_ title: String, @ViewBuilder content: () -> Content) -> some View {
-        VStack(alignment: .leading, spacing: 12) {
-            Text(title).font(FieldGuideTheme.sans(22, relativeTo: .title2)).accessibilityAddTraits(.isHeader)
-            content()
-        }.frame(maxWidth: .infinity, alignment: .leading)
+        let relations = element.relations.filter { relation in
+            SpeciesGuideCatalog.species.contains { $0.id == relation.speciesID }
+        }
+        return VStack(alignment: .leading, spacing: 0) {
+            ForEach(Array(relations.enumerated()), id: \.element.id) { index, relation in
+                if let bird = SpeciesGuideCatalog.species.first(where: { $0.id == relation.speciesID }) {
+                    NavigationLink { SpeciesDetailView(species: bird) } label: {
+                        HStack(alignment: .top, spacing: 12) {
+                            PrimaryBirdArtwork(species: bird).frame(width: 64, height: 64)
+                            VStack(alignment: .leading, spacing: 6) {
+                                HStack(alignment: .firstTextBaseline, spacing: 12) {
+                                    SerifText(bird.dutchName, size: 16, relativeTo: .body)
+                                        .frame(maxWidth: .infinity, alignment: .leading)
+                                    Image(systemName: "chevron.right").font(.system(size: 14, weight: .light))
+                                        .accessibilityHidden(true)
+                                }
+                                Text(relation.kind.uppercased()).font(FieldGuideTheme.sans(12, relativeTo: .caption))
+                                    .tracking(1.1)
+                                Text(relation.detail).font(FieldGuideTheme.sans(14))
+                            }.fixedSize(horizontal: false, vertical: true)
+                                .frame(maxWidth: .infinity, alignment: .leading)
+                        }.padding(.vertical, 12).contentShape(Rectangle())
+                    }.buttonStyle(.plain)
+                    if index < relations.count - 1 { Divider() }
+                }
+            }
+        }
     }
 }
 
@@ -242,20 +304,28 @@ struct BirdNatureRelations: View {
         if !plants.isEmpty {
             VStack(alignment: .leading, spacing: 0) {
                 ForEach(plants) { plant in
+                    Divider()
                     NavigationLink { NatureElementView(element: plant) } label: {
                         NatureElementRow(element: plant, subtitle: plant.relations
                             .filter { $0.speciesID == species.id }.map(\.kind).joined(separator: " · "))
                     }.buttonStyle(.plain)
-                    Divider()
                 }
             }
         }
     }
 }
 
+private struct NatureHeaderBounds: PreferenceKey {
+    static var defaultValue: Anchor<CGRect>? { nil }
+    static func reduce(value: inout Anchor<CGRect>?, nextValue: () -> Anchor<CGRect>?) {
+        value = nextValue() ?? value
+    }
+}
+
 private struct NatureArtworkPager: View {
     let element: NatureElement
     @Binding var page: Int
+    let topOverlap: CGFloat
     private var slides: [String] {
         element.overviewArtworkNames.filter { UIImage(named: $0) != nil }
     }
@@ -266,9 +336,17 @@ private struct NatureArtworkPager: View {
             } else {
                 TabView(selection: $page) {
                     ForEach(Array(slides.enumerated()), id: \.element) { index, name in
+                        let viewport = CGSize(width: geometry.size.width, height: max(0, geometry.size.height - topOverlap))
+                        let fitted = SpeciesArtworkLayout.size(image: UIImage(named: name)?.size ?? .zero,
+                                                              viewport: viewport, horizontalBleed: false)
+                        let requestedRise: CGFloat = name.hasSuffix("-dynamic") ? 50 : 200
+                        // The canvas extends behind the header, as on bird pages.
+                        // Clamp only at the page top so short screens cannot crop the crown.
+                        let rise = min(requestedRise, max(0, geometry.size.height - 32 - fitted.height))
                         Image(name).resizable().scaledToFit()
-                            .frame(width: geometry.size.width, height: max(0, geometry.size.height - 32), alignment: .bottom)
-                            .frame(width: geometry.size.width, height: geometry.size.height, alignment: .top)
+                            .frame(width: fitted.width, height: fitted.height)
+                            .frame(width: geometry.size.width, height: geometry.size.height, alignment: .bottom)
+                            .offset(y: -32 - rise)
                             .tag(index)
                             .accessibilityLabel("\(name.hasSuffix("-dynamic") ? "Volledige plant" : "Tak met bladeren en vruchten of bloesem") van \(element.dutchName), afbeelding \(index + 1) van \(slides.count)")
                     }

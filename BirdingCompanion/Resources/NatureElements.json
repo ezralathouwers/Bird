@@ -76,7 +76,8 @@
         "title": "Woodland Trust · English oak",
         "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/english-oak/"
       }
-    ]
+    ],
+    "distributionSummary": "Van nature in een groot deel van Europa, met uitlopers tot West-Azië. In België en Nederland een inheemse boom van bossen en het open cultuurlandschap."
   },
   {
     "id": "nature:salix-caprea",
@@ -148,7 +149,8 @@
         "title": "Woodland Trust · Goat willow",
         "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/goat-willow/"
       }
-    ]
+    ],
+    "distributionSummary": "Van nature verspreid over Europa en grote delen van gematigd Azië. In België en Nederland inheems, vaak op bosranden, open plekken en verstoorde grond."
   },
   {
     "id": "nature:betula-pendula",
@@ -236,7 +238,8 @@
         "title": "Woodland Trust · Silver birch",
         "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/silver-birch/"
       }
-    ]
+    ],
+    "distributionSummary": "Van nature in Europa en delen van gematigd Azië. In België en Nederland inheems, vooral op lichte, vaak vrij voedselarme bodems."
   },
   {
     "id": "nature:alnus-glutinosa",
@@ -312,7 +315,8 @@
         "title": "Woodland Trust · Black alder",
         "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/alder/"
       }
-    ]
+    ],
+    "distributionSummary": "Van nature in Europa, delen van West-Azië en Noord-Afrika. In België en Nederland inheems langs waterlopen, in broekbossen en op andere natte plekken."
   },
   {
     "id": "nature:fagus-sylvatica",
@@ -397,7 +401,8 @@
         "title": "Wikipedia · Fagus sylvatica",
         "url": "https://en.wikipedia.org/wiki/Fagus_sylvatica"
       }
-    ]
+    ],
+    "distributionSummary": "Van nature vooral in Europa. In België en Nederland een inheemse bosboom, die ook veel wordt aangeplant in lanen, parken en hagen."
   },
   {
     "id": "nature:crataegus-monogyna",
@@ -480,7 +485,8 @@
         "title": "Woodland Trust · Common hawthorn",
         "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/hawthorn/"
       }
-    ]
+    ],
+    "distributionSummary": "Van nature in Europa, Noord-Afrika en delen van West-Azië. In België en Nederland inheems in hagen, struwelen en bosranden."
   },
   {
     "id": "nature:prunus-spinosa",
@@ -555,7 +561,8 @@
         "title": "Woodland Trust · Blackthorn",
         "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/blackthorn/"
       }
-    ]
+    ],
+    "distributionSummary": "Van nature in Europa en aangrenzende delen van West-Azië en Noord-Afrika. In België en Nederland inheems, vooral in zonnige struwelen, hagen en bosranden."
   },
   {
     "id": "nature:sambucus-nigra",
@@ -619,7 +626,8 @@
         "title": "Woodland Trust · Black elder",
         "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/elder/"
       }
-    ]
+    ],
+    "distributionSummary": "Van nature in Europa en aangrenzende delen van West-Azië en Noord-Afrika. In België en Nederland inheems en algemeen op voedselrijke plekken, van bosranden tot tuinen."
   },
   {
     "id": "nature:sorbus-aucuparia",
@@ -701,7 +709,8 @@
         "title": "Woodland Trust · Rowan",
         "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/rowan/"
       }
-    ]
+    ],
+    "distributionSummary": "Van nature in Europa en delen van Azië. In België en Nederland inheems, onder meer in lichte bossen en bosranden; ook veel aangeplant in tuinen en straten."
   },
   {
     "id": "nature:hedera-helix",
@@ -788,6 +797,7 @@
         "title": "Wikipedia · Hedera helix",
         "url": "https://en.wikipedia.org/wiki/Hedera_helix"
       }
-    ]
+    ],
+    "distributionSummary": "Van nature in Europa en aangrenzende delen van West-Azië en Noord-Afrika. In België en Nederland inheems, in bossen, hagen en op beschaduwde muren en bomen."
   }
 ]

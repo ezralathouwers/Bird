@@ -52,13 +52,20 @@ struct SpeciesDetailView: View {
                             // same layout pass, without asynchronous offset state.
                             let contentTop = bounds.map { visibleArea[$0].minY } ?? 0
                             let fadeOpacity = min(1, max(0, -contentTop / 12))
-                            LinearGradient(stops: [
-                                .init(color: FieldGuideTheme.ivory, location: 0),
-                                .init(color: FieldGuideTheme.ivory.opacity(0.7), location: 0.3),
-                                .init(color: FieldGuideTheme.ivory.opacity(0), location: 1)
-                            ], startPoint: .top, endPoint: .bottom)
-                                .frame(width: visibleArea.size.width, height: 28)
-                                .opacity(fadeOpacity)
+                            let contentBottom = bounds.map { visibleArea[$0].maxY } ?? visibleArea.size.height
+                            let bottomOpacity = min(1, max(0, (contentBottom - visibleArea.size.height) / 16))
+                            ZStack(alignment: .top) {
+                                LinearGradient(stops: [
+                                    .init(color: FieldGuideTheme.ivory, location: 0),
+                                    .init(color: FieldGuideTheme.ivory.opacity(0.7), location: 0.3),
+                                    .init(color: FieldGuideTheme.ivory.opacity(0), location: 1)
+                                ], startPoint: .top, endPoint: .bottom)
+                                    .frame(width: visibleArea.size.width, height: 28)
+                                    .opacity(fadeOpacity)
+                                LinearGradient(colors: [.clear, FieldGuideTheme.ivory], startPoint: .top, endPoint: .bottom)
+                                    .frame(height: 52).opacity(bottomOpacity)
+                                    .frame(maxHeight: .infinity, alignment: .bottom)
+                            }.frame(width: visibleArea.size.width, height: visibleArea.size.height)
                         }.allowsHitTesting(false).accessibilityHidden(true)
                     }
                 }
