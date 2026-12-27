@@ -40,10 +40,17 @@ def recover(project):
         actual=sha(target.read_bytes()) if target.is_file() else None
         if actual not in (row['oldSHA256'],row['newSHA256']):raise ValueError('Bestand is nadien gewijzigd: '+str(rel))
         if row['oldSHA256'] is not None and sha((backup/rel).read_bytes())!=row['oldSHA256']:raise ValueError('Herstelkopie wijkt af: '+str(rel))
+    directories=data.get('createdDirectories',[])
+    for value in directories:
+        rel=Path(value)
+        if rel.is_absolute() or '..' in rel.parts or not (project/rel).resolve().is_relative_to(project):raise ValueError('Onveilige herstelmap.')
     for row in reversed(data['entries']):
         target=project/row['path']
         if row['oldSHA256'] is None:target.unlink(missing_ok=True)
         else:atomic(target,(backup/row['path']).read_bytes())
+    for value in sorted(directories,key=lambda item:len(Path(item).parts),reverse=True):
+        try:(project/value).rmdir()
+        except OSError:pass
     journal.unlink()
 
 
@@ -85,12 +92,17 @@ def _apply(project, after_write=None):
     if updated!=original:changes[project_rel]=(original,updated)
     if not changes:return 0
     backup=project/'.artwork-api/feedback-v5-update-backups'/uuid.uuid4().hex;backup.mkdir(parents=True)
+    created_directories=set()
+    for rel in changes:
+        parent=(project/rel).parent
+        while parent!=project and not parent.exists():
+            created_directories.add(str(parent.relative_to(project)));parent=parent.parent
     entries=[]
     for rel,(old,new) in changes.items():
         if old is not None:
             target=backup/rel;target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(old)
         entries.append(dict(path=rel,oldSHA256=sha(old) if old is not None else None,newSHA256=sha(new)))
-    atomic(journal,json.dumps(dict(backup=str(backup),entries=entries),indent=2).encode())
+    atomic(journal,json.dumps(dict(backup=str(backup),entries=entries,createdDirectories=sorted(created_directories)),indent=2).encode())
     try:
         for rel,(_,new) in changes.items():
             atomic(project/rel,new)
