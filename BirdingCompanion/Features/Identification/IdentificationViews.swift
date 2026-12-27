@@ -109,7 +109,7 @@ struct SoundIdentificationView: View {
                 if sessionLogger.isLogging { ProgressView("Waarneming toevoegen…") }
                 if let message = sessionLogger.message { Text(message).font(FieldGuideTheme.sans(13, relativeTo: .footnote)) }
                 TimelineView(.periodic(from: .now, by: 0.5)) { context in
-                    SoundIdentificationResults(candidates: model.candidates, pins: pins, rangeStatus: model.rangeStatus,
+                    SoundIdentificationResults(candidates: model.candidates, pins: pins, rangeStatus: model.rangeStatus, lastHeard: model.activity.lastHeard,
                         activeIDs: model.activity.activeIDs(at: context.date, recording: model.isRecording),
                         addedIDs: loggedInSession, hasLiveSession: store.activeSession != nil, isLogging: sessionLogger.isLogging || store.loadError != nil,
                         add: { bird in
@@ -300,6 +300,14 @@ private struct SoundIdentificationResults: View {
     let candidates: [IdentificationCandidate]
     @ObservedObject var pins: SoundResultPins
     var rangeStatus: [String: FieldRangeLikelihood] = [:]
+    var lastHeard: [String: Date] = [:]
+    @MainActor private static let heardTime: DateFormatter = {
+        let formatter = DateFormatter()
+        formatter.locale = Locale(identifier: "en_US_POSIX")
+        formatter.timeZone = .autoupdatingCurrent
+        formatter.dateFormat = "HH:mm"
+        return formatter
+    }()
     var activeIDs: Set<String> = []
     var addedIDs: Set<String> = []
     var hasLiveSession = false
@@ -324,6 +332,11 @@ private struct SoundIdentificationResults: View {
                                 if row.isPinned { Image(systemName: "star.fill").font(.system(size: 12)).foregroundStyle(FieldGuideTheme.khaki) }
                             }
                             Text(row.species.englishDisplayName).font(FieldGuideTheme.sans(12, relativeTo: .caption))
+                            if let heard = lastHeard[row.id] {
+                                Text(Self.heardTime.string(from: heard)).monospacedDigit()
+                                    .font(FieldGuideTheme.sans(11, relativeTo: .caption))
+                                    .foregroundStyle(FieldGuideTheme.taupe).accessibilityHidden(true)
+                            }
                         }.frame(maxWidth: .infinity, alignment: .leading)
                     }.frame(maxWidth: .infinity, alignment: .leading).contentShape(Rectangle())
                         .gesture(TapGesture(count: 2).exclusively(before: TapGesture(count: 1)).onEnded { action in
@@ -331,7 +344,7 @@ private struct SoundIdentificationResults: View {
                         })
                         .onLongPressGesture(minimumDuration: 0.5) { pins.toggle(row.species) }
                         .accessibilityElement(children: .ignore)
-                        .accessibilityLabel("\(row.species.dutchName), \(row.species.englishDisplayName)\(row.isPinned ? ", vastgezet" : "")")
+                        .accessibilityLabel("\(row.species.dutchName), \(row.species.englishDisplayName)\(row.isPinned ? ", vastgezet" : "")\(lastHeard[row.id].map { ", laatst gehoord om " + Self.heardTime.string(from: $0) } ?? "")")
                         .accessibilityAddTraits(.isButton)
                         .accessibilityAction { open(row.species) }
                         .accessibilityAction(named: Text(row.isPinned ? "Losmaken" : "Vastzetten")) { pins.toggle(row.species) }

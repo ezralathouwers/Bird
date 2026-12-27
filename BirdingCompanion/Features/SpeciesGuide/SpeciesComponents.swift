@@ -363,6 +363,7 @@ enum SpeciesArtworkLayout {
         }
     }
     static func dynamicOffsetX(speciesID: String) -> CGFloat {
+        if speciesID == "birdnet-v3:BN07822" { return -10 } // Previous -50pt + requested 40pt shift.
         if ["birdnet-v3:BN01170", "birdnet-v3:BN02171", "birdnet-v3:BN02172"].contains(speciesID) {
             return 40 // Original -50pt placement + two requested 45pt shifts to the right.
         }
@@ -370,7 +371,7 @@ enum SpeciesArtworkLayout {
     }
     static func containsFullDynamic(speciesID: String) -> Bool {
         // These corrected/new masters must also fit completely on the phone.
-        ["birdnet-v3:BN04396", "birdnet-v3:BN07877", "birdnet-v3:BN01488",
+        ["birdnet-v3:BN02906", "birdnet-v3:BN04396", "birdnet-v3:BN07877", "birdnet-v3:BN01488",
          "birdnet-v3:BN05973", "birdnet-v3:BN07519", "birdnet-v3:BN05684",
          "birdnet-v3:BN04855", "birdnet-v3:BN10276", "birdnet-v3:BN03921",
          "birdnet-v3:BN01801", "birdnet-v3:BN00814", "birdnet-v3:BN09561",

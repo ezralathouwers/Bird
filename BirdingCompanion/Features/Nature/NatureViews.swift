@@ -135,7 +135,7 @@ private struct NatureCategoryMark: Shape {
             }
         case .habitats:
             p.move(to: q(2, 20)); p.addLine(to: q(9, 7)); p.addLine(to: q(15, 17)); p.addLine(to: q(18, 12)); p.addLine(to: q(23, 20))
-            line(2, 20, 23, 20); line(6, 12, 9, 14); line(9, 14, 11, 11)
+            line(6, 12, 9, 14); line(9, 14, 11, 11)
             p.addEllipse(in: CGRect(x: q(16, 3).x, y: q(16, 3).y, width: rect.width * 4 / 24, height: rect.height * 4 / 24))
         }
         return p
@@ -211,7 +211,7 @@ private struct NatureFoodRow: View {
     let food: NatureFood
     var body: some View {
         HStack(spacing: 12) {
-            NatureFoodMark(kind: food.icon)
+            NatureFoodArtwork(food: food)
             VStack(alignment: .leading, spacing: 6) {
                 SerifText(food.name, size: 16, relativeTo: .body)
                 Text(food.summary).font(FieldGuideTheme.sans(12, relativeTo: .caption))
@@ -222,14 +222,60 @@ private struct NatureFoodRow: View {
 
 private struct NatureHabitatRow: View {
     let scene: HabitatScene
+    @State private var illustration: UIImage?
     var body: some View {
-        HStack(spacing: 12) {
-            SessionHabitatArtwork(scene: scene, transparentPaper: true).frame(width: 64, height: 64)
+        NatureHabitatLayout {
+            Color.clear.overlay {
+                if let illustration { Image(uiImage: illustration).resizable().scaledToFill() }
+            }.clipped()
+                .mask {
+                    LinearGradient(stops: [.init(color: .white, location: 0),
+                                           .init(color: .white, location: 0.55),
+                                           .init(color: .clear, location: 1)],
+                                   startPoint: .leading, endPoint: .trailing)
+                }.accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 6) {
                 SerifText(scene.name, size: 16, relativeTo: .body)
                 Text(scene.group).font(FieldGuideTheme.sans(12, relativeTo: .caption))
-            }.fixedSize(horizontal: false, vertical: true).frame(maxWidth: .infinity, alignment: .leading)
-        }.frame(maxWidth: .infinity, minHeight: 64, alignment: .leading).padding(.vertical, 6)
+            }.fixedSize(horizontal: false, vertical: true)
+        }.accessibilityElement(children: .combine)
+            .task(id: scene.id) {
+                illustration = nil
+                let image = await HabitatArtworkCache.image(for: scene, transparentPaper: true)
+                guard !Task.isCancelled else { return }
+                illustration = image
+            }
+    }
+}
+
+// Half the 144pt session-row height; longer accessibility text grows the row.
+private struct NatureHabitatLayout: Layout {
+    func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
+        guard subviews.count == 2 else { return .zero }
+        let width = proposal.width ?? 320
+        let text = subviews[1].sizeThatFits(ProposedViewSize(width: max(0, width * 0.6 - 12), height: nil))
+        return CGSize(width: width, height: max(72, text.height + 16))
+    }
+    func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
+        guard subviews.count == 2 else { return }
+        subviews[0].place(at: bounds.origin, anchor: .topLeading,
+                         proposal: ProposedViewSize(width: bounds.width * 0.4, height: bounds.height))
+        subviews[1].place(at: CGPoint(x: bounds.minX + bounds.width * 0.4 + 12, y: bounds.minY + 8),
+                         anchor: .topLeading,
+                         proposal: ProposedViewSize(width: max(0, bounds.width * 0.6 - 12), height: bounds.height - 16))
+    }
+}
+
+private struct NatureFoodArtwork: View {
+    let food: NatureFood
+    var body: some View {
+        Group {
+            if let image = NatureArtworkCache.foodImage(for: food) {
+                Image(uiImage: image).resizable().scaledToFit().frame(width: 64, height: 64)
+            } else {
+                NatureFoodMark(kind: food.icon)
+            }
+        }.accessibilityHidden(true)
     }
 }
 
@@ -359,21 +405,26 @@ struct NatureElementView: View {
                         .padding(14).background(FieldGuideTheme.beige, in: RoundedRectangle(cornerRadius: 12))
                 }
             }
-            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), alignment: .topLeading),
+            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 5, alignment: .topLeading),
                                      count: dynamicTypeSize.isAccessibilitySize ? 1 : 2),
-                      alignment: .leading, spacing: 20) {
+                      alignment: .leading, spacing: 5) {
                 ForEach(element.seasons, id: \.title) { season in
                     VStack(alignment: .leading, spacing: 8) {
                         Text(season.title.uppercased()).font(FieldGuideTheme.sans(12, relativeTo: .caption))
                             .tracking(1.1).accessibilityAddTraits(.isHeader)
-                        Text(season.detail)
+                        Text(season.detail).font(FieldGuideTheme.sans(14))
                     }.frame(maxWidth: .infinity, alignment: .topLeading)
+                        .padding(12)
+                        .overlay {
+                            RoundedRectangle(cornerRadius: 12)
+                                .strokeBorder(FieldGuideTheme.taupe.opacity(0.55), lineWidth: 0.5)
+                        }
                 }
             }
             if let distribution = element.distributionSummary {
                 Text(distribution).frame(maxWidth: .infinity, alignment: .leading)
             }
-        }.font(FieldGuideTheme.sans(16))
+        }.font(FieldGuideTheme.sans(15))
     }
     private var birds: some View {
         let relations = element.relations.filter { relation in
@@ -451,9 +502,8 @@ struct BirdNatureRelations: View {
     let species: Species
     private var plants: [NatureElement] { NatureCatalog.forBird(species.id) }
     private var foods: [NatureFood] { NatureContextCatalog.foods(for: species.id) }
-    private var habitats: [HabitatScene] { NatureContextCatalog.habitats(for: species.id) }
     var body: some View {
-        if !plants.isEmpty || !foods.isEmpty || !habitats.isEmpty {
+        if !plants.isEmpty || !foods.isEmpty {
             VStack(alignment: .leading, spacing: 0) {
                 ForEach(plants) { plant in
                     Divider()
@@ -465,10 +515,6 @@ struct BirdNatureRelations: View {
                 ForEach(foods) { food in
                     Divider()
                     NatureFoodRow(food: food)
-                }
-                ForEach(habitats) { scene in
-                    Divider()
-                    NatureHabitatRow(scene: scene)
                 }
             }
         }
@@ -534,6 +580,25 @@ private enum NatureArtworkCache {
     // Atlas regions are a display operation only: the source PNG stays intact.
     // Remove empty panel space so a compound leaf has the same apparent size as
     // existing leaf masters. The positive padding keeps fine tips visible.
+    static func foodImage(for food: NatureFood) -> UIImage? {
+        let key = (food.id + ":illustration") as NSString
+        if let image = cache.object(forKey: key) { return image }
+        guard let source = UIImage(named: food.artworkName)?.cgImage else { return nil }
+        let region = food.artworkRegion ?? HabitatArtworkRegion(x: 0, y: 0, width: 1, height: 1)
+        guard region.isValid else { return nil }
+        let rect = CGRect(x: region.x * Double(source.width), y: region.y * Double(source.height),
+                          width: region.width * Double(source.width), height: region.height * Double(source.height)).integral
+        guard let crop = source.cropping(to: rect) else { return nil }
+        let format = UIGraphicsImageRendererFormat()
+        format.scale = 1; format.opaque = false; format.preferredRange = .standard
+        let raster = UIGraphicsImageRenderer(size: CGSize(width: crop.width, height: crop.height), format: format).image { _ in
+            UIImage(cgImage: crop).draw(at: .zero)
+        }
+        let image = UIImage(cgImage: trimmed(raster.cgImage ?? crop))
+        cache.setObject(image, forKey: key, cost: Int(image.size.width * image.size.height * 4))
+        return image
+    }
+
     private static func trimmed(_ source: CGImage) -> CGImage {
         let width = source.width, height = source.height
         guard source.bitsPerPixel == 32, source.bitsPerComponent == 8,
@@ -669,7 +734,7 @@ private struct NatureArtworkSlide: View {
                     .frame(width: fitted.width, height: fitted.height)
                     .frame(width: geometry.size.width, height: geometry.size.height, alignment: .bottom)
                     .offset(y: -32 - rise)
-                    .accessibilityLabel("\(role == .dynamic ? "Volledige plant" : "Tak met bladeren en vruchten of bloesem") van \(element.dutchName), afbeelding \(index + 1) van \(total)")
+                    .accessibilityLabel("\(role == .dynamic ? "Volledige plant" : "Detail van bladeren, bloemen of vruchten") van \(element.dutchName), afbeelding \(index + 1) van \(total)")
                     .accessibilityHint(total > 1 ? "Veeg naar links of rechts; de afbeeldingen lopen door" : "")
                     .accessibilityAdjustableAction { direction in
                         guard total > 1 else { return }

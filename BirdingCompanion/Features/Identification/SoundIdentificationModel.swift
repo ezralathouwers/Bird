@@ -212,7 +212,9 @@ final class SoundIdentificationModel: ObservableObject {
         preparationTask?.cancel(); preparationTask = nil
         liveTask?.cancel(); liveTask = nil
         if isRecording, let startedAt { duration = max(0, Date().timeIntervalSince(startedAt)) }
-        isRecording = false; isStarting = false; isIdentifying = false; activity = SoundActivity()
+        // Retain the last confirmed times for the stopped result list. activeIDs already
+        // returns an empty set while stopped; a genuinely new session resets activity.
+        isRecording = false; isStarting = false; isIdentifying = false
     }
 
     func handleInterruption(_ notification: Notification) {

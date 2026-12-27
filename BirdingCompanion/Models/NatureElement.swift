@@ -107,6 +107,9 @@ struct NatureFood: Codable, Sendable, Identifiable {
     let speciesIDs: [String]
     let icon: String
     let sources: [NatureSource]
+    let artworkAsset: String?
+    let artworkRegion: HabitatArtworkRegion?
+    var artworkName: String { artworkAsset ?? id.replacingOccurrences(of: ":", with: "-") }
 }
 
 enum NatureContextCatalog {
