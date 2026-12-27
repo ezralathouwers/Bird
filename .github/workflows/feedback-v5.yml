@@ -83,6 +83,10 @@ jobs:
       - run: python3 -m venv .feedback-test-venv
       - run: .feedback-test-venv/bin/python -m pip install Pillow==11.3.0
       - run: .feedback-test-venv/bin/python Scripts/build_feedback_v5_update_bundle.py
+      - name: Parse modified Swift sources
+        run: |
+          swiftc --version
+          swiftc -frontend -parse BirdingCompanion/Features/Nature/NatureViews.swift BirdingCompanion/Models/NatureElement.swift BirdingCompanion/Models/Species.swift BirdingCompanion/Features/SpeciesGuide/SpeciesComponents.swift BirdingCompanion/Features/Identification/SoundIdentificationModel.swift BirdingCompanion/Features/Identification/IdentificationViews.swift
       - run: .feedback-test-venv/bin/python Scripts/test_feedback_v5_update.py
       - uses: actions/upload-artifact@v4
         with:
