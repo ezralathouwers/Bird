@@ -69,6 +69,96 @@
           7
         ],
         "detail": "Bonte vliegenvangers kunnen bestaande holtes in oudere eiken gebruiken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN02475",
+        "kind": "Eikels",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Eet eikels, ook onder de boom."
+      },
+      {
+        "speciesID": "birdnet-v3:BN03124",
+        "kind": "Insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Zoekt ongewervelden in ruwe schors van oudere eiken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09339",
+        "kind": "Holtes",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Gebruikt geschikte holtes in oudere bomen."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09644",
+        "kind": "Holtes",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan een ruime holte in een oude eik gebruiken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN01798",
+        "kind": "Insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Zoekt kleine ongewervelden in schorsspleten."
       }
     ],
     "sources": [
@@ -142,6 +232,56 @@
           7
         ],
         "detail": "Koolmezen zoeken ongewervelden op het blad en de takken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN07656",
+        "kind": "Insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Foerageert tussen fijne twijgen en bladeren."
+      },
+      {
+        "speciesID": "birdnet-v3:BN00111",
+        "kind": "Insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Zoekt ongewervelden aan dunne takken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN07964",
+        "kind": "Nestplaats",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Kan in zacht, vermolmd hout een nestholte uithakken."
       }
     ],
     "sources": [
@@ -231,6 +371,52 @@
           6
         ],
         "detail": "Grote bonte spechten kunnen een nestholte uithakken in geschikt, verzwakt berkenhout."
+      },
+      {
+        "speciesID": "birdnet-v3:BN00008",
+        "kind": "Zaden",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "detail": "Peutert zaden uit de vruchtkatjes."
+      },
+      {
+        "speciesID": "birdnet-v3:BN03315",
+        "kind": "Insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Zoekt ongewervelden in dunne en dode takken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN07964",
+        "kind": "Nestplaats",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Kan een holte in zacht dood hout maken."
       }
     ],
     "sources": [
@@ -308,6 +494,55 @@
           3
         ],
         "detail": "Putters kunnen zaden uit de vruchtkatjes halen."
+      },
+      {
+        "speciesID": "birdnet-v3:BN00008",
+        "kind": "Zaden",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "detail": "Benut kleine zaden uit de vruchtstand."
+      },
+      {
+        "speciesID": "birdnet-v3:BN03948",
+        "kind": "Zaden",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "detail": "Zoekt onder meer gevallen zaden op de grond."
+      },
+      {
+        "speciesID": "sample-cyanistes-caeruleus",
+        "kind": "Insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Zoekt ongewervelden in blad en fijne twijgen."
       }
     ],
     "sources": [
@@ -394,6 +629,54 @@
           6
         ],
         "detail": "Zwarte spechten hakken hun nestholte vaak in een forse beuk met een vrije aanvliegroute."
+      },
+      {
+        "speciesID": "birdnet-v3:BN02475",
+        "kind": "Beukennoten",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Eet gevallen beukennoten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN02471",
+        "kind": "Holtes",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan een verlaten spechtenholte in een oudere boom benutten."
+      },
+      {
+        "speciesID": "sample-dendrocopos-major",
+        "kind": "Zaden",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "detail": "Eet onder meer beukennoten en zoekt insecten in de boom."
       }
     ],
     "sources": [
@@ -478,6 +761,51 @@
           7
         ],
         "detail": "Merels kunnen nestelen in een dichte meidoornhaag."
+      },
+      {
+        "speciesID": "birdnet-v3:BN10532",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Eet meidoornvruchten en kan een voedselboom verdedigen."
+      },
+      {
+        "speciesID": "birdnet-v3:BN02869",
+        "kind": "Nestplaats",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Gebruikt dichte doornige struiken als dekking en nestplek."
+      },
+      {
+        "speciesID": "birdnet-v3:BN03493",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Gebruikt hagen en struweelranden als dekking in het open landschap."
       }
     ],
     "sources": [
@@ -554,6 +882,67 @@
           12
         ],
         "detail": "Heggenmussen gebruiken dicht laag struweel als dekking en zoeken er kleine ongewervelden."
+      },
+      {
+        "speciesID": "birdnet-v3:BN08684",
+        "kind": "Knoppen",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan bloem- en bladknoppen eten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN02869",
+        "kind": "Nestplaats",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Vindt dekking en nestgelegenheid in dichte stekelige struiken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN05121",
+        "kind": "Jachtplek",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan prooien op de doornen vastprikken en gebruikt struweel als uitkijkplek."
+      },
+      {
+        "speciesID": "birdnet-v3:BN10504",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan rijpe sleedoornvruchten eten."
       }
     ],
     "sources": [
@@ -619,6 +1008,48 @@
           9
         ],
         "detail": "Tuinfluiters eten in de nazomer naast insecten ook bessen, waaronder vlierbessen."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09708",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Eet in de nazomer rijpe vlierbessen."
+      },
+      {
+        "speciesID": "birdnet-v3:BN10466",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan rijpe vruchten benutten tijdens de trek."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09676",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Eet rijpe vlierbessen."
       }
     ],
     "sources": [
@@ -702,6 +1133,48 @@
           2
         ],
         "detail": "Pestvogels kunnen tijdens onregelmatige winterinvasies op vruchtrijke lijsterbessen afkomen."
+      },
+      {
+        "speciesID": "birdnet-v3:BN10532",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Eet rijpe lijsterbessen."
+      },
+      {
+        "speciesID": "birdnet-v3:BN10466",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Zoekt in herfst en winter naar vruchten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09676",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan trossen rijpe vruchten bezoeken."
       }
     ],
     "sources": [
@@ -790,6 +1263,59 @@
           12
         ],
         "detail": "Roodborsten kunnen dichte klimop gebruiken als dekking en nestplek."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09708",
+        "kind": "Vruchten",
+        "months": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "detail": "Kan in late winter en voorjaar de rijpe vruchten eten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN10504",
+        "kind": "Vruchten",
+        "months": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "detail": "Benut rijpe klimopvruchten als ander fruit schaarser wordt."
+      },
+      {
+        "speciesID": "birdnet-v3:BN08222",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Zoekt dekking in dichte lage klimop."
+      },
+      {
+        "speciesID": "birdnet-v3:BN06452",
+        "kind": "Nestplaats",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Kan een nest verbergen in dichte begroeiing."
       }
     ],
     "sources": [
@@ -873,6 +1399,58 @@
           12
         ],
         "detail": "Kan noten vastzetten en met de snavel openwerken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN04086",
+        "kind": "Noten",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Verzamelt en eet hazelnoten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN08222",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Gebruikt dichte struikvoeten als dekking."
+      },
+      {
+        "speciesID": "birdnet-v3:BN06452",
+        "kind": "Insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Zoekt ongewervelden laag tussen takken en blad."
       }
     ],
     "sources": [
@@ -979,6 +1557,55 @@
           12
         ],
         "detail": "Zoekt zaden en knoppen aan bomen en struiken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN02367",
+        "kind": "Zaden",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "detail": "Kraakt de harde kleine nootjes."
+      },
+      {
+        "speciesID": "birdnet-v3:BN03948",
+        "kind": "Zaden",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "detail": "Zoekt gevallen boomzaden op de grond."
+      },
+      {
+        "speciesID": "birdnet-v3:BN08222",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Gebruikt dichte haagbeukhagen als dekking."
       }
     ],
     "sources": [
@@ -1084,6 +1711,48 @@
           12
         ],
         "detail": "Kan in de winter op vruchtdragende hulst afkomen."
+      },
+      {
+        "speciesID": "birdnet-v3:BN10532",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Eet de rode vruchten en kan een voedselstruik verdedigen."
+      },
+      {
+        "speciesID": "birdnet-v3:BN10466",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan in de winter vruchtdragende hulst bezoeken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN01180",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Eet in sommige winters de vruchten."
       }
     ],
     "sources": [
@@ -1188,6 +1857,52 @@
           12
         ],
         "detail": "Kan het vruchtvlees van rijpe bottels eten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN08684",
+        "kind": "Zaden",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "detail": "Kan zaden uit rozenbottels halen."
+      },
+      {
+        "speciesID": "birdnet-v3:BN08222",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Vindt dekking in de dichte stekelige takken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN02869",
+        "kind": "Nestplaats",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Gebruikt dichte lage struiken voor dekking en nesten."
       }
     ],
     "sources": [
@@ -1291,6 +2006,65 @@
           12
         ],
         "detail": "Zoekt voedsel en beschutting onder dicht struikgewas."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09708",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Eet rijpe bramen in de nazomer."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09710",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Benut rijpe bramen voor en tijdens de trek."
+      },
+      {
+        "speciesID": "sample-erithacus-rubecula",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Zoekt dekking en voedsel laag in het struweel."
+      },
+      {
+        "speciesID": "birdnet-v3:BN06452",
+        "kind": "Nestplaats",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Kan een nest in dicht braamstruweel verbergen."
       }
     ],
     "sources": [
@@ -1397,6 +2171,40 @@
           12
         ],
         "detail": "Zoekt ongewervelden tussen het blad en aan fijne twijgen."
+      },
+      {
+        "speciesID": "birdnet-v3:BN02367",
+        "kind": "Zaden",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "detail": "Kan zaden uit de gevleugelde essenvruchten halen."
+      },
+      {
+        "speciesID": "sample-parus-major",
+        "kind": "Insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Zoekt insecten en larven aan het blad."
       }
     ],
     "sources": [
@@ -1501,6 +2309,41 @@
           12
         ],
         "detail": "Gebruikt onder meer oudere bomen met geschikte holtes."
+      },
+      {
+        "speciesID": "sample-cyanistes-caeruleus",
+        "kind": "Insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Zoekt kleine ongewervelden tussen het blad."
+      },
+      {
+        "speciesID": "birdnet-v3:BN08684",
+        "kind": "Zaden en knoppen",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan esdoornzaden en knoppen eten."
       }
     ],
     "sources": [
@@ -1605,6 +2448,49 @@
           12
         ],
         "detail": "Gebruikt dichte hagen als dekking."
+      },
+      {
+        "speciesID": "birdnet-v3:BN02367",
+        "kind": "Zaden",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "detail": "Kan de zaden uit de gevleugelde vruchten eten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN08684",
+        "kind": "Knoppen",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Eet onder meer knoppen van bomen en struiken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09708",
+        "kind": "Nestplaats",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Gebruikt dichte struiken en hagen als nestplek."
       }
     ],
     "sources": [
@@ -1711,6 +2597,74 @@
           12
         ],
         "detail": "Foerageert vaak in naaldbomen en gebruikt er ook zaden."
+      },
+      {
+        "speciesID": "birdnet-v3:BN05505",
+        "kind": "Zaden",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "detail": "Haalt met de gekruiste snavel zaden uit kegels."
+      },
+      {
+        "speciesID": "birdnet-v3:BN05508",
+        "kind": "Zaden",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "detail": "Is sterk aangepast aan het openen van stevige dennenkegels."
+      },
+      {
+        "speciesID": "birdnet-v3:BN07294",
+        "kind": "Zaden en insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Foerageert tussen naalden en benut ook zaden."
+      },
+      {
+        "speciesID": "birdnet-v3:BN01798",
+        "kind": "Insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Zoekt ongewervelden in ruwe schors."
       }
     ],
     "sources": [
@@ -1817,6 +2771,74 @@
           12
         ],
         "detail": "Eet kleine zaden en ongewervelden in naaldbomen."
+      },
+      {
+        "speciesID": "birdnet-v3:BN05505",
+        "kind": "Zaden",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "detail": "Haalt zaden uit sparrenkegels."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09448",
+        "kind": "Zaden",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "detail": "Kan de kleine zaden van naaldbomen eten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN08798",
+        "kind": "Insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Zoekt kleine ongewervelden aan naalden en twijgen."
+      },
+      {
+        "speciesID": "birdnet-v3:BN05437",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Gebruikt naaldbomen voor dekking en voedselzoeken."
       }
     ],
     "sources": [
@@ -1843,6 +2865,1173 @@
         "x": 0.71,
         "y": 0,
         "width": 0.29000000000000004,
+        "height": 1
+      }
+    }
+  },
+  {
+    "id": "nature:taxus-baccata",
+    "dutchName": "Taxus",
+    "englishName": "Yew",
+    "scientificName": "Taxus baccata",
+    "aliases": [
+      "Venijnboom"
+    ],
+    "category": "Boom of struik",
+    "summary": "De rode zaadmantels trekken vogels aan, terwijl het dichte wintergroene loof jaarrond dekking geeft.",
+    "recognition": [
+      "Platte, donkergroene naalden staan aan veel zijtakjes schijnbaar in twee rijen.",
+      "De schors is roodbruin en kan dun afschilferen.",
+      "Rode, vlezige zaadmantels zijn bovenaan open rond één donker zaad."
+    ],
+    "confusion": "Taxus draagt geen houtige dennenappels. Naalden en zaden zijn giftig voor mensen: dit is een vogelplant, geen eetbare plant.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Het dichte loof biedt dekking en kan als nestplek dienen."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Lijsters eten de rode zaadmantels; de boom blijft groen."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Eet de vlezige rode zaadmantels en kan de zaden verspreiden."
+      },
+      {
+        "speciesID": "birdnet-v3:BN10504",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Bezoekt vruchtdragende taxus."
+      },
+      {
+        "speciesID": "birdnet-v3:BN10505",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan in herfst en winter op rode zaadmantels afkomen."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland",
+        "url": "https://www.floravannederland.nl/"
+      }
+    ],
+    "distributionSummary": "Van nature in delen van Europa, West-Azië en Noord-Afrika. In België en Nederland plaatselijk inheems en veel aangeplant.",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.2786458333333333,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.2786458333333333,
+        "y": 0,
+        "width": 0.4296875,
+        "height": 1
+      },
+      "study": {
+        "x": 0.7083333333333334,
+        "y": 0,
+        "width": 0.29166666666666663,
+        "height": 1
+      }
+    }
+  },
+  {
+    "id": "nature:prunus-avium",
+    "dutchName": "Zoete kers",
+    "englishName": "Wild cherry",
+    "scientificName": "Prunus avium",
+    "aliases": [
+      "Wilde kers"
+    ],
+    "category": "Boom",
+    "summary": "Kersen leveren zomers voedsel voor vruchteneters. Appelvinken kunnen bovendien de harde pitten openbreken.",
+    "recognition": [
+      "Ovale tot langwerpige bladeren hebben een gezaagde rand en een spitse top.",
+      "Aan de bladsteel zitten vaak twee roodachtige kliertjes.",
+      "De roodbruine bast heeft horizontale strepen; kersen hangen aan lange dunne stelen."
+    ],
+    "confusion": "Verwilderde cultuurkersen en andere kersensoorten kunnen erop lijken; let ook op bloeiwijze, klieren en bast.",
+    "seasons": [
+      {
+        "title": "Lente",
+        "months": [
+          3,
+          4,
+          5
+        ],
+        "detail": "Bloesem trekt insecten aan; insecteneters zoeken tussen takken en blad."
+      },
+      {
+        "title": "Zomer",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "Rijpe kersen worden gegeten en pitten kunnen worden gekraakt."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN09676",
+        "kind": "Vruchten",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "Eet rijpe kersen."
+      },
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "Plukt of verzamelt rijpe kersen."
+      },
+      {
+        "speciesID": "birdnet-v3:BN02367",
+        "kind": "Pitten",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "Kan met de krachtige snavel de harde kersenpit openen."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland",
+        "url": "https://www.floravannederland.nl/"
+      }
+    ],
+    "distributionSummary": "Van nature in delen van Europa en West-Azië. In België en Nederland inheems en ook aangeplant.",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.2565104166666667,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.2565104166666667,
+        "y": 0,
+        "width": 0.4303385416666667,
+        "height": 1
+      },
+      "study": {
+        "x": 0.6868489583333334,
+        "y": 0,
+        "width": 0.31315104166666663,
+        "height": 1
+      }
+    }
+  },
+  {
+    "id": "nature:malus-sylvestris",
+    "dutchName": "Wilde appel",
+    "englishName": "Crab apple",
+    "scientificName": "Malus sylvestris",
+    "aliases": [],
+    "category": "Boom",
+    "summary": "De kleine appels kunnen tot laat in het jaar beschikbaar blijven. Ze zijn vooral interessant voor vogels als het vruchtvlees zachter wordt.",
+    "recognition": [
+      "Kleine, ronde appels zijn meestal groen tot geel, soms met een roodbruine blos.",
+      "Eenvoudige ovale bladeren hebben een gezaagde rand; jonge bladeren kunnen wat behaard zijn.",
+      "De kroon is vaak onregelmatig; korte takken kunnen stekelig zijn."
+    ],
+    "confusion": "Wilde appel kruist met cultuurappels. Een kleine appel alleen bewijst niet dat een boom een zuivere wilde appel is.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Bloesem en blad herbergen insecten; de vruchten groeien."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Zachte appels en gevallen vruchten trekken lijsters aan."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN10505",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Eet zacht geworden appels, ook op de grond."
+      },
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Pikt aan rijpe of zacht geworden vruchten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN10466",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan in herfst en winter zachte kleine appels benutten."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland",
+        "url": "https://www.floravannederland.nl/"
+      }
+    ],
+    "distributionSummary": "Van nature in delen van Europa. In België en Nederland zeldzaam in het wild; cultuurappels en kruisingen zijn veel algemener.",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.22786458333333334,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.22786458333333334,
+        "y": 0,
+        "width": 0.4108072916666667,
+        "height": 1
+      },
+      "study": {
+        "x": 0.638671875,
+        "y": 0,
+        "width": 0.361328125,
+        "height": 1
+      }
+    }
+  },
+  {
+    "id": "nature:tilia-cordata",
+    "dutchName": "Winterlinde",
+    "englishName": "Small-leaved lime",
+    "scientificName": "Tilia cordata",
+    "aliases": [
+      "Kleinbladige linde"
+    ],
+    "category": "Boom",
+    "summary": "Het blad van linden biedt insecten en spinnen. De kroon vormt dekking en oudere bomen kunnen geschikte holtes hebben.",
+    "recognition": [
+      "Kleine hartvormige bladeren hebben een spitse top en een fijn gezaagde rand.",
+      "Aan de bladonderzijde zitten vaak bruinachtige haarplukjes in de nerfoksels.",
+      "Bloemen en later kleine nootjes hangen aan een lang, bleek schutblad."
+    ],
+    "confusion": "Zomerlinde heeft meestal grotere bladeren en andere beharing; aangeplante lindekruisingen zijn algemeen.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Mezen zoeken ongewervelden in het blad; de bloei trekt insecten."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Oudere stammen en takken blijven schuilplekken bieden."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-cyanistes-caeruleus",
+        "kind": "Insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Zoekt kleine ongewervelden tussen het blad."
+      },
+      {
+        "speciesID": "sample-parus-major",
+        "kind": "Insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Foerageert in de kroon."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09339",
+        "kind": "Holtes",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan geschikte holtes in oudere bomen gebruiken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland",
+        "url": "https://www.floravannederland.nl/"
+      }
+    ],
+    "distributionSummary": "Van nature in Europa en aangrenzend West-Azië. In België en Nederland inheems, maar ook veel aangeplant.",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.21940104166666666,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.21940104166666666,
+        "y": 0,
+        "width": 0.4759114583333333,
+        "height": 1
+      },
+      "study": {
+        "x": 0.6953125,
+        "y": 0,
+        "width": 0.3046875,
+        "height": 1
+      }
+    }
+  },
+  {
+    "id": "nature:ulmus-minor",
+    "dutchName": "Gladde iep",
+    "englishName": "Field elm",
+    "scientificName": "Ulmus minor",
+    "aliases": [
+      "Veldiep"
+    ],
+    "category": "Boom",
+    "summary": "Iepen leveren in het voorjaar gevleugelde zaden. Het blad draagt ongewervelden en oudere bomen bieden dekking.",
+    "recognition": [
+      "Het blad heeft een duidelijk ongelijke bladvoet en een dubbel gezaagde rand.",
+      "Kleine platte vruchten zijn omgeven door een papierachtige vleugel.",
+      "Bij gladde iep ligt het zaad doorgaans dichter bij de inkeping bovenaan de vrucht."
+    ],
+    "confusion": "Iepen en iepenhybriden zijn lastig uit elkaar te houden. Bladgrootte alleen is geen zekere determinatie.",
+    "seasons": [
+      {
+        "title": "Voorjaar",
+        "months": [
+          3,
+          4,
+          5
+        ],
+        "detail": "De gevleugelde zaden verschijnen vroeg en worden door zaadeters benut."
+      },
+      {
+        "title": "Zomer",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "Insecteneters zoeken in de kroon."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN01973",
+        "kind": "Zaden",
+        "months": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "detail": "Kan de kleine zaden uit de gevleugelde vruchten eten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN02367",
+        "kind": "Zaden",
+        "months": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "detail": "Eet onder meer iepenzaden."
+      },
+      {
+        "speciesID": "sample-parus-major",
+        "kind": "Insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Zoekt ongewervelden tussen blad en twijgen."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland",
+        "url": "https://www.floravannederland.nl/"
+      }
+    ],
+    "distributionSummary": "Van nature in delen van Europa en aangrenzende streken. In België en Nederland inheems; aangeplante soorten en hybriden maken herkenning ingewikkelder.",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.28515625,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.28515625,
+        "y": 0,
+        "width": 0.3639322916666667,
+        "height": 1
+      },
+      "study": {
+        "x": 0.6490885416666666,
+        "y": 0,
+        "width": 0.35091145833333337,
+        "height": 1
+      }
+    }
+  },
+  {
+    "id": "nature:urtica-dioica",
+    "dutchName": "Grote brandnetel",
+    "englishName": "Common nettle",
+    "scientificName": "Urtica dioica",
+    "aliases": [],
+    "category": "Kruid",
+    "summary": "Brandnetels herbergen veel ongewervelden. Dichte ruigten vormen dekking en een voedselzoekplek voor kleine vogels.",
+    "recognition": [
+      "Spitse bladeren met een hartvormige voet staan tegenover elkaar.",
+      "Bladranden zijn grof gezaagd; stengels en bladeren hebben brandharen.",
+      "Groene bloem- en zaadpluimen hangen in vertakte strengen uit de bladoksels."
+    ],
+    "confusion": "Kleine brandnetel is doorgaans kleiner en bloeit anders. Vermijd aanraken met blote huid als je brandharen niet herkent.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Rupsen en andere ongewervelden vormen voedsel in de ruigte."
+      },
+      {
+        "title": "Nazomer en winter",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1
+        ],
+        "detail": "Uitgebloeide stengels en omringende ruigte blijven dekking bieden."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN02869",
+        "kind": "Insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Zoekt ongewervelden in kruidenrijke ruigte en struikranden."
+      },
+      {
+        "speciesID": "birdnet-v3:BN05522",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Gebruikt dichte lage begroeiing met ruigte als dekking."
+      },
+      {
+        "speciesID": "birdnet-v3:BN06452",
+        "kind": "Insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Zoekt kleine ongewervelden laag in de vegetatie."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland",
+        "url": "https://www.floravannederland.nl/"
+      }
+    ],
+    "distributionSummary": "Van nature in grote delen van Europa en Azië en in België en Nederland algemeen op voedselrijke grond.",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.2506510416666667,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.2506510416666667,
+        "y": 0,
+        "width": 0.3912760416666667,
+        "height": 1
+      },
+      "study": {
+        "x": 0.6419270833333334,
+        "y": 0,
+        "width": 0.35807291666666663,
+        "height": 1
+      }
+    }
+  },
+  {
+    "id": "nature:taraxacum-officinale",
+    "dutchName": "Paardenbloem",
+    "englishName": "Dandelion",
+    "scientificName": "Taraxacum officinale agg.",
+    "aliases": [
+      "Gewone paardenbloem"
+    ],
+    "category": "Kruid",
+    "summary": "De zaden van paardenbloemen zijn goed bereikbaar voor verschillende vinkachtigen. De naam omvat hier een groep sterk gelijkende soorten.",
+    "recognition": [
+      "Diep getande bladeren staan in een rozet; veel lobben wijzen terug naar de bladvoet.",
+      "Een geel bloemhoofdje staat op een holle, bladloze steel.",
+      "Rijpe zaden hebben een wit pluisparachuutje en vormen samen een ronde bol."
+    ],
+    "confusion": "Paardenbloemen vormen een complex van veel kleine soorten. Biggenkruid en leeuwentand hebben onder meer andere stengels en beharing.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Vinkachtigen kunnen de rijpende zaden uit de bloemhoofden halen."
+      },
+      {
+        "title": "Nazomer en herfst",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Nieuwe bloei en zaadzetting kunnen voedsel blijven leveren."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN01623",
+        "kind": "Zaden",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "detail": "Haalt zaden uit rijpende bloemhoofden."
+      },
+      {
+        "speciesID": "birdnet-v3:BN01973",
+        "kind": "Zaden",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "detail": "Eet onder meer paardenbloemzaden."
+      },
+      {
+        "speciesID": "birdnet-v3:BN05345",
+        "kind": "Zaden",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "detail": "Zoekt kleine zaden van kruiden op open plekken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland",
+        "url": "https://www.floravannederland.nl/"
+      }
+    ],
+    "distributionSummary": "Paardenbloemen uit deze groep zijn in Europa wijd verspreid en in België en Nederland algemeen in graslanden, bermen en tuinen.",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.21419270833333334,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.21419270833333334,
+        "y": 0,
+        "width": 0.435546875,
+        "height": 1
+      },
+      "study": {
+        "x": 0.6497395833333334,
+        "y": 0,
+        "width": 0.35026041666666663,
+        "height": 1
+      }
+    }
+  },
+  {
+    "id": "nature:dipsacus-fullonum",
+    "dutchName": "Grote kaardebol",
+    "englishName": "Wild teasel",
+    "scientificName": "Dipsacus fullonum",
+    "aliases": [],
+    "category": "Kruid",
+    "summary": "De stekelige zaadhoofden kunnen lang overeind blijven. Vooral putters halen er met hun spitse snavel kleine zaden uit.",
+    "recognition": [
+      "Stekelige stengels dragen tegenoverstaande bladeren waarvan de voet een kommetje kan vormen.",
+      "Ovale stekelige bloemhoofden hebben een band van kleine lila bloemen.",
+      "Lange puntige omwindselbladen buigen langs het bloemhoofd omhoog."
+    ],
+    "confusion": "Kaardebollen zijn geen distels; let op de tegenoverstaande stengelbladeren en het ovale hoofd met lange omwindselbladen.",
+    "seasons": [
+      {
+        "title": "Zomer",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "Bloeiende hoofden trekken insecten aan."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Putters bezoeken de blijvende droge zaadhoofden."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN01623",
+        "kind": "Zaden",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "detail": "Peutert zaden uit de stekelige hoofden."
+      },
+      {
+        "speciesID": "birdnet-v3:BN01973",
+        "kind": "Zaden",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "detail": "Kan de kleine zaden benutten."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland",
+        "url": "https://www.floravannederland.nl/"
+      }
+    ],
+    "distributionSummary": "Van nature in delen van Europa en aangrenzende streken. In België en Nederland op ruige, zonnige plekken en ook aangeplant in tuinen.",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.2688802083333333,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.2688802083333333,
+        "y": 0,
+        "width": 0.3860677083333333,
+        "height": 1
+      },
+      "study": {
+        "x": 0.6549479166666666,
+        "y": 0,
+        "width": 0.34505208333333337,
+        "height": 1
+      }
+    }
+  },
+  {
+    "id": "nature:phragmites-australis",
+    "dutchName": "Riet",
+    "englishName": "Common reed",
+    "scientificName": "Phragmites australis",
+    "aliases": [],
+    "category": "Gras",
+    "summary": "Rietvelden combineren neststeunen, dekking, insecten en zaden. Verschillende rietvogels zijn er sterk van afhankelijk.",
+    "recognition": [
+      "Hoge gelede stengels dragen lange vlakke bladeren met een bladschede.",
+      "De bloeiwijze is een grote, losse, vaak paarsbruine pluim.",
+      "Uitgestrekte bestanden ontstaan via ondergrondse wortelstokken."
+    ],
+    "confusion": "Lisdodde heeft dichte bruine sigaarvormige bloeiwijzen, geen losse rietpluim.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Karekieten bouwen nesten tussen de halmen en zoeken insecten."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Oud riet biedt dekking; zaden zijn onder meer voedsel voor baardmannen en rietgorzen."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN00077",
+        "kind": "Nestplaats",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Bevestigt het nest tussen verticale riethalmen."
+      },
+      {
+        "speciesID": "birdnet-v3:BN00050",
+        "kind": "Nestplaats",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Gebruikt stevige rietstengels als neststeun."
+      },
+      {
+        "speciesID": "birdnet-v3:BN07087",
+        "kind": "Voedsel",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Eet in de winter veel rietzaden en in de warmere tijd ongewervelden."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09096",
+        "kind": "Zaden",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "detail": "Eet kleine zaden en gebruikt rietranden als dekking."
+      },
+      {
+        "speciesID": "birdnet-v3:BN00525",
+        "kind": "Groene delen",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Kan jonge rietscheuten en andere groene oeverplanten eten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN01235",
+        "kind": "Groene delen",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Kan jonge rietscheuten en andere groene oeverplanten eten."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland",
+        "url": "https://www.floravannederland.nl/"
+      }
+    ],
+    "distributionSummary": "Een wereldwijd wijd verspreid gras van natte plekken. In België en Nederland algemeen langs water en in moerassen.",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.232421875,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.232421875,
+        "y": 0,
+        "width": 0.431640625,
+        "height": 1
+      },
+      "study": {
+        "x": 0.6640625,
+        "y": 0,
+        "width": 0.3359375,
+        "height": 1
+      }
+    }
+  },
+  {
+    "id": "nature:helianthus-annuus",
+    "dutchName": "Zonnebloem",
+    "englishName": "Sunflower",
+    "scientificName": "Helianthus annuus",
+    "aliases": [],
+    "category": "Kruid",
+    "summary": "Rijpe zonnebloemhoofden leveren grote, energierijke zaden. Verschillende mezen en zaadeters kunnen ze rechtstreeks uit de bloemhoofden halen.",
+    "recognition": [
+      "Grote ruwe bladeren zijn hartvormig tot eirond en hebben een gezaagde rand.",
+      "Grote bloemhoofden combineren gele lintbloemen met een centrale schijf.",
+      "Rijpe hoofden kunnen knikken en zijn gevuld met talrijke zaden."
+    ],
+    "confusion": "Tuinrassen verschillen sterk in hoogte, kleur en vertakking. Niet elk ras vormt evenveel bruikbare zaden.",
+    "seasons": [
+      {
+        "title": "Zomer",
+        "months": [
+          7,
+          8,
+          9
+        ],
+        "detail": "Bloemen trekken insecten aan en zaden ontwikkelen zich."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1
+        ],
+        "detail": "Laat rijpe hoofden staan als voedselbron voor vogels."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN01973",
+        "kind": "Zaden",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "detail": "Haalt rijpe zaden uit de bloemhoofden."
+      },
+      {
+        "speciesID": "sample-parus-major",
+        "kind": "Zaden",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "detail": "Opent zaden en eet de kern."
+      },
+      {
+        "speciesID": "sample-cyanistes-caeruleus",
+        "kind": "Zaden",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "detail": "Kan rijpe zonnebloemzaden of bereikbare kernen eten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09339",
+        "kind": "Zaden",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "detail": "Kan zaden meenemen en openwerken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland",
+        "url": "https://www.floravannederland.nl/"
+      }
+    ],
+    "distributionSummary": "Oorspronkelijk uit Noord-Amerika. In België en Nederland vooral een gekweekte tuin- en akkerplant, soms tijdelijk verwilderd.",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0,
+        "y": 0,
+        "width": 0.3118489583333333,
+        "height": 1
+      },
+      "dynamic": {
+        "x": 0.3118489583333333,
+        "y": 0,
+        "width": 0.3274739583333333,
+        "height": 1
+      },
+      "study": {
+        "x": 0.6393229166666666,
+        "y": 0,
+        "width": 0.36067708333333337,
         "height": 1
       }
     }
