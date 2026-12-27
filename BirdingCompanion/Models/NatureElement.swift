@@ -93,7 +93,7 @@ enum NatureCategory: String, CaseIterable {
     case plants, food, habitats
     var label: String {
         switch self {
-        case .plants: "Bomen en struiken"
+        case .plants: "Bomen en planten"
         case .food: "Voeding"
         case .habitats: "Leefomgevingen"
         }

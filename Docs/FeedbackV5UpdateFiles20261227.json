@@ -1,0 +1,234 @@
+{
+  "baseCommit": "51883779c9874d318c1ae5d8da0039072ec912b0",
+  "requires": "Natuurverbanden v4",
+  "files": {
+    "BirdingCompanion/Resources/Assets.xcassets/food-fruit.imageset/illustration.png": {
+      "sha256": "2c56b724ace564a344b64124d6cfb796cfcb0ee85454074103d6019b13cc8f3f",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/food-fruit.imageset/Contents.json": {
+      "sha256": "85923e87c9c1f8fa8f3898e31d64c9237e569dfcbd5597eff9748bbfc8709941",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/food-atlas-v5-1.imageset/illustration.png": {
+      "sha256": "baa1fbf510769fb663f01e9903a2a99aebd1283592fb1142804583aec8dfea35",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/food-atlas-v5-1.imageset/Contents.json": {
+      "sha256": "85923e87c9c1f8fa8f3898e31d64c9237e569dfcbd5597eff9748bbfc8709941",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/food-atlas-v5-2.imageset/illustration.png": {
+      "sha256": "eeb540028503e3f346d7ba328f5818dd2a09b81d51c6765f697fa826c7d399b0",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/food-atlas-v5-2.imageset/Contents.json": {
+      "sha256": "85923e87c9c1f8fa8f3898e31d64c9237e569dfcbd5597eff9748bbfc8709941",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/birdnet-v3-BN02906-dynamic-v5.imageset/illustration.png": {
+      "sha256": "afd82b8bb19d56ee0327350fda78787abd583515d8182734d551451af4f36ac6",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/birdnet-v3-BN02906-dynamic-v5.imageset/Contents.json": {
+      "sha256": "85923e87c9c1f8fa8f3898e31d64c9237e569dfcbd5597eff9748bbfc8709941",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/food-atlas-v5-3.imageset/illustration.png": {
+      "sha256": "bf4897532d501a31c24054ce83d0b4b9fe262616917e54f0da39c9c0c236b0c0",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/food-atlas-v5-3.imageset/Contents.json": {
+      "sha256": "85923e87c9c1f8fa8f3898e31d64c9237e569dfcbd5597eff9748bbfc8709941",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-taxus-baccata-atlas.imageset/illustration.png": {
+      "sha256": "1aac051f178f36e0799092da552d602a4cd1ca840f2ad9d6308fa5d1fdf84c6c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-taxus-baccata-atlas.imageset/Contents.json": {
+      "sha256": "85923e87c9c1f8fa8f3898e31d64c9237e569dfcbd5597eff9748bbfc8709941",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-prunus-avium-atlas.imageset/illustration.png": {
+      "sha256": "144b60dce5570b9f3def9d3631d5c88aa3887b107698d858aacf9516ff202cf2",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-prunus-avium-atlas.imageset/Contents.json": {
+      "sha256": "85923e87c9c1f8fa8f3898e31d64c9237e569dfcbd5597eff9748bbfc8709941",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Features/Identification/SoundIdentificationModel.swift": {
+      "sha256": "c24adc41ed3fffa799bb32f2f26b30a51cde470ffb9eccb8a5d42c846b944881",
+      "knownOld": [
+        "06ab322ce9ff649c872972e064286e124f4cd8649ed6ae2572cf3d606ba89eaa"
+      ],
+      "requiredExisting": true
+    },
+    "BirdingCompanion/Features/Identification/IdentificationViews.swift": {
+      "sha256": "b2fac2cba10eb1c5ff156e71f7d1b3afc399c75d945cd392dafb4bbfa4f5e4de",
+      "knownOld": [
+        "8b67c8aa514d858c0007f936aca1864c96fe3084fbbca85230ec98d364fe3408"
+      ],
+      "requiredExisting": true
+    },
+    "BirdingCompanion/Features/SpeciesGuide/SpeciesComponents.swift": {
+      "sha256": "45a03e5990a614156d35c02c58816f8696128566e8890d7b7fa4efafb78a174e",
+      "knownOld": [
+        "7829f2023de12c25e8a5c62e4f7633908ebaa2ff3ae5b4d5e728ea81e3483851"
+      ],
+      "requiredExisting": true
+    },
+    "BirdingCompanion/Models/Species.swift": {
+      "sha256": "a00ac0be97ce122532030e1b01516f6b1d3bf8e6b72e15c399c29579e1823174",
+      "knownOld": [
+        "e279dec7f10276b7c36dca9d6cc5e8eff372cd92b84bb6af5e3c405cf5c9f5e5"
+      ],
+      "requiredExisting": true
+    },
+    "BirdingCompanion/Features/Nature/NatureViews.swift": {
+      "sha256": "796f56364a425c37fee86c0ed77a6506de4beee1260e324a7231471cd8e62a9b",
+      "knownOld": [
+        "7a960a027aa1e12032ab6229a5d3773aa59fe82d9450f8b3321845dda9b721ce"
+      ],
+      "requiredExisting": true
+    },
+    "BirdingCompanion/Models/NatureElement.swift": {
+      "sha256": "21c43f396f9b8cb4e862c54bfd4a8a977cd04ef3ab6c8a0e5dd88304ab348f7f",
+      "knownOld": [
+        "239c96e5e6df0c7bf43bd93211c306b143f1a08a5a6bc08ab5f6d43e774c9aea"
+      ],
+      "requiredExisting": true
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-tilia-cordata-atlas.imageset/illustration.png": {
+      "sha256": "44025e00d3285341c7cea6d6272eaee1abe39d5b1271443ebb2394efef1d53a4",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-tilia-cordata-atlas.imageset/Contents.json": {
+      "sha256": "85923e87c9c1f8fa8f3898e31d64c9237e569dfcbd5597eff9748bbfc8709941",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-malus-sylvestris-atlas.imageset/illustration.png": {
+      "sha256": "b1bd4adf2f9c9a08537611820a3ae2dc3331c088df9a5c2a5dd111c5a3ce013e",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-malus-sylvestris-atlas.imageset/Contents.json": {
+      "sha256": "85923e87c9c1f8fa8f3898e31d64c9237e569dfcbd5597eff9748bbfc8709941",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-ulmus-minor-atlas.imageset/illustration.png": {
+      "sha256": "607427c19817a3ec1e197e597d08ddc6f1ff063b823fcc897864e3721a1cc102",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-ulmus-minor-atlas.imageset/Contents.json": {
+      "sha256": "85923e87c9c1f8fa8f3898e31d64c9237e569dfcbd5597eff9748bbfc8709941",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-urtica-dioica-atlas.imageset/illustration.png": {
+      "sha256": "d8232718a16bd05f27a4c11c6694d9ef4c18361efb162840753a5c93af14e64b",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-urtica-dioica-atlas.imageset/Contents.json": {
+      "sha256": "85923e87c9c1f8fa8f3898e31d64c9237e569dfcbd5597eff9748bbfc8709941",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-dipsacus-fullonum-atlas.imageset/illustration.png": {
+      "sha256": "2e926a31755dd9596df1cd9cbf2994303fd18e1880302531761ccdb508bdf178",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-dipsacus-fullonum-atlas.imageset/Contents.json": {
+      "sha256": "85923e87c9c1f8fa8f3898e31d64c9237e569dfcbd5597eff9748bbfc8709941",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-taraxacum-officinale-atlas.imageset/illustration.png": {
+      "sha256": "4bcc09b9eec6594f0e5e99cab71dcf6d1edfa5cf767658c44fbdc90fd738a55b",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-taraxacum-officinale-atlas.imageset/Contents.json": {
+      "sha256": "85923e87c9c1f8fa8f3898e31d64c9237e569dfcbd5597eff9748bbfc8709941",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-helianthus-annuus-atlas.imageset/illustration.png": {
+      "sha256": "16cfc6b89c5d77794c123fb8966eadfcfaad38b3f50770356e4960a365069954",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-helianthus-annuus-atlas.imageset/Contents.json": {
+      "sha256": "85923e87c9c1f8fa8f3898e31d64c9237e569dfcbd5597eff9748bbfc8709941",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-phragmites-australis-atlas.imageset/illustration.png": {
+      "sha256": "8b31b47691fa79ee6c78f00f80e567816f406f28e4c25e1975fc25029a9042e0",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-phragmites-australis-atlas.imageset/Contents.json": {
+      "sha256": "85923e87c9c1f8fa8f3898e31d64c9237e569dfcbd5597eff9748bbfc8709941",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/food-birds.imageset/illustration.png": {
+      "sha256": "97173ae985af16c6041a6bdf0920dffd2ca6491d3d22088d56445e1ba0f5e6dc",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/food-birds.imageset/Contents.json": {
+      "sha256": "85923e87c9c1f8fa8f3898e31d64c9237e569dfcbd5597eff9748bbfc8709941",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/NatureElements.json": {
+      "sha256": "8ffba2922c70c107ddd4628541447ea8b8da0b22ffeee0449b7346d41e0356f5",
+      "knownOld": [
+        "ea1e15aee91b6993056502a846867a6122a8230a9a9af91294dff09407ec3fc8"
+      ],
+      "requiredExisting": true
+    },
+    "BirdingCompanion/Resources/NatureFoods.json": {
+      "sha256": "88d95d4ee8d88beb34015a37c89789c7bdbe629f7149a120616d24e9b9686cb5",
+      "knownOld": [
+        "01f7c22fa4e4b06c347fad5268ebed1c76ec05b5fc79fbf0eaca42394de03713"
+      ],
+      "requiredExisting": true
+    },
+    "BirdingCompanion/Resources/NatureArtworkProvenance.json": {
+      "sha256": "bda7ef8d0cb2f8c893b90c13f528bf37edf31f785dbbbe5b7ca4f106b16e219d",
+      "knownOld": [
+        "2d49b777cdf344d1e165965a3c4a2db82ea7025eee8e93443acecc28a1452414"
+      ],
+      "requiredExisting": true
+    },
+    "Docs/FEEDBACK_V5_ARTWORK_20261227.json": {
+      "sha256": "ecb832603ac48c3f2e22828377ddd0f8c45ac24d77a29099c3e44f67cc4afb0e",
+      "knownOld": [],
+      "requiredExisting": false
+    }
+  }
+}

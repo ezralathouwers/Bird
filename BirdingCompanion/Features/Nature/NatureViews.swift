@@ -41,7 +41,7 @@ struct NatureGuideView: View {
                     switch category {
                     case .plants:
                         if NatureCatalog.elements.isEmpty { Text("De natuurgids kon niet worden geladen.") }
-                        else if results.isEmpty { Text("Geen bomen of struiken gevonden.") }
+                        else if results.isEmpty { Text("Geen bomen of planten gevonden.") }
                         ForEach(results) { plant in
                             NavigationLink { NatureElementView(element: plant) } label: {
                                 NatureElementRow(element: plant)
@@ -773,7 +773,7 @@ private struct NatureImageSearch: UIViewControllerRepresentable {
 struct NatureSourceCredits: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 20) {
-            Text("Bomen en struiken").font(FieldGuideTheme.sans(20, relativeTo: .title3))
+            Text("Bomen en planten").font(FieldGuideTheme.sans(20, relativeTo: .title3))
             Text("Natuurverbanden: oorspronkelijke Nederlandse samenvattingen met onderstaande plantbronnen. Botanische illustraties rechtstreeks gemaakt met de ChatGPT-beeldgenerator; geen externe foto's overgenomen.")
             Text("Voedseltypes: algemene voedingsverbanden voor de genoemde vogels; het dieet verschilt per seizoen, leeftijd en plaats.")
             Link("BTO · Vogelkennis", destination: URL(string: "https://www.bto.org/learn")!).frame(minHeight: 44)

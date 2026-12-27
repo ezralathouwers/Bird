@@ -1,0 +1,92 @@
+name: Verify feedback v5 installer
+on:
+  push:
+    branches:
+      - phase1/feedback-nature-v5
+    paths:
+      - BirdingCompanion/**
+      - Scripts/install_feedback_v5_update.py
+      - Scripts/build_feedback_v5_update_bundle.py
+      - Scripts/test_feedback_v5_update.py
+      - Docs/FeedbackV5*
+      - Docs/FEEDBACK_V5*
+      - .github/workflows/feedback-v5.yml
+permissions:
+  contents: read
+concurrency:
+  group: feedback-v5-package
+  cancel-in-progress: true
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /BirdingCompanion/Resources/Assets.xcassets/food-fruit.imageset/illustration.png
+            /BirdingCompanion/Resources/Assets.xcassets/food-fruit.imageset/Contents.json
+            /BirdingCompanion/Resources/Assets.xcassets/food-atlas-v5-1.imageset/illustration.png
+            /BirdingCompanion/Resources/Assets.xcassets/food-atlas-v5-1.imageset/Contents.json
+            /BirdingCompanion/Resources/Assets.xcassets/food-atlas-v5-2.imageset/illustration.png
+            /BirdingCompanion/Resources/Assets.xcassets/food-atlas-v5-2.imageset/Contents.json
+            /BirdingCompanion/Resources/Assets.xcassets/birdnet-v3-BN02906-dynamic-v5.imageset/illustration.png
+            /BirdingCompanion/Resources/Assets.xcassets/birdnet-v3-BN02906-dynamic-v5.imageset/Contents.json
+            /BirdingCompanion/Resources/Assets.xcassets/food-atlas-v5-3.imageset/illustration.png
+            /BirdingCompanion/Resources/Assets.xcassets/food-atlas-v5-3.imageset/Contents.json
+            /BirdingCompanion/Resources/Assets.xcassets/nature-taxus-baccata-atlas.imageset/illustration.png
+            /BirdingCompanion/Resources/Assets.xcassets/nature-taxus-baccata-atlas.imageset/Contents.json
+            /BirdingCompanion/Resources/Assets.xcassets/nature-prunus-avium-atlas.imageset/illustration.png
+            /BirdingCompanion/Resources/Assets.xcassets/nature-prunus-avium-atlas.imageset/Contents.json
+            /BirdingCompanion/Features/Identification/SoundIdentificationModel.swift
+            /BirdingCompanion/Features/Identification/IdentificationViews.swift
+            /BirdingCompanion/Features/SpeciesGuide/SpeciesComponents.swift
+            /BirdingCompanion/Models/Species.swift
+            /BirdingCompanion/Features/Nature/NatureViews.swift
+            /BirdingCompanion/Models/NatureElement.swift
+            /BirdingCompanion/Resources/Assets.xcassets/nature-tilia-cordata-atlas.imageset/illustration.png
+            /BirdingCompanion/Resources/Assets.xcassets/nature-tilia-cordata-atlas.imageset/Contents.json
+            /BirdingCompanion/Resources/Assets.xcassets/nature-malus-sylvestris-atlas.imageset/illustration.png
+            /BirdingCompanion/Resources/Assets.xcassets/nature-malus-sylvestris-atlas.imageset/Contents.json
+            /BirdingCompanion/Resources/Assets.xcassets/nature-ulmus-minor-atlas.imageset/illustration.png
+            /BirdingCompanion/Resources/Assets.xcassets/nature-ulmus-minor-atlas.imageset/Contents.json
+            /BirdingCompanion/Resources/Assets.xcassets/nature-urtica-dioica-atlas.imageset/illustration.png
+            /BirdingCompanion/Resources/Assets.xcassets/nature-urtica-dioica-atlas.imageset/Contents.json
+            /BirdingCompanion/Resources/Assets.xcassets/nature-dipsacus-fullonum-atlas.imageset/illustration.png
+            /BirdingCompanion/Resources/Assets.xcassets/nature-dipsacus-fullonum-atlas.imageset/Contents.json
+            /BirdingCompanion/Resources/Assets.xcassets/nature-taraxacum-officinale-atlas.imageset/illustration.png
+            /BirdingCompanion/Resources/Assets.xcassets/nature-taraxacum-officinale-atlas.imageset/Contents.json
+            /BirdingCompanion/Resources/Assets.xcassets/nature-helianthus-annuus-atlas.imageset/illustration.png
+            /BirdingCompanion/Resources/Assets.xcassets/nature-helianthus-annuus-atlas.imageset/Contents.json
+            /BirdingCompanion/Resources/Assets.xcassets/nature-phragmites-australis-atlas.imageset/illustration.png
+            /BirdingCompanion/Resources/Assets.xcassets/nature-phragmites-australis-atlas.imageset/Contents.json
+            /BirdingCompanion/Resources/Assets.xcassets/food-birds.imageset/illustration.png
+            /BirdingCompanion/Resources/Assets.xcassets/food-birds.imageset/Contents.json
+            /BirdingCompanion/Resources/NatureElements.json
+            /BirdingCompanion/Resources/NatureFoods.json
+            /BirdingCompanion/Resources/NatureArtworkProvenance.json
+            /Docs/FEEDBACK_V5_ARTWORK_20261227.json
+            /Docs/FeedbackV5UpdateFiles20261227.json
+            /Docs/FEEDBACK_V5_20261227.md
+            /Docs/FeedbackV5Preview.html
+            /Scripts/install_feedback_v5_update.py
+            /Scripts/nature_v4_update_project.py
+            /Scripts/nature_update_project.py
+            /Scripts/field_update_project.py
+            /Scripts/Installeer-Feedback-v5.command
+            /Scripts/build_feedback_v5_update_bundle.py
+            /Scripts/test_feedback_v5_update.py
+            /Docs/FeedbackV5BaseFixture20261227.json
+      - run: python3 -m venv .feedback-test-venv
+      - run: .feedback-test-venv/bin/python -m pip install Pillow==11.3.0
+      - run: .feedback-test-venv/bin/python Scripts/build_feedback_v5_update_bundle.py
+      - run: .feedback-test-venv/bin/python Scripts/test_feedback_v5_update.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Birder-Feedback-v5-download-20261227
+          path: Scripts/Birder-Feedback-v5-update-20261227.zip
+          retention-days: 90
+          compression-level: 0
