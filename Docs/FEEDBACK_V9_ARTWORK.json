@@ -1,0 +1,347 @@
+[
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-01.imageset/illustration.png",
+    "asset": "nature-v9-atlas-01",
+    "sha256": "1487de34e681fcd10bba958ecb3fcb373fb9844401d92a3cacd709f2f10039be",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:quercus-petraea",
+      "nature:alnus-incana"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Leaf, whole plant and detail compositions reviewed; diagnostic features and free edges considered. Alpha and crop bounds checked separately. No independent botanical certification.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-02.imageset/illustration.png",
+    "asset": "nature-v9-atlas-02",
+    "sha256": "88c96241b402a09e44a47c1dcea96a51e680969be0f54e5d0150797560bb42ab",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 253,
+    "ids": [
+      "nature:salix-cinerea",
+      "nature:sorbus-torminalis"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Leaf, whole plant and detail compositions reviewed; diagnostic features and free edges considered. Alpha and crop bounds checked separately. No independent botanical certification.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-03.imageset/illustration.png",
+    "asset": "nature-v9-atlas-03",
+    "sha256": "53d87847bc80cc6b61685552dd5a72dcf1875ceeea15d15cea5664601999bd1f",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:sorbus-aria",
+      "nature:crataegus-laevigata"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Leaf, whole plant and detail compositions reviewed; diagnostic features and free edges considered. Alpha and crop bounds checked separately. No independent botanical certification.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-04.imageset/illustration.png",
+    "asset": "nature-v9-atlas-04",
+    "sha256": "ede198d12d43e4cb2fe4107d7009543dbf0e5bbef24a23b3792f655f6c56d830",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:rosa-rubiginosa",
+      "nature:sambucus-racemosa"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Leaf, whole plant and detail compositions reviewed; diagnostic features and free edges considered. Alpha and crop bounds checked separately. No independent botanical certification.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-05.imageset/illustration.png",
+    "asset": "nature-v9-atlas-05",
+    "sha256": "91dd7b2fa7038619d3c3f6a23edc682e8a0948322b03dfe14bba8146e6fe0306",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:rhamnus-cathartica",
+      "nature:prunus-cerasifera"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Leaf, whole plant and detail compositions reviewed; diagnostic features and free edges considered. Alpha and crop bounds checked separately. No independent botanical certification.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-06.imageset/illustration.png",
+    "asset": "nature-v9-atlas-06",
+    "sha256": "4a7b9c4c1bd96992d24e9222ceee5dc18baeda7cc8bbc096a847520d1b4fa0be",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:malus-domestica",
+      "nature:pyrus-communis"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Leaf, whole plant and detail compositions reviewed; diagnostic features and free edges considered. Alpha and crop bounds checked separately. No independent botanical certification.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-07.imageset/illustration.png",
+    "asset": "nature-v9-atlas-07",
+    "sha256": "096438aeeb515116266d9a183fa4509cd106e3cf85f86b81dee44bbeaf70b51e",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:vaccinium-vitis-idaea",
+      "nature:rubus-idaeus"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Leaf, whole plant and detail compositions reviewed; diagnostic features and free edges considered. Alpha and crop bounds checked separately. No independent botanical certification.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-08.imageset/illustration.png",
+    "asset": "nature-v9-atlas-08",
+    "sha256": "a9966da24ae47910ae770cb9467d781242903008b2f870402408cd99b5518fd9",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:rubus-caesius",
+      "nature:ribes-nigrum"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Leaf, whole plant and detail compositions reviewed; diagnostic features and free edges considered. Alpha and crop bounds checked separately. No independent botanical certification.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-09.imageset/illustration.png",
+    "asset": "nature-v9-atlas-09",
+    "sha256": "c7ad10fb0c80bfe99280512abcafda52bec2c76d461376565c196e219e045888",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:ribes-uva-crispa",
+      "nature:cirsium-arvense"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Leaf, whole plant and detail compositions reviewed; diagnostic features and free edges considered. Alpha and crop bounds checked separately. No independent botanical certification.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-10.imageset/illustration.png",
+    "asset": "nature-v9-atlas-10",
+    "sha256": "730cdf62956147eed9f084b2aad66f8e8809a52a6f46ca65ebf06598b738ca78",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:carduus-nutans",
+      "nature:centaurea-cyanus"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Leaf, whole plant and detail compositions reviewed; diagnostic features and free edges considered. Alpha and crop bounds checked separately. No independent botanical certification.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-11.imageset/illustration.png",
+    "asset": "nature-v9-atlas-11",
+    "sha256": "f630d9b9df40a0dacac92f2973c575bb3a2221fc95ae628ace0397a959e55247",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:chenopodium-album",
+      "nature:polygonum-aviculare"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Leaf, whole plant and detail compositions reviewed; diagnostic features and free edges considered. Alpha and crop bounds checked separately. No independent botanical certification.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-12.imageset/illustration.png",
+    "asset": "nature-v9-atlas-12",
+    "sha256": "ccdaf8845dc55f9bb905a9832feb2708c51e620093cd2bc9fb9f53f1dfe6134c",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:brassica-napus",
+      "nature:avena-sativa"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Leaf, whole plant and detail compositions reviewed; diagnostic features and free edges considered. Alpha and crop bounds checked separately. No independent botanical certification.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-13.imageset/illustration.png",
+    "asset": "nature-v9-atlas-13",
+    "sha256": "17b82357d64f20d99881ee4f0ffd0af9f9239e0bbc4a7571cb4267701c6c59d9",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:triticum-aestivum"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Leaf, whole plant and detail compositions reviewed; diagnostic features and free edges considered. Alpha and crop bounds checked separately. No independent botanical certification.",
+      "independentReview": false
+    },
+    "additionalFoodRole": "food:amphibians-reptiles — one representative brown lizard, no frog or fish; model visual review, no independent zoological review"
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/birdnet-v3-BN00755-dynamic-v9.imageset/illustration.png",
+    "asset": "birdnet-v3-BN00755-dynamic-v9",
+    "sha256": "41e2c7187dcb415f4b11c204f3291bc8b5f3f83eb317c99dbef24b0ba36df593",
+    "speciesID": "birdnet-v3:BN00755",
+    "scientificName": "Ara macao",
+    "role": "dynamic",
+    "generatedWith": "ChatGPT native image generator",
+    "width": 1024,
+    "height": 1536,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "anatomyReview": {
+      "method": "model full-image review",
+      "notes": "One head and bill; one visible continuous folded near-side wing with yellow coverts and blue outer feathers; far wing concealed. Two grasping feet and a full long tail. No extra wing silhouette observed. Independent zoological review not performed.",
+      "independentReview": false,
+      "sha256": "41e2c7187dcb415f4b11c204f3291bc8b5f3f83eb317c99dbef24b0ba36df593"
+    },
+    "ownerApproval": false
+  }
+]

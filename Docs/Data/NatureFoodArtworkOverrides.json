@@ -7,5 +7,14 @@
       "width": 0.3333333333333333,
       "height": 0.5
     }
+  },
+  "food:amphibians-reptiles": {
+    "artworkAsset": "nature-v9-atlas-13",
+    "artworkRegion": {
+      "x": 0.3333333333333333,
+      "y": 0.5,
+      "width": 0.3333333333333333,
+      "height": 0.5
+    }
   }
 }

@@ -1,0 +1,716 @@
+{
+  "addedPlants": 25,
+  "totalPlants": 80,
+  "addedBirdLinks": 54,
+  "totalBirdLinks": 247,
+  "plants": [
+    {
+      "id": "nature:quercus-petraea",
+      "scientificName": "Quercus petraea",
+      "sources": [
+        {
+          "title": "Woodland Trust · Sessile oak",
+          "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/sessile-oak/"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN04086",
+          "scientificName": "Garrulus glandarius",
+          "kind": "Eikels",
+          "evidenceLevel": "species-explicit"
+        },
+        {
+          "speciesID": "birdnet-v3:BN02475",
+          "scientificName": "Columba palumbus",
+          "kind": "Eikels",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "sample-cyanistes-caeruleus",
+          "scientificName": "Cyanistes caeruleus",
+          "kind": "Insecten",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "sample-dendrocopos-major",
+          "scientificName": "Dendrocopos major",
+          "kind": "Oudere bomen",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "manual reading of plant profiles, botanical descriptions and selected bird profiles; contextual associations are conditional, not exclusive feeding claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:alnus-incana",
+      "scientificName": "Alnus incana",
+      "sources": [
+        {
+          "title": "Flora van Nederland · Grey alder",
+          "url": "https://www.floravannederland.nl/planten/witte_els/"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN09448",
+          "scientificName": "Spinus spinus",
+          "kind": "Zaden",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN00008",
+          "scientificName": "Acanthis flammea",
+          "kind": "Zaden",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "manual reading of plant profiles, botanical descriptions and selected bird profiles; contextual associations are conditional, not exclusive feeding claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:salix-cinerea",
+      "scientificName": "Salix cinerea",
+      "sources": [
+        {
+          "title": "Woodland Trust · Grey willow",
+          "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/grey-willow/"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "sample-cyanistes-caeruleus",
+          "scientificName": "Cyanistes caeruleus",
+          "kind": "Insecten",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN07656",
+          "scientificName": "Phylloscopus trochilus",
+          "kind": "Struweel",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "manual reading of plant profiles, botanical descriptions and selected bird profiles; contextual associations are conditional, not exclusive feeding claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:sorbus-torminalis",
+      "scientificName": "Sorbus torminalis",
+      "sources": [
+        {
+          "title": "Woodland Trust · Wild service tree",
+          "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/wild-service-tree/"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "sample-turdus-merula",
+          "scientificName": "Turdus merula",
+          "kind": "Vruchten",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN10504",
+          "scientificName": "Turdus philomelos",
+          "kind": "Vruchten",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "manual reading of plant profiles, botanical descriptions and selected bird profiles; contextual associations are conditional, not exclusive feeding claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:sorbus-aria",
+      "scientificName": "Sorbus aria",
+      "sources": [
+        {
+          "title": "Woodland Trust · Common whitebeam",
+          "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/whitebeam/"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "sample-turdus-merula",
+          "scientificName": "Turdus merula",
+          "kind": "Vruchten",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN10532",
+          "scientificName": "Turdus viscivorus",
+          "kind": "Vruchten",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "manual reading of plant profiles, botanical descriptions and selected bird profiles; contextual associations are conditional, not exclusive feeding claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:crataegus-laevigata",
+      "scientificName": "Crataegus laevigata",
+      "sources": [
+        {
+          "title": "Woodland Trust · Midland hawthorn",
+          "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/midland-hawthorn/"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN10505",
+          "scientificName": "Turdus pilaris",
+          "kind": "Vruchten",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN10466",
+          "scientificName": "Turdus iliacus",
+          "kind": "Vruchten",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN03493",
+          "scientificName": "Emberiza citrinella",
+          "kind": "Voedsel en dekking",
+          "evidenceLevel": "species-explicit"
+        }
+      ],
+      "reviewMethod": "manual reading of plant profiles, botanical descriptions and selected bird profiles; contextual associations are conditional, not exclusive feeding claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:rosa-rubiginosa",
+      "scientificName": "Rosa rubiginosa",
+      "sources": [
+        {
+          "title": "Flora van Nederland · Sweet briar",
+          "url": "https://www.floravannederland.nl/planten/egelantier/"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "sample-turdus-merula",
+          "scientificName": "Turdus merula",
+          "kind": "Bottels",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN10505",
+          "scientificName": "Turdus pilaris",
+          "kind": "Vruchten",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "manual reading of plant profiles, botanical descriptions and selected bird profiles; contextual associations are conditional, not exclusive feeding claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:sambucus-racemosa",
+      "scientificName": "Sambucus racemosa",
+      "sources": [
+        {
+          "title": "Flora van Nederland · Red elder",
+          "url": "https://www.floravannederland.nl/planten/trosvlier/"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "sample-turdus-merula",
+          "scientificName": "Turdus merula",
+          "kind": "Vruchten",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN09708",
+          "scientificName": "Sylvia atricapilla",
+          "kind": "Struweel",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "manual reading of plant profiles, botanical descriptions and selected bird profiles; contextual associations are conditional, not exclusive feeding claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:rhamnus-cathartica",
+      "scientificName": "Rhamnus cathartica",
+      "sources": [
+        {
+          "title": "Woodland Trust · Purging buckthorn",
+          "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/purging-buckthorn/"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN09708",
+          "scientificName": "Sylvia atricapilla",
+          "kind": "Beschutting",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN08222",
+          "scientificName": "Prunella modularis",
+          "kind": "Struweel",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "manual reading of plant profiles, botanical descriptions and selected bird profiles; contextual associations are conditional, not exclusive feeding claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:prunus-cerasifera",
+      "scientificName": "Prunus cerasifera",
+      "sources": [
+        {
+          "title": "Woodland Trust · Cherry plum",
+          "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/cherry-plum/"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "sample-turdus-merula",
+          "scientificName": "Turdus merula",
+          "kind": "Vruchten",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN02475",
+          "scientificName": "Columba palumbus",
+          "kind": "Voedsel",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "manual reading of plant profiles, botanical descriptions and selected bird profiles; contextual associations are conditional, not exclusive feeding claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:malus-domestica",
+      "scientificName": "Malus domestica",
+      "sources": [
+        {
+          "title": "RHS · Cultivated apple",
+          "url": "https://www.rhs.org.uk/fruit/apples/grow-your-own"
+        },
+        {
+          "title": "Aanvullende soortinformatie",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "sample-turdus-merula",
+          "scientificName": "Turdus merula",
+          "kind": "Valfruit",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN10505",
+          "scientificName": "Turdus pilaris",
+          "kind": "Valfruit",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN10466",
+          "scientificName": "Turdus iliacus",
+          "kind": "Vruchten",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "manual reading of plant profiles, botanical descriptions and selected bird profiles; contextual associations are conditional, not exclusive feeding claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:pyrus-communis",
+      "scientificName": "Pyrus communis",
+      "sources": [
+        {
+          "title": "RHS · Cultivated pear",
+          "url": "https://www.rhs.org.uk/fruit/pears/grow-your-own"
+        },
+        {
+          "title": "Aanvullende soortinformatie",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "sample-turdus-merula",
+          "scientificName": "Turdus merula",
+          "kind": "Valfruit",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN10504",
+          "scientificName": "Turdus philomelos",
+          "kind": "Foerageerplek",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "manual reading of plant profiles, botanical descriptions and selected bird profiles; contextual associations are conditional, not exclusive feeding claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:vaccinium-vitis-idaea",
+      "scientificName": "Vaccinium vitis-idaea",
+      "sources": [
+        {
+          "title": "Flora van Nederland · Cowberry",
+          "url": "https://www.floravannederland.nl/planten/rode_bosbes/"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN10010",
+          "scientificName": "Tetrao urogallus",
+          "kind": "Ondergroei",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN05538",
+          "scientificName": "Lyrurus tetrix",
+          "kind": "Heide en bosrand",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "manual reading of plant profiles, botanical descriptions and selected bird profiles; contextual associations are conditional, not exclusive feeding claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:rubus-idaeus",
+      "scientificName": "Rubus idaeus",
+      "sources": [
+        {
+          "title": "RHS · Raspberry",
+          "url": "https://www.rhs.org.uk/fruit/raspberries/grow-your-own"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "sample-turdus-merula",
+          "scientificName": "Turdus merula",
+          "kind": "Vruchten",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN09710",
+          "scientificName": "Sylvia borin",
+          "kind": "Struweel",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "manual reading of plant profiles, botanical descriptions and selected bird profiles; contextual associations are conditional, not exclusive feeding claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:rubus-caesius",
+      "scientificName": "Rubus caesius",
+      "sources": [
+        {
+          "title": "Flora van Nederland · European dewberry",
+          "url": "https://www.floravannederland.nl/planten/dauwbraam/"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "sample-turdus-merula",
+          "scientificName": "Turdus merula",
+          "kind": "Vruchten",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN09708",
+          "scientificName": "Sylvia atricapilla",
+          "kind": "Struweel",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "manual reading of plant profiles, botanical descriptions and selected bird profiles; contextual associations are conditional, not exclusive feeding claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:ribes-nigrum",
+      "scientificName": "Ribes nigrum",
+      "sources": [
+        {
+          "title": "Flora van Nederland · Blackcurrant",
+          "url": "https://www.floravannederland.nl/planten/zwarte_bes/"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "sample-turdus-merula",
+          "scientificName": "Turdus merula",
+          "kind": "Vruchten",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN09710",
+          "scientificName": "Sylvia borin",
+          "kind": "Struweel",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "manual reading of plant profiles, botanical descriptions and selected bird profiles; contextual associations are conditional, not exclusive feeding claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:ribes-uva-crispa",
+      "scientificName": "Ribes uva-crispa",
+      "sources": [
+        {
+          "title": "RHS · Gooseberry",
+          "url": "https://www.rhs.org.uk/fruit/gooseberries/grow-your-own"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "sample-turdus-merula",
+          "scientificName": "Turdus merula",
+          "kind": "Vruchten",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "manual reading of plant profiles, botanical descriptions and selected bird profiles; contextual associations are conditional, not exclusive feeding claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:cirsium-arvense",
+      "scientificName": "Cirsium arvense",
+      "sources": [
+        {
+          "title": "The Wildlife Trusts · Creeping thistle",
+          "url": "https://www.wildlifetrusts.org/wildlife-explorer/wildflowers/creeping-thistle"
+        },
+        {
+          "title": "Aanvullende soortinformatie",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/goldfinch"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN01623",
+          "scientificName": "Carduelis carduelis",
+          "kind": "Zaden",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "manual reading of plant profiles, botanical descriptions and selected bird profiles; contextual associations are conditional, not exclusive feeding claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:carduus-nutans",
+      "scientificName": "Carduus nutans",
+      "sources": [
+        {
+          "title": "Flora van Nederland · Musk thistle",
+          "url": "https://www.floravannederland.nl/planten/knikkende_distel/"
+        },
+        {
+          "title": "Aanvullende soortinformatie",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/goldfinch"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN01623",
+          "scientificName": "Carduelis carduelis",
+          "kind": "Zaden",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "manual reading of plant profiles, botanical descriptions and selected bird profiles; contextual associations are conditional, not exclusive feeding claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:centaurea-cyanus",
+      "scientificName": "Centaurea cyanus",
+      "sources": [
+        {
+          "title": "The Wildlife Trusts · Cornflower",
+          "url": "https://www.wildlifetrusts.org/wildlife-explorer/wildflowers/cornflower"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN01623",
+          "scientificName": "Carduelis carduelis",
+          "kind": "Zaden",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "manual reading of plant profiles, botanical descriptions and selected bird profiles; contextual associations are conditional, not exclusive feeding claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:chenopodium-album",
+      "scientificName": "Chenopodium album",
+      "sources": [
+        {
+          "title": "Garden Organic · Fat-hen",
+          "url": "https://www.gardenorganic.org.uk/expert-advice/garden-management/weeds/weed-datasheets/fat-hen"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN05345",
+          "scientificName": "Linaria cannabina",
+          "kind": "Zaden",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN03493",
+          "scientificName": "Emberiza citrinella",
+          "kind": "Foerageergebied",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN00258",
+          "scientificName": "Alauda arvensis",
+          "kind": "Foerageergebied",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "manual reading of plant profiles, botanical descriptions and selected bird profiles; contextual associations are conditional, not exclusive feeding claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:polygonum-aviculare",
+      "scientificName": "Polygonum aviculare",
+      "sources": [
+        {
+          "title": "Garden Organic · Knotgrass",
+          "url": "https://www.gardenorganic.org.uk/expert-advice/garden-management/weeds/weed-datasheets/knotgrass"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN05345",
+          "scientificName": "Linaria cannabina",
+          "kind": "Zaden",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN00258",
+          "scientificName": "Alauda arvensis",
+          "kind": "Foerageerplek",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN07155",
+          "scientificName": "Passer domesticus",
+          "kind": "Foerageerplek",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "manual reading of plant profiles, botanical descriptions and selected bird profiles; contextual associations are conditional, not exclusive feeding claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:brassica-napus",
+      "scientificName": "Brassica napus",
+      "sources": [
+        {
+          "title": "Flora van Nederland · Oilseed rape",
+          "url": "https://www.floravannederland.nl/planten/koolzaad/"
+        },
+        {
+          "title": "Aanvullende soortinformatie",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/linnet"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN05345",
+          "scientificName": "Linaria cannabina",
+          "kind": "Zaden",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN02475",
+          "scientificName": "Columba palumbus",
+          "kind": "Akkergewas",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN03488",
+          "scientificName": "Emberiza calandra",
+          "kind": "Foerageergebied",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "manual reading of plant profiles, botanical descriptions and selected bird profiles; contextual associations are conditional, not exclusive feeding claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:avena-sativa",
+      "scientificName": "Avena sativa",
+      "sources": [
+        {
+          "title": "Wikipedia · Oat",
+          "url": "https://en.wikipedia.org/wiki/Oat"
+        },
+        {
+          "title": "Aanvullende soortinformatie",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/yellowhammer"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN03493",
+          "scientificName": "Emberiza citrinella",
+          "kind": "Graan",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN03488",
+          "scientificName": "Emberiza calandra",
+          "kind": "Graan",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "manual reading of plant profiles, botanical descriptions and selected bird profiles; contextual associations are conditional, not exclusive feeding claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:triticum-aestivum",
+      "scientificName": "Triticum aestivum",
+      "sources": [
+        {
+          "title": "Wikipedia · Common wheat",
+          "url": "https://en.wikipedia.org/wiki/Common_wheat"
+        },
+        {
+          "title": "Aanvullende soortinformatie",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/yellowhammer"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN03493",
+          "scientificName": "Emberiza citrinella",
+          "kind": "Graan",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN07155",
+          "scientificName": "Passer domesticus",
+          "kind": "Graan",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN02475",
+          "scientificName": "Columba palumbus",
+          "kind": "Graan",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "manual reading of plant profiles, botanical descriptions and selected bird profiles; contextual associations are conditional, not exclusive feeding claims",
+      "independentBotanicalReview": false
+    }
+  ],
+  "notes": [
+    "Original 55 entries are retained exactly.",
+    "Species-explicit refers to the source naming the bird or its unambiguous common name. Ecological-context links are manually curated conditional habitat/foraging associations, not observed records or claims of exclusive host use.",
+    "No links inferred automatically from the broad EltonTraits food classes.",
+    "Texts are original Dutch summaries; no external photos or illustrations are copied."
+  ]
+}

@@ -266,16 +266,17 @@ private struct NatureHabitatLayout: Layout {
     func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
         guard subviews.count == 2 else { return .zero }
         let width = proposal.width ?? 320
-        let text = subviews[1].sizeThatFits(ProposedViewSize(width: max(0, width * 0.6 + 4), height: nil))
+        let text = subviews[1].sizeThatFits(ProposedViewSize(width: max(0, width - (20 + 64 + 12) - 20), height: nil))
         return CGSize(width: width, height: max(72, text.height + 16))
     }
     func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
         guard subviews.count == 2 else { return }
-        subviews[0].place(at: bounds.origin, anchor: .topLeading,
+        subviews[0].place(at: CGPoint(x: bounds.minX - 10, y: bounds.minY), anchor: .topLeading,
                          proposal: ProposedViewSize(width: max(0, (bounds.width * 0.4 - 30) * 0.75), height: bounds.height))
-        let textWidth = max(0, bounds.width * 0.6 + 4)
+        let textX: CGFloat = 20 + 64 + 12 // Same artwork width, gap and page inset as NatureFoodRow.
+        let textWidth = max(0, bounds.width - textX - 20)
         let textHeight = subviews[1].sizeThatFits(ProposedViewSize(width: textWidth, height: nil)).height
-        subviews[1].place(at: CGPoint(x: bounds.minX + bounds.width * 0.4 - 24, y: bounds.midY - textHeight / 2),
+        subviews[1].place(at: CGPoint(x: bounds.minX + textX, y: bounds.midY - textHeight / 2),
                          anchor: .topLeading,
                          proposal: ProposedViewSize(width: textWidth, height: textHeight))
     }
@@ -527,7 +528,7 @@ struct BirdNatureRelations: View {
                     }
                 }
                 if !foods.isEmpty {
-                    sectionTitle("VOEDSEL").padding(.top, 10).padding(.bottom, 8)
+                    sectionTitle("VOEDSEL").padding(.top, 15).padding(.bottom, 8)
                     ForEach(foods) { food in
                         Divider()
                         NavigationLink {

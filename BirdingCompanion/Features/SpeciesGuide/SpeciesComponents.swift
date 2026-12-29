@@ -371,7 +371,7 @@ enum SpeciesArtworkLayout {
     }
     static func containsFullDynamic(speciesID: String) -> Bool {
         // These corrected/new masters must also fit completely on the phone.
-        ["birdnet-v3:BN08959", "birdnet-v3:BN02906", "birdnet-v3:BN04396", "birdnet-v3:BN07877", "birdnet-v3:BN01488",
+        ["birdnet-v3:BN00755", "birdnet-v3:BN08959", "birdnet-v3:BN02906", "birdnet-v3:BN04396", "birdnet-v3:BN07877", "birdnet-v3:BN01488",
          "birdnet-v3:BN05973", "birdnet-v3:BN07519", "birdnet-v3:BN05684",
          "birdnet-v3:BN04855", "birdnet-v3:BN10276", "birdnet-v3:BN03921",
          "birdnet-v3:BN01801", "birdnet-v3:BN00814", "birdnet-v3:BN09561",

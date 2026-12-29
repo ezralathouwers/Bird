@@ -6426,5 +6426,2363 @@
         "height": 0.5
       }
     }
+  },
+  {
+    "id": "nature:quercus-petraea",
+    "dutchName": "Wintereik",
+    "englishName": "Sessile oak",
+    "scientificName": "Quercus petraea",
+    "aliases": [],
+    "category": "Boom",
+    "summary": "Wintereik biedt eikels, insectenrijk blad en op oudere leeftijd soms holtes. Voor veel bosvogels is een oude, gevarieerde eikenomgeving waardevol.",
+    "recognition": [
+      "Bladeren hebben meestal een duidelijk langere steel dan bij zomereik.",
+      "De bladvoet mist doorgaans de opvallende oortjes van zomereik.",
+      "Eikels zitten vrijwel zonder lange gezamenlijke vruchtsteel aan de tak."
+    ],
+    "confusion": "Zomereik en kruisingen kunnen sterk lijken op wintereik. Bekijk blad en vruchten samen.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Jong blad en rupsen trekken insecteneters de kroon in."
+      },
+      {
+        "title": "Najaar",
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "detail": "Het eikelaanbod kan sterk verschillen tussen bomen en jaren."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN04086",
+        "kind": "Eikels",
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "detail": "Verzamelt en verstopt beschikbare eikels."
+      },
+      {
+        "speciesID": "birdnet-v3:BN02475",
+        "kind": "Eikels",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan eikels benutten wanneer die bereikbaar zijn."
+      },
+      {
+        "speciesID": "sample-cyanistes-caeruleus",
+        "kind": "Insecten",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Kan rupsen en kleine ongewervelden in de kroon zoeken."
+      },
+      {
+        "speciesID": "sample-dendrocopos-major",
+        "kind": "Oudere bomen",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan geschikte oudere bomen gebruiken om voedsel te zoeken of een holte te maken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · Sessile oak",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/sessile-oak/"
+      }
+    ],
+    "distributionSummary": "Europa tot westelijk Azië. In België en Nederland plaatselijk inheems, vooral op wat drogere bosbodems.",
+    "artworkAtlas": "nature-v9-atlas-01",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:alnus-incana",
+    "dutchName": "Witte els",
+    "englishName": "Grey alder",
+    "scientificName": "Alnus incana",
+    "aliases": [],
+    "category": "Boom",
+    "summary": "Witte els draagt kleine zaden in houtige elzenpropjes. De wat grijzere bladeren en hun punt helpen de boom van zwarte els onderscheiden.",
+    "recognition": [
+      "Ovale bladeren hebben een duidelijke punt en een dubbel getande rand.",
+      "De bladonderkant is grijsgroen en vaak zacht behaard.",
+      "Kleine houtige elzenpropjes kunnen lang aan de takken blijven."
+    ],
+    "confusion": "Zwarte els heeft meestal rondere bladeren met een stompe of ingedeukte top. Kruisingen en aanplant kunnen herkenning bemoeilijken.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Katjes verschijnen vroeg; later vormt het blad een lichte kroon."
+      },
+      {
+        "title": "Najaar en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kleine zaden kunnen in de propjes of onder de boom worden gezocht."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN09448",
+        "kind": "Zaden",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan kleine elzenzaden uit de propjes halen."
+      },
+      {
+        "speciesID": "birdnet-v3:BN00008",
+        "kind": "Zaden",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan elzenpropjes op kleine zaden afzoeken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Grey alder",
+        "url": "https://www.floravannederland.nl/planten/witte_els/"
+      }
+    ],
+    "distributionSummary": "Veel in noordelijk en midden-Europa en verder oostwaarts. In België en Nederland vooral aangeplant of verwilderd.",
+    "artworkAtlas": "nature-v9-atlas-01",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:salix-cinerea",
+    "dutchName": "Grauwe wilg",
+    "englishName": "Grey willow",
+    "scientificName": "Salix cinerea",
+    "aliases": [],
+    "category": "Struik",
+    "summary": "Grauwe wilg vormt vaak een brede, dichte struik op vochtige plekken. Het blad draagt rupsen en andere ongewervelden, terwijl het takkenstelsel dekking geeft.",
+    "recognition": [
+      "Brede ovale tot omgekeerd eironde bladeren hebben een grijzige behaarde onderkant.",
+      "Jonge takken zijn vaak dof en behaard.",
+      "De struik vertakt laag en draagt vroeg in het jaar katjes."
+    ],
+    "confusion": "Boswilg en andere wilgen lijken erop; kruisingen zijn algemeen. Eén blad is vaak onvoldoende voor zekerheid.",
+    "seasons": [
+      {
+        "title": "Voorjaar",
+        "months": [
+          3,
+          4,
+          5
+        ],
+        "detail": "Katjes verschijnen vroeg en trekken insecten aan."
+      },
+      {
+        "title": "Zomer",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "Rupsen en bladbewonende insecten leveren voedsel in dicht wilgenstruweel."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-cyanistes-caeruleus",
+        "kind": "Insecten",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Kan op blad en dunne twijgen naar ongewervelden zoeken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN07656",
+        "kind": "Struweel",
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Kan lage wilgenvegetatie gebruiken om te foerageren en dekking te vinden."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · Grey willow",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/grey-willow/"
+      }
+    ],
+    "distributionSummary": "Grote delen van Europa en westelijk Azië. In de Lage Landen inheems op natte tot vochtige plekken, zoals moerassen en waterkanten.",
+    "artworkAtlas": "nature-v9-atlas-02",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:sorbus-torminalis",
+    "dutchName": "Elsbes",
+    "englishName": "Wild service tree",
+    "scientificName": "Sorbus torminalis",
+    "aliases": [],
+    "category": "Boom",
+    "summary": "Elsbes heeft opvallend gelobde bladeren en kleine bruine vruchten. In een gevarieerde bosrand levert de boom blad, bloei en vruchten voor verschillende dieren.",
+    "recognition": [
+      "Het blad heeft spitse driehoekige lobben en een getande rand.",
+      "Rijpe vruchten zijn bruin en vaak fijn gespikkeld.",
+      "De kroon is bij volwassen bomen breed en de schors krijgt kleine schubben."
+    ],
+    "confusion": "Esdoornbladeren staan tegenover elkaar en vormen gevleugelde zaden. Elsbes heeft verspreide bladeren en kleine vlezigere vruchten.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          5,
+          6,
+          7
+        ],
+        "detail": "Witte bloeiwijzen trekken insecten; het blad draagt rupsen."
+      },
+      {
+        "title": "Najaar",
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "detail": "Bruine vruchten rijpen in de kroon en kunnen vogels aantrekken."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "detail": "Kan rijpe vruchten benutten wanneer die beschikbaar zijn."
+      },
+      {
+        "speciesID": "birdnet-v3:BN10504",
+        "kind": "Vruchten",
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "detail": "Kan in vruchtdragende bosranden voedsel zoeken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · Wild service tree",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/wild-service-tree/"
+      }
+    ],
+    "distributionSummary": "Midden- en Zuid-Europa en aangrenzende gebieden. In België plaatselijk inheems; in Nederland vooral zeldzaam aangeplant.",
+    "artworkAtlas": "nature-v9-atlas-02",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:sorbus-aria",
+    "dutchName": "Meelbes",
+    "englishName": "Common whitebeam",
+    "scientificName": "Sorbus aria",
+    "aliases": [
+      "Aria edulis"
+    ],
+    "category": "Boom",
+    "summary": "De witte onderkant van het blad geeft meelbes een zilverachtige indruk in de wind. De oranje-rode vruchten kunnen in het najaar door vogels worden benut.",
+    "recognition": [
+      "Het eenvoudige ovale blad heeft opvallende rechte zijnerven.",
+      "De onderkant is dicht witviltig behaard.",
+      "De vruchten zijn rond, oranje tot rood en dragen een donker kelkrestje."
+    ],
+    "confusion": "Lijsterbes heeft samengesteld blad. Meelbessen vormen een ingewikkelde groep met verwante soorten en kruisingen.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          5,
+          6,
+          7
+        ],
+        "detail": "De bloei trekt insecten en het blad toont zijn lichte onderkant."
+      },
+      {
+        "title": "Najaar",
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "detail": "Oranje-rode vruchten kunnen na rijping vogels aantrekken."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "detail": "Kan rijpe meelbesvruchten eten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN10532",
+        "kind": "Vruchten",
+        "months": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan vruchtdragende bomen als voedselplek benutten."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · Common whitebeam",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/whitebeam/"
+      }
+    ],
+    "distributionSummary": "Europa, vooral op wat warmere en kalkrijkere plaatsen. In de Lage Landen vooral aangeplant en plaatselijk verwilderd; de afbakening van verwante meelbessen is complex.",
+    "artworkAtlas": "nature-v9-atlas-03",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:crataegus-laevigata",
+    "dutchName": "Tweestijlige meidoorn",
+    "englishName": "Midland hawthorn",
+    "scientificName": "Crataegus laevigata",
+    "aliases": [],
+    "category": "Struik of boom",
+    "summary": "Deze meidoorn vormt dicht, doornig struikwerk. Bloemen, vruchten en dekking maken hem waardevol in hagen en bosranden.",
+    "recognition": [
+      "Bladeren zijn meestal minder diep gelobd dan bij eenstijlige meidoorn.",
+      "De bloemen hebben doorgaans twee of drie stijlen.",
+      "In een vrucht zitten meestal twee of drie harde steenkernen."
+    ],
+    "confusion": "Eenstijlige meidoorn en kruisingen kunnen sterk lijken. De naam is geen garantie dat elke bloem precies twee stijlen heeft.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Bloei trekt insecten; het dichte takkenstelsel kan dekking en nestplek bieden."
+      },
+      {
+        "title": "Najaar en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Rode vruchten blijven soms lang beschikbaar."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN10505",
+        "kind": "Vruchten",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan rijpe meidoornvruchten benutten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN10466",
+        "kind": "Vruchten",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan op trek en in de winter in vruchtrijke hagen foerageren."
+      },
+      {
+        "speciesID": "birdnet-v3:BN03493",
+        "kind": "Voedsel en dekking",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan hagen met deze meidoorn als onderdeel van zijn voedsel- en schuilgebied gebruiken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · Midland hawthorn",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/midland-hawthorn/"
+      }
+    ],
+    "distributionSummary": "West- en Midden-Europa. In België en Nederland inheems, onder meer in bossen en hagen op vaak rijkere bodem.",
+    "artworkAtlas": "nature-v9-atlas-03",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:rosa-rubiginosa",
+    "dutchName": "Egelantier",
+    "englishName": "Sweet briar",
+    "scientificName": "Rosa rubiginosa",
+    "aliases": [],
+    "category": "Struik",
+    "summary": "Egelantier combineert doornige dekking met bloemen en later bottels. De geurige bladeren helpen deze wilde roos herkennen.",
+    "recognition": [
+      "Samengestelde bladeren hebben kleine, getande deelblaadjes.",
+      "Bij wrijven kan het blad een appelachtige geur afgeven door kleine klieren.",
+      "De takken dragen kromme stekels; de bottels zijn meestal rood tot oranjerood."
+    ],
+    "confusion": "Wilde rozen kruisen gemakkelijk. Hondsroos mist meestal de uitgesproken appelgeur en veel van de bladklieren.",
+    "seasons": [
+      {
+        "title": "Zomer",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "Enkelvoudige roze bloemen trekken insecten aan."
+      },
+      {
+        "title": "Najaar en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Bottels en doornig takwerk blijven voedsel en dekking bieden."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Bottels",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan rijpe bottels of de zachte delen ervan benutten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN10505",
+        "kind": "Vruchten",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan in bottelrijke struwelen voedsel zoeken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Sweet briar",
+        "url": "https://www.floravannederland.nl/planten/egelantier/"
+      }
+    ],
+    "distributionSummary": "Europa en aangrenzende gebieden. In België en Nederland plaatselijk inheems, onder meer in duinen en op kalkhoudende of droge bodem.",
+    "artworkAtlas": "nature-v9-atlas-04",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:sambucus-racemosa",
+    "dutchName": "Trosvlier",
+    "englishName": "Red elder",
+    "scientificName": "Sambucus racemosa",
+    "aliases": [],
+    "category": "Struik",
+    "summary": "Trosvlier heeft rode vruchten in compacte, opstaande trossen. De struik brengt vroeg bloei en later zomerse vruchten in bosranden.",
+    "recognition": [
+      "Bladeren bestaan uit tegenoverstaande paren getande deelblaadjes en een eindblaadje.",
+      "De bloeiwijze is eerder eivormig of kegelvormig dan vlak.",
+      "De rijpe vruchten zijn felrood, niet zwart."
+    ],
+    "confusion": "Gewone vlier heeft doorgaans vlakke bloeiwijzen en zwarte rijpe vruchten. Bladeren van beide soorten lijken op elkaar.",
+    "seasons": [
+      {
+        "title": "Voorjaar",
+        "months": [
+          4,
+          5,
+          6
+        ],
+        "detail": "De compacte lichte bloemtrossen trekken insecten aan."
+      },
+      {
+        "title": "Zomer",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "Rode vruchten rijpen tussen het samengestelde blad."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "Kan rijpe vruchten eten wanneer die beschikbaar zijn."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09708",
+        "kind": "Struweel",
+        "months": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Kan tussen het blad foerageren en dekking benutten."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Red elder",
+        "url": "https://www.floravannederland.nl/planten/trosvlier/"
+      }
+    ],
+    "distributionSummary": "Europa en gematigde noordelijke gebieden. In de Lage Landen plaatselijk in bossen en bosranden, deels aangeplant of verwilderd.",
+    "artworkAtlas": "nature-v9-atlas-04",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:rhamnus-cathartica",
+    "dutchName": "Wegedoorn",
+    "englishName": "Purging buckthorn",
+    "scientificName": "Rhamnus cathartica",
+    "aliases": [],
+    "category": "Struik",
+    "summary": "Wegedoorn vormt dicht struikwerk met kleine donkere vruchten. De structuur is bruikbaar als schuil- en nestomgeving voor kleine vogels.",
+    "recognition": [
+      "Ovale bladeren hebben een fijn getande rand en enkele sterk gebogen nerven.",
+      "Bladeren staan vaak tegenover of bijna tegenover elkaar.",
+      "Een twijg kan eindigen in een scherpe doorn; rijpe vruchten zijn zwart."
+    ],
+    "confusion": "Sporkehout heeft doorgaans verspreide bladeren met een gave rand en geen twijgdoorn.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          5,
+          6,
+          7
+        ],
+        "detail": "De struik loopt uit en kleine bloemen trekken insecten aan."
+      },
+      {
+        "title": "Najaar en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Dicht takkenwerk biedt dekking, ook wanneer het blad weg is."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN09708",
+        "kind": "Beschutting",
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "detail": "Kan dicht struweel als dekking en foerageerplek gebruiken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN08222",
+        "kind": "Struweel",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan laag, dicht takkenwerk benutten om te schuilen of te broeden."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · Purging buckthorn",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/purging-buckthorn/"
+      }
+    ],
+    "distributionSummary": "Europa en westelijk Azië. In België en Nederland inheems maar plaatselijk, vaak op wat rijkere of kalkhoudende bodem.",
+    "artworkAtlas": "nature-v9-atlas-05",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:prunus-cerasifera",
+    "dutchName": "Kerspruim",
+    "englishName": "Cherry plum",
+    "scientificName": "Prunus cerasifera",
+    "aliases": [],
+    "category": "Boom of struik",
+    "summary": "Kerspruim valt op door vroege bloei en later kleine pruimachtige vruchten. De soort wordt veel aangeplant en kan verwilderen.",
+    "recognition": [
+      "De witte tot lichtroze bloemen openen vaak zeer vroeg, vóór of met het jonge blad.",
+      "Het blad is eenvoudig, ovaal en fijn gezaagd.",
+      "Ronde vruchten zijn meestal geel of rood, afhankelijk van vorm of ras."
+    ],
+    "confusion": "Sleedoorn heeft doorgaans kleinere donkere vruchten en veel doorns; cultuurpruimen en kruisingen kunnen sterk op kerspruim lijken.",
+    "seasons": [
+      {
+        "title": "Vroeg voorjaar",
+        "months": [
+          2,
+          3,
+          4
+        ],
+        "detail": "De vroege bloemen zijn een voedselbron voor insecten."
+      },
+      {
+        "title": "Zomer",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "Rijpe of gevallen vruchten kunnen vogels aantrekken."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "Kan zachte rijpe of gevallen vruchten benutten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN02475",
+        "kind": "Voedsel",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "Kan op beschikbare vruchten en ander voedsel in boomgaarden of hagen foerageren."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · Cherry plum",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/cherry-plum/"
+      }
+    ],
+    "distributionSummary": "Van oorsprong Zuidoost-Europa en West-Azië. In België en Nederland veel aangeplant en geregeld verwilderd.",
+    "artworkAtlas": "nature-v9-atlas-05",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:malus-domestica",
+    "dutchName": "Appel",
+    "englishName": "Cultivated apple",
+    "scientificName": "Malus domestica",
+    "aliases": [
+      "Malus × domestica"
+    ],
+    "category": "Boom",
+    "summary": "Appelbomen leveren bloei, insecten en later vruchten. Vooral zachte valappels kunnen in de herfst en winter vogels voedsel bieden.",
+    "recognition": [
+      "Ovale bladeren hebben een getande rand en vaak een wat behaarde onderkant.",
+      "De bloesem is wit met vaak roze knoppen.",
+      "Vruchtgrootte, kleur en vorm verschillen sterk tussen rassen."
+    ],
+    "confusion": "Wilde appel en verwilderde zaailingen zijn niet altijd eenvoudig te scheiden van cultuurvormen en kruisingen.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Bloei trekt insecten; tussen blad en takken kunnen vogels voedsel zoeken."
+      },
+      {
+        "title": "Najaar en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Zachte, bereikbare vruchten kunnen als voedselbron dienen."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Valfruit",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan in zachte gevallen appels pikken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN10505",
+        "kind": "Valfruit",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan zachte appels als wintervoedsel benutten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN10466",
+        "kind": "Vruchten",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan bij beschikbaar zacht fruit foerageren."
+      }
+    ],
+    "sources": [
+      {
+        "title": "RHS · Cultivated apple",
+        "url": "https://www.rhs.org.uk/fruit/apples/grow-your-own"
+      },
+      {
+        "title": "Aanvullende soortinformatie",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+      }
+    ],
+    "distributionSummary": "Een wereldwijd geteelde cultuurplant met een complexe ontstaansgeschiedenis. In België en Nederland veel in boomgaarden, tuinen en verwilderde vorm.",
+    "artworkAtlas": "nature-v9-atlas-06",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:pyrus-communis",
+    "dutchName": "Peer",
+    "englishName": "Cultivated pear",
+    "scientificName": "Pyrus communis",
+    "aliases": [],
+    "category": "Boom",
+    "summary": "Een perenboom biedt bloei, insecten en vruchten. Zachte gevallen peren kunnen vooral voor grondfoeragerende vogels bruikbaar zijn.",
+    "recognition": [
+      "Bladeren zijn eenvoudig, ovaal tot rond en vaak vrij glanzend.",
+      "De witte bloemen hebben meestal donkerdere helmknoppen.",
+      "De vruchten hebben bij veel rassen een versmalde hals, maar de vorm varieert."
+    ],
+    "confusion": "Wilde peren, cultuurvormen en kruisingen vormen een complex. Alleen vruchtvorm of bladglans is niet voldoende voor zekerheid.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Bloei en blad dragen insecten; een oude kroon biedt structuur."
+      },
+      {
+        "title": "Najaar",
+        "months": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "detail": "Rijpe valvruchten kunnen zacht worden en vogels aantrekken."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Valfruit",
+        "months": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "detail": "Kan zachte gevallen peren benutten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN10504",
+        "kind": "Foerageerplek",
+        "months": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "detail": "Kan op de grond onder fruitbomen voedsel zoeken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "RHS · Cultivated pear",
+        "url": "https://www.rhs.org.uk/fruit/pears/grow-your-own"
+      },
+      {
+        "title": "Aanvullende soortinformatie",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+      }
+    ],
+    "distributionSummary": "Als cultuurplant in grote delen van Europa en ver daarbuiten. In de Lage Landen veel aangeplant en soms verwilderd; verwante wilde vormen zijn zeldzamer.",
+    "artworkAtlas": "nature-v9-atlas-06",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:vaccinium-vitis-idaea",
+    "dutchName": "Rode bosbes",
+    "englishName": "Cowberry",
+    "scientificName": "Vaccinium vitis-idaea",
+    "aliases": [],
+    "category": "Dwergstruik",
+    "summary": "Rode bosbes is een lage, groenblijvende heester. De vruchten en de structuur van bosbesrijke vegetatie kunnen belangrijk zijn voor bos- en heidevogels.",
+    "recognition": [
+      "Kleine, leerachtige ovale bladeren blijven groen.",
+      "De bladrand is vaak wat omgerold en de lichte onderkant heeft donkere puntjes.",
+      "Rijpe vruchten zijn rond en rood; bloemen zijn klein en licht klokvormig."
+    ],
+    "confusion": "Blauwe bosbes heeft dunner blad, kantige groene twijgen en donkerblauwe vruchten.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          5,
+          6,
+          7
+        ],
+        "detail": "Bloei trekt insecten; het lage blad blijft dekking geven."
+      },
+      {
+        "title": "Najaar",
+        "months": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "detail": "De rode vruchten rijpen in lage bos- en heidevegetatie."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN10010",
+        "kind": "Ondergroei",
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "detail": "Kan bosbesrijke ondergroei benutten voor voedsel en dekking."
+      },
+      {
+        "speciesID": "birdnet-v3:BN05538",
+        "kind": "Heide en bosrand",
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "detail": "Kan lage bosbesvegetatie als onderdeel van geschikt heide- en bosrandhabitat gebruiken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Cowberry",
+        "url": "https://www.floravannederland.nl/planten/rode_bosbes/"
+      }
+    ],
+    "distributionSummary": "Koele en gematigde delen van het noordelijk halfrond. In België en Nederland plaatselijk op zure, vaak voedselarme bos- en heidebodems.",
+    "artworkAtlas": "nature-v9-atlas-07",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:rubus-idaeus",
+    "dutchName": "Framboos",
+    "englishName": "Raspberry",
+    "scientificName": "Rubus idaeus",
+    "aliases": [],
+    "category": "Struik",
+    "summary": "Framboos vormt losse, vaak stekelige stengels. Bloemen trekken insecten en zachte rijpe vruchten kunnen door vogels worden benut.",
+    "recognition": [
+      "Bladeren zijn samengesteld uit meestal drie tot vijf getande deelblaadjes.",
+      "De bladonderkant is opvallend witviltig.",
+      "De rode verzamelvrucht laat bij rijping los van een achterblijvende vruchtbodem."
+    ],
+    "confusion": "Andere bramen hebben vaak steviger stekels en donkere vruchten; gekweekte frambozenrassen kunnen anders gekleurde vruchten hebben.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          5,
+          6,
+          7
+        ],
+        "detail": "Witte bloemen staan tussen het blad en trekken insecten."
+      },
+      {
+        "title": "Zomer en najaar",
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "detail": "Rijpe vruchten en dicht blad leveren voedselmogelijkheden en dekking."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "detail": "Kan zachte rijpe frambozen benutten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09710",
+        "kind": "Struweel",
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "detail": "Kan in bladerrijke ruigten en struiken foerageren en dekking vinden."
+      }
+    ],
+    "sources": [
+      {
+        "title": "RHS · Raspberry",
+        "url": "https://www.rhs.org.uk/fruit/raspberries/grow-your-own"
+      }
+    ],
+    "distributionSummary": "Europa en noordelijk Azië; daarnaast veel gekweekt. In de Lage Landen in bossen, kapvlakten, ruigten en tuinen.",
+    "artworkAtlas": "nature-v9-atlas-07",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:rubus-caesius",
+    "dutchName": "Dauwbraam",
+    "englishName": "European dewberry",
+    "scientificName": "Rubus caesius",
+    "aliases": [],
+    "category": "Struik",
+    "summary": "Dauwbraam groeit laag en vaak kruipend. De blauwberijpte vruchten en het dicht vertakte takkenwerk horen bij ruige randen en struwelen.",
+    "recognition": [
+      "De bladeren bestaan meestal uit drie deelblaadjes.",
+      "Dunne, fijn gestekelde stengels kunnen over de grond kruipen.",
+      "De donkere verzamelvrucht heeft vaak weinig, relatief grote deelvruchtjes en een blauwige waslaag."
+    ],
+    "confusion": "Gewone bramen vormen een grote groep. De waslaag, lage groei en vaak drietallige bladeren zijn samen nuttiger dan één kenmerk.",
+    "seasons": [
+      {
+        "title": "Zomer",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "Bloemen trekken insecten; de lage takken bieden dekking."
+      },
+      {
+        "title": "Zomer en najaar",
+        "months": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "detail": "Rijpe vruchten kunnen door vogels worden gegeten."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "detail": "Kan rijpe dauwbramen eten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09708",
+        "kind": "Struweel",
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "detail": "Kan het lage struweel als dekking en foerageerplek benutten."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · European dewberry",
+        "url": "https://www.floravannederland.nl/planten/dauwbraam/"
+      }
+    ],
+    "distributionSummary": "Europa en aangrenzende delen van Azië. In België en Nederland algemeen op veelal wat rijkere bodem, ook in duinen en langs rivieren.",
+    "artworkAtlas": "nature-v9-atlas-08",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:ribes-nigrum",
+    "dutchName": "Zwarte bes",
+    "englishName": "Blackcurrant",
+    "scientificName": "Ribes nigrum",
+    "aliases": [],
+    "category": "Struik",
+    "summary": "Zwarte bes hoort bij vochtige struwelen maar wordt ook veel gekweekt. De zomerse vruchten zijn herkenbaar aan hun donkere kleur.",
+    "recognition": [
+      "Handnervige bladeren hebben meestal drie tot vijf lobben.",
+      "Het blad is vaak herkenbaar aromatisch bij wrijven.",
+      "De zwarte bessen hangen in korte trossen aan ongestekelde twijgen."
+    ],
+    "confusion": "Aalbes heeft doorgaans rode vruchten en mist de uitgesproken zwartebessengeur. Tuinrassen en kruisingen kunnen variëren.",
+    "seasons": [
+      {
+        "title": "Voorjaar",
+        "months": [
+          4,
+          5
+        ],
+        "detail": "Kleine bloemen verschijnen in hangende trosjes."
+      },
+      {
+        "title": "Zomer",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "De donkere vruchten rijpen tussen het dichte blad."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "Kan rijpe zwarte bessen benutten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09710",
+        "kind": "Struweel",
+        "months": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Kan dichte bessenstruiken gebruiken om te foerageren en te schuilen."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Blackcurrant",
+        "url": "https://www.floravannederland.nl/planten/zwarte_bes/"
+      }
+    ],
+    "distributionSummary": "Gematigd Europa en Azië. In de Lage Landen plaatselijk in vochtige bossen en struwelen, daarnaast veel aangeplant en verwilderd.",
+    "artworkAtlas": "nature-v9-atlas-08",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:ribes-uva-crispa",
+    "dutchName": "Kruisbes",
+    "englishName": "Gooseberry",
+    "scientificName": "Ribes uva-crispa",
+    "aliases": [],
+    "category": "Struik",
+    "summary": "Kruisbes vormt lage, stekelige struiken. Rijpe vruchten en de beschutte structuur kunnen vogels aantrekken.",
+    "recognition": [
+      "Kleine handvormig gelobde bladeren staan aan gestekelde twijgen.",
+      "Bij de knopen staan vaak één tot drie stevige stekels.",
+      "De vruchten zijn relatief groot en hebben duidelijke lengteribben; kleur en beharing variëren."
+    ],
+    "confusion": "Aalbes en zwarte bes hebben geen vergelijkbare knoopstekels en dragen hun kleinere vruchten in trossen.",
+    "seasons": [
+      {
+        "title": "Voorjaar",
+        "months": [
+          4,
+          5
+        ],
+        "detail": "Kleine bloemen hangen dicht bij de jonge bladeren."
+      },
+      {
+        "title": "Zomer",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "Rijpe vruchten worden zachter en het takkenwerk blijft dicht."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "Kan zachte rijpe vruchten aanpikken of gevallen vruchten benutten."
+      }
+    ],
+    "sources": [
+      {
+        "title": "RHS · Gooseberry",
+        "url": "https://www.rhs.org.uk/fruit/gooseberries/grow-your-own"
+      }
+    ],
+    "distributionSummary": "Europa en aangrenzende gebieden; de grens tussen wilde en verwilderde vormen is niet altijd duidelijk. In België en Nederland lokaal wild, gekweekt en verwilderd.",
+    "artworkAtlas": "nature-v9-atlas-09",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:cirsium-arvense",
+    "dutchName": "Akkerdistel",
+    "englishName": "Creeping thistle",
+    "scientificName": "Cirsium arvense",
+    "aliases": [],
+    "category": "Kruid",
+    "summary": "Akkerdistel groeit vaak in groepen door ondergrondse uitlopers. De bloemhoofdjes trekken insecten en de zaden kunnen zaadeters voedsel bieden.",
+    "recognition": [
+      "Bladeren zijn stekelig maar de stengels hebben geen brede stekelvleugels.",
+      "De relatief kleine roze-paarse hoofdjes staan vaak met meerdere bij elkaar.",
+      "De plant vormt dikwijls dichte groepen door worteluitlopers."
+    ],
+    "confusion": "Speerdistel heeft doorgaans grotere hoofdjes en duidelijk stekelig gevleugelde stengels.",
+    "seasons": [
+      {
+        "title": "Zomer",
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "detail": "De bloemen trekken veel insecten aan."
+      },
+      {
+        "title": "Najaar",
+        "months": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "detail": "Rijpe hoofdjes dragen kleine zaden met wit pluis."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN01623",
+        "kind": "Zaden",
+        "months": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "detail": "Kan zaden uit rijpe distelhoofdjes halen."
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Wildlife Trusts · Creeping thistle",
+        "url": "https://www.wildlifetrusts.org/wildlife-explorer/wildflowers/creeping-thistle"
+      },
+      {
+        "title": "Aanvullende soortinformatie",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/goldfinch"
+      }
+    ],
+    "distributionSummary": "Van oorsprong Europa en delen van Azië; elders ingevoerd. Algemeen in België en Nederland op verstoorde en grazige plekken.",
+    "artworkAtlas": "nature-v9-atlas-09",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:carduus-nutans",
+    "dutchName": "Knikkende distel",
+    "englishName": "Musk thistle",
+    "scientificName": "Carduus nutans",
+    "aliases": [],
+    "category": "Kruid",
+    "summary": "De grote knikkende hoofdjes maken deze distel opvallend. Na de bloei blijven zaden beschikbaar voor zaadeters.",
+    "recognition": [
+      "Grote paarse bloemhoofdjes hangen bij rijping vaak over.",
+      "Het omwindsel heeft brede, afstaande, scherp gepunte schubben.",
+      "Bladeren en gevleugelde stengels zijn sterk stekelig."
+    ],
+    "confusion": "Andere distels kunnen eveneens overhangende hoofdjes hebben. Bekijk vooral het omwindsel en de stengelvleugels.",
+    "seasons": [
+      {
+        "title": "Zomer",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "Bloemhoofdjes trekken insecten aan."
+      },
+      {
+        "title": "Zomer en najaar",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Rijpe zaden verschijnen tussen het lichte zaadpluis."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN01623",
+        "kind": "Zaden",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Kan rijpe distelhoofdjes op zaden afzoeken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Musk thistle",
+        "url": "https://www.floravannederland.nl/planten/knikkende_distel/"
+      },
+      {
+        "title": "Aanvullende soortinformatie",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/goldfinch"
+      }
+    ],
+    "distributionSummary": "Grote delen van Europa en aangrenzende gebieden. In België en Nederland plaatselijk op open, vaak kalkrijke of verstoorde bodem.",
+    "artworkAtlas": "nature-v9-atlas-10",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:centaurea-cyanus",
+    "dutchName": "Korenbloem",
+    "englishName": "Cornflower",
+    "scientificName": "Centaurea cyanus",
+    "aliases": [],
+    "category": "Kruid",
+    "summary": "Korenbloem is een bekende blauwe akkerbloem. Bloei en rijpende hoofdjes maken de plant bruikbaar voor insecten en zaadeters.",
+    "recognition": [
+      "De bloemhoofdjes zijn meestal helderblauw met grotere buitenste bloemetjes.",
+      "De bladeren zijn smal en vaak wat grijsgroen behaard.",
+      "De omwindselblaadjes hebben donkere, fijn gewimperde randen."
+    ],
+    "confusion": "Tuinmengsels kunnen afwijkende bloemkleuren bevatten. Andere centauries hebben andere bladeren en omwindsels.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Blauwe hoofdjes bloeien tussen andere akkerplanten."
+      },
+      {
+        "title": "Zomer en najaar",
+        "months": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "detail": "Laat een deel van de hoofdjes uitrijpen voor zaden."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN01623",
+        "kind": "Zaden",
+        "months": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "detail": "Kan kleine zaden uit rijpe hoofdjes benutten."
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Wildlife Trusts · Cornflower",
+        "url": "https://www.wildlifetrusts.org/wildlife-explorer/wildflowers/cornflower"
+      }
+    ],
+    "distributionSummary": "Een oude Europese akkerplant, inmiddels op veel plaatsen ingezaaid of verwilderd. In de Lage Landen zijn spontane akkerpopulaties veel schaarser dan vroeger.",
+    "artworkAtlas": "nature-v9-atlas-10",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:chenopodium-album",
+    "dutchName": "Melganzenvoet",
+    "englishName": "Fat-hen",
+    "scientificName": "Chenopodium album",
+    "aliases": [],
+    "category": "Kruid",
+    "summary": "Melganzenvoet is een pionier van open, voedselrijke grond. De vele kleine zaden kunnen in kruidenrijke akkerranden lang voedsel bieden.",
+    "recognition": [
+      "Vooral jong blad en jonge toppen zijn vaak witachtig melig bestoven.",
+      "Bladeren zijn meestal ruitvormig tot driehoekig en onregelmatig getand.",
+      "Kleine groenige bloemen staan in dichte kluwens zonder opvallende kroonblaadjes."
+    ],
+    "confusion": "Andere ganzenvoeten en meldes lijken sterk. Bekijk blad, bestuiving en vruchtkenmerken samen.",
+    "seasons": [
+      {
+        "title": "Zomer",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "De plant groeit snel en draagt onopvallende bloemkluwens."
+      },
+      {
+        "title": "Najaar en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kleine zaden kunnen op de plant en de grond beschikbaar zijn."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN05345",
+        "kind": "Zaden",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan kleine zaden zoeken in kruidenrijke vegetatie met melganzenvoet."
+      },
+      {
+        "speciesID": "birdnet-v3:BN03493",
+        "kind": "Foerageergebied",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan in open, zaadrijke akkerranden foerageren."
+      },
+      {
+        "speciesID": "birdnet-v3:BN00258",
+        "kind": "Foerageergebied",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan op open grond met achtergebleven kleine zaden voedsel zoeken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Garden Organic · Fat-hen",
+        "url": "https://www.gardenorganic.org.uk/expert-advice/garden-management/weeds/weed-datasheets/fat-hen"
+      }
+    ],
+    "distributionSummary": "Grote delen van gematigde streken en elders ingeburgerd. Algemeen op open, rijke grond in België en Nederland.",
+    "artworkAtlas": "nature-v9-atlas-11",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:polygonum-aviculare",
+    "dutchName": "Gewoon varkensgras",
+    "englishName": "Knotgrass",
+    "scientificName": "Polygonum aviculare",
+    "aliases": [],
+    "category": "Kruid",
+    "summary": "Varkensgras groeit vaak laag over open of betreden bodem. De kleine zaden vormen een voedselmogelijkheid voor grondfoeragerende vogels.",
+    "recognition": [
+      "Dunne vertakte stengels groeien vaak liggend of opstijgend.",
+      "Kleine gave bladeren staan verspreid aan duidelijke knopen.",
+      "Bij de knopen zit een vliezig kokertje; kleine bloemen zitten in de bladoksels."
+    ],
+    "confusion": "Varkensgras is een complex van nauw verwante vormen. Zeker onderscheid kan meer detailkenmerken vragen.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Lage planten groeien op open plekken en vormen kleine bloemen."
+      },
+      {
+        "title": "Najaar",
+        "months": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "detail": "Kleine zaden vallen op de bodem en kunnen door vogels worden gezocht."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN05345",
+        "kind": "Zaden",
+        "months": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "detail": "Kan kleine zaden zoeken op open grond met varkensgras."
+      },
+      {
+        "speciesID": "birdnet-v3:BN00258",
+        "kind": "Foerageerplek",
+        "months": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "detail": "Kan op open akkerbodem en in lage kruidenvegetatie foerageren."
+      },
+      {
+        "speciesID": "birdnet-v3:BN07155",
+        "kind": "Foerageerplek",
+        "months": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "detail": "Kan op kale of dun begroeide grond naar kleine zaden zoeken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Garden Organic · Knotgrass",
+        "url": "https://www.gardenorganic.org.uk/expert-advice/garden-management/weeds/weed-datasheets/knotgrass"
+      }
+    ],
+    "distributionSummary": "Breed verspreid over gematigde gebieden en elders ingevoerd. Zeer algemeen op open, vaak betreden of verstoorde bodem in de Lage Landen.",
+    "artworkAtlas": "nature-v9-atlas-11",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:brassica-napus",
+    "dutchName": "Koolzaad",
+    "englishName": "Oilseed rape",
+    "scientificName": "Brassica napus",
+    "aliases": [],
+    "category": "Gewas",
+    "summary": "Koolzaad is een geteeld oliegewas. In vogelrijk boerenland kunnen vooral bereikbare, gemorste of achtergebleven zaden en ander akkerleven bruikbaar zijn.",
+    "recognition": [
+      "De bladeren zijn vaak blauwgroen en enigszins wasachtig.",
+      "Bovenste bladeren omvatten de stengel deels.",
+      "Vier gele kroonblaadjes vormen een kruis; later ontstaan lange smalle hauwen."
+    ],
+    "confusion": "Raapzaad en andere gele kruisbloemigen lijken sterk op koolzaad. Bloeiwijze, bladvoet en vruchten helpen bij het onderscheid.",
+    "seasons": [
+      {
+        "title": "Voorjaar",
+        "months": [
+          4,
+          5,
+          6
+        ],
+        "detail": "Gele bloemen staan in grote aantallen boven het blad."
+      },
+      {
+        "title": "Zomer en najaar",
+        "months": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "detail": "Bij rijping en oogst kunnen zaden op bereikbare plaatsen terechtkomen."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN05345",
+        "kind": "Zaden",
+        "months": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "detail": "Kan bereikbare kleine zaden op of naast akkers benutten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN02475",
+        "kind": "Akkergewas",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan op koolzaadakkers plantaardig voedsel zoeken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN03488",
+        "kind": "Foerageergebied",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan in geschikte open akkergebieden naar achtergebleven zaden zoeken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Oilseed rape",
+        "url": "https://www.floravannederland.nl/planten/koolzaad/"
+      },
+      {
+        "title": "Aanvullende soortinformatie",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/linnet"
+      }
+    ],
+    "distributionSummary": "Een wereldwijd geteeld cultuurgewas dat in de Lage Landen ook langs wegen en akkers verwildert. Teelt en bloeitijd variëren per ras en zaaitijd.",
+    "artworkAtlas": "nature-v9-atlas-12",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:avena-sativa",
+    "dutchName": "Haver",
+    "englishName": "Oat",
+    "scientificName": "Avena sativa",
+    "aliases": [],
+    "category": "Gewas",
+    "summary": "Haver draagt zijn korrels in een losse, vaak hangende pluim. Bereikbare restkorrels kunnen onderdeel zijn van wintervoedsel voor akkervogels.",
+    "recognition": [
+      "De bloeiwijze is een open pluim met hangende aartjes.",
+      "Bladeren zijn lang, smal en vlak.",
+      "Korrels zitten in afzonderlijke aartjes in plaats van in één dichte tarweachtige aar."
+    ],
+    "confusion": "Wilde haver en andere haverachtigen kunnen erop lijken. Baardvorm, aartjes en korrelkenmerken zijn voor zekerheid belangrijk.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "De plant groeit en vormt de herkenbare losse pluim."
+      },
+      {
+        "title": "Nazomer en winter",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Restkorrels kunnen waar ze bereikbaar blijven vogels voedsel bieden."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN03493",
+        "kind": "Graan",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan bereikbare graankorrels benutten, bijvoorbeeld op stoppelvelden."
+      },
+      {
+        "speciesID": "birdnet-v3:BN03488",
+        "kind": "Graan",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan achtergebleven korrels op open akkers zoeken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia · Oat",
+        "url": "https://en.wikipedia.org/wiki/Oat"
+      },
+      {
+        "title": "Aanvullende soortinformatie",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/yellowhammer"
+      }
+    ],
+    "distributionSummary": "Wereldwijd geteeld graan, met een lange teeltgeschiedenis in gematigde streken. In België en Nederland geteeld en soms tijdelijk verwilderd.",
+    "artworkAtlas": "nature-v9-atlas-12",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:triticum-aestivum",
+    "dutchName": "Tarwe",
+    "englishName": "Common wheat",
+    "scientificName": "Triticum aestivum",
+    "aliases": [],
+    "category": "Gewas",
+    "summary": "Tarwe is een belangrijk akkergewas. Voor vogels zijn onder meer bereikbare restkorrels, akkerranden en de structuur van het omringende landschap van belang.",
+    "recognition": [
+      "Korrels ontwikkelen in een dichte aar aan de top van een rechte stengel.",
+      "De bladeren zijn smal, vlak en hebben bij de bladschede kleine oortjes.",
+      "De lengte van kafnaalden varieert sterk tussen rassen."
+    ],
+    "confusion": "Gerst heeft vaak opvallender lange kafnaalden en andere aaropbouw. Andere tarwesoorten en rassen vragen nauwkeuriger kenmerken.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "De aar groeit en verandert geleidelijk van groen naar strogeel."
+      },
+      {
+        "title": "Nazomer en winter",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Restkorrels zijn vooral bruikbaar waar ze na de oogst bereikbaar blijven."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN03493",
+        "kind": "Graan",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan op stoppelvelden en andere geschikte plekken naar korrels zoeken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN07155",
+        "kind": "Graan",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan beschikbare korrels in een gevarieerd agrarisch erf- of akkergebied benutten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN02475",
+        "kind": "Graan",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan achtergebleven graankorrels op open grond eten."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia · Common wheat",
+        "url": "https://en.wikipedia.org/wiki/Common_wheat"
+      },
+      {
+        "title": "Aanvullende soortinformatie",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/yellowhammer"
+      }
+    ],
+    "distributionSummary": "Een wereldwijd geteeld cultuurgewas. In België en Nederland vooral op akkers; winter- en zomerteelt en rassen bepalen de seizoensontwikkeling.",
+    "artworkAtlas": "nature-v9-atlas-13",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
   }
 ]

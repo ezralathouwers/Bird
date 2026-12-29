@@ -57,6 +57,20 @@ jobs:
             /Tests/Phase1Tests.swift
       - run: sha256sum --check Scripts/Birder-Feedback-v8-update-20261229.zip.sha256
       - run: python3 -m pip install Pillow==11.3.0
+      - name: Restore the frozen v8 app snapshot for version-specific data tests
+        run: |
+          python3 - <<'PYTHON'
+          import json, pathlib, zipfile
+          with zipfile.ZipFile('Scripts/Birder-Feedback-v8-update-20261229.zip') as archive:
+              prefix='Birder-Feedback-v8-update/'
+              plan=json.loads(archive.read(prefix+'Docs/FeedbackV8UpdateFiles20261229.json'))
+              for name in plan['files']:
+                  path=pathlib.Path(name);path.parent.mkdir(parents=True,exist_ok=True)
+                  path.write_bytes(archive.read(prefix+name))
+          foods=json.loads(pathlib.Path('BirdingCompanion/Resources/NatureFoods.json').read_text())
+          overrides={f['id']:{k:f[k] for k in ['artworkAsset','artworkRegion']} for f in foods}
+          pathlib.Path('Docs/Data/NatureFoodArtworkOverrides.json').write_text(json.dumps(overrides))
+          PYTHON
       - name: Verify the exact downloadable package
         run: python3 Scripts/test_feedback_v8_update.py
       - name: Verify new plants, media and retained food data
