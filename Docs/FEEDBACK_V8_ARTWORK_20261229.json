@@ -1,0 +1,327 @@
+[
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-01.imageset/illustration.png",
+    "asset": "nature-v8-atlas-01",
+    "sha256": "09cfc73499d7030adcb1a722f1ad71a2062e2e0e9b315e3840e880df5300099b",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:castanea-sativa",
+      "nature:populus-tremula"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Subjects reviewed for diagnostic leaf/fruit form, complete crowns/stems and separate atlas cells. Background and spacing corrected where needed. Technical alpha/gutter checks are separate from botanical accuracy.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-02.imageset/illustration.png",
+    "asset": "nature-v8-atlas-02",
+    "sha256": "089cf2113e3ec9cd280a7df4ef46a2a82746e44541b1fdae634dc3864b7e6297",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:populus-nigra",
+      "nature:salix-alba"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Subjects reviewed for diagnostic leaf/fruit form, complete crowns/stems and separate atlas cells. Background and spacing corrected where needed. Technical alpha/gutter checks are separate from botanical accuracy.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-03.imageset/illustration.png",
+    "asset": "nature-v8-atlas-03",
+    "sha256": "298b2588b133071e1dab7ff0fd1d813e8375cdc497be47598283eabff65ec29b",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:betula-pubescens",
+      "nature:tilia-platyphyllos"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Subjects reviewed for diagnostic leaf/fruit form, complete crowns/stems and separate atlas cells. Background and spacing corrected where needed. Technical alpha/gutter checks are separate from botanical accuracy.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-04.imageset/illustration.png",
+    "asset": "nature-v8-atlas-04",
+    "sha256": "2e7a76bfdbde474a19de5ea603e8f90aed50dfe67dc6962d794d0d7c52758997",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:ulmus-glabra",
+      "nature:prunus-padus"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Subjects reviewed for diagnostic leaf/fruit form, complete crowns/stems and separate atlas cells. Background and spacing corrected where needed. Technical alpha/gutter checks are separate from botanical accuracy.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-05.imageset/illustration.png",
+    "asset": "nature-v8-atlas-05",
+    "sha256": "8c3d879cd505e16825ee7f7246ce6c0de5e15aa078e093e3edade7dfe809bce9",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:viburnum-opulus",
+      "nature:cornus-sanguinea"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Subjects reviewed for diagnostic leaf/fruit form, complete crowns/stems and separate atlas cells. Background and spacing corrected where needed. Technical alpha/gutter checks are separate from botanical accuracy.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-06.imageset/illustration.png",
+    "asset": "nature-v8-atlas-06",
+    "sha256": "77eca86b3f1a069649c8f9da72862e2a2e246ff43a8d373de311d6dd18f93ab2",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:euonymus-europaeus",
+      "nature:frangula-alnus"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Subjects reviewed for diagnostic leaf/fruit form, complete crowns/stems and separate atlas cells. Background and spacing corrected where needed. Technical alpha/gutter checks are separate from botanical accuracy.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-07.imageset/illustration.png",
+    "asset": "nature-v8-atlas-07",
+    "sha256": "da28012739c543efdbd1cdfd0e429485723626e9a9cd07fc0e59ffa2dd264ea4",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:ligustrum-vulgare",
+      "nature:juniperus-communis"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Subjects reviewed for diagnostic leaf/fruit form, complete crowns/stems and separate atlas cells. Background and spacing corrected where needed. Technical alpha/gutter checks are separate from botanical accuracy.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-08.imageset/illustration.png",
+    "asset": "nature-v8-atlas-08",
+    "sha256": "ec3f771321c89e02c171e70e4459e21789310eac2088f29e670be34fb50e9ec2",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:ribes-rubrum",
+      "nature:vaccinium-myrtillus"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Subjects reviewed for diagnostic leaf/fruit form, complete crowns/stems and separate atlas cells. Background and spacing corrected where needed. Technical alpha/gutter checks are separate from botanical accuracy.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-09.imageset/illustration.png",
+    "asset": "nature-v8-atlas-09",
+    "sha256": "4bf50070cc782d9a02efe6d20e5b354ce61fe7a97c7ab97e75c0ad6a7a583bac",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:calluna-vulgaris",
+      "nature:cirsium-vulgare"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Subjects reviewed for diagnostic leaf/fruit form, complete crowns/stems and separate atlas cells. Background and spacing corrected where needed. Technical alpha/gutter checks are separate from botanical accuracy.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-10.imageset/illustration.png",
+    "asset": "nature-v8-atlas-10",
+    "sha256": "3b39187c04241c8ada5e64d310424c9f6959e010a4bfaf37e0065d72c2bf0dbc",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:arctium-lappa",
+      "nature:centaurea-jacea"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Subjects reviewed for diagnostic leaf/fruit form, complete crowns/stems and separate atlas cells. Background and spacing corrected where needed. Technical alpha/gutter checks are separate from botanical accuracy.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-11.imageset/illustration.png",
+    "asset": "nature-v8-atlas-11",
+    "sha256": "263ecd8a8e560b374179103924e6a86eea35104467940f9cfb6df71778f409f7",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:plantago-lanceolata",
+      "nature:stellaria-media"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Subjects reviewed for diagnostic leaf/fruit form, complete crowns/stems and separate atlas cells. Background and spacing corrected where needed. Technical alpha/gutter checks are separate from botanical accuracy.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-12.imageset/illustration.png",
+    "asset": "nature-v8-atlas-12",
+    "sha256": "5937763e050ad72fda9a744086a2bdd986da6402de3b9a6de75fb2a7bb6fa4b8",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:senecio-vulgaris",
+      "nature:rumex-acetosa"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Subjects reviewed for diagnostic leaf/fruit form, complete crowns/stems and separate atlas cells. Background and spacing corrected where needed. Technical alpha/gutter checks are separate from botanical accuracy.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-13.imageset/illustration.png",
+    "asset": "nature-v8-atlas-13",
+    "sha256": "9375dcf1b051924cb8f36dce257e676d3079ae68153f75599fdd944787e0d5e2",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:poa-pratensis"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Subjects reviewed for diagnostic leaf/fruit form, complete crowns/stems and separate atlas cells. Background and spacing corrected where needed. Technical alpha/gutter checks are separate from botanical accuracy.",
+      "independentReview": false
+    },
+    "additionalFoodRole": "food:vertebrates — one representative brown frog, no fish; model visual review, no independent zoological review"
+  }
+]

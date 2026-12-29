@@ -231,7 +231,13 @@ private struct NatureHabitatRow: View {
     var body: some View {
         NatureHabitatLayout {
             Color.clear.overlay {
-                if let illustration { Image(uiImage: illustration).resizable().scaledToFill().offset(y: 10) }
+                if let illustration {
+                    GeometryReader { slot in
+                        Image(uiImage: illustration).resizable().scaledToFill()
+                            .frame(width: slot.size.width / 0.75, height: slot.size.height, alignment: .leading)
+                            .offset(y: 10)
+                    }
+                }
             }.clipped()
                 .mask {
                     LinearGradient(stops: [.init(color: .white, location: 0),
@@ -260,16 +266,16 @@ private struct NatureHabitatLayout: Layout {
     func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
         guard subviews.count == 2 else { return .zero }
         let width = proposal.width ?? 320
-        let text = subviews[1].sizeThatFits(ProposedViewSize(width: max(0, width * 0.6 - 11), height: nil))
+        let text = subviews[1].sizeThatFits(ProposedViewSize(width: max(0, width * 0.6 + 4), height: nil))
         return CGSize(width: width, height: max(72, text.height + 16))
     }
     func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
         guard subviews.count == 2 else { return }
         subviews[0].place(at: bounds.origin, anchor: .topLeading,
-                         proposal: ProposedViewSize(width: max(0, bounds.width * 0.4 - 30), height: bounds.height))
-        let textWidth = max(0, bounds.width * 0.6 - 11)
+                         proposal: ProposedViewSize(width: max(0, (bounds.width * 0.4 - 30) * 0.75), height: bounds.height))
+        let textWidth = max(0, bounds.width * 0.6 + 4)
         let textHeight = subviews[1].sizeThatFits(ProposedViewSize(width: textWidth, height: nil)).height
-        subviews[1].place(at: CGPoint(x: bounds.minX + bounds.width * 0.4 - 9, y: bounds.midY - textHeight / 2),
+        subviews[1].place(at: CGPoint(x: bounds.minX + bounds.width * 0.4 - 24, y: bounds.midY - textHeight / 2),
                          anchor: .topLeading,
                          proposal: ProposedViewSize(width: textWidth, height: textHeight))
     }
@@ -281,7 +287,7 @@ private struct NatureFoodArtwork: View {
         Group {
             if let image = NatureArtworkCache.foodImage(for: food) {
                 Image(uiImage: image).resizable().scaledToFit().frame(width: 64, height: 64)
-                    .scaleEffect(["food:buds", "food:spiders"].contains(food.id) ? 0.85 : 1)
+                    .scaleEffect(food.id == "food:molluscs" ? 0.8 : (["food:buds", "food:spiders"].contains(food.id) ? 0.85 : 1))
             } else {
                 NatureFoodMark(kind: food.icon)
             }
@@ -510,21 +516,31 @@ struct BirdNatureRelations: View {
     var body: some View {
         if !plants.isEmpty || !foods.isEmpty {
             VStack(alignment: .leading, spacing: 0) {
-                ForEach(plants) { plant in
-                    Divider()
-                    NavigationLink { NatureElementView(element: plant) } label: {
-                        NatureElementRow(element: plant, subtitle: plant.relations
-                            .filter { $0.speciesID == species.id }.map(\.kind).joined(separator: " · "))
-                    }.buttonStyle(.plain)
+                if !plants.isEmpty {
+                    sectionTitle("HABITAT").padding(.bottom, 8)
+                    ForEach(plants) { plant in
+                        Divider()
+                        NavigationLink { NatureElementView(element: plant) } label: {
+                            NatureElementRow(element: plant, subtitle: plant.relations
+                                .filter { $0.speciesID == species.id }.map(\.kind).joined(separator: " · "))
+                        }.buttonStyle(.plain)
+                    }
                 }
-                ForEach(foods) { food in
-                    Divider()
-                    NavigationLink {
-                        NatureBirdListView(title: food.name, speciesIDs: Set(food.speciesIDs))
-                    } label: { NatureFoodRow(food: food, showsSummary: false) }.buttonStyle(.plain)
+                if !foods.isEmpty {
+                    sectionTitle("VOEDSEL").padding(.top, 10).padding(.bottom, 8)
+                    ForEach(foods) { food in
+                        Divider()
+                        NavigationLink {
+                            NatureBirdListView(title: food.name, speciesIDs: Set(food.speciesIDs))
+                        } label: { NatureFoodRow(food: food, showsSummary: false) }.buttonStyle(.plain)
+                    }
                 }
             }
         }
+    }
+    private func sectionTitle(_ title: String) -> some View {
+        Text(title).font(FieldGuideTheme.sans(12, relativeTo: .caption))
+            .tracking(1.1).accessibilityAddTraits(.isHeader)
     }
 }
 
@@ -551,7 +567,7 @@ private enum NatureArtworkCache {
         if let image = cache.object(forKey: key) { return image }
         let image: UIImage?
         if let regions = element.artworkRegions,
-           let atlas = UIImage(named: element.artworkName + "-atlas")?.cgImage {
+           let atlas = UIImage(named: element.atlasArtworkName)?.cgImage {
             let region: HabitatArtworkRegion
             switch role {
             case .leaf: region = regions.leaf
@@ -970,13 +986,17 @@ private struct NatureSeasonCard: View {
             .background {
                 GeometryReader { area in
                     if let image = NatureArtworkCache.seasonImage(index: NatureSeasonSky.index(months: season.months)) {
-                        Image(uiImage: image).resizable().scaledToFill()
-                            .frame(width: area.size.width, height: area.size.height).clipped()
+                        Color.clear.overlay(alignment: .topTrailing) {
+                            Image(uiImage: image).resizable().scaledToFill()
+                                .frame(width: area.size.width, height: area.size.height, alignment: .topTrailing)
+                                .offset(x: area.size.width * 0.15, y: -area.size.height * 0.12)
+                        }.clipped()
                             .mask(LinearGradient(stops: [.init(color: .clear, location: 0),
-                                                       .init(color: .white.opacity(0.15), location: 0.5),
+                                                       .init(color: .white.opacity(0.35), location: 0.25),
+                                                       .init(color: .white, location: 0.5),
                                                        .init(color: .white, location: 1)],
                                                  startPoint: .bottomLeading, endPoint: .topTrailing))
-                            .opacity(0.30).accessibilityHidden(true)
+                            .accessibilityHidden(true)
                     }
                 }.background(FieldGuideTheme.beige.opacity(0.18))
             }

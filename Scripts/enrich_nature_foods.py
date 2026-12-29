@@ -101,6 +101,15 @@ def build(root=ROOT):
     for food in foods:
         food['speciesIDs'] = sorted(membership[food['id']])
         if food['id'] in DIET_TO_FOOD.values() and SOURCE not in food['sources']: food['sources'].append(SOURCE)
+    overrides = data/'NatureFoodArtworkOverrides.json'
+    if overrides.exists():
+        for food_id, fields in json.loads(overrides.read_text()).items():
+            if food_id not in by_id or set(fields) != {'artworkAsset','artworkRegion'}:
+                raise ValueError('Invalid food artwork override')
+            region = fields['artworkRegion']
+            if set(region) != {'x','y','width','height'} or not (region['x'] >= 0 and region['y'] >= 0 and region['width'] > 0 and region['height'] > 0 and region['x'] + region['width'] <= 1 and region['y'] + region['height'] <= 1):
+                raise ValueError('Invalid food artwork region')
+            by_id[food_id].update(fields)
     uncovered = [dict(speciesID=b['id'],scientificName=b['scientificName'],englishName=b['englishName'],extinction=b.get('extinction')) for b in catalog if not any(b['id'] in values for values in membership.values())]
     report = dict(source=SOURCE,sourceSHA256=hashlib.sha256(raw.read_bytes()).hexdigest(),license='CC0',sourceValidRecords=9993,catalogRecords=len(catalog),matchedDietRecords=len(matches),matchMethods=dict(collections.Counter(method for _,method in matches.values())),sourceCertaintyCounts=dict(collections.Counter(row['Diet-Certainty'] for row,_ in matches.values())),foodTypes=len(foods),foodBirdLinks=sum(len(f['speciesIDs']) for f in foods),coveredBirds=len(set().union(*membership.values())),uncoveredBirds=len(uncovered),uncovered=uncovered,matches=audit,notes=['Broad food source categories are not narrowed to specific prey or host plants.','Source C/D1/D2 estimates are preserved as estimates in the audit; no new family/genus diet is inferred here.','Only uniquely matching names are imported, without changing app taxonomy or persistent IDs.','No claim that all modern splits, extinct species or specific host-plant associations are covered.'])
     return foods,report

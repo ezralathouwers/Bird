@@ -1,0 +1,72 @@
+name: Verify feedback v8 installer and plants
+on:
+  push:
+    branches: [phase1/kingfisher-swiftui]
+    paths:
+      - BirdingCompanion/Features/Nature/**
+      - BirdingCompanion/Models/NatureElement.swift
+      - BirdingCompanion/Resources/NatureElements.json
+      - BirdingCompanion/Resources/NatureFoods.json
+      - BirdingCompanion/Resources/NatureArtworkProvenance.json
+      - BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-*/**
+      - Scripts/*feedback_v8*
+      - Scripts/extend_nature_plants_v8.py
+      - Scripts/test_nature_plants_v8.py
+      - Scripts/enrich_nature_foods.py
+      - Scripts/Birder-Feedback-v8-update-20261229.zip
+      - Docs/FeedbackV8*
+      - Docs/FEEDBACK_V8*
+      - Docs/NaturePlantExpansionV8_20261229.json
+      - Docs/Data/**
+      - .github/workflows/feedback-v8.yml
+permissions:
+  contents: read
+concurrency:
+  group: feedback-v8-verification
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /BirdingCompanion/Models/NatureElement.swift
+            /BirdingCompanion/Resources/WorldSpeciesCatalog.json
+            /BirdingCompanion/Resources/NatureElements.json
+            /BirdingCompanion/Resources/NatureFoods.json
+            /BirdingCompanion/Resources/NatureArtworkProvenance.json
+            /BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-*/
+            /Docs/Data/
+            /Docs/NaturePlantExpansionV8_20261229.json
+            /Docs/NatureFoodCoverage20261229.json
+            /Docs/FeedbackV8BaseFixture20261229.json
+            /Scripts/Birder-Feedback-v8-update-20261229.zip
+            /Scripts/Birder-Feedback-v8-update-20261229.zip.sha256
+            /Scripts/test_feedback_v8_update.py
+            /Scripts/test_feedback_v8_model.py
+            /Scripts/extend_nature_plants_v8.py
+            /Scripts/test_nature_plants_v8.py
+            /Scripts/enrich_nature_foods.py
+            /Scripts/test_nature_food_enrichment.py
+            /Tests/Phase1Tests.swift
+      - run: sha256sum --check Scripts/Birder-Feedback-v8-update-20261229.zip.sha256
+      - run: python3 -m pip install Pillow==11.3.0
+      - name: Verify the exact downloadable package
+        run: python3 Scripts/test_feedback_v8_update.py
+      - name: Verify new plants, media and retained food data
+        run: |
+          python3 Scripts/test_nature_plants_v8.py
+          python3 Scripts/test_nature_food_enrichment.py
+      - name: Parse changed Swift sources from the package
+        run: |
+          swiftc --version
+          python3 -m zipfile -e Scripts/Birder-Feedback-v8-update-20261229.zip /tmp/feedback-v8-payload
+          find /tmp/feedback-v8-payload -name '*.swift' -print0 | xargs -0 swiftc -frontend -parse
+          swiftc -frontend -parse Tests/Phase1Tests.swift
+      - name: Compile and test production Foundation nature model
+        run: python3 Scripts/test_feedback_v8_model.py

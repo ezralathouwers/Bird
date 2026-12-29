@@ -1,0 +1,11 @@
+{
+  "food:vertebrates": {
+    "artworkAsset": "nature-v8-atlas-13",
+    "artworkRegion": {
+      "x": 0.3333333333333333,
+      "y": 0.5,
+      "width": 0.3333333333333333,
+      "height": 0.5
+    }
+  }
+}

@@ -48,12 +48,14 @@ struct NatureElement: Codable, Equatable, Sendable, Identifiable {
     let summary: String
     let distributionSummary: String?
     let artworkRegions: NatureArtworkRegions?
+    let artworkAtlas: String?
     let recognition: [String]
     let confusion: String
     let seasons: [NatureSeason]
     let relations: [NatureRelation]
     let sources: [NatureSource]
     var artworkName: String { id.replacingOccurrences(of: ":", with: "-") }
+    var atlasArtworkName: String { artworkAtlas ?? artworkName + "-atlas" }
     var leafArtworkName: String { artworkName + "-leaf" }
     var dynamicArtworkName: String { artworkName + "-dynamic" }
     var overviewArtworkNames: [String] { [dynamicArtworkName, artworkName] }
