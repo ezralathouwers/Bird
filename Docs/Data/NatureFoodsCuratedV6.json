@@ -1,0 +1,558 @@
+[
+  {
+    "id": "food:insects",
+    "name": "Insecten en rupsen",
+    "summary": "Insecten en hun larven zijn voor veel zangvogels belangrijk, vooral tijdens de broedtijd. Ook luchtjagers vangen vliegende insecten.",
+    "speciesIDs": [
+      "sample-cyanistes-caeruleus",
+      "sample-parus-major",
+      "birdnet-v3:BN08800",
+      "birdnet-v3:BN04673",
+      "birdnet-v3:BN00728",
+      "birdnet-v3:BN05437",
+      "birdnet-v3:BN07294",
+      "birdnet-v3:BN07964",
+      "birdnet-v3:BN07965",
+      "birdnet-v3:BN00111",
+      "birdnet-v3:BN08798",
+      "birdnet-v3:BN06452",
+      "birdnet-v3:BN08222",
+      "sample-erithacus-rubecula",
+      "sample-turdus-merula",
+      "birdnet-v3:BN10504",
+      "birdnet-v3:BN07599",
+      "birdnet-v3:BN07656",
+      "birdnet-v3:BN07647",
+      "birdnet-v3:BN09708",
+      "birdnet-v3:BN09710",
+      "birdnet-v3:BN02869",
+      "birdnet-v3:BN02872",
+      "birdnet-v3:BN05522",
+      "birdnet-v3:BN05524",
+      "birdnet-v3:BN07524",
+      "birdnet-v3:BN07523",
+      "birdnet-v3:BN03860",
+      "birdnet-v3:BN06164",
+      "birdnet-v3:BN00077",
+      "birdnet-v3:BN00050",
+      "birdnet-v3:BN00076",
+      "birdnet-v3:BN05390",
+      "birdnet-v3:BN05384",
+      "birdnet-v3:BN07087",
+      "birdnet-v3:BN09096",
+      "birdnet-v3:BN01798",
+      "birdnet-v3:BN01800",
+      "birdnet-v3:BN09339",
+      "sample-dendrocopos-major",
+      "birdnet-v3:BN03315",
+      "birdnet-v3:BN03124",
+      "birdnet-v3:BN07724",
+      "birdnet-v3:BN03323",
+      "birdnet-v3:BN03088",
+      "birdnet-v3:BN08957",
+      "birdnet-v3:BN06132",
+      "birdnet-v3:BN06138",
+      "birdnet-v3:BN06135",
+      "birdnet-v3:BN09676",
+      "birdnet-v3:BN10603",
+      "birdnet-v3:BN05913",
+      "birdnet-v3:BN02906",
+      "birdnet-v3:BN04086",
+      "birdnet-v3:BN07822",
+      "birdnet-v3:BN07877",
+      "birdnet-v3:BN00814",
+      "birdnet-v3:BN08316",
+      "birdnet-v3:BN08328"
+    ],
+    "icon": "insect",
+    "sources": [
+      {
+        "title": "BTO · Vogelkennis",
+        "url": "https://www.bto.org/learn"
+      }
+    ],
+    "artworkAsset": "food-atlas-v6",
+    "artworkRegion": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 0.3333333333333333,
+      "height": 0.3333333333333333
+    }
+  },
+  {
+    "id": "food:spiders",
+    "name": "Spinnen",
+    "summary": "Kleine spinnen worden tussen bladeren, naalden en takken gevangen. Het aanbod verschilt per seizoen en leefomgeving.",
+    "speciesIDs": [
+      "sample-cyanistes-caeruleus",
+      "sample-parus-major",
+      "birdnet-v3:BN08800",
+      "birdnet-v3:BN06452",
+      "birdnet-v3:BN07294",
+      "birdnet-v3:BN05437",
+      "birdnet-v3:BN07964",
+      "birdnet-v3:BN07965",
+      "birdnet-v3:BN00111",
+      "birdnet-v3:BN08798",
+      "birdnet-v3:BN08222",
+      "sample-erithacus-rubecula",
+      "birdnet-v3:BN07524",
+      "birdnet-v3:BN03860",
+      "birdnet-v3:BN06164",
+      "birdnet-v3:BN07599",
+      "birdnet-v3:BN07656",
+      "birdnet-v3:BN01798",
+      "birdnet-v3:BN01800"
+    ],
+    "icon": "spider",
+    "sources": [
+      {
+        "title": "BTO · Vogelkennis",
+        "url": "https://www.bto.org/learn"
+      }
+    ],
+    "artworkAsset": "food-atlas-v5-1",
+    "artworkRegion": {
+      "x": 0.5,
+      "y": 0,
+      "width": 0.5,
+      "height": 0.5
+    }
+  },
+  {
+    "id": "food:earthworms",
+    "name": "Regenwormen",
+    "summary": "Vogels zoeken regenwormen op of in de bodem. Vochtige, zachte grond maakt deze prooien beter bereikbaar.",
+    "speciesIDs": [
+      "sample-turdus-merula",
+      "birdnet-v3:BN10504",
+      "sample-erithacus-rubecula",
+      "birdnet-v3:BN06658",
+      "birdnet-v3:BN05344",
+      "birdnet-v3:BN10532",
+      "birdnet-v3:BN10505",
+      "birdnet-v3:BN10466",
+      "birdnet-v3:BN09676",
+      "birdnet-v3:BN09140",
+      "birdnet-v3:BN04023",
+      "birdnet-v3:BN10664",
+      "birdnet-v3:BN07928"
+    ],
+    "icon": "worm",
+    "sources": [
+      {
+        "title": "BTO · Vogelkennis",
+        "url": "https://www.bto.org/learn"
+      }
+    ],
+    "artworkAsset": "food-atlas-v5-1",
+    "artworkRegion": {
+      "x": 0,
+      "y": 0.5,
+      "width": 0.5,
+      "height": 0.5
+    }
+  },
+  {
+    "id": "food:snails",
+    "name": "Slakken",
+    "summary": "Vooral lijsters eten huisjesslakken; zanglijsters slaan de huisjes soms stuk op een vaste steen.",
+    "speciesIDs": [
+      "birdnet-v3:BN10504",
+      "sample-turdus-merula",
+      "birdnet-v3:BN09676",
+      "birdnet-v3:BN02451",
+      "birdnet-v3:BN02626",
+      "birdnet-v3:BN00483"
+    ],
+    "icon": "snail",
+    "sources": [
+      {
+        "title": "BTO · Vogelkennis",
+        "url": "https://www.bto.org/learn"
+      }
+    ],
+    "artworkAsset": "food-atlas-v5-1",
+    "artworkRegion": {
+      "x": 0.5,
+      "y": 0.5,
+      "width": 0.5,
+      "height": 0.5
+    }
+  },
+  {
+    "id": "food:seeds",
+    "name": "Zaden",
+    "summary": "Gras-, kruiden- en boomzaden vormen voedsel voor veel vinkachtigen en sommige mezen. Snavelvorm en zaadgrootte bepalen wat een vogel kan verwerken.",
+    "speciesIDs": [
+      "birdnet-v3:BN01623",
+      "birdnet-v3:BN01973",
+      "birdnet-v3:BN03948",
+      "birdnet-v3:BN03950",
+      "birdnet-v3:BN08684",
+      "birdnet-v3:BN07294",
+      "birdnet-v3:BN09448",
+      "birdnet-v3:BN00008",
+      "birdnet-v3:BN05345",
+      "birdnet-v3:BN09239",
+      "birdnet-v3:BN02367",
+      "birdnet-v3:BN07155",
+      "birdnet-v3:BN07169",
+      "birdnet-v3:BN03493",
+      "birdnet-v3:BN09096",
+      "birdnet-v3:BN00258",
+      "birdnet-v3:BN02475",
+      "birdnet-v3:BN02471",
+      "birdnet-v3:BN09623",
+      "birdnet-v3:BN09633",
+      "sample-parus-major",
+      "sample-cyanistes-caeruleus",
+      "birdnet-v3:BN05437",
+      "birdnet-v3:BN09339",
+      "sample-dendrocopos-major",
+      "birdnet-v3:BN05505",
+      "birdnet-v3:BN05508",
+      "birdnet-v3:BN07087",
+      "birdnet-v3:BN08358",
+      "birdnet-v3:BN08355",
+      "birdnet-v3:BN07822",
+      "birdnet-v3:BN07877",
+      "birdnet-v3:BN02906"
+    ],
+    "icon": "seed",
+    "sources": [
+      {
+        "title": "BTO · Vogelkennis",
+        "url": "https://www.bto.org/learn"
+      }
+    ],
+    "artworkAsset": "food-atlas-v6",
+    "artworkRegion": {
+      "x": 0.0,
+      "y": 0.6666666666666666,
+      "width": 0.3333333333333333,
+      "height": 0.3333333333333333
+    }
+  },
+  {
+    "id": "food:nuts",
+    "name": "Noten en eikels",
+    "summary": "Deze energierijke vruchten worden gegeten of verstopt als voorraad. Spechten en boomklevers kunnen harde schalen openen.",
+    "speciesIDs": [
+      "birdnet-v3:BN04086",
+      "birdnet-v3:BN09339",
+      "sample-dendrocopos-major",
+      "birdnet-v3:BN02906",
+      "birdnet-v3:BN02475",
+      "birdnet-v3:BN06653"
+    ],
+    "icon": "nut",
+    "sources": [
+      {
+        "title": "BTO · Vogelkennis",
+        "url": "https://www.bto.org/learn"
+      }
+    ],
+    "artworkAsset": "food-atlas-v6",
+    "artworkRegion": {
+      "x": 0.3333333333333333,
+      "y": 0.3333333333333333,
+      "width": 0.3333333333333333,
+      "height": 0.3333333333333333
+    }
+  },
+  {
+    "id": "food:fruit",
+    "name": "Bessen en fruit",
+    "summary": "Rijpe vruchten leveren snel beschikbare energie, vooral in nazomer, herfst en winter. Niet elk voedsel voor vogels is eetbaar voor mensen.",
+    "speciesIDs": [
+      "sample-turdus-merula",
+      "birdnet-v3:BN10504",
+      "birdnet-v3:BN10466",
+      "birdnet-v3:BN10505",
+      "birdnet-v3:BN10532",
+      "birdnet-v3:BN01180",
+      "birdnet-v3:BN09676",
+      "birdnet-v3:BN09708",
+      "birdnet-v3:BN09710",
+      "birdnet-v3:BN02869",
+      "birdnet-v3:BN02475",
+      "birdnet-v3:BN04086",
+      "birdnet-v3:BN02906",
+      "sample-dendrocopos-major",
+      "birdnet-v3:BN08358",
+      "birdnet-v3:BN08355",
+      "birdnet-v3:BN07822",
+      "birdnet-v3:BN08316",
+      "birdnet-v3:BN08328",
+      "birdnet-v3:BN01276",
+      "birdnet-v3:BN01274"
+    ],
+    "icon": "fruit",
+    "sources": [
+      {
+        "title": "BTO · Vogelkennis",
+        "url": "https://www.bto.org/learn"
+      }
+    ],
+    "artworkAsset": "food-atlas-v6",
+    "artworkRegion": {
+      "x": 0.3333333333333333,
+      "y": 0.0,
+      "width": 0.3333333333333333,
+      "height": 0.3333333333333333
+    }
+  },
+  {
+    "id": "food:fish",
+    "name": "Vis",
+    "summary": "Viseters vangen prooien in helder of ondiep water. De geschikte visgrootte en vangstwijze verschillen sterk per vogel.",
+    "speciesIDs": [
+      "sample-alcedo-atthis",
+      "birdnet-v3:BN00812",
+      "birdnet-v3:BN05684",
+      "birdnet-v3:BN00810",
+      "birdnet-v3:BN00824",
+      "birdnet-v3:BN03432",
+      "birdnet-v3:BN07405",
+      "birdnet-v3:BN04359",
+      "birdnet-v3:BN05973",
+      "birdnet-v3:BN07943",
+      "birdnet-v3:BN07085",
+      "birdnet-v3:BN05906",
+      "birdnet-v3:BN05908",
+      "birdnet-v3:BN09566",
+      "birdnet-v3:BN10035",
+      "birdnet-v3:BN09561",
+      "birdnet-v3:BN06128",
+      "birdnet-v3:BN07225"
+    ],
+    "icon": "fish",
+    "sources": [
+      {
+        "title": "BTO · Vogelkennis",
+        "url": "https://www.bto.org/learn"
+      }
+    ],
+    "artworkAsset": "food-atlas-v5-2",
+    "artworkRegion": {
+      "x": 0,
+      "y": 0.5,
+      "width": 0.5,
+      "height": 0.5
+    }
+  },
+  {
+    "id": "food:small-mammals",
+    "name": "Kleine zoogdieren",
+    "summary": "Muizen en woelmuizen zijn belangrijke prooien voor verschillende roofvogels en uilen. Beschikbaarheid schommelt sterk.",
+    "speciesIDs": [
+      "birdnet-v3:BN03838",
+      "birdnet-v3:BN10586",
+      "birdnet-v3:BN01300",
+      "birdnet-v3:BN09644",
+      "birdnet-v3:BN00933",
+      "birdnet-v3:BN00930",
+      "birdnet-v3:BN00989",
+      "birdnet-v3:BN01255",
+      "birdnet-v3:BN02245",
+      "birdnet-v3:BN02240",
+      "birdnet-v3:BN06025"
+    ],
+    "icon": "mammal",
+    "sources": [
+      {
+        "title": "BTO · Vogelkennis",
+        "url": "https://www.bto.org/learn"
+      }
+    ],
+    "artworkAsset": "food-atlas-v5-2",
+    "artworkRegion": {
+      "x": 0.5,
+      "y": 0.5,
+      "width": 0.5,
+      "height": 0.5
+    }
+  },
+  {
+    "id": "food:aquatic-invertebrates",
+    "name": "Waterongewervelden",
+    "summary": "Onder meer schelpdieren, kreeftachtigen en waterinsecten vormen voedsel in water, slik en ondiepe oevers.",
+    "speciesIDs": [
+      "birdnet-v3:BN04423",
+      "birdnet-v3:BN06658",
+      "birdnet-v3:BN05344",
+      "birdnet-v3:BN00483",
+      "birdnet-v3:BN06663",
+      "birdnet-v3:BN08795",
+      "birdnet-v3:BN10334",
+      "birdnet-v3:BN10329",
+      "birdnet-v3:BN01407",
+      "birdnet-v3:BN01406",
+      "birdnet-v3:BN01409",
+      "birdnet-v3:BN09876",
+      "birdnet-v3:BN09378",
+      "birdnet-v3:BN07817",
+      "birdnet-v3:BN09375",
+      "birdnet-v3:BN04039",
+      "birdnet-v3:BN03970"
+    ],
+    "icon": "water",
+    "sources": [
+      {
+        "title": "BTO · Vogelkennis",
+        "url": "https://www.bto.org/learn"
+      }
+    ],
+    "artworkAsset": "food-atlas-v6",
+    "artworkRegion": {
+      "x": 0.6666666666666666,
+      "y": 0.3333333333333333,
+      "width": 0.3333333333333333,
+      "height": 0.3333333333333333
+    }
+  },
+  {
+    "id": "food:nectar",
+    "name": "Nectar",
+    "summary": "Vloeibare suikers uit bloemen vormen voedsel voor onder meer kolibries en honingzuigers. Veel van deze vogels eten daarnaast kleine ongewervelden.",
+    "icon": "flower",
+    "sources": [
+      {
+        "title": "Cornell Lab · Vogelgids",
+        "url": "https://www.allaboutbirds.org/guide/"
+      }
+    ],
+    "speciesIDs": [
+      "birdnet-v3:BN02172",
+      "birdnet-v3:BN02171",
+      "birdnet-v3:BN01170",
+      "birdnet-v3:BN10302"
+    ],
+    "artworkAsset": "food-atlas-v5-3",
+    "artworkRegion": {
+      "x": 0.5,
+      "y": 0,
+      "width": 0.5,
+      "height": 0.5
+    }
+  },
+  {
+    "id": "food:buds",
+    "name": "Knoppen en bloesem",
+    "summary": "Sommige vogels eten zachte blad- en bloemknoppen of delen van bloemen. Het gebruik hangt af van soort en seizoen.",
+    "icon": "leaf",
+    "sources": [
+      {
+        "title": "BTO · Vogelkennis",
+        "url": "https://www.bto.org/learn"
+      }
+    ],
+    "speciesIDs": [
+      "birdnet-v3:BN08684",
+      "birdnet-v3:BN02367",
+      "birdnet-v3:BN01973",
+      "birdnet-v3:BN08358",
+      "birdnet-v3:BN08355",
+      "birdnet-v3:BN07822"
+    ],
+    "artworkAsset": "food-atlas-v5-3",
+    "artworkRegion": {
+      "x": 0,
+      "y": 0.5,
+      "width": 0.5,
+      "height": 0.5
+    }
+  },
+  {
+    "id": "food:carrion",
+    "name": "Aas",
+    "summary": "Dode dieren vormen voedsel voor verschillende kraaiachtigen, meeuwen en roofvogels. Deze groep beschrijft het opruimen van kadavers, ook van vis.",
+    "icon": "fish",
+    "sources": [
+      {
+        "title": "BTO · Vogelkennis",
+        "url": "https://www.bto.org/learn"
+      }
+    ],
+    "speciesIDs": [
+      "birdnet-v3:BN02617",
+      "birdnet-v3:BN02619",
+      "birdnet-v3:BN02618",
+      "birdnet-v3:BN07675",
+      "birdnet-v3:BN01300",
+      "birdnet-v3:BN06025",
+      "birdnet-v3:BN06024",
+      "birdnet-v3:BN05148"
+    ],
+    "artworkAsset": "food-atlas-v6",
+    "artworkRegion": {
+      "x": 0.6666666666666666,
+      "y": 0.0,
+      "width": 0.3333333333333333,
+      "height": 0.3333333333333333
+    }
+  },
+  {
+    "id": "food:greens",
+    "name": "Blad en gras",
+    "summary": "Grassen, bladeren en andere groene plantendelen zijn belangrijk voor veel ganzen en sommige eenden. Bereikbaarheid en voorkeur verschillen per soort.",
+    "icon": "leaf",
+    "sources": [
+      {
+        "title": "BTO · Vogelkennis",
+        "url": "https://www.bto.org/learn"
+      }
+    ],
+    "speciesIDs": [
+      "birdnet-v3:BN00525",
+      "birdnet-v3:BN00524",
+      "birdnet-v3:BN01237",
+      "birdnet-v3:BN01234",
+      "birdnet-v3:BN02983",
+      "birdnet-v3:BN02981",
+      "birdnet-v3:BN05656",
+      "birdnet-v3:BN05658",
+      "birdnet-v3:BN03970",
+      "birdnet-v3:BN04039",
+      "birdnet-v3:BN02475",
+      "birdnet-v3:BN01235"
+    ],
+    "artworkAsset": "food-atlas-v6",
+    "artworkRegion": {
+      "x": 0.0,
+      "y": 0.3333333333333333,
+      "width": 0.3333333333333333,
+      "height": 0.3333333333333333
+    }
+  },
+  {
+    "id": "food:birds",
+    "name": "Vogels en eieren",
+    "summary": "Kleine vogels, nestjongen en eieren zijn voedsel voor verschillende roofvogels en opportunistische nestrovers. Niet elke soort in deze groep eet al deze onderdelen.",
+    "icon": "bird",
+    "sources": [
+      {
+        "title": "Cornell Lab · Vogelgids",
+        "url": "https://www.allaboutbirds.org/guide/"
+      }
+    ],
+    "speciesIDs": [
+      "birdnet-v3:BN00028",
+      "birdnet-v3:BN00975",
+      "birdnet-v3:BN03828",
+      "birdnet-v3:BN03812",
+      "birdnet-v3:BN03836",
+      "birdnet-v3:BN09644",
+      "birdnet-v3:BN01255",
+      "birdnet-v3:BN04086",
+      "birdnet-v3:BN02906",
+      "birdnet-v3:BN07675",
+      "birdnet-v3:BN02619",
+      "birdnet-v3:BN02618",
+      "birdnet-v3:BN02617",
+      "sample-dendrocopos-major",
+      "birdnet-v3:BN05148"
+    ]
+  }
+]

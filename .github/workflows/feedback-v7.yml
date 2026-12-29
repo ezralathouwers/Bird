@@ -1,0 +1,61 @@
+name: Verify feedback v7 installer and food data
+on:
+  push:
+    branches: [phase1/kingfisher-swiftui]
+    paths:
+      - BirdingCompanion/Features/Nature/**
+      - BirdingCompanion/Models/NatureElement.swift
+      - BirdingCompanion/Resources/NatureFoods.json
+      - BirdingCompanion/Resources/Assets.xcassets/food-atlas-v7.imageset/**
+      - Tests/Phase1Tests.swift
+      - Scripts/*feedback_v7*
+      - Scripts/enrich_nature_foods.py
+      - Scripts/test_nature_food_enrichment.py
+      - Scripts/Birder-Feedback-v7-update-20261229.zip
+      - Docs/FeedbackV7*
+      - Docs/FEEDBACK_V7*
+      - Docs/NatureFoodCoverage20261229.json
+      - Docs/Data/**
+      - .github/workflows/feedback-v7.yml
+permissions:
+  contents: read
+concurrency:
+  group: feedback-v7-verification
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /BirdingCompanion/Models/NatureElement.swift
+            /BirdingCompanion/Resources/WorldSpeciesCatalog.json
+            /BirdingCompanion/Resources/NatureFoods.json
+            /BirdingCompanion/Resources/Assets.xcassets/food-atlas-v7.imageset/
+            /Docs/Data/
+            /Docs/NatureFoodCoverage20261229.json
+            /Docs/FeedbackV7BaseFixture20261229.json
+            /Scripts/Birder-Feedback-v7-update-20261229.zip
+            /Scripts/Birder-Feedback-v7-update-20261229.zip.sha256
+            /Scripts/test_feedback_v7_update.py
+            /Scripts/test_feedback_v7_model.py
+            /Scripts/enrich_nature_foods.py
+            /Scripts/test_nature_food_enrichment.py
+      - run: sha256sum --check Scripts/Birder-Feedback-v7-update-20261229.zip.sha256
+      - run: python3 -m pip install Pillow==11.3.0
+      - name: Verify the exact downloadable package
+        run: python3 Scripts/test_feedback_v7_update.py
+      - name: Verify food sources, matching and reproducibility
+        run: python3 Scripts/test_nature_food_enrichment.py
+      - name: Parse all changed Swift sources from the package
+        run: |
+          swiftc --version
+          python3 -m zipfile -e Scripts/Birder-Feedback-v7-update-20261229.zip /tmp/feedback-v7-payload
+          find /tmp/feedback-v7-payload -name '*.swift' -print0 | xargs -0 swiftc -frontend -parse
+      - name: Compile and test the production Foundation nature model
+        run: python3 Scripts/test_feedback_v7_model.py

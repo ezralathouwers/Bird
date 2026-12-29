@@ -1,0 +1,145 @@
+[
+  {
+    "scientificName": "Somateria mollissima",
+    "foodIDs": [
+      "food:crustaceans",
+      "food:molluscs",
+      "food:aquatic-invertebrates",
+      "food:waterplants"
+    ],
+    "source": {
+      "title": "Cornell Lab · Common Eider",
+      "url": "https://www.allaboutbirds.org/guide/Common_Eider/lifehistory"
+    },
+    "reviewedAt": "2026-12-29",
+    "scope": "Food section reviewed; some links concern seasonal or juvenile diet",
+    "retrievedTextSHA256": "676507a3748607dba34ebf1f284966f90dad7b9c0685fe6f9a04ced78f5d8070"
+  },
+  {
+    "scientificName": "Calidris canutus",
+    "foodIDs": [
+      "food:molluscs",
+      "food:crustaceans",
+      "food:aquatic-invertebrates",
+      "food:insects",
+      "food:seeds",
+      "food:greens"
+    ],
+    "source": {
+      "title": "Cornell Lab · Red Knot",
+      "url": "https://www.allaboutbirds.org/guide/Red_Knot/lifehistory"
+    },
+    "reviewedAt": "2026-12-29",
+    "scope": "Food section reviewed; some links concern seasonal or juvenile diet",
+    "retrievedTextSHA256": "67e4c9b764d1295d5b53e599ea39ab52cd75b47398adee82888d711d7c92b9a5"
+  },
+  {
+    "scientificName": "Fulica americana",
+    "foodIDs": [
+      "food:waterplants",
+      "food:insects",
+      "food:crustaceans",
+      "food:snails",
+      "food:amphibians-reptiles"
+    ],
+    "source": {
+      "title": "Cornell Lab · American Coot",
+      "url": "https://www.allaboutbirds.org/guide/American_Coot/lifehistory"
+    },
+    "reviewedAt": "2026-12-29",
+    "scope": "Food section reviewed; some links concern seasonal or juvenile diet",
+    "retrievedTextSHA256": "989065adb5ffffca898d4df15c7815bb7d20eb651c715f8ff06c933fa361fb86"
+  },
+  {
+    "scientificName": "Mareca strepera",
+    "foodIDs": [
+      "food:waterplants",
+      "food:insects",
+      "food:snails"
+    ],
+    "source": {
+      "title": "Cornell Lab · Gadwall",
+      "url": "https://www.allaboutbirds.org/guide/Gadwall/lifehistory"
+    },
+    "reviewedAt": "2026-12-29",
+    "scope": "Food section reviewed; some links concern seasonal or juvenile diet",
+    "retrievedTextSHA256": "de9dd81c9ac6eeb7a47eb48b9563011dde3d2c0f6b0e79998ead2d25f8620129"
+  },
+  {
+    "scientificName": "Sphyrapicus varius",
+    "foodIDs": [
+      "food:sap",
+      "food:insects"
+    ],
+    "source": {
+      "title": "Cornell Lab · Yellow-bellied Sapsucker",
+      "url": "https://www.allaboutbirds.org/guide/Yellow-bellied_Sapsucker/lifehistory"
+    },
+    "reviewedAt": "2026-12-29",
+    "scope": "Food section reviewed; some links concern seasonal or juvenile diet",
+    "retrievedTextSHA256": "a9bc48165f7f1ae088882841d69bb294f7c4e5ff6b40eb533943103cbbc33066"
+  },
+  {
+    "scientificName": "Alle alle",
+    "foodIDs": [
+      "food:plankton",
+      "food:crustaceans",
+      "food:molluscs",
+      "food:fish"
+    ],
+    "source": {
+      "title": "Cornell Lab · Dovekie",
+      "url": "https://www.allaboutbirds.org/guide/Dovekie/lifehistory"
+    },
+    "reviewedAt": "2026-12-29",
+    "scope": "Food section reviewed; some links concern seasonal or juvenile diet",
+    "retrievedTextSHA256": "e66ad52565fe3f0b3c91142da3ac1edd5c286bd608af1fdd74b32b8c20911d8c"
+  },
+  {
+    "scientificName": "Oceanites oceanicus",
+    "foodIDs": [
+      "food:plankton",
+      "food:crustaceans",
+      "food:molluscs",
+      "food:fish",
+      "food:carrion"
+    ],
+    "source": {
+      "title": "Cornell Lab · Wilsons Storm-Petrel",
+      "url": "https://www.allaboutbirds.org/guide/Wilsons_Storm-Petrel/lifehistory"
+    },
+    "reviewedAt": "2026-12-29",
+    "scope": "Food section reviewed; some links concern seasonal or juvenile diet",
+    "retrievedTextSHA256": "31703edb740bd4c3b3223f5ae3bf0daa91483f88ef68455de9fdffe8d156858e"
+  },
+  {
+    "scientificName": "Haematopus bachmani",
+    "foodIDs": [
+      "food:molluscs",
+      "food:crustaceans",
+      "food:aquatic-invertebrates"
+    ],
+    "source": {
+      "title": "Cornell Lab · Black Oystercatcher",
+      "url": "https://www.allaboutbirds.org/guide/Black_Oystercatcher/lifehistory"
+    },
+    "reviewedAt": "2026-12-29",
+    "scope": "Food section reviewed; some links concern seasonal or juvenile diet",
+    "retrievedTextSHA256": "043c1dfa08c1d6cf6e4aa50b2dbd99712c189c916389dcb2d0367644ba4bd111"
+  },
+  {
+    "scientificName": "Spatula clypeata",
+    "foodIDs": [
+      "food:crustaceans",
+      "food:aquatic-invertebrates",
+      "food:seeds"
+    ],
+    "source": {
+      "title": "Cornell Lab · Northern Shoveler",
+      "url": "https://www.allaboutbirds.org/guide/Northern_Shoveler/lifehistory"
+    },
+    "reviewedAt": "2026-12-29",
+    "scope": "Food section reviewed; some links concern seasonal or juvenile diet",
+    "retrievedTextSHA256": "164eea37f6dcd658fbefe973361d9ce9bbf79a8393d6e87f2ac8f016bec1956a"
+  }
+]

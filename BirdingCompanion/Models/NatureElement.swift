@@ -118,12 +118,23 @@ enum NatureContextCatalog {
               let data = try? Data(contentsOf: url),
               let foods = try? JSONDecoder().decode([NatureFood].self, from: data),
               Set(foods.map(\.id)).count == foods.count,
-              foods.allSatisfy({ food in food.speciesIDs.allSatisfy { SpeciesGuideCatalog.species(id: $0) != nil } }) else { return [] }
+              foods.allSatisfy({ food in Set(food.speciesIDs).count == food.speciesIDs.count &&
+                  (food.artworkRegion?.isValid ?? true) && food.speciesIDs.allSatisfy { SpeciesGuideCatalog.species(id: $0) != nil } }) else { return [] }
         return foods.sorted { $0.name.localizedStandardCompare($1.name) == .orderedAscending }
     }()
-    static func foods(for speciesID: String) -> [NatureFood] {
-        foods.filter { $0.speciesIDs.contains(speciesID) }
+    private static let foodsBySpecies: [String: [NatureFood]] = {
+        var index: [String: [NatureFood]] = [:]
+        for food in foods {
+            for id in food.speciesIDs { index[id, default: []].append(food) }
+        }
+        return index
+    }()
+    static var foodSources: [NatureSource] {
+        var seen = Set<URL>()
+        return foods.flatMap(\.sources).filter { seen.insert($0.url).inserted }
+            .sorted { $0.title.localizedStandardCompare($1.title) == .orderedAscending }
     }
+    static func foods(for speciesID: String) -> [NatureFood] { foodsBySpecies[speciesID] ?? [] }
     static func habitats(for speciesID: String) -> [HabitatScene] {
         guard let assignment = HabitatSceneCatalog.assignments.first(where: { $0.speciesID == speciesID }),
               ["source-derived", "source-checked"].contains(assignment.reviewStatus) else { return [] }

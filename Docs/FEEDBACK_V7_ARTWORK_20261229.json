@@ -1,0 +1,24 @@
+[
+  {
+    "asset": "food-atlas-v7",
+    "path": "BirdingCompanion/Resources/Assets.xcassets/food-atlas-v7.imageset/illustration.png",
+    "sha256": "ba2bdbac5b0e4ed56d0c756694103432dc2b99c7464f3adef99d866e3f230d5d",
+    "provider": "ChatGPT native image generator",
+    "generatedAt": "2026-12-29",
+    "mode": "RGBA",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "visualReview": {
+      "method": "model-full-image-review",
+      "notes": "Nine isolated food illustrations reviewed: worm/beetle, mouse, frog/lizard, fish/frog, crab, mussel, water plants, sap twig and krill. Second native image edit removes the paper background. Original first attempt retained. Full subjects inside separate thirds, complete limbs and tails; these are representative groups, not species determinations.",
+      "independentReview": false
+    },
+    "ownerApproval": false
+  }
+]

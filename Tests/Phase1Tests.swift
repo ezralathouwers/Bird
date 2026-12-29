@@ -3380,9 +3380,16 @@ final class NatureContextTests: XCTestCase {
         XCTAssertTrue(NatureContextCatalog.foods(for: "birdnet-v3:BN07822").contains { $0.id == "food:seeds" })
     }
 
-    func testFoodTypesStaySeparateFromSeenPlantRecords() {
-        XCTAssertEqual(NatureContextCatalog.foods.count, 15)
+    func testFoodTypesStaySeparateFromSeenPlantRecords() throws {
+        XCTAssertEqual(NatureContextCatalog.foods.count, 24)
         XCTAssertTrue(NatureContextCatalog.foods.allSatisfy { $0.id.hasPrefix("food:") })
+        XCTAssertGreaterThan(Set(NatureContextCatalog.foods.flatMap(\.speciesIDs)).count, 9_000)
+        for (scientificName, foodID) in [("Somateria mollissima", "food:molluscs"),
+                                         ("Mareca strepera", "food:waterplants"),
+                                         ("Sphyrapicus varius", "food:sap")] {
+            let bird = try XCTUnwrap(SpeciesGuideCatalog.species.first { $0.scientificName == scientificName })
+            XCTAssertTrue(NatureContextCatalog.foods(for: bird.id).contains { $0.id == foodID })
+        }
         XCTAssertTrue(NatureContextCatalog.foods(for: "sample-alcedo-atthis").contains { $0.id == "food:fish" })
         XCTAssertFalse(NatureContextCatalog.foods(for: "sample-turdus-merula").contains { $0.id == "food:fish" })
         XCTAssertTrue(NatureContextCatalog.matches("BESSEN", values: ["Bessen en fruit"]))

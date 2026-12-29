@@ -1,0 +1,44 @@
+{
+  "version": 7,
+  "baseCommit": "181693c",
+  "files": {
+    "BirdingCompanion/Features/Nature/NatureViews.swift": {
+      "sha256": "e0fb2616a788d28c29daa19787c35ce8aa3b0ef4b266c234bdcfc2967660c358",
+      "knownOld": [
+        "e42019a44045cc9debfb01759fb7e739b5e211e1fc35054d82d621f0d7b2c79e"
+      ],
+      "requiredExisting": true
+    },
+    "BirdingCompanion/Models/NatureElement.swift": {
+      "sha256": "61230107ff171525175aa3ccad8f1fb7df588d968b03b03fc62bb998f6a20a42",
+      "knownOld": [
+        "21c43f396f9b8cb4e862c54bfd4a8a977cd04ef3ab6c8a0e5dd88304ab348f7f"
+      ],
+      "requiredExisting": true
+    },
+    "BirdingCompanion/Resources/NatureFoods.json": {
+      "sha256": "365f64bf9d452be91934674ddfaa51a91fb7ddb2660ef1af7eb840e91b7eb652",
+      "knownOld": [
+        "dab54729590b12e3338074ea7d05cf805e03416f118b421d1878a1373255bc60"
+      ],
+      "requiredExisting": true
+    },
+    "Tests/Phase1Tests.swift": {
+      "sha256": "ac4dfa90fe3fe2f9349495bb6220e643d734766d417adf0b75568916c5891092",
+      "knownOld": [
+        "e1be889943b0b5dafd0871e4eb5fe224f040c01678a03c4f75013cf17358db2c"
+      ],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/food-atlas-v7.imageset/illustration.png": {
+      "sha256": "ba2bdbac5b0e4ed56d0c756694103432dc2b99c7464f3adef99d866e3f230d5d",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/food-atlas-v7.imageset/Contents.json": {
+      "sha256": "85923e87c9c1f8fa8f3898e31d64c9237e569dfcbd5597eff9748bbfc8709941",
+      "knownOld": [],
+      "requiredExisting": false
+    }
+  }
+}

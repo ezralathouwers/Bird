@@ -213,14 +213,15 @@ private struct FineFoodMark: Shape {
 
 private struct NatureFoodRow: View {
     let food: NatureFood
+    var showsSummary = true
     var body: some View {
         HStack(spacing: 12) {
             NatureFoodArtwork(food: food)
             VStack(alignment: .leading, spacing: 6) {
                 SerifText(food.name, size: 16, relativeTo: .body)
-                Text(food.summary).font(FieldGuideTheme.sans(12, relativeTo: .caption))
+                if showsSummary { Text(food.summary).font(FieldGuideTheme.sans(12, relativeTo: .caption)) }
             }.fixedSize(horizontal: false, vertical: true).frame(maxWidth: .infinity, alignment: .leading)
-        }.frame(maxWidth: .infinity, minHeight: 64, alignment: .leading).padding(.vertical, 6)
+        }.frame(maxWidth: .infinity, minHeight: 64, alignment: .leading).padding(.vertical, showsSummary ? 11 : 6)
     }
 }
 
@@ -230,17 +231,15 @@ private struct NatureHabitatRow: View {
     var body: some View {
         NatureHabitatLayout {
             Color.clear.overlay {
-                if let illustration { Image(uiImage: illustration).resizable().scaledToFill() }
+                if let illustration { Image(uiImage: illustration).resizable().scaledToFill().offset(y: 10) }
             }.clipped()
                 .mask {
-                    GeometryReader { area in
-                        let start = max(0, 0.55 - 30 / max(1, area.size.width))
-                        LinearGradient(stops: [.init(color: .white, location: 0),
-                                               .init(color: .white, location: start),
-                                               .init(color: .white.opacity(0.5), location: start + (1 - start) * 0.5),
+                    LinearGradient(stops: [.init(color: .white, location: 0),
+                                               .init(color: .white.opacity(0.82), location: 0.18),
+                                               .init(color: .white.opacity(0.5), location: 0.42),
+                                               .init(color: .white.opacity(0.16), location: 0.72),
                                                .init(color: .clear, location: 1)],
                                        startPoint: .leading, endPoint: .trailing)
-                    }
                 }.accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 6) {
                 SerifText(scene.name, size: 16, relativeTo: .body)
@@ -261,16 +260,18 @@ private struct NatureHabitatLayout: Layout {
     func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
         guard subviews.count == 2 else { return .zero }
         let width = proposal.width ?? 320
-        let text = subviews[1].sizeThatFits(ProposedViewSize(width: max(0, width * 0.6 - 16), height: nil))
+        let text = subviews[1].sizeThatFits(ProposedViewSize(width: max(0, width * 0.6 - 11), height: nil))
         return CGSize(width: width, height: max(72, text.height + 16))
     }
     func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
         guard subviews.count == 2 else { return }
         subviews[0].place(at: bounds.origin, anchor: .topLeading,
-                         proposal: ProposedViewSize(width: bounds.width * 0.4, height: bounds.height))
-        subviews[1].place(at: CGPoint(x: bounds.minX + bounds.width * 0.4 - 4, y: bounds.minY + 8),
+                         proposal: ProposedViewSize(width: max(0, bounds.width * 0.4 - 30), height: bounds.height))
+        let textWidth = max(0, bounds.width * 0.6 - 11)
+        let textHeight = subviews[1].sizeThatFits(ProposedViewSize(width: textWidth, height: nil)).height
+        subviews[1].place(at: CGPoint(x: bounds.minX + bounds.width * 0.4 - 9, y: bounds.midY - textHeight / 2),
                          anchor: .topLeading,
-                         proposal: ProposedViewSize(width: max(0, bounds.width * 0.6 - 16), height: bounds.height - 16))
+                         proposal: ProposedViewSize(width: textWidth, height: textHeight))
     }
 }
 
@@ -518,7 +519,9 @@ struct BirdNatureRelations: View {
                 }
                 ForEach(foods) { food in
                     Divider()
-                    NatureFoodRow(food: food)
+                    NavigationLink {
+                        NatureBirdListView(title: food.name, speciesIDs: Set(food.speciesIDs))
+                    } label: { NatureFoodRow(food: food, showsSummary: false) }.buttonStyle(.plain)
                 }
             }
         }
@@ -791,7 +794,12 @@ struct NatureSourceCredits: View {
         VStack(alignment: .leading, spacing: 20) {
             Text("Bomen en planten").font(FieldGuideTheme.sans(20, relativeTo: .title3))
             Text("Natuurverbanden: oorspronkelijke Nederlandse samenvattingen met onderstaande plantbronnen. Botanische illustraties rechtstreeks gemaakt met de ChatGPT-beeldgenerator; geen externe foto's overgenomen.")
-            Text("Voedseltypes: algemene voedingsverbanden voor de genoemde vogels; het dieet verschilt per seizoen, leeftijd en plaats.")
+            Text("Voedseltypes: algemene voedingsverbanden; het dieet verschilt per seizoen, leeftijd en plaats. Wereldwijde groepen volgen EltonTraits 1.0. Een deel van de brongegevens is op genus- of familieniveau geschat. Een brede groep betekent niet dat elke vogel elk genoemd onderdeel eet. Nieuwere soortafsplitsingen en ontbrekende gegevens zijn niet automatisch ingevuld.")
+            Link("Wilman et al. (2014) · EltonTraits 1.0 · CC0", destination: URL(string: "https://doi.org/10.6084/m9.figshare.3559887.v1")!).frame(minHeight: 44)
+            Text("Aanvullende specifieke voedselverbanden").font(FieldGuideTheme.sans(17, relativeTo: .headline))
+            ForEach(NatureContextCatalog.foodSources, id: \.url) { source in
+                Link(source.title, destination: source.url).frame(minHeight: 44)
+            }
             Link("BTO · Vogelkennis", destination: URL(string: "https://www.bto.org/learn")!).frame(minHeight: 44)
             ForEach(NatureCatalog.elements) { plant in
                 VStack(alignment: .leading, spacing: 6) {
