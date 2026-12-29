@@ -14,6 +14,7 @@ struct SpeciesDetailView: View {
     @Environment(\.speciesAudioIsAllowed) private var audioIsAllowed
     @Environment(\.scenePhase) private var scenePhase
     @State private var showRangeMap = false
+    @State private var showObservationMap = false
 
     private var searchURL: URL {
         var components = URLComponents(string: "https://www.google.com/search")!
@@ -72,7 +73,11 @@ struct SpeciesDetailView: View {
             case .observations:
                 VStack(alignment: .leading, spacing: 0) {
                     if store.loadError == nil {
-                        ObservationTotal(value: store.observations(for: species.id).count, label: "waarnemingen")
+                        HStack {
+                            ObservationTotal(value: store.observations(for: species.id).count, label: "waarnemingen")
+                            Spacer(minLength: 8)
+                            RoundAction(symbol: "map", label: "Bekijk waarnemingen op de kaart") { showObservationMap = true }
+                        }
                             .padding(.horizontal, 20).padding(.top, 12).padding(.bottom, 20)
                     }
                     CatalogResultsScroll(resetKey: species.id) {
@@ -101,6 +106,9 @@ struct SpeciesDetailView: View {
         .navigationBarBackButtonHidden(true)
         .toolbar(.hidden, for: .navigationBar)
         .fullScreenCover(isPresented: $showObservation) { ObservationForm(species: species) }
+        .fullScreenCover(isPresented: $showObservationMap) {
+            FirstObservationsMapView(observations: store.observations(for: species.id), mapTitle: species.dutchName)
+        }
         .fullScreenCover(isPresented: $showRangeMap) { SpeciesRangeFullscreenView(species: species) }
         .sheet(isPresented: $showImages) {
             NavigationStack {

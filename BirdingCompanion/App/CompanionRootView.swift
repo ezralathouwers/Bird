@@ -15,6 +15,7 @@ struct CompanionRootView: View {
     @StateObject private var soundModel = SoundIdentificationModel()
     @StateObject private var soundPins = SoundResultPins()
     @State private var identificationPath = NavigationPath()
+    @State private var navigationReset = UUID()
     @Environment(\.scenePhase) private var scenePhase
     @State private var showLiveSession = false
     @State private var sessionTimeCorrectionError: String?
@@ -154,7 +155,11 @@ struct CompanionRootView: View {
             }
     }
 
-    @ViewBuilder private var content: some View {
+    private var content: some View {
+        sectionContent.id(navigationReset)
+    }
+
+    @ViewBuilder private var sectionContent: some View {
         switch section {
         case .discover:
             NavigationStack(path: $speciesPath) {
@@ -271,6 +276,7 @@ struct CompanionRootView: View {
             }
             if item == .discover { speciesPath.removeAll() }
             if item == .list { logbookPath.removeAll() }
+            navigationReset = UUID()
             section = item
         } label: {
             Group {

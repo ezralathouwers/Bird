@@ -1,0 +1,92 @@
+{
+  "version": 6,
+  "baseCommit": "29755d4",
+  "files": {
+    "BirdingCompanion/App/CompanionRootView.swift": {
+      "sha256": "0df7a1ca05a93bfdec42be75b8c54e359869250b25c01d5f1241f4f5b9587867",
+      "knownOld": [
+        "0c2fc20d7c86312cbfe3c5c069197257667e8d5a702c8fdddaae6f3c1036547b"
+      ],
+      "requiredExisting": true
+    },
+    "BirdingCompanion/Features/Discover/DiscoverView.swift": {
+      "sha256": "3285b2591e46c1bbc2888041a6a0c9f1e849747cc9935fb11ce248a33d9fc548",
+      "knownOld": [
+        "3003fef4bb712bd714654956a32fb711d01d69aa53f7a986fdca0dbfaa061907"
+      ],
+      "requiredExisting": true
+    },
+    "BirdingCompanion/Features/Identification/IdentificationViews.swift": {
+      "sha256": "f515c8fc7ac97f6b5217fe20f467ac707582326fe3aa058461335ce402177e6d",
+      "knownOld": [
+        "b2fac2cba10eb1c5ff156e71f7d1b3afc399c75d945cd392dafb4bbfa4f5e4de"
+      ],
+      "requiredExisting": true
+    },
+    "BirdingCompanion/Features/Nature/NatureViews.swift": {
+      "sha256": "e42019a44045cc9debfb01759fb7e739b5e211e1fc35054d82d621f0d7b2c79e",
+      "knownOld": [
+        "796f56364a425c37fee86c0ed77a6506de4beee1260e324a7231471cd8e62a9b"
+      ],
+      "requiredExisting": true
+    },
+    "BirdingCompanion/Features/SpeciesGuide/SpeciesDetailView.swift": {
+      "sha256": "8ed7d5b4b27fc3c0ae5c2d2c0904b649a1686525f6579a00a0fb8ad0f54aebd0",
+      "knownOld": [
+        "125750038345d42cfe7b06cafc3fb570b67d81906e683fae6cf43ca8b9d53568"
+      ],
+      "requiredExisting": true
+    },
+    "BirdingCompanion/Features/SpeciesGuide/SpeciesComponents.swift": {
+      "sha256": "e6472dc9103828d8b1152e125c20c059c055191ca5703e86a1a0c8529a0ca4f2",
+      "knownOld": [
+        "45a03e5990a614156d35c02c58816f8696128566e8890d7b7fa4efafb78a174e"
+      ],
+      "requiredExisting": true
+    },
+    "BirdingCompanion/Models/Species.swift": {
+      "sha256": "f39be36185866c86f86f3c0d631a8cd357ac5851d7e5ca164ffc74406f275083",
+      "knownOld": [
+        "a00ac0be97ce122532030e1b01516f6b1d3bf8e6b72e15c399c29579e1823174"
+      ],
+      "requiredExisting": true
+    },
+    "BirdingCompanion/Resources/NatureFoods.json": {
+      "sha256": "dab54729590b12e3338074ea7d05cf805e03416f118b421d1878a1373255bc60",
+      "knownOld": [
+        "88d95d4ee8d88beb34015a37c89789c7bdbe629f7149a120616d24e9b9686cb5"
+      ],
+      "requiredExisting": true
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/food-atlas-v6.imageset/illustration.png": {
+      "sha256": "4d443ffeafdc69315ba34735502ee1f6d3f6733b08e58b0fc5237c1e6134ff31",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/food-atlas-v6.imageset/Contents.json": {
+      "sha256": "85923e87c9c1f8fa8f3898e31d64c9237e569dfcbd5597eff9748bbfc8709941",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/birdnet-v3-BN08959-dynamic-v6.imageset/illustration.png": {
+      "sha256": "58047b41d9d7bb3f48dbf5be9fe6eb2b8b57f94bc84e5db3f476abfa1c37526d",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/birdnet-v3-BN08959-dynamic-v6.imageset/Contents.json": {
+      "sha256": "85923e87c9c1f8fa8f3898e31d64c9237e569dfcbd5597eff9748bbfc8709941",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/season-sky-atlas-v6.imageset/illustration.png": {
+      "sha256": "c0e9c42f15a44d1c838f05675f1b574feb7881cee606c6c976abd360faf1ef95",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/season-sky-atlas-v6.imageset/Contents.json": {
+      "sha256": "85923e87c9c1f8fa8f3898e31d64c9237e569dfcbd5597eff9748bbfc8709941",
+      "knownOld": [],
+      "requiredExisting": false
+    }
+  }
+}

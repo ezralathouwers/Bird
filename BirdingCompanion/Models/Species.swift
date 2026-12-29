@@ -49,6 +49,7 @@ enum SpeciesMediaRole: String, CaseIterable, Hashable, Sendable {
 
     static let detailSlides: [SpeciesMediaRole] = [.dynamic, .front, .rear, .flight]
     func assetName(for species: Species) -> String {
+        if self == .dynamic && species.id == "birdnet-v3:BN08959" { return "birdnet-v3-BN08959-dynamic-v6" }
         if self == .dynamic && species.id == "birdnet-v3:BN02906" {
             return "birdnet-v3-BN02906-dynamic-v5" // Keep the previous master intact.
         }

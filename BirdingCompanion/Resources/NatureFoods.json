@@ -71,12 +71,12 @@
         "url": "https://www.bto.org/learn"
       }
     ],
-    "artworkAsset": "food-atlas-v5-1",
+    "artworkAsset": "food-atlas-v6",
     "artworkRegion": {
-      "x": 0,
-      "y": 0,
-      "width": 0.5,
-      "height": 0.5
+      "x": 0.0,
+      "y": 0.0,
+      "width": 0.3333333333333333,
+      "height": 0.3333333333333333
     }
   },
   {
@@ -226,12 +226,12 @@
         "url": "https://www.bto.org/learn"
       }
     ],
-    "artworkAsset": "food-atlas-v5-2",
+    "artworkAsset": "food-atlas-v6",
     "artworkRegion": {
-      "x": 0,
-      "y": 0,
-      "width": 0.5,
-      "height": 0.5
+      "x": 0.0,
+      "y": 0.6666666666666666,
+      "width": 0.3333333333333333,
+      "height": 0.3333333333333333
     }
   },
   {
@@ -253,12 +253,12 @@
         "url": "https://www.bto.org/learn"
       }
     ],
-    "artworkAsset": "food-atlas-v5-2",
+    "artworkAsset": "food-atlas-v6",
     "artworkRegion": {
-      "x": 0.5,
-      "y": 0,
-      "width": 0.5,
-      "height": 0.5
+      "x": 0.3333333333333333,
+      "y": 0.3333333333333333,
+      "width": 0.3333333333333333,
+      "height": 0.3333333333333333
     }
   },
   {
@@ -294,7 +294,14 @@
         "title": "BTO · Vogelkennis",
         "url": "https://www.bto.org/learn"
       }
-    ]
+    ],
+    "artworkAsset": "food-atlas-v6",
+    "artworkRegion": {
+      "x": 0.3333333333333333,
+      "y": 0.0,
+      "width": 0.3333333333333333,
+      "height": 0.3333333333333333
+    }
   },
   {
     "id": "food:fish",
@@ -397,12 +404,12 @@
         "url": "https://www.bto.org/learn"
       }
     ],
-    "artworkAsset": "food-atlas-v5-3",
+    "artworkAsset": "food-atlas-v6",
     "artworkRegion": {
-      "x": 0,
-      "y": 0,
-      "width": 0.5,
-      "height": 0.5
+      "x": 0.6666666666666666,
+      "y": 0.3333333333333333,
+      "width": 0.3333333333333333,
+      "height": 0.3333333333333333
     }
   },
   {
@@ -478,12 +485,12 @@
       "birdnet-v3:BN06024",
       "birdnet-v3:BN05148"
     ],
-    "artworkAsset": "food-atlas-v5-3",
+    "artworkAsset": "food-atlas-v6",
     "artworkRegion": {
-      "x": 0.5,
-      "y": 0.5,
-      "width": 0.5,
-      "height": 0.5
+      "x": 0.6666666666666666,
+      "y": 0.0,
+      "width": 0.3333333333333333,
+      "height": 0.3333333333333333
     }
   },
   {
@@ -511,12 +518,12 @@
       "birdnet-v3:BN02475",
       "birdnet-v3:BN01235"
     ],
-    "artworkAsset": "nature-taraxacum-officinale-atlas",
+    "artworkAsset": "food-atlas-v6",
     "artworkRegion": {
-      "x": 0,
-      "y": 0,
-      "width": 0.21419270833333334,
-      "height": 1
+      "x": 0.0,
+      "y": 0.3333333333333333,
+      "width": 0.3333333333333333,
+      "height": 0.3333333333333333
     }
   },
   {

@@ -332,11 +332,6 @@ private struct SoundIdentificationResults: View {
                                 if row.isPinned { Image(systemName: "star.fill").font(.system(size: 12)).foregroundStyle(FieldGuideTheme.khaki) }
                             }
                             Text(row.species.englishDisplayName).font(FieldGuideTheme.sans(12, relativeTo: .caption))
-                            if let heard = lastHeard[row.id] {
-                                Text(Self.heardTime.string(from: heard)).monospacedDigit()
-                                    .font(FieldGuideTheme.sans(11, relativeTo: .caption))
-                                    .foregroundStyle(FieldGuideTheme.taupe).accessibilityHidden(true)
-                            }
                         }.frame(maxWidth: .infinity, alignment: .leading)
                     }.frame(maxWidth: .infinity, alignment: .leading).contentShape(Rectangle())
                         .gesture(TapGesture(count: 2).exclusively(before: TapGesture(count: 1)).onEnded { action in
@@ -352,6 +347,11 @@ private struct SoundIdentificationResults: View {
                         Circle().fill(rangeStatus[row.id] == .impossible ? Color.red.opacity(0.5) : Color.orange.opacity(0.55))
                             .frame(width: 6, height: 6)
                             .accessibilityLabel(rangeStatus[row.id] == .impossible ? "Zeer onwaarschijnlijk op deze locatie" : "Onwaarschijnlijk op deze locatie")
+                    }
+                    if let heard = lastHeard[row.id] {
+                        Text(Self.heardTime.string(from: heard)).monospacedDigit().fixedSize(horizontal: true, vertical: false)
+                            .font(FieldGuideTheme.sans(11, relativeTo: .caption))
+                            .foregroundStyle(FieldGuideTheme.taupe).accessibilityHidden(true)
                     }
                     Button { add(row.species) } label: {
                         FineControlIcon(symbol: addedIDs.contains(row.id) ? "checkmark.circle" : "plus.circle", size: 24)

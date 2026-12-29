@@ -53,7 +53,9 @@ struct NatureGuideView: View {
                         let foods = NatureContextCatalog.foods.filter { NatureContextCatalog.matches(query, values: [$0.name, $0.summary]) }
                         if !NatureContextCatalog.foods.isEmpty && foods.isEmpty { Text("Geen voedseltypes gevonden.") }
                         ForEach(foods) { food in
-                            NatureFoodRow(food: food)
+                            NavigationLink {
+                                NatureBirdListView(title: food.name, speciesIDs: Set(food.speciesIDs))
+                            } label: { NatureFoodRow(food: food) }.buttonStyle(.plain)
                             Divider()
                         }
                     case .habitats:
@@ -62,11 +64,13 @@ struct NatureGuideView: View {
                             .sorted { $0.name.localizedStandardCompare($1.name) == .orderedAscending }
                         if HabitatSceneCatalog.loadError == nil && scenes.isEmpty { Text("Geen leefomgevingen gevonden.") }
                         ForEach(scenes) { scene in
-                            NatureHabitatRow(scene: scene)
+                            NavigationLink {
+                                NatureBirdListView(title: scene.name, speciesIDs: NatureBirdLinks.habitatSpecies(scene.id))
+                            } label: { NatureHabitatRow(scene: scene) }.buttonStyle(.plain)
                             Divider()
                         }
                     }
-                }.padding(.horizontal, 20).padding(.bottom, 114)
+                }.padding(.horizontal, category == .habitats ? 0 : 20).padding(.bottom, 114)
             }
         }.background(FieldGuideTheme.ivory).foregroundStyle(FieldGuideTheme.charcoal)
             .toolbar(.hidden, for: .navigationBar)
@@ -128,7 +132,7 @@ private struct NatureCategoryMark: Shape {
         case .food:
             p.addEllipse(in: CGRect(x: q(8, 8).x, y: q(8, 8).y, width: rect.width / 3, height: rect.height * 13 / 24))
             p.addEllipse(in: CGRect(x: q(9, 3).x, y: q(9, 3).y, width: rect.width / 4, height: rect.height * 5 / 24))
-            line(12, 8, 12, 21); line(10, 4, 7, 1); line(14, 4, 17, 1)
+            line(10, 4, 7, 1); line(14, 4, 17, 1)
             for y in [CGFloat(10), 14, 18] {
                 line(8, y, 4, y - 2); line(4, y - 2, 2, y)
                 line(16, y, 20, y - 2); line(20, y - 2, 22, y)
@@ -229,10 +233,14 @@ private struct NatureHabitatRow: View {
                 if let illustration { Image(uiImage: illustration).resizable().scaledToFill() }
             }.clipped()
                 .mask {
-                    LinearGradient(stops: [.init(color: .white, location: 0),
-                                           .init(color: .white, location: 0.55),
-                                           .init(color: .clear, location: 1)],
-                                   startPoint: .leading, endPoint: .trailing)
+                    GeometryReader { area in
+                        let start = max(0, 0.55 - 30 / max(1, area.size.width))
+                        LinearGradient(stops: [.init(color: .white, location: 0),
+                                               .init(color: .white, location: start),
+                                               .init(color: .white.opacity(0.5), location: start + (1 - start) * 0.5),
+                                               .init(color: .clear, location: 1)],
+                                       startPoint: .leading, endPoint: .trailing)
+                    }
                 }.accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 6) {
                 SerifText(scene.name, size: 16, relativeTo: .body)
@@ -253,16 +261,16 @@ private struct NatureHabitatLayout: Layout {
     func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
         guard subviews.count == 2 else { return .zero }
         let width = proposal.width ?? 320
-        let text = subviews[1].sizeThatFits(ProposedViewSize(width: max(0, width * 0.6 - 12), height: nil))
+        let text = subviews[1].sizeThatFits(ProposedViewSize(width: max(0, width * 0.6 - 16), height: nil))
         return CGSize(width: width, height: max(72, text.height + 16))
     }
     func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
         guard subviews.count == 2 else { return }
         subviews[0].place(at: bounds.origin, anchor: .topLeading,
                          proposal: ProposedViewSize(width: bounds.width * 0.4, height: bounds.height))
-        subviews[1].place(at: CGPoint(x: bounds.minX + bounds.width * 0.4 + 12, y: bounds.minY + 8),
+        subviews[1].place(at: CGPoint(x: bounds.minX + bounds.width * 0.4 - 4, y: bounds.minY + 8),
                          anchor: .topLeading,
-                         proposal: ProposedViewSize(width: max(0, bounds.width * 0.6 - 12), height: bounds.height - 16))
+                         proposal: ProposedViewSize(width: max(0, bounds.width * 0.6 - 16), height: bounds.height - 16))
     }
 }
 
@@ -272,6 +280,7 @@ private struct NatureFoodArtwork: View {
         Group {
             if let image = NatureArtworkCache.foodImage(for: food) {
                 Image(uiImage: image).resizable().scaledToFit().frame(width: 64, height: 64)
+                    .scaleEffect(["food:buds", "food:spiders"].contains(food.id) ? 0.85 : 1)
             } else {
                 NatureFoodMark(kind: food.icon)
             }
@@ -389,40 +398,35 @@ struct NatureElementView: View {
     }
     private var information: some View {
         VStack(alignment: .leading, spacing: 24) {
-            VStack(alignment: .leading, spacing: 6) {
-                Text(element.scientificName).font(FieldGuideTheme.sans(22, relativeTo: .title2)).italic()
-                Text(element.category).font(FieldGuideTheme.sans(13, relativeTo: .caption))
+            VStack(alignment: .leading, spacing: 17) {
+                VStack(alignment: .leading, spacing: 3) {
+                    Text(element.scientificName).font(FieldGuideTheme.sans(22, relativeTo: .title2)).italic()
+                    Text(element.category).font(FieldGuideTheme.sans(13, relativeTo: .caption))
+                }
+                Text(element.summary)
             }
-            Text(element.summary)
             if let first = store.natureSeen.first(where: { $0.id == element.id }) {
                 Text("Gemarkeerd op \(first.seenAt.formatted(date: .abbreviated, time: .omitted))")
                     .font(FieldGuideTheme.sans(13))
             }
             if let loadError = store.loadError { Text(loadError) }
+            EqualSeasonLayout(columns: dynamicTypeSize.isAccessibilitySize ? 1 : 2) {
+                ForEach(element.seasons, id: \.title) { season in
+                    NatureSeasonCard(season: season)
+                }
+            }
             VStack(alignment: .leading, spacing: 10) {
                 ForEach(Array((element.recognition + [element.confusion]).filter { !$0.isEmpty }.enumerated()), id: \.offset) { _, tip in
                     Text(tip).frame(maxWidth: .infinity, alignment: .leading)
                         .padding(14).background(FieldGuideTheme.beige, in: RoundedRectangle(cornerRadius: 12))
                 }
             }
-            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 5, alignment: .topLeading),
-                                     count: dynamicTypeSize.isAccessibilitySize ? 1 : 2),
-                      alignment: .leading, spacing: 5) {
-                ForEach(element.seasons, id: \.title) { season in
-                    VStack(alignment: .leading, spacing: 8) {
-                        Text(season.title.uppercased()).font(FieldGuideTheme.sans(12, relativeTo: .caption))
-                            .tracking(1.1).accessibilityAddTraits(.isHeader)
-                        Text(season.detail).font(FieldGuideTheme.sans(14))
-                    }.frame(maxWidth: .infinity, alignment: .topLeading)
-                        .padding(12)
-                        .overlay {
-                            RoundedRectangle(cornerRadius: 12)
-                                .strokeBorder(FieldGuideTheme.taupe.opacity(0.55), lineWidth: 0.5)
-                        }
-                }
-            }
             if let distribution = element.distributionSummary {
-                Text(distribution).frame(maxWidth: .infinity, alignment: .leading)
+                VStack(alignment: .leading, spacing: 8) {
+                    Text("VERSPREIDING").font(FieldGuideTheme.sans(12, relativeTo: .caption))
+                        .tracking(1.1).accessibilityAddTraits(.isHeader)
+                    Text(distribution).frame(maxWidth: .infinity, alignment: .leading)
+                }
             }
         }.font(FieldGuideTheme.sans(15))
     }
@@ -596,6 +600,18 @@ private enum NatureArtworkCache {
         }
         let image = UIImage(cgImage: trimmed(raster.cgImage ?? crop))
         cache.setObject(image, forKey: key, cost: Int(image.size.width * image.size.height * 4))
+        return image
+    }
+
+    static func seasonImage(index: Int) -> UIImage? {
+        let key = "season-sky-v6-\(index)" as NSString
+        if let image = cache.object(forKey: key) { return image }
+        guard (0..<4).contains(index), let atlas = UIImage(named: "season-sky-atlas-v6")?.cgImage else { return nil }
+        let rect = CGRect(x: (index % 2) * atlas.width / 2, y: (index / 2) * atlas.height / 2,
+                          width: atlas.width / 2, height: atlas.height / 2)
+        guard let crop = atlas.cropping(to: rect) else { return nil }
+        let image = UIImage(cgImage: crop)
+        cache.setObject(image, forKey: key, cost: crop.width * crop.height * 4)
         return image
     }
 
@@ -786,5 +802,216 @@ struct NatureSourceCredits: View {
                 }
             }
         }
+    }
+}
+
+// Native rows share the logbook's family projection and the existing species renderer.
+struct NatureBirdListView: View {
+    let title: String
+    let speciesIDs: Set<String>
+    @Environment(\.dismiss) private var dismiss
+    @EnvironmentObject private var store: ObservationStore
+    @State private var showSearch = false
+    @State private var query = ""
+    @FocusState private var focused: Bool
+    private var birds: [Species] { SpeciesGuideCatalog.species.filter { speciesIDs.contains($0.id) } }
+    var body: some View {
+        VStack(spacing: 0) {
+            CenteredPageHeader(title: title) { dismiss() }
+            if showSearch {
+                BirdTextField("Zoek een vogel", text: $query).modifier(RoundedSearchField())
+                    .autocorrectionDisabled().focused($focused).padding(20)
+            }
+            CatalogResultsScroll(resetKey: title + query) {
+                RegionalBirdResults(birds: birds, query: query, familyGroups: true) { bird in
+                    NavigationLink { SpeciesDetailView(species: bird) } label: {
+                        HStack(spacing: 12) {
+                            PrimaryBirdArtwork(species: bird).frame(width: 64, height: 64)
+                            VStack(alignment: .leading, spacing: 6) {
+                                SerifText(bird.dutchName, size: 16, relativeTo: .title3)
+                                Text(bird.englishDisplayName).font(FieldGuideTheme.sans(11.2, relativeTo: .caption))
+                            }.frame(maxWidth: .infinity, alignment: .leading)
+                            SpeciesLogBadge(status: store.logStatus(for: bird.id), speciesName: bird.dutchName, diameter: 22)
+                                .frame(width: 44, height: 44)
+                        }.padding(.vertical, 6).contentShape(Rectangle())
+                    }.buttonStyle(.plain)
+                }.padding(.horizontal, 20).padding(.bottom, 114)
+            }
+        }.background(FieldGuideTheme.ivory).foregroundStyle(FieldGuideTheme.charcoal)
+            .toolbar(.hidden, for: .navigationBar)
+            .overlay(alignment: .topTrailing) {
+                Button { showSearch.toggle() } label: {
+                    Group {
+                        if showSearch { Image(systemName: "xmark").font(.system(size: 22, weight: .ultraLight)) }
+                        else { FineSearchMark().stroke(style: FieldGuideTheme.navigationStroke).frame(width: 22, height: 22) }
+                    }.frame(width: 44, height: 44).background(FieldGuideTheme.searchControlBackground, in: Circle())
+                }.buttonStyle(.plain).foregroundStyle(FieldGuideTheme.mutedIcon)
+                    .padding(.trailing, 20).padding(.top, 8)
+                    .accessibilityLabel(showSearch ? "Sluit zoeker" : "Zoek een vogel")
+            }
+            .onChange(of: showSearch) { _, shown in focused = shown; if !shown { query = "" } }
+    }
+}
+
+enum NatureBirdLinks {
+    static func habitatSpecies(_ sceneID: String, assignments: [SpeciesHabitatAssignment] = HabitatSceneCatalog.assignments) -> Set<String> {
+        Set(assignments.filter {
+            ["source-derived", "source-checked"].contains($0.reviewStatus) &&
+            ($0.primarySceneID == sceneID || $0.secondarySceneIDs.contains(sceneID))
+        }.map(\.speciesID))
+    }
+}
+
+// Reorders matches without discarding uncertain, missing-range or wandering birds.
+// A missing location keeps the ordinary complete catalog; it is never called unlikely.
+struct RegionalBirdResults<Row: View>: View {
+    let birds: [Species]
+    let query: String
+    var familyGroups = false
+    var latitude: Double? = nil
+    var longitude: Double? = nil
+    var reportedIDs: Set<String> = []
+    @ViewBuilder let row: (Species) -> Row
+    @State private var location: PhotoLocationSelection?
+    @State private var rangeLikely: Set<String> = []
+    private var results: [Species] { SpeciesCatalogSearch.results(for: query, in: birds) }
+    private var searching: Bool { !query.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
+    private var locationKey: String { "\(latitude ?? 999),\(longitude ?? 999)" }
+    private var searchKey: String { "\(query):\(location?.latitude ?? 999),\(location?.longitude ?? 999)" }
+    private var likelyIDs: Set<String> {
+        Set(results.filter { PhotoRegionalContext.isRegular($0.id, countryCode: location?.countryCode) }.map(\.id))
+            .union(rangeLikely).union(reportedIDs)
+    }
+    var body: some View {
+        let groups = SessionSpeciesPartition.groups(results, likelyIDs: likelyIDs)
+        LazyVStack(alignment: .leading, spacing: 0) {
+            if results.isEmpty { Text("Geen soorten gevonden.").padding(.vertical, 20) }
+            if searching && location != nil {
+                if !groups.likely.isEmpty {
+                    heading("WAARSCHIJNLIJK IN DEZE REGIO").padding(.top, 8)
+                    rows(groups.likely)
+                }
+                if !groups.other.isEmpty {
+                    heading("OVERIGE SOORTEN").padding(.top, groups.likely.isEmpty ? 8 : 20)
+                    rows(groups.other)
+                }
+            } else { rows(results) }
+        }
+        .task(id: locationKey) {
+            location = nil; rangeLikely = []
+            let lat: Double, lon: Double
+            if let latitude, let longitude { lat = latitude; lon = longitude }
+            else if let fix = try? await SharedCurrentLocation.shared.current(policy: .browsing) {
+                lat = fix.latitude; lon = fix.longitude
+            } else { return }
+            guard lat.isFinite, lon.isFinite, (-90...90).contains(lat), (-180...180).contains(lon), !Task.isCancelled else { return }
+            let country = await Task.detached { try? CountryBoundaryIndex.bundled.get().country(latitude: lat, longitude: lon) }.value
+            guard !Task.isCancelled else { return }
+            location = PhotoLocationSelection(latitude: lat, longitude: lon, name: "", countryCode: country)
+        }
+        .task(id: searchKey) {
+            rangeLikely = []
+            guard searching, let location else { return }
+            try? await Task.sleep(for: .milliseconds(250))
+            guard !Task.isCancelled else { return }
+            // Check every search match in cancellable batches. Country context
+            // ranks immediately, then local range maps refine the complete list.
+            let matches = results
+            for start in stride(from: 0, to: matches.count, by: 64) {
+                let batch = Array(matches[start..<min(start + 64, matches.count)])
+                let status = await FieldRangeContext.classify(batch, at: location)
+                guard !Task.isCancelled else { return }
+                rangeLikely.formUnion(status.filter { $0.value == .likely }.keys)
+            }
+        }
+    }
+    private func heading(_ title: String) -> some View {
+        Text(title).font(FieldGuideTheme.sans(13, relativeTo: .footnote)).tracking(1)
+            .foregroundStyle(FieldGuideTheme.taupe).padding(.horizontal, 12).padding(.vertical, 4)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(FieldGuideTheme.beige.opacity(0.14), in: RoundedRectangle(cornerRadius: 8))
+            .padding(.bottom, 6).accessibilityAddTraits(.isHeader)
+    }
+    @ViewBuilder private func rows(_ values: [Species]) -> some View {
+        if familyGroups {
+            let logged = values.map { LoggedSpecies(species: $0, firstObservedAt: .distantPast) }
+            ForEach(LogbookProjection.families(from: logged)) { family in
+                heading(family.family.dutchName.uppercased()).padding(.top, 8)
+                flatRows(family.species.map(\.species))
+            }
+        } else { flatRows(values) }
+    }
+    private func flatRows(_ values: [Species]) -> some View {
+        ForEach(Array(values.enumerated()), id: \.element.id) { index, bird in
+            row(bird)
+            if index < values.count - 1 {
+                Rectangle().fill(FieldGuideTheme.charcoal.opacity(0.10)).frame(height: 0.5).accessibilityHidden(true)
+            }
+        }
+    }
+}
+
+private struct NatureSeasonCard: View {
+    let season: NatureSeason
+    var body: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Text(season.title.uppercased()).font(FieldGuideTheme.sans(12, relativeTo: .caption))
+                .tracking(1.1).accessibilityAddTraits(.isHeader)
+            Text(season.detail).font(FieldGuideTheme.sans(14))
+        }.frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading).padding(12)
+            .background {
+                GeometryReader { area in
+                    if let image = NatureArtworkCache.seasonImage(index: NatureSeasonSky.index(months: season.months)) {
+                        Image(uiImage: image).resizable().scaledToFill()
+                            .frame(width: area.size.width, height: area.size.height).clipped()
+                            .mask(LinearGradient(stops: [.init(color: .clear, location: 0),
+                                                       .init(color: .white.opacity(0.15), location: 0.5),
+                                                       .init(color: .white, location: 1)],
+                                                 startPoint: .bottomLeading, endPoint: .topTrailing))
+                            .opacity(0.30).accessibilityHidden(true)
+                    }
+                }.background(FieldGuideTheme.beige.opacity(0.18))
+            }
+            .clipShape(RoundedRectangle(cornerRadius: 12))
+            .overlay { RoundedRectangle(cornerRadius: 12).strokeBorder(FieldGuideTheme.taupe.opacity(0.55), lineWidth: 0.5) }
+    }
+}
+
+// All cells use the tallest intrinsic text height, including wrapped seasonal titles.
+private struct EqualSeasonLayout: Layout {
+    var columns: Int
+    private let gap: CGFloat = 5
+    private func metrics(_ width: CGFloat, _ subviews: Subviews) -> (CGFloat, CGFloat, Int) {
+        let count = max(1, columns)
+        let cellWidth = max(0, (width - CGFloat(count - 1) * gap) / CGFloat(count))
+        let height = subviews.map { $0.sizeThatFits(ProposedViewSize(width: cellWidth, height: nil)).height }.max() ?? 0
+        return (cellWidth, height, count)
+    }
+    func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
+        let width = proposal.width ?? 320
+        let (_, height, count) = metrics(width, subviews)
+        let rows = (subviews.count + count - 1) / count
+        return CGSize(width: width, height: CGFloat(rows) * height + CGFloat(max(0, rows - 1)) * gap)
+    }
+    func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
+        let (width, height, count) = metrics(bounds.width, subviews)
+        for (index, view) in subviews.enumerated() {
+            view.place(at: CGPoint(x: bounds.minX + CGFloat(index % count) * (width + gap),
+                                   y: bounds.minY + CGFloat(index / count) * (height + gap)),
+                       anchor: .topLeading, proposal: ProposedViewSize(width: width, height: height))
+        }
+    }
+}
+
+enum NatureSeasonSky {
+    static func index(months: [Int]) -> Int {
+        let sets = [Set([3, 4, 5]), Set([6, 7, 8]), Set([9, 10, 11]), Set([12, 1, 2])]
+        // Ties prefer the first season in the supplied period (e.g. autumn/winter).
+        let first = months.first.flatMap { month in sets.firstIndex { $0.contains(month) } } ?? 0
+        return (0..<4).max { left, right in
+            let a = Set(months).intersection(sets[left]).count
+            let b = Set(months).intersection(sets[right]).count
+            return a == b ? (left != first && right == first) : a < b
+        } ?? 0
     }
 }

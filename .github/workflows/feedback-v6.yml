@@ -1,0 +1,46 @@
+name: Verify feedback v6 installer
+on:
+  push:
+    branches: [phase1/kingfisher-swiftui]
+    paths:
+      - BirdingCompanion/**
+      - Scripts/*feedback_v6*
+      - Scripts/Birder-Feedback-v6-update-20261229.zip
+      - Scripts/Birder-Feedback-v6-update-20261229.zip.sha256
+      - Docs/FeedbackV6*
+      - Docs/FEEDBACK_V6*
+      - .github/workflows/feedback-v6.yml
+permissions:
+  contents: read
+concurrency:
+  group: feedback-v6-verification
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /BirdingCompanion/Features/Nature/NatureViews.swift
+            /BirdingCompanion/Features/Sessions/SessionEnhancements.swift
+            /Docs/FeedbackV6BaseFixture20261229.json
+            /Scripts/Birder-Feedback-v6-update-20261229.zip
+            /Scripts/Birder-Feedback-v6-update-20261229.zip.sha256
+            /Scripts/test_feedback_v6_update.py
+            /Scripts/test_feedback_v6_logic.py
+      - run: sha256sum --check Scripts/Birder-Feedback-v6-update-20261229.zip.sha256
+      - run: python3 -m pip install Pillow==11.3.0
+      - name: Verify the exact downloadable package
+        run: python3 Scripts/test_feedback_v6_update.py
+      - name: Parse all changed Swift sources from the package
+        run: |
+          swiftc --version
+          python3 -m zipfile -e Scripts/Birder-Feedback-v6-update-20261229.zip /tmp/feedback-v6-payload
+          find /tmp/feedback-v6-payload -name '*.swift' -print0 | xargs -0 swiftc -frontend -parse
+      - name: Run production helper logic with Swift
+        run: python3 Scripts/test_feedback_v6_logic.py

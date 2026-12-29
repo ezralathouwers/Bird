@@ -211,20 +211,11 @@ struct DiscoverView: View {
     }
 
     private var catalogSearch: some View {
-        LazyVStack(alignment: .leading, spacing: 0) {
-            let results = SpeciesCatalogSearch.results(for: catalogQuery, in: catalog)
-            if results.isEmpty { Text("Geen soorten gevonden.") }
-            LazyVStack(spacing: 0) {
-                ForEach(Array(results.enumerated()), id: \.element.id) { index, bird in
-                    NavigationLink(value: bird) {
-                        DiscoverSpeciesRow(species: bird, status: store.logStatus(for: bird.id))
-                    }.buttonStyle(.plain)
-                    if index < results.count - 1 {
-                        Rectangle().fill(FieldGuideTheme.charcoal.opacity(0.10)).frame(height: 0.5)
-                            .accessibilityHidden(true)
-                    }
-                }
-            }
+        RegionalBirdResults(birds: catalog, query: catalogQuery, latitude: effectiveLatitude, longitude: effectiveLongitude,
+                            reportedIDs: Set(model.rows.map { $0.species.id })) { bird in
+            NavigationLink(value: bird) {
+                DiscoverSpeciesRow(species: bird, status: store.logStatus(for: bird.id))
+            }.buttonStyle(.plain)
         }
     }
 
