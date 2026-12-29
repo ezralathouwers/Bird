@@ -1,0 +1,33 @@
+name: Verify repaired feedback v7.1 installer
+on:
+  push:
+    branches: [phase1/kingfisher-swiftui]
+    paths:
+      - Scripts/*feedback_v71*
+      - Scripts/Birder-Feedback-v7.1-update-20261229.zip
+      - Scripts/Birder-Feedback-v7.1-update-20261229.zip.sha256
+      - Docs/FeedbackV71*
+      - Docs/FEEDBACK_V71_20261229.md
+      - .github/workflows/feedback-v71.yml
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /Docs/FeedbackV7BaseFixture20261229.json
+            /Docs/FeedbackV7UpdateFiles20261229.json
+            /Scripts/Birder-Feedback-v7.1-update-20261229.zip
+            /Scripts/Birder-Feedback-v7.1-update-20261229.zip.sha256
+            /Scripts/test_feedback_v71_update.py
+      - run: sha256sum --check Scripts/Birder-Feedback-v7.1-update-20261229.zip.sha256
+      - run: python3 -m pip install Pillow==11.3.0
+      - name: Verify the exact repaired ZIP and preservation of owner tests
+        run: python3 Scripts/test_feedback_v71_update.py
