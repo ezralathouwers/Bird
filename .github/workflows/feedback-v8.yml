@@ -68,7 +68,7 @@ jobs:
                   path=pathlib.Path(name);path.parent.mkdir(parents=True,exist_ok=True)
                   path.write_bytes(archive.read(prefix+name))
           foods=json.loads(pathlib.Path('BirdingCompanion/Resources/NatureFoods.json').read_text())
-          overrides={f['id']:{k:f[k] for k in ['artworkAsset','artworkRegion']} for f in foods}
+          overrides={f['id']:{k:f[k] for k in ['artworkAsset','artworkRegion']} for f in foods if all(k in f for k in ['artworkAsset','artworkRegion'])}
           pathlib.Path('Docs/Data/NatureFoodArtworkOverrides.json').write_text(json.dumps(overrides))
           PYTHON
       - name: Verify the exact downloadable package

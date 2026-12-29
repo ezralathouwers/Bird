@@ -12,7 +12,7 @@ class PlantExpansionTests(unittest.TestCase):
   cls.entries,cls.report=plants.build()
   cls.base=json.loads((ROOT/'Docs/Data/NaturePlantsCuratedV8.json').read_text())
   cls.provenance=json.loads((ROOT/'BirdingCompanion/Resources/NatureArtworkProvenance.json').read_text())
- def test_rebuild_is_identical_and_existing_thirty_are_unchanged(self):
+ def test_rebuild_is_identical_and_existing_fifty_five_are_unchanged(self):
   self.assertEqual(self.entries,json.loads((ROOT/'BirdingCompanion/Resources/NatureElements.json').read_text()))
   self.assertEqual(self.report,json.loads((ROOT/'Docs/NaturePlantExpansionV9_20261229.json').read_text()))
   self.assertEqual(self.entries[:55],self.base);self.assertEqual(len(self.entries),80)
@@ -64,7 +64,7 @@ class PlantExpansionTests(unittest.TestCase):
   for p in self.entries[55:]:
    r=by_id[p['id']];self.assertEqual(r['regions'],p['artworkRegions']);self.assertFalse(r['independentBotanicalReview'])
    self.assertEqual(hashlib.sha256((ROOT/r['file']).read_bytes()).hexdigest(),r['sha256'])
- def test_frog_crop_is_a_separate_cell_from_the_grass_roles(self):
+ def test_lizard_crop_is_a_separate_cell_from_the_wheat_roles(self):
   foods=json.loads((ROOT/'BirdingCompanion/Resources/NatureFoods.json').read_text());frog=next(f for f in foods if f['id']=='food:amphibians-reptiles')
   self.assertEqual(frog['artworkAsset'],'nature-v9-atlas-13');r=frog['artworkRegion'];self.assertEqual(r['y'],.5)
   self.assertTrue(all(p['artworkRegions']['dynamic']['y']==0 for p in self.entries if p.get('artworkAtlas')==frog['artworkAsset']))
