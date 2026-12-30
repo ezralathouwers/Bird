@@ -77,6 +77,7 @@ struct BirdingRecapView: View {
     var offeredAutomatically = false
     @EnvironmentObject private var store: ObservationStore
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @State private var report: BirdingRecap?
     @State private var showMap = false
     @State private var now = Date()
@@ -89,6 +90,11 @@ struct BirdingRecapView: View {
                     VStack(alignment: .leading, spacing: 30) {
                         introduction(report)
                         totals(report)
+                        if !period.isYear, !report.species.isEmpty {
+                            NavigationLink { RecapBirdListView(title: "Vogels van " + period.title.lowercased(), ids: report.species.map(\.id)) } label: {
+                                Text("Bekijk alle \(report.species.count) vogelsoorten").font(FieldGuideTheme.sans(15)).frame(minHeight: 44)
+                            }
+                        }
                         if report.hasActivity {
                             discoveries(report)
                             rhythm(report)
@@ -109,7 +115,6 @@ struct BirdingRecapView: View {
         }.background(FieldGuideTheme.ivory).foregroundStyle(FieldGuideTheme.charcoal)
             .toolbar(.hidden, for: .navigationBar)
             .task(id: store.revision) { refresh() }
-            .onAppear { refresh() }
             .fullScreenCover(isPresented: $showMap) {
                 FirstObservationsMapView(observations: report?.observations ?? [], mapTitle: period.title)
             }
@@ -142,7 +147,7 @@ struct BirdingRecapView: View {
         }
     }
     private func totals(_ report: BirdingRecap) -> some View {
-        LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 8) {
+        LazyVGrid(columns: Array(repeating: GridItem(.flexible()), count: dynamicTypeSize.isAccessibilitySize ? 1 : 2), spacing: 8) {
             metric("\(report.observations.count)", "waarnemingen")
             metric("\(report.species.count)", "vogelsoorten")
             metric("\(report.sessions.count)", "sessies")

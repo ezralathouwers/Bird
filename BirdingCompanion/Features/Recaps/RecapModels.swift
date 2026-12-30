@@ -100,7 +100,7 @@ enum RecapProjection {
         observation.status == .confirmed && !observation.isCaptive && observation.observedAt.timeIntervalSince1970.isFinite
     }
     static func archive(observations: [Observation], sessions: [BirdSession], plants: [NatureSeenRecord],
-                        now: Date, calendar: Calendar = calendar, remembered: Set<String> = []) -> [RecapPeriod] {
+                        now: Date, calendar: Calendar = RecapProjection.calendar, remembered: Set<String> = []) -> [RecapPeriod] {
         // Explicitly requested previews remain available even before their closing date.
         var result: Set<RecapPeriod> = [.init(year: 2026, month: 12), .init(year: 2026)]
         for key in remembered {
@@ -121,14 +121,14 @@ enum RecapProjection {
             return ($0.month ?? 13) > ($1.month ?? 13)
         }
     }
-    static func latestCompleted(now: Date, calendar: Calendar = calendar) -> RecapPeriod? {
+    static func latestCompleted(now: Date, calendar: Calendar = RecapProjection.calendar) -> RecapPeriod? {
         let year = calendar.component(.year, from: now), month = calendar.component(.month, from: now)
         if month == 1 { return .init(year: year - 1) }
         return .init(year: year, month: month - 1)
     }
     static func report(_ period: RecapPeriod, observations: [Observation], sessions: [BirdSession],
                        plants: [NatureSeenRecord], goals: [BirdGoal], now: Date,
-                       calendar: Calendar = calendar) -> BirdingRecap {
+                       calendar: Calendar = RecapProjection.calendar) -> BirdingRecap {
         // All callers create valid periods, including decoded delivery keys being ignored unless valid.
         guard let interval = period.interval(calendar: calendar) else { preconditionFailure("Invalid recap period") }
         let cutoff = min(now, interval.end)
