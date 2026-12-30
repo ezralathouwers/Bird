@@ -25,6 +25,7 @@ struct DiscoverView: View {
     @FocusState private var searchFocused: Bool
     var catalog: [Species] = SpeciesGuideCatalog.species
     var catalogIsComplete = false
+    var onHomeVisibilityChange: (Bool) -> Void = { _ in }
 
     private var queryKey: String {
         guard let latitude = effectiveLatitude, let longitude = effectiveLongitude else { return "no-location,\(demo),\(connectionRevision),\(radius),\(days)" }
@@ -103,6 +104,11 @@ struct DiscoverView: View {
         }
         .overlay(alignment: .topTrailing) {
             HStack(spacing: 8) {
+                NavigationLink { RecapArchiveView() } label: {
+                    RecapHistoryMark().stroke(style: FieldGuideTheme.navigationStroke).frame(width: 24, height: 24)
+                        .frame(width: 44, height: 44)
+                        .background(FieldGuideTheme.searchControlBackground, in: Circle())
+                }.buttonStyle(.plain).accessibilityLabel("Overzichten")
                 NavigationLink { NatureGuideView() } label: {
                     NatureAcornMark().stroke(style: FieldGuideTheme.navigationStroke).frame(width: 24, height: 24)
                         .frame(width: 44, height: 44)
@@ -120,6 +126,7 @@ struct DiscoverView: View {
         }
         .onChange(of: showSearch) { _, shown in
             searchFocused = shown
+            onHomeVisibilityChange(!shown)
             if !shown { catalogQuery = "" }
         }
         .fullScreenCover(isPresented: $showBackups) {
@@ -148,7 +155,8 @@ struct DiscoverView: View {
                 await model.load(query: DiscoverQuery(latitude: 0, longitude: 0, now: Date(), radiusKilometers: radius, daysBack: days), demo: true)
             }
         }
-        .onDisappear { location.stop() }
+        .onAppear { onHomeVisibilityChange(!showSearch) }
+        .onDisappear { location.stop(); onHomeVisibilityChange(false) }
     }
 
     private var heading: some View {

@@ -1,0 +1,49 @@
+name: Verify recap models and offline installer
+on:
+  push:
+    branches: [phase1/kingfisher-swiftui]
+    paths:
+      - BirdingCompanion/Features/Recaps/**
+      - BirdingCompanion/App/CompanionRootView.swift
+      - BirdingCompanion/Features/Discover/DiscoverView.swift
+      - BirdingCompanion/Models/Observation.swift
+      - BirdingCompanion/Features/Goals/GoalModels.swift
+      - Scripts/*recaps*
+      - Scripts/Installeer-Overzichten-v12.command
+      - Scripts/Birder-Overzichten-v12-update-20261230.zip*
+      - Docs/Recaps*
+      - Docs/RECAPS*
+      - .github/workflows/recaps-v12.yml
+permissions:
+  contents: read
+concurrency:
+  group: recaps-v12-verification
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /BirdingCompanion/Features/Recaps/
+            /BirdingCompanion/App/CompanionRootView.swift
+            /BirdingCompanion/Features/Discover/DiscoverView.swift
+            /BirdingCompanion/Models/Observation.swift
+            /BirdingCompanion/Features/Goals/GoalModels.swift
+            /Scripts/*recaps*
+            /Scripts/field_update_project.py
+            /Scripts/Installeer-Overzichten-v12.command
+            /Scripts/Birder-Overzichten-v12-update-20261230.zip*
+            /Docs/Recaps*
+            /Docs/RECAPS*
+      - name: Parse production Swift sources
+        run: |
+          swiftc --version
+          swiftc -frontend -parse BirdingCompanion/Features/Recaps/*.swift BirdingCompanion/App/CompanionRootView.swift BirdingCompanion/Features/Discover/DiscoverView.swift
+      - name: Compile real Foundation projections and record models in Swift 6
+        run: python3 Scripts/test_recaps_model.py

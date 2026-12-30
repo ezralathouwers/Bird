@@ -18,6 +18,7 @@ struct CompanionRootView: View {
     @State private var navigationReset = UUID()
     @Environment(\.scenePhase) private var scenePhase
     @State private var showLiveSession = false
+    @State private var discoverHomeVisible = false
     @State private var sessionTimeCorrectionError: String?
     @StateObject private var observationNavigation = ObservationNavigation()
     @State private var section: MainSection = .discover
@@ -149,6 +150,11 @@ struct CompanionRootView: View {
                 get: { sessionTimeCorrectionError != nil }, set: { if !$0 { sessionTimeCorrectionError = nil } })) {
                     Button("Sluiten", role: .cancel) { sessionTimeCorrectionError = nil }
                 } message: { Text(sessionTimeCorrectionError ?? "") }
+            .modifier(AutomaticRecapPresentation(isAvailable:
+                !showLaunchLogo && discoverHomeVisible && section == .discover && speciesPath.isEmpty &&
+                !showLiveSession && !showAddMenu && observationNavigation.selection == nil &&
+                milestones.current == nil && sessionTimeCorrectionError == nil &&
+                !soundModel.isRecording && !soundModel.isStarting && store.activeSession == nil))
             .fullScreenCover(item: $observationNavigation.selection) { observation in
                 ObservationMapView(observation: observation, species: observationNavigation.species ?? species)
                     .environmentObject(store)
@@ -163,7 +169,7 @@ struct CompanionRootView: View {
         switch section {
         case .discover:
             NavigationStack(path: $speciesPath) {
-                DiscoverView(model: discover)
+                DiscoverView(model: discover, onHomeVisibilityChange: { discoverHomeVisible = $0 })
                     .navigationDestination(for: Species.self) { bird in SpeciesDetailView(species: bird) }
             }
         case .identify:
