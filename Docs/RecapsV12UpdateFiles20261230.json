@@ -1,0 +1,30 @@
+{
+  "version": 12,
+  "baseVersion": "feedback-v11",
+  "files": {
+    "BirdingCompanion/App/CompanionRootView.swift": {
+      "sha256": "320d42a08051508ec0c08d85fbb3ea5052edc46c78cbf2cd4eed7b218c01e18a",
+      "knownOld": [
+        "0df7a1ca05a93bfdec42be75b8c54e359869250b25c01d5f1241f4f5b9587867"
+      ],
+      "requiredExisting": true
+    },
+    "BirdingCompanion/Features/Discover/DiscoverView.swift": {
+      "sha256": "bc3bf1d52bbb71192ee50ff84aef7e2dbdae246b2d2a61204fd51813a07a4236",
+      "knownOld": [
+        "3285b2591e46c1bbc2888041a6a0c9f1e849747cc9935fb11ce248a33d9fc548"
+      ],
+      "requiredExisting": true
+    },
+    "BirdingCompanion/Features/Recaps/RecapModels.swift": {
+      "sha256": "9f19bfee481083cf148acb911a292c54c133c7da7435607e3f5083b71f3f4497",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Features/Recaps/RecapViews.swift": {
+      "sha256": "25450ee9b6c59c90aefc4a71aeb3a9ee806eeeee54671a116678ca13a44e775d",
+      "knownOld": [],
+      "requiredExisting": false
+    }
+  }
+}
