@@ -1,0 +1,13 @@
+{
+  "version": "12.1",
+  "baseVersion": "overzichten-v12",
+  "files": {
+    "BirdingCompanion/Features/Recaps/RecapModels.swift": {
+      "sha256": "b39b22f8419035406ab059a9cd891ad720f5a1fb5ecfcf68e9a4e41db45238f4",
+      "knownOld": [
+        "faf9fcd0b7c8e29b45780dd3561bbfa1fae426e377f4915a62c4fbff326841f8"
+      ],
+      "requiredExisting": true
+    }
+  }
+}

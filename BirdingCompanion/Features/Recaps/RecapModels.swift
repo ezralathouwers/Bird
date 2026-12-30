@@ -108,7 +108,10 @@ enum RecapProjection {
                 result.insert(period)
             }
         }
-        let dates = observations.filter(eligible).map(\.observedAt) + sessions.map(\.startedAt) + plants.map(\.seenAt)
+        var dates: [Date] = []
+        for observation in observations where eligible(observation) { dates.append(observation.observedAt) }
+        for session in sessions { dates.append(session.startedAt) }
+        for plant in plants { dates.append(plant.seenAt) }
         for date in dates where date <= now && date.timeIntervalSince1970.isFinite {
             let year = calendar.component(.year, from: date)
             guard (1...9998).contains(year) else { continue }
@@ -129,98 +132,278 @@ enum RecapProjection {
     static func report(_ period: RecapPeriod, observations: [Observation], sessions: [BirdSession],
                        plants: [NatureSeenRecord], goals: [BirdGoal], now: Date,
                        calendar: Calendar = RecapProjection.calendar) -> BirdingRecap {
-        // All callers create valid periods, including decoded delivery keys being ignored unless valid.
         guard let interval = period.interval(calendar: calendar) else { preconditionFailure("Invalid recap period") }
-        let cutoff = min(now, interval.end)
-        func inside(_ date: Date) -> Bool { date >= interval.start && date < interval.end && date <= now }
-        var seen = Set<UUID>()
-        let history = observations.filter { eligible($0) && $0.observedAt <= now && $0.observedAt < interval.end }
-            .sorted { $0.observedAt == $1.observedAt ? $0.id.uuidString < $1.id.uuidString : $0.observedAt < $1.observedAt }
-            .filter { seen.insert($0.id).inserted }
-        let logs = history.filter { inside($0.observedAt) }
-        let grouped = Dictionary(grouping: logs, by: \.speciesID)
-        let birds = grouped.map { id, entries in
-            RecapSpecies(id: id, observations: entries.count, sessions: Set(entries.compactMap(\.sessionID)).count,
-                         firstDate: entries[0].observedAt)
-        }.sorted { $0.observations == $1.observations ? $0.id < $1.id : $0.observations > $1.observations }
-        let before = history.filter { $0.observedAt < interval.start }
-        let previousIDs = Set(before.map(\.speciesID))
-        let new = birds.filter { !previousIDs.contains($0.id) }.sorted {
-            $0.firstDate == $1.firstDate ? $0.id < $1.id : $0.firstDate < $1.firstDate
-        }.map(\.id)
-        let lastBefore = Dictionary(grouping: before, by: \.speciesID).compactMapValues { $0.last?.observedAt }
-        let returning = birds.compactMap { bird -> RecapReturn? in
-            guard let prior = lastBefore[bird.id], let days = calendar.dateComponents([.day], from: prior, to: bird.firstDate).day,
-                  days >= 180 else { return nil }
-            return RecapReturn(speciesID: bird.id, days: days, date: bird.firstDate)
-        }.sorted { $0.days == $1.days ? $0.speciesID < $1.speciesID : $0.days > $1.days }.first
-        var sessionIDs = Set<UUID>()
-        let validSessions = sessions.filter { session in
-            cutoff >= interval.start && session.startedAt.timeIntervalSince1970.isFinite && session.startedAt <= now && session.startedAt < interval.end &&
-            (session.endedAt.map { $0.timeIntervalSince1970.isFinite && $0 >= session.startedAt && $0 > interval.start } ?? session.isLive) &&
-            sessionIDs.insert(session.id).inserted
-        }
-        let sessionGroups = Dictionary(grouping: logs.compactMap { log in log.sessionID.map { ($0, log) } }, by: { $0.0 })
-        let sessionRows = validSessions.map { session in
-            let entries = sessionGroups[session.id]?.map { $0.1 } ?? []
-            return RecapSession(session: session, species: Set(entries.map(\.speciesID)).count, observations: entries.count)
-        }.sorted { $0.species == $1.species ? $0.id.uuidString < $1.id.uuidString : $0.species > $1.species }
-        // Completed-session time only. Merge overlaps, clamp sessions spanning midnight/month/year.
-        let intervals = validSessions.compactMap { session -> DateInterval? in
-            guard !session.isLive, let end = session.endedAt, end <= now else { return nil }
-            let start = max(interval.start, session.startedAt), stop = min(end, cutoff)
-            return stop > start ? DateInterval(start: start, end: stop) : nil
-        }.sorted { $0.start < $1.start }
-        let duration = mergedDuration(intervals)
-        let sessionLookup = Dictionary(validSessions.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
-        let placeRows = logs.map { log -> (String, String, String?, Observation) in
-            let linked = log.sessionID.flatMap { sessionLookup[$0] }
-            let raw = linked?.locationName ?? log.locationName
-            let clean = raw.trimmingCharacters(in: .whitespacesAndNewlines)
-            let name = clean.isEmpty || looksLikeCoordinates(clean) ? "Naamloze plek" : clean
-            let country = ObservationCountry.normalized(linked?.countryCode ?? log.countryCode)
-            // Named places, not coordinate precision or rows, determine grouping.
-            let key = (country ?? "") + ":" + name.folding(options: [.caseInsensitive, .diacriticInsensitive], locale: Locale(identifier: "nl_BE"))
-            return (key, name, country, log)
-        }
-        let places = Dictionary(grouping: placeRows, by: { $0.0 }).map { key, rows in
-            RecapPlace(id: key, name: rows[0].1, countryCode: rows[0].2, observations: rows.count,
-                       species: Set(rows.map { $0.3.speciesID }).count)
-        }.sorted { $0.species == $1.species ? $0.id < $1.id : $0.species > $1.species }
-        let countries = Dictionary(grouping: logs.compactMap { log -> (String, Observation)? in
-            let linked = log.sessionID.flatMap { sessionLookup[$0] }
-            return ObservationCountry.normalized(linked?.countryCode ?? log.countryCode).map { ($0, log) }
-        }, by: { $0.0 }).map { code, rows in
-            RecapPlace(id: code, name: ObservationCountry.name(for: code), countryCode: code,
-                       observations: rows.count, species: Set(rows.map { $0.1.speciesID }).count)
-        }.sorted { $0.species == $1.species ? $0.id < $1.id : $0.species > $1.species }
-        let goalRows = goals.filter { $0.createdAt < interval.end && $0.createdAt <= now }.compactMap { goal -> RecapGoal? in
-            let ids = Set(goal.speciesIDs)
-            let row = RecapGoal(goal: goal, before: ids.intersection(previousIDs).count,
-                               after: ids.intersection(Set(history.map(\.speciesID))).count)
-            return row.gained > 0 ? row : nil
-        }.sorted { $0.goal.name.localizedStandardCompare($1.goal.name) == .orderedAscending }
-        let steps = period.isYear ? 12 : (calendar.range(of: .day, in: .month, for: interval.start)?.count ?? 31)
-        let component: Calendar.Component = period.isYear ? .month : .day
-        let binned = Dictionary(grouping: logs, by: { calendar.component(component, from: $0.observedAt) })
-        var cumulative = Set<String>()
-        let bins = (1...steps).compactMap { index -> RecapBin? in
-            guard let date = calendar.date(byAdding: component, value: index - 1, to: interval.start), date <= now else { return nil }
-            let entries = binned[index] ?? []; cumulative.formUnion(entries.map(\.speciesID))
-            return RecapBin(id: index, date: date, observations: entries.count,
-                            species: Set(entries.map(\.speciesID)).count, cumulativeSpecies: cumulative.count)
-        }
-        var previousObservations: Int?, previousSpecies: Int?
-        // Compare only complete periods; ongoing totals are not comparable to a full previous period.
-        if now >= interval.end, let prior = period.previous(calendar: calendar)?.interval(calendar: calendar) {
-            let priorLogs = history.filter { $0.observedAt >= prior.start && $0.observedAt < prior.end }
-            if !priorLogs.isEmpty { previousObservations = priorLogs.count; previousSpecies = Set(priorLogs.map(\.speciesID)).count }
-        }
+        let history: [Observation] = recordedHistory(observations, endingBefore: interval.end, now: now)
+        let logs: [Observation] = history.filter { $0.observedAt >= interval.start }
+        let before: [Observation] = history.filter { $0.observedAt < interval.start }
+        let previousIDs: Set<String> = speciesIDs(in: before)
+        let birds: [RecapSpecies] = speciesRows(logs)
+        let newIDs: [String] = newSpeciesIDs(birds, excluding: previousIDs)
+        let returning: RecapReturn? = returningSpecies(birds, before: before, calendar: calendar)
+        let validSessions: [BirdSession] = overlappingSessions(sessions, interval: interval, now: now)
+        let summarizedSessions: [RecapSession] = sessionRows(validSessions, logs: logs)
+        let duration: TimeInterval = sessionDuration(validSessions, interval: interval, now: now)
+        let locations: RecapLocations = locationRows(logs, sessions: validSessions)
+        let summarizedGoals: [RecapGoal] = goalRows(goals, history: history, previousIDs: previousIDs, interval: interval, now: now)
+        let bins: [RecapBin] = activityBins(logs, period: period, interval: interval, now: now, calendar: calendar)
+        let markedPlants: [NatureSeenRecord] = plantRows(plants, interval: interval, now: now)
+        let comparison: RecapCounts? = previousCounts(period, history: history, interval: interval, now: now, calendar: calendar)
+        var activeDays = Set<Date>()
+        for log in logs { activeDays.insert(calendar.startOfDay(for: log.observedAt)) }
         return BirdingRecap(period: period, generatedAt: now, ongoing: now < interval.end,
-            observations: logs, species: birds, newSpecies: new, returning: returning, sessions: sessionRows,
-            duration: duration, activeDays: Set(logs.map { calendar.startOfDay(for: $0.observedAt) }).count,
-            places: places, countries: countries, bins: bins, plants: plants.filter { inside($0.seenAt) }.sorted { $0.seenAt < $1.seenAt },
-            goals: goalRows, previousObservations: previousObservations, previousSpecies: previousSpecies)
+            observations: logs, species: birds, newSpecies: newIDs, returning: returning, sessions: summarizedSessions,
+            duration: duration, activeDays: activeDays.count,
+            places: locations.places, countries: locations.countries, bins: bins, plants: markedPlants,
+            goals: summarizedGoals, previousObservations: comparison?.observations, previousSpecies: comparison?.species)
+    }
+
+    // Keep collection transformations and comparators separately typed. A single
+    // map/sorted/compactMap chain exceeded the Swift type-checker's expression budget.
+    private static func recordedHistory(_ observations: [Observation], endingBefore end: Date, now: Date) -> [Observation] {
+        var ordered: [Observation] = []
+        for observation in observations {
+            guard eligible(observation) else { continue }
+            guard observation.observedAt <= now, observation.observedAt < end else { continue }
+            ordered.append(observation)
+        }
+        ordered.sort(by: earlierObservation)
+        var seen = Set<UUID>()
+        var result: [Observation] = []
+        for observation in ordered where seen.insert(observation.id).inserted { result.append(observation) }
+        return result
+    }
+
+    private static func earlierObservation(_ left: Observation, _ right: Observation) -> Bool {
+        if left.observedAt != right.observedAt { return left.observedAt < right.observedAt }
+        return left.id.uuidString < right.id.uuidString
+    }
+
+    private static func speciesIDs(in logs: [Observation]) -> Set<String> {
+        var ids = Set<String>()
+        for log in logs { ids.insert(log.speciesID) }
+        return ids
+    }
+
+    private static func speciesRows(_ logs: [Observation]) -> [RecapSpecies] {
+        let grouped: [String: [Observation]] = Dictionary(grouping: logs, by: \.speciesID)
+        var result: [RecapSpecies] = []
+        for (id, entries) in grouped {
+            guard let first = entries.first else { continue }
+            var sessionIDs = Set<UUID>()
+            for entry in entries {
+                if let sessionID = entry.sessionID { sessionIDs.insert(sessionID) }
+            }
+            let row = RecapSpecies(id: id, observations: entries.count, sessions: sessionIDs.count, firstDate: first.observedAt)
+            result.append(row)
+        }
+        result.sort(by: moreObservations)
+        return result
+    }
+
+    private static func moreObservations(_ left: RecapSpecies, _ right: RecapSpecies) -> Bool {
+        if left.observations != right.observations { return left.observations > right.observations }
+        return left.id < right.id
+    }
+
+    private static func earlierSpecies(_ left: RecapSpecies, _ right: RecapSpecies) -> Bool {
+        if left.firstDate != right.firstDate { return left.firstDate < right.firstDate }
+        return left.id < right.id
+    }
+
+    private static func newSpeciesIDs(_ birds: [RecapSpecies], excluding previousIDs: Set<String>) -> [String] {
+        var firsts: [RecapSpecies] = []
+        for bird in birds where !previousIDs.contains(bird.id) { firsts.append(bird) }
+        firsts.sort(by: earlierSpecies)
+        return firsts.map(\.id)
+    }
+
+    private static func returningSpecies(_ birds: [RecapSpecies], before: [Observation], calendar: Calendar) -> RecapReturn? {
+        var lastBefore: [String: Date] = [:]
+        // History arrives in chronological order, including deterministic ties.
+        for observation in before { lastBefore[observation.speciesID] = observation.observedAt }
+        var best: RecapReturn?
+        for bird in birds {
+            guard let prior = lastBefore[bird.id] else { continue }
+            let difference = calendar.dateComponents([.day], from: prior, to: bird.firstDate)
+            guard let days = difference.day, days >= 180 else { continue }
+            if let current = best {
+                if days < current.days { continue }
+                if days == current.days && bird.id >= current.speciesID { continue }
+            }
+            best = RecapReturn(speciesID: bird.id, days: days, date: bird.firstDate)
+        }
+        return best
+    }
+
+    private static func overlappingSessions(_ sessions: [BirdSession], interval: DateInterval, now: Date) -> [BirdSession] {
+        guard min(now, interval.end) >= interval.start else { return [] }
+        var seen = Set<UUID>()
+        var result: [BirdSession] = []
+        for session in sessions {
+            guard session.startedAt.timeIntervalSince1970.isFinite else { continue }
+            guard session.startedAt <= now, session.startedAt < interval.end else { continue }
+            if let end = session.endedAt {
+                guard end.timeIntervalSince1970.isFinite else { continue }
+                guard end >= session.startedAt, end > interval.start else { continue }
+            } else if !session.isLive { continue }
+            guard seen.insert(session.id).inserted else { continue }
+            result.append(session)
+        }
+        return result
+    }
+
+    private static func sessionRows(_ sessions: [BirdSession], logs: [Observation]) -> [RecapSession] {
+        var grouped: [UUID: [Observation]] = [:]
+        for log in logs {
+            guard let id = log.sessionID else { continue }
+            grouped[id, default: []].append(log)
+        }
+        var result: [RecapSession] = []
+        for session in sessions {
+            let entries: [Observation] = grouped[session.id] ?? []
+            let row = RecapSession(session: session, species: speciesIDs(in: entries).count, observations: entries.count)
+            result.append(row)
+        }
+        result.sort(by: richerSession)
+        return result
+    }
+
+    private static func richerSession(_ left: RecapSession, _ right: RecapSession) -> Bool {
+        if left.species != right.species { return left.species > right.species }
+        return left.id.uuidString < right.id.uuidString
+    }
+
+    private static func sessionDuration(_ sessions: [BirdSession], interval: DateInterval, now: Date) -> TimeInterval {
+        // Only completed-session time; clip to the period and merge overlaps.
+        let cutoff = min(now, interval.end)
+        var intervals: [DateInterval] = []
+        for session in sessions {
+            guard !session.isLive, let end = session.endedAt, end <= now else { continue }
+            let start = max(interval.start, session.startedAt)
+            let stop = min(end, cutoff)
+            guard stop > start else { continue }
+            intervals.append(DateInterval(start: start, end: stop))
+        }
+        return mergedDuration(intervals)
+    }
+
+    private struct RecapPlaceBucket {
+        let name: String
+        let countryCode: String?
+        var observations = 0
+        var speciesIDs = Set<String>()
+        mutating func add(_ log: Observation) {
+            observations += 1
+            speciesIDs.insert(log.speciesID)
+        }
+        func row(id: String) -> RecapPlace {
+            RecapPlace(id: id, name: name, countryCode: countryCode, observations: observations, species: speciesIDs.count)
+        }
+    }
+    private struct RecapLocations { let places: [RecapPlace]; let countries: [RecapPlace] }
+
+    private static func locationRows(_ logs: [Observation], sessions: [BirdSession]) -> RecapLocations {
+        var sessionLookup: [UUID: BirdSession] = [:]
+        for session in sessions { sessionLookup[session.id] = session }
+        var places: [String: RecapPlaceBucket] = [:]
+        var countries: [String: RecapPlaceBucket] = [:]
+        for log in logs {
+            var linked: BirdSession?
+            if let sessionID = log.sessionID { linked = sessionLookup[sessionID] }
+            let raw: String = linked?.locationName ?? log.locationName
+            let clean = raw.trimmingCharacters(in: .whitespacesAndNewlines)
+            let name: String = clean.isEmpty || looksLikeCoordinates(clean) ? "Naamloze plek" : clean
+            let code: String? = ObservationCountry.normalized(linked?.countryCode ?? log.countryCode)
+            let normalizedName = name.folding(options: [.caseInsensitive, .diacriticInsensitive], locale: Locale(identifier: "nl_BE"))
+            let key: String = (code ?? "") + ":" + normalizedName
+            places[key, default: RecapPlaceBucket(name: name, countryCode: code)].add(log)
+            if let code {
+                let countryName: String = ObservationCountry.name(for: code)
+                countries[code, default: RecapPlaceBucket(name: countryName, countryCode: code)].add(log)
+            }
+        }
+        let placeRows: [RecapPlace] = sortedPlaces(places)
+        let countryRows: [RecapPlace] = sortedPlaces(countries)
+        return RecapLocations(places: placeRows, countries: countryRows)
+    }
+
+    private static func sortedPlaces(_ groups: [String: RecapPlaceBucket]) -> [RecapPlace] {
+        var result: [RecapPlace] = []
+        for (id, bucket) in groups { result.append(bucket.row(id: id)) }
+        result.sort(by: richerPlace)
+        return result
+    }
+
+    private static func richerPlace(_ left: RecapPlace, _ right: RecapPlace) -> Bool {
+        if left.species != right.species { return left.species > right.species }
+        return left.id < right.id
+    }
+
+    private static func goalRows(_ goals: [BirdGoal], history: [Observation], previousIDs: Set<String>,
+                                 interval: DateInterval, now: Date) -> [RecapGoal] {
+        let historyIDs: Set<String> = speciesIDs(in: history)
+        var result: [RecapGoal] = []
+        for goal in goals {
+            guard goal.createdAt < interval.end, goal.createdAt <= now else { continue }
+            let ids = Set<String>(goal.speciesIDs)
+            let before: Int = ids.intersection(previousIDs).count
+            let after: Int = ids.intersection(historyIDs).count
+            let row = RecapGoal(goal: goal, before: before, after: after)
+            if row.gained > 0 { result.append(row) }
+        }
+        result.sort(by: earlierGoalName)
+        return result
+    }
+
+    private static func earlierGoalName(_ left: RecapGoal, _ right: RecapGoal) -> Bool {
+        left.goal.name.localizedStandardCompare(right.goal.name) == .orderedAscending
+    }
+
+    private static func activityBins(_ logs: [Observation], period: RecapPeriod, interval: DateInterval,
+                                     now: Date, calendar: Calendar) -> [RecapBin] {
+        let steps: Int
+        let component: Calendar.Component
+        if period.isYear { steps = 12; component = .month }
+        else { steps = calendar.range(of: .day, in: .month, for: interval.start)?.count ?? 31; component = .day }
+        var grouped: [Int: [Observation]] = [:]
+        for log in logs {
+            let index: Int = calendar.component(component, from: log.observedAt)
+            grouped[index, default: []].append(log)
+        }
+        var result: [RecapBin] = []
+        var cumulative = Set<String>()
+        for index in 1...steps {
+            guard let date = calendar.date(byAdding: component, value: index - 1, to: interval.start), date <= now else { continue }
+            let entries: [Observation] = grouped[index] ?? []
+            let ids: Set<String> = speciesIDs(in: entries)
+            cumulative.formUnion(ids)
+            let bin = RecapBin(id: index, date: date, observations: entries.count, species: ids.count, cumulativeSpecies: cumulative.count)
+            result.append(bin)
+        }
+        return result
+    }
+
+    private static func plantRows(_ plants: [NatureSeenRecord], interval: DateInterval, now: Date) -> [NatureSeenRecord] {
+        var result: [NatureSeenRecord] = []
+        for plant in plants {
+            guard plant.seenAt >= interval.start, plant.seenAt < interval.end, plant.seenAt <= now else { continue }
+            result.append(plant)
+        }
+        result.sort { (left: NatureSeenRecord, right: NatureSeenRecord) in left.seenAt < right.seenAt }
+        return result
+    }
+
+    private struct RecapCounts { let observations: Int; let species: Int }
+    private static func previousCounts(_ period: RecapPeriod, history: [Observation], interval: DateInterval,
+                                       now: Date, calendar: Calendar) -> RecapCounts? {
+        // An ongoing period is not comparable to an entire previous period.
+        guard now >= interval.end else { return nil }
+        guard let previousPeriod = period.previous(calendar: calendar) else { return nil }
+        guard let prior = previousPeriod.interval(calendar: calendar) else { return nil }
+        var logs: [Observation] = []
+        for log in history where log.observedAt >= prior.start && log.observedAt < prior.end { logs.append(log) }
+        guard !logs.isEmpty else { return nil }
+        return RecapCounts(observations: logs.count, species: speciesIDs(in: logs).count)
     }
     static func mergedDuration(_ intervals: [DateInterval]) -> TimeInterval {
         var total: TimeInterval = 0
@@ -246,10 +429,13 @@ enum RecapDelivery {
                           plants: [NatureSeenRecord], calendar: Calendar = RecapProjection.calendar) -> RecapPeriod? {
         guard let period = RecapProjection.latestCompleted(now: now, calendar: calendar), !delivered.contains(period.id),
               let interval = period.interval(calendar: calendar) else { return nil }
-        let hasActivity = observations.contains { RecapProjection.eligible($0) && $0.observedAt >= interval.start && $0.observedAt < interval.end } ||
-            sessions.contains { $0.startedAt >= interval.start && $0.startedAt < interval.end } ||
-            plants.contains { $0.seenAt >= interval.start && $0.seenAt < interval.end }
-        return hasActivity ? period : nil
+        for observation in observations {
+            guard RecapProjection.eligible(observation) else { continue }
+            if observation.observedAt >= interval.start && observation.observedAt < interval.end { return period }
+        }
+        for session in sessions where session.startedAt >= interval.start && session.startedAt < interval.end { return period }
+        for plant in plants where plant.seenAt >= interval.start && plant.seenAt < interval.end { return period }
+        return nil
     }
     static func receipts(for period: RecapPeriod) -> Set<String> {
         period.isYear ? [period.id, RecapPeriod(year: period.year, month: 12).id] : [period.id]

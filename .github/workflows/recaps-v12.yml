@@ -9,8 +9,8 @@ on:
       - BirdingCompanion/Models/Observation.swift
       - BirdingCompanion/Features/Goals/GoalModels.swift
       - Scripts/*recaps*
-      - Scripts/Installeer-Overzichten-v12.command
-      - Scripts/Birder-Overzichten-v12-update-20261230.zip*
+      - Scripts/Installeer-Overzichten-v12*.command
+      - Scripts/Birder-Overzichten-v12*-20261230.zip*
       - Docs/Recaps*
       - Docs/RECAPS*
       - .github/workflows/recaps-v12.yml
@@ -37,8 +37,8 @@ jobs:
             /BirdingCompanion/Features/Goals/GoalModels.swift
             /Scripts/*recaps*
             /Scripts/field_update_project.py
-            /Scripts/Installeer-Overzichten-v12.command
-            /Scripts/Birder-Overzichten-v12-update-20261230.zip*
+            /Scripts/Installeer-Overzichten-v12*.command
+            /Scripts/Birder-Overzichten-v12*-20261230.zip*
             /Docs/Recaps*
             /Docs/RECAPS*
       - name: Parse production Swift sources
@@ -51,3 +51,7 @@ jobs:
         run: |
           sha256sum --check Scripts/Birder-Overzichten-v12-update-20261230.zip.sha256
           python3 Scripts/test_recaps_update.py
+      - name: Verify the one-file v12.1 build repair and owner-file preservation
+        run: |
+          sha256sum --check Scripts/Birder-Overzichten-v12.1-herstel-20261230.zip.sha256
+          python3 Scripts/test_recaps_v121_fix.py
