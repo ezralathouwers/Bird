@@ -23,7 +23,8 @@ struct RecapArchiveView: View {
     @Environment(\.dismiss) private var dismiss
     @State private var now = Date()
     private var periods: [RecapPeriod] {
-        RecapProjection.archive(observations: store.observations, sessions: store.sessions, plants: store.natureSeen, now: now)
+        RecapProjection.archive(observations: store.observations, sessions: store.sessions, plants: store.natureSeen, now: now,
+            remembered: Set(UserDefaults.standard.stringArray(forKey: RecapDelivery.preferenceKey) ?? []))
     }
     private var years: [Int] { Array(Set(periods.map(\.year))).sorted(by: >) }
     var body: some View {
@@ -226,6 +227,9 @@ struct BirdingRecapView: View {
                 }
                 if let session = report.sessions.first {
                     RecapNote(title: "Soortenrijkste sessie", text: "\(safeName(session.session.locationName)) · \(shortDate(session.session.startedAt))\n\(session.species) soorten binnen deze periode")
+                }
+                if let memory = report.observations.last(where: { !$0.notes.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }) {
+                    RecapNote(title: "Uit je veldboek · \(SessionStats.bird(memory.speciesID).dutchName) · \(shortDate(memory.observedAt))", text: memory.notes)
                 }
                 if let busiest = report.bins.max(by: { $0.observations < $1.observations }), busiest.observations > 0 {
                     RecapNote(title: period.isYear ? "Drukste vogelmaand" : "Dag met de meeste waarnemingen",
@@ -445,7 +449,21 @@ struct AutomaticRecapPresentation: ViewModifier {
                 }
             }
             .fullScreenCover(item: $offered) { period in
-                NavigationStack { BirdingRecapView(period: period, offeredAutomatically: true) }
+                AutomaticRecapFlow(period: period)
+            }
+    }
+}
+
+// A presented recap owns its observation navigation so a bird's history can open
+// another map without asking the already-presenting application root to do so.
+private struct AutomaticRecapFlow: View {
+    let period: RecapPeriod
+    @StateObject private var observationNavigation = ObservationNavigation()
+    var body: some View {
+        NavigationStack { BirdingRecapView(period: period, offeredAutomatically: true) }
+            .environmentObject(observationNavigation)
+            .fullScreenCover(item: $observationNavigation.selection) { observation in
+                ObservationMapView(observation: observation, species: observationNavigation.species ?? SessionStats.bird(observation.speciesID))
             }
     }
 }

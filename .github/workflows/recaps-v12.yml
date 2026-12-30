@@ -47,3 +47,7 @@ jobs:
           swiftc -frontend -parse BirdingCompanion/Features/Recaps/*.swift BirdingCompanion/App/CompanionRootView.swift BirdingCompanion/Features/Discover/DiscoverView.swift
       - name: Compile real Foundation projections and record models in Swift 6
         run: python3 Scripts/test_recaps_model.py
+      - name: Verify the exact offline download and transactional installer
+        run: |
+          sha256sum --check Scripts/Birder-Overzichten-v12-update-20261230.zip.sha256
+          python3 Scripts/test_recaps_update.py

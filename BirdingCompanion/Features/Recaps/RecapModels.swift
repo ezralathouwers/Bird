@@ -10,6 +10,14 @@ struct RecapPeriod: Hashable, Codable, Identifiable, Sendable {
         guard let month, (1...12).contains(month) else { return "\(year)" }
         return "\(Self.monthNames[month - 1]) \(year)"
     }
+    init(year: Int, month: Int? = nil) { self.year = year; self.month = month }
+    init?(deliveryID: String) {
+        let parts = deliveryID.split(separator: "-", omittingEmptySubsequences: false)
+        guard parts.count == 2 || parts.count == 3, let year = Int(parts[1]), (1...9998).contains(year) else { return nil }
+        if parts[0] == "year", parts.count == 2 { self.init(year: year) }
+        else if parts[0] == "month", parts.count == 3, let month = Int(parts[2]), (1...12).contains(month) { self.init(year: year, month: month) }
+        else { return nil }
+    }
     static let monthNames = ["Januari", "Februari", "Maart", "April", "Mei", "Juni", "Juli", "Augustus", "September", "Oktober", "November", "December"]
     func interval(calendar: Calendar) -> DateInterval? {
         guard (1...9998).contains(year), month.map({ (1...12).contains($0) }) ?? true,
@@ -92,9 +100,14 @@ enum RecapProjection {
         observation.status == .confirmed && !observation.isCaptive && observation.observedAt.timeIntervalSince1970.isFinite
     }
     static func archive(observations: [Observation], sessions: [BirdSession], plants: [NatureSeenRecord],
-                        now: Date, calendar: Calendar = calendar) -> [RecapPeriod] {
+                        now: Date, calendar: Calendar = calendar, remembered: Set<String> = []) -> [RecapPeriod] {
         // Explicitly requested previews remain available even before their closing date.
         var result: Set<RecapPeriod> = [.init(year: 2026, month: 12), .init(year: 2026)]
+        for key in remembered {
+            if let period = RecapPeriod(deliveryID: key), let interval = period.interval(calendar: calendar), interval.start <= now {
+                result.insert(period)
+            }
+        }
         let dates = observations.filter(eligible).map(\.observedAt) + sessions.map(\.startedAt) + plants.map(\.seenAt)
         for date in dates where date <= now && date.timeIntervalSince1970.isFinite {
             let year = calendar.component(.year, from: date)
@@ -143,7 +156,7 @@ enum RecapProjection {
         }.sorted { $0.days == $1.days ? $0.speciesID < $1.speciesID : $0.days > $1.days }.first
         var sessionIDs = Set<UUID>()
         let validSessions = sessions.filter { session in
-            session.startedAt.timeIntervalSince1970.isFinite && session.startedAt <= now && session.startedAt < interval.end &&
+            cutoff >= interval.start && session.startedAt.timeIntervalSince1970.isFinite && session.startedAt <= now && session.startedAt < interval.end &&
             (session.endedAt.map { $0.timeIntervalSince1970.isFinite && $0 >= session.startedAt && $0 > interval.start } ?? session.isLive) &&
             sessionIDs.insert(session.id).inserted
         }
@@ -154,7 +167,7 @@ enum RecapProjection {
         }.sorted { $0.species == $1.species ? $0.id.uuidString < $1.id.uuidString : $0.species > $1.species }
         // Completed-session time only. Merge overlaps, clamp sessions spanning midnight/month/year.
         let intervals = validSessions.compactMap { session -> DateInterval? in
-            guard !session.isLive, let end = session.endedAt else { return nil }
+            guard !session.isLive, let end = session.endedAt, end <= now else { return nil }
             let start = max(interval.start, session.startedAt), stop = min(end, cutoff)
             return stop > start ? DateInterval(start: start, end: stop) : nil
         }.sorted { $0.start < $1.start }
