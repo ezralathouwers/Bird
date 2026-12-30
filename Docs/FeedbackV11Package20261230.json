@@ -1,0 +1,20 @@
+{
+  "payloadFiles": 113,
+  "bundles": [
+    {
+      "file": "Scripts/Birder-Feedback-v11-update-20261230.zip",
+      "bytes": 4030912,
+      "sha256": "8c70e9eadc3aaf39b484074a507e8f0a141817d60a6095f9ef00bbcbf6ea13bc"
+    },
+    {
+      "file": "Scripts/Birder-Feedback-v11-illustraties-A-20261230.zip",
+      "bytes": 65522870,
+      "sha256": "b834fc5f2a44405845c5c55536494b6e307a468b54266e5569074ed237d7b002"
+    },
+    {
+      "file": "Scripts/Birder-Feedback-v11-illustraties-B-20261230.zip",
+      "bytes": 65539039,
+      "sha256": "504b1b3f853a7c3eec0929695d936e4bdd54d4c87d04f98fc2b9b8f2b45b05c7"
+    }
+  ]
+}

@@ -37,9 +37,17 @@ struct LogbookView: View {
                     .frame(maxWidth: .infinity, alignment: .leading)
                 HStack(spacing: 8) {
                     Menu {
-                        Picker("Sortering", selection: $sort) {
-                            ForEach(LogbookSort.allCases, id: \.self) { Text($0.label).tag($0) }
+                        ForEach([LogbookSort.family, .lastLogged], id: \.self) { option in
+                            Button { sort = option } label: {
+                                if sort == option { Label(option.label, systemImage: "checkmark") }
+                                else { Text(option.label) }
+                            }
                         }
+                        Button { sort = sort.selectingWingspan } label: {
+                            Label("Spanwijdte", systemImage: sort == .wingspanAscending ? "arrow.up" :
+                                  sort == .wingspanDescending ? "arrow.down" : "arrow.up.arrow.down")
+                        }.accessibilityValue(sort.usesWingspan ? sort.label : "Klein naar groot")
+                            .accessibilityHint("Tik nogmaals op Spanwijdte om de volgorde om te keren")
                     } label: {
                         FineControlIcon(symbol: "arrow.up.arrow.down", size: 20)
                             .frame(width: 44, height: 44).background(FieldGuideTheme.searchControlBackground, in: Circle())

@@ -61,6 +61,17 @@ jobs:
             /Tests/Phase1Tests.swift
       - run: sha256sum --check Scripts/Birder-Feedback-v10-update-20261230.zip.sha256
       - run: python3 -m pip install Pillow==11.3.0
+      - name: Restore the frozen v10 app snapshot for version-specific data tests
+        run: |
+          python3 - <<'PYTHON'
+          import json, pathlib, zipfile
+          with zipfile.ZipFile('Scripts/Birder-Feedback-v10-update-20261230.zip') as archive:
+              prefix='Birder-Feedback-v10-update/'
+              plan=json.loads(archive.read(prefix+'Docs/FeedbackV10UpdateFiles20261230.json'))
+              for name in plan['files']:
+                  path=pathlib.Path(name);path.parent.mkdir(parents=True,exist_ok=True)
+                  path.write_bytes(archive.read(prefix+name))
+          PYTHON
       - name: Verify the exact downloadable package
         run: python3 Scripts/test_feedback_v10_update.py
       - name: Verify new plants, media and retained food data

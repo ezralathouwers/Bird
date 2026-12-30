@@ -4089,25 +4089,25 @@
       }
     ],
     "distributionSummary": "Van oorsprong uit delen van Zuid-Europa en West-Azië. In België en Nederland al lang aangeplant en plaatselijk verwilderd.",
-    "artworkAtlas": "nature-v8-atlas-01",
+    "artworkAtlas": "nature-v11-castanea-sativa",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.455078125,
+        "height": 0.2744140625
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.2744140625,
+        "width": 0.455078125,
+        "height": 0.7255859375
       },
       "study": {
-        "x": 0.6666666666666666,
+        "x": 0.455078125,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.544921875,
+        "height": 1.0
       }
     }
   },
@@ -4195,25 +4195,25 @@
       }
     ],
     "distributionSummary": "Wijdverspreid in Europa en delen van Azië. In België en Nederland inheems op uiteenlopende bos- en heidestandplaatsen.",
-    "artworkAtlas": "nature-v8-atlas-01",
+    "artworkAtlas": "nature-v11-populus-tremula",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "y": 0.0,
+        "width": 0.4440104166666667,
+        "height": 0.25
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.25,
+        "width": 0.4440104166666667,
+        "height": 0.75
       },
       "study": {
-        "x": 0.6666666666666666,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.4440104166666667,
+        "y": 0.0,
+        "width": 0.5559895833333334,
+        "height": 1.0
       }
     }
   },
@@ -4292,25 +4292,25 @@
       }
     ],
     "distributionSummary": "Een Europese en West-Aziatische rivierboom. In België en Nederland zeldzaam in oorspronkelijke vorm; aanplant en kruisingen zijn veel algemener.",
-    "artworkAtlas": "nature-v8-atlas-02",
+    "artworkAtlas": "nature-v11-populus-nigra",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.4915364583333333,
+        "height": 0.275390625
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.275390625,
+        "width": 0.4915364583333333,
+        "height": 0.724609375
       },
       "study": {
-        "x": 0.6666666666666666,
+        "x": 0.4915364583333333,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.5084635416666666,
+        "height": 1.0
       }
     }
   },
@@ -4498,25 +4498,25 @@
       }
     ],
     "distributionSummary": "Grote delen van Europa en noordelijk Azië. In België en Nederland vooral op vochtige heide-, veen- en bosbodems.",
-    "artworkAtlas": "nature-v8-atlas-03",
+    "artworkAtlas": "nature-v11-betula-pubescens",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.451171875,
+        "height": 0.248046875
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.248046875,
+        "width": 0.451171875,
+        "height": 0.751953125
       },
       "study": {
-        "x": 0.6666666666666666,
+        "x": 0.451171875,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.548828125,
+        "height": 1.0
       }
     }
   },
@@ -4589,25 +4589,25 @@
       }
     ],
     "distributionSummary": "Van nature in delen van Midden- en Zuid-Europa. In België en Nederland plaatselijk inheems, maar veel vaker aangeplant.",
-    "artworkAtlas": "nature-v8-atlas-03",
+    "artworkAtlas": "nature-v11-tilia-platyphyllos",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "y": 0.0,
+        "width": 0.4388020833333333,
+        "height": 0.2783203125
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.2783203125,
+        "width": 0.4388020833333333,
+        "height": 0.7216796875
       },
       "study": {
-        "x": 0.6666666666666666,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.4388020833333333,
+        "y": 0.0,
+        "width": 0.5611979166666666,
+        "height": 1.0
       }
     }
   },
@@ -5017,25 +5017,25 @@
       }
     ],
     "distributionSummary": "Grote delen van Europa tot West-Azië. In België en Nederland inheems, vooral op rijkere, vaak kalkhoudende bodem.",
-    "artworkAtlas": "nature-v8-atlas-06",
+    "artworkAtlas": "nature-v11-euonymus-europaeus",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.462890625,
+        "height": 0.2333984375
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.2333984375,
+        "width": 0.462890625,
+        "height": 0.7666015625
       },
       "study": {
-        "x": 0.6666666666666666,
+        "x": 0.462890625,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.537109375,
+        "height": 1.0
       }
     }
   },
@@ -5106,25 +5106,25 @@
       }
     ],
     "distributionSummary": "Europa en delen van West-Azië en Noord-Afrika. In de Lage Landen inheems, vaak op vochtige, wat voedselarmere bodem.",
-    "artworkAtlas": "nature-v8-atlas-06",
+    "artworkAtlas": "nature-v11-frangula-alnus",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "y": 0.0,
+        "width": 0.4811197916666667,
+        "height": 0.2548828125
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.2548828125,
+        "width": 0.4811197916666667,
+        "height": 0.7451171875
       },
       "study": {
-        "x": 0.6666666666666666,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.4811197916666667,
+        "y": 0.0,
+        "width": 0.5188802083333334,
+        "height": 1.0
       }
     }
   },
@@ -5206,25 +5206,25 @@
       }
     ],
     "distributionSummary": "West-, Midden- en Zuid-Europa en aangrenzende gebieden. Inheems in delen van België en Nederland, daarnaast veel aangeplant.",
-    "artworkAtlas": "nature-v8-atlas-07",
+    "artworkAtlas": "nature-v11-ligustrum-vulgare",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.4908854166666667,
+        "height": 0.2578125
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.2578125,
+        "width": 0.4908854166666667,
+        "height": 0.7421875
       },
       "study": {
-        "x": 0.6666666666666666,
+        "x": 0.4908854166666667,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.5091145833333334,
+        "height": 1.0
       }
     }
   },
@@ -5668,25 +5668,25 @@
       }
     ],
     "distributionSummary": "Grote delen van Europa en aangrenzende gebieden. In België en Nederland inheems op zure heide-, bos- en veenbodems.",
-    "artworkAtlas": "nature-v8-atlas-09",
+    "artworkAtlas": "nature-v11-calluna-vulgaris",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.5169270833333334,
+        "height": 0.333984375
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.333984375,
+        "width": 0.5169270833333334,
+        "height": 0.666015625
       },
       "study": {
-        "x": 0.6666666666666666,
+        "x": 0.5169270833333334,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.4830729166666667,
+        "height": 1.0
       }
     }
   },
@@ -5756,25 +5756,25 @@
       }
     ],
     "distributionSummary": "Europa, West-Azië en Noord-Afrika; elders ingeburgerd. In België en Nederland algemeen op open, verstoorde en grazige plekken.",
-    "artworkAtlas": "nature-v8-atlas-09",
+    "artworkAtlas": "nature-v11-cirsium-vulgare",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "y": 0.0,
+        "width": 0.4264322916666667,
+        "height": 0.19921875
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.19921875,
+        "width": 0.4264322916666667,
+        "height": 0.80078125
       },
       "study": {
-        "x": 0.6666666666666666,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.4264322916666667,
+        "y": 0.0,
+        "width": 0.5735677083333334,
+        "height": 1.0
       }
     }
   },
@@ -5838,25 +5838,25 @@
       }
     ],
     "distributionSummary": "Europa en gematigd Azië, elders ingevoerd. In België en Nederland in ruigten en bermen op doorgaans voedselrijke bodem.",
-    "artworkAtlas": "nature-v8-atlas-10",
+    "artworkAtlas": "nature-v11-arctium-lappa",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.44140625,
+        "height": 0.244140625
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.244140625,
+        "width": 0.44140625,
+        "height": 0.755859375
       },
       "study": {
-        "x": 0.6666666666666666,
+        "x": 0.44140625,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.55859375,
+        "height": 1.0
       }
     }
   },
@@ -5921,25 +5921,25 @@
       }
     ],
     "distributionSummary": "Europa en aangrenzende gebieden. In België en Nederland in graslanden en bermen; verwante vormen en kruisingen maken de afbakening soms lastig.",
-    "artworkAtlas": "nature-v8-atlas-10",
+    "artworkAtlas": "nature-v11-centaurea-jacea",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "y": 0.0,
+        "width": 0.4270833333333333,
+        "height": 0.2421875
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.2421875,
+        "width": 0.4270833333333333,
+        "height": 0.7578125
       },
       "study": {
-        "x": 0.6666666666666666,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.4270833333333333,
+        "y": 0.0,
+        "width": 0.5729166666666666,
+        "height": 1.0
       }
     }
   },
@@ -6005,25 +6005,25 @@
       }
     ],
     "distributionSummary": "Van oorsprong Europa, West-Azië en Noord-Afrika; inmiddels veel wijder verspreid. Algemeen in Belgische en Nederlandse graslanden en bermen.",
-    "artworkAtlas": "nature-v8-atlas-11",
+    "artworkAtlas": "nature-v11-plantago-lanceolata",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.4765625,
+        "height": 0.2490234375
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.2490234375,
+        "width": 0.4765625,
+        "height": 0.7509765625
       },
       "study": {
-        "x": 0.6666666666666666,
+        "x": 0.4765625,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.5234375,
+        "height": 1.0
       }
     }
   },
@@ -6118,25 +6118,25 @@
       }
     ],
     "distributionSummary": "Oorspronkelijk gematigde delen van Eurazië; inmiddels vrijwel wereldwijd. Zeer algemeen op voedselrijke open bodem in België en Nederland.",
-    "artworkAtlas": "nature-v8-atlas-11",
+    "artworkAtlas": "nature-v11-stellaria-media",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "y": 0.0,
+        "width": 0.4967447916666667,
+        "height": 0.267578125
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.267578125,
+        "width": 0.4967447916666667,
+        "height": 0.732421875
       },
       "study": {
-        "x": 0.6666666666666666,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.4967447916666667,
+        "y": 0.0,
+        "width": 0.5032552083333334,
+        "height": 1.0
       }
     }
   },
@@ -6231,25 +6231,25 @@
       }
     ],
     "distributionSummary": "Van oorsprong Eurazië en Noord-Afrika; inmiddels breed verspreid. Algemeen op open, verstoorde bodem in de Lage Landen.",
-    "artworkAtlas": "nature-v8-atlas-12",
+    "artworkAtlas": "nature-v11-senecio-vulgaris",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.4381510416666667,
+        "height": 0.2099609375
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.2099609375,
+        "width": 0.4381510416666667,
+        "height": 0.7900390625
       },
       "study": {
-        "x": 0.6666666666666666,
+        "x": 0.4381510416666667,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.5618489583333334,
+        "height": 1.0
       }
     }
   },
@@ -6310,25 +6310,25 @@
       }
     ],
     "distributionSummary": "Europa en delen van Azië, elders ingevoerd. In België en Nederland algemeen in graslanden en bermen met uiteenlopende vochtigheid.",
-    "artworkAtlas": "nature-v8-atlas-12",
+    "artworkAtlas": "nature-v11-rumex-acetosa",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "y": 0.0,
+        "width": 0.4544270833333333,
+        "height": 0.28125
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.28125,
+        "width": 0.4544270833333333,
+        "height": 0.71875
       },
       "study": {
-        "x": 0.6666666666666666,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.4544270833333333,
+        "y": 0.0,
+        "width": 0.5455729166666666,
+        "height": 1.0
       }
     }
   },
@@ -6405,25 +6405,25 @@
       }
     ],
     "distributionSummary": "Oorspronkelijk grote delen van het noordelijk halfrond en veel aangeplant. Algemeen in graslanden, bermen en gazons in België en Nederland.",
-    "artworkAtlas": "nature-v8-atlas-13",
+    "artworkAtlas": "nature-v11-poa-pratensis",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.5104166666666666,
+        "height": 0.2734375
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.2734375,
+        "width": 0.5104166666666666,
+        "height": 0.7265625
       },
       "study": {
-        "x": 0.6666666666666666,
+        "x": 0.5104166666666666,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.4895833333333333,
+        "height": 1.0
       }
     }
   },
@@ -6620,25 +6620,25 @@
       }
     ],
     "distributionSummary": "Veel in noordelijk en midden-Europa en verder oostwaarts. In België en Nederland vooral aangeplant of verwilderd.",
-    "artworkAtlas": "nature-v9-atlas-01",
+    "artworkAtlas": "nature-v11-alnus-incana",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "y": 0.0,
+        "width": 0.4537760416666667,
+        "height": 0.2421875
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.2421875,
+        "width": 0.4537760416666667,
+        "height": 0.7578125
       },
       "study": {
-        "x": 0.6666666666666666,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.4537760416666667,
+        "y": 0.0,
+        "width": 0.5462239583333334,
+        "height": 1.0
       }
     }
   },
@@ -6881,25 +6881,25 @@
       }
     ],
     "distributionSummary": "Europa, vooral op wat warmere en kalkrijkere plaatsen. In de Lage Landen vooral aangeplant en plaatselijk verwilderd; de afbakening van verwante meelbessen is complex.",
-    "artworkAtlas": "nature-v9-atlas-03",
+    "artworkAtlas": "nature-v11-sorbus-aria",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.443359375,
+        "height": 0.26171875
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.26171875,
+        "width": 0.443359375,
+        "height": 0.73828125
       },
       "study": {
-        "x": 0.6666666666666666,
+        "x": 0.443359375,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.556640625,
+        "height": 1.0
       }
     }
   },
@@ -7169,25 +7169,25 @@
       }
     ],
     "distributionSummary": "Europa en gematigde noordelijke gebieden. In de Lage Landen plaatselijk in bossen en bosranden, deels aangeplant of verwilderd.",
-    "artworkAtlas": "nature-v9-atlas-04",
+    "artworkAtlas": "nature-v11-sambucus-racemosa",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "y": 0.0,
+        "width": 0.4186197916666667,
+        "height": 0.296875
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.296875,
+        "width": 0.4186197916666667,
+        "height": 0.703125
       },
       "study": {
-        "x": 0.6666666666666666,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.4186197916666667,
+        "y": 0.0,
+        "width": 0.5813802083333334,
+        "height": 1.0
       }
     }
   },
@@ -7269,25 +7269,25 @@
       }
     ],
     "distributionSummary": "Europa en westelijk Azië. In België en Nederland inheems maar plaatselijk, vaak op wat rijkere of kalkhoudende bodem.",
-    "artworkAtlas": "nature-v9-atlas-05",
+    "artworkAtlas": "nature-v11-rhamnus-cathartica",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.443359375,
+        "height": 0.2470703125
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.2470703125,
+        "width": 0.443359375,
+        "height": 0.7529296875
       },
       "study": {
-        "x": 0.6666666666666666,
+        "x": 0.443359375,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.556640625,
+        "height": 1.0
       }
     }
   },
@@ -7354,25 +7354,25 @@
       }
     ],
     "distributionSummary": "Van oorsprong Zuidoost-Europa en West-Azië. In België en Nederland veel aangeplant en geregeld verwilderd.",
-    "artworkAtlas": "nature-v9-atlas-05",
+    "artworkAtlas": "nature-v11-prunus-cerasifera",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "y": 0.0,
+        "width": 0.4791666666666667,
+        "height": 0.2587890625
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.2587890625,
+        "width": 0.4791666666666667,
+        "height": 0.7412109375
       },
       "study": {
-        "x": 0.6666666666666666,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.4791666666666667,
+        "y": 0.0,
+        "width": 0.5208333333333334,
+        "height": 1.0
       }
     }
   },
@@ -7742,25 +7742,25 @@
       }
     ],
     "distributionSummary": "Europa en noordelijk Azië; daarnaast veel gekweekt. In de Lage Landen in bossen, kapvlakten, ruigten en tuinen.",
-    "artworkAtlas": "nature-v9-atlas-07",
+    "artworkAtlas": "nature-v11-rubus-idaeus",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "y": 0.0,
+        "width": 0.4518229166666667,
+        "height": 0.263671875
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.263671875,
+        "width": 0.4518229166666667,
+        "height": 0.736328125
       },
       "study": {
-        "x": 0.6666666666666666,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.4518229166666667,
+        "y": 0.0,
+        "width": 0.5481770833333334,
+        "height": 1.0
       }
     }
   },
@@ -8072,25 +8072,25 @@
       }
     ],
     "distributionSummary": "Van oorsprong Europa en delen van Azië; elders ingevoerd. Algemeen in België en Nederland op verstoorde en grazige plekken.",
-    "artworkAtlas": "nature-v9-atlas-09",
+    "artworkAtlas": "nature-v11-cirsium-arvense",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "y": 0.0,
+        "width": 0.4322916666666667,
+        "height": 0.20703125
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.20703125,
+        "width": 0.4322916666666667,
+        "height": 0.79296875
       },
       "study": {
-        "x": 0.6666666666666666,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.4322916666666667,
+        "y": 0.0,
+        "width": 0.5677083333333334,
+        "height": 1.0
       }
     }
   },
@@ -8151,25 +8151,25 @@
       }
     ],
     "distributionSummary": "Grote delen van Europa en aangrenzende gebieden. In België en Nederland plaatselijk op open, vaak kalkrijke of verstoorde bodem.",
-    "artworkAtlas": "nature-v9-atlas-10",
+    "artworkAtlas": "nature-v11-carduus-nutans",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.435546875,
+        "height": 0.2294921875
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.2294921875,
+        "width": 0.435546875,
+        "height": 0.7705078125
       },
       "study": {
-        "x": 0.6666666666666666,
+        "x": 0.435546875,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.564453125,
+        "height": 1.0
       }
     }
   },
@@ -8229,25 +8229,25 @@
       }
     ],
     "distributionSummary": "Een oude Europese akkerplant, inmiddels op veel plaatsen ingezaaid of verwilderd. In de Lage Landen zijn spontane akkerpopulaties veel schaarser dan vroeger.",
-    "artworkAtlas": "nature-v9-atlas-10",
+    "artworkAtlas": "nature-v11-centaurea-cyanus",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "y": 0.0,
+        "width": 0.4329427083333333,
+        "height": 0.2451171875
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.2451171875,
+        "width": 0.4329427083333333,
+        "height": 0.7548828125
       },
       "study": {
-        "x": 0.6666666666666666,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.4329427083333333,
+        "y": 0.0,
+        "width": 0.5670572916666666,
+        "height": 1.0
       }
     }
   },
@@ -8336,25 +8336,25 @@
       }
     ],
     "distributionSummary": "Grote delen van gematigde streken en elders ingeburgerd. Algemeen op open, rijke grond in België en Nederland.",
-    "artworkAtlas": "nature-v9-atlas-11",
+    "artworkAtlas": "nature-v11-chenopodium-album",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.4407552083333333,
+        "height": 0.2177734375
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.2177734375,
+        "width": 0.4407552083333333,
+        "height": 0.7822265625
       },
       "study": {
-        "x": 0.6666666666666666,
+        "x": 0.4407552083333333,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.5592447916666666,
+        "height": 1.0
       }
     }
   },
@@ -8437,25 +8437,25 @@
       }
     ],
     "distributionSummary": "Breed verspreid over gematigde gebieden en elders ingevoerd. Zeer algemeen op open, vaak betreden of verstoorde bodem in de Lage Landen.",
-    "artworkAtlas": "nature-v9-atlas-11",
+    "artworkAtlas": "nature-v11-polygonum-aviculare",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "y": 0.0,
+        "width": 0.515625,
+        "height": 0.259765625
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.259765625,
+        "width": 0.515625,
+        "height": 0.740234375
       },
       "study": {
-        "x": 0.6666666666666666,
-        "y": 0.5,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.515625,
+        "y": 0.0,
+        "width": 0.484375,
+        "height": 1.0
       }
     }
   },
@@ -8550,25 +8550,25 @@
       }
     ],
     "distributionSummary": "Een wereldwijd geteeld cultuurgewas dat in de Lage Landen ook langs wegen en akkers verwildert. Teelt en bloeitijd variëren per ras en zaaitijd.",
-    "artworkAtlas": "nature-v9-atlas-12",
+    "artworkAtlas": "nature-v11-brassica-napus",
     "artworkRegions": {
       "leaf": {
         "x": 0.0,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.4134114583333333,
+        "height": 0.21875
       },
       "dynamic": {
-        "x": 0.3333333333333333,
-        "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "x": 0.0,
+        "y": 0.21875,
+        "width": 0.4134114583333333,
+        "height": 0.78125
       },
       "study": {
-        "x": 0.6666666666666666,
+        "x": 0.4134114583333333,
         "y": 0.0,
-        "width": 0.3333333333333333,
-        "height": 0.5
+        "width": 0.5865885416666666,
+        "height": 1.0
       }
     }
   },
@@ -11234,6 +11234,2468 @@
         "y": 0.0,
         "width": 0.3333333333333333,
         "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:aesculus-hippocastanum",
+    "dutchName": "Witte paardenkastanje",
+    "englishName": "Horse chestnut",
+    "scientificName": "Aesculus hippocastanum",
+    "aliases": [],
+    "category": "Boom",
+    "summary": "De witte paardenkastanje vormt een brede kroon met grote handvormige bladeren. In een groene omgeving biedt de boom vooral beschutting, takstructuur en blad waar insecteneters kunnen zoeken.",
+    "recognition": [
+      "Een blad bestaat meestal uit vijf tot zeven getande deelblaadjes die op één punt samenkomen.",
+      "Witte tot roomkleurige bloempluimen staan rechtop als kaarsen.",
+      "De groene vruchtbolster heeft verspreide stekels en bevat glanzende bruine kastanjes."
+    ],
+    "confusion": "Tamme kastanje heeft enkelvoudige lange bladeren en dicht bestekelde bolsters. Rode paardenkastanjes en andere sierhybriden kunnen erop lijken.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "De bloei valt op boven het jonge blad; de kroon biedt vogels dekking en foerageerruimte."
+      },
+      {
+        "title": "Najaar",
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "detail": "De kastanjes vallen en het blad verkleurt; de stevige takken blijven zitplaatsen bieden."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-parus-major",
+        "kind": "Insecten",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Kan in een gevarieerde groene omgeving blad en twijgen op ongewervelden afzoeken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN02475",
+        "kind": "Nestplaats",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "detail": "Kan een voldoende dichte en geschikte kroon als nestplaats benutten."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Horse chestnut",
+        "url": "https://www.floravannederland.nl/planten/witte_paardenkastanje/"
+      }
+    ],
+    "distributionSummary": "Oorspronkelijk uit delen van de Balkan; in België en Nederland veel aangeplant in parken, lanen en grote tuinen.",
+    "artworkAtlas": "nature-v11-aesculus-hippocastanum",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4694010416666667,
+        "height": 0.267578125
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.267578125,
+        "width": 0.4694010416666667,
+        "height": 0.732421875
+      },
+      "study": {
+        "x": 0.4694010416666667,
+        "y": 0.0,
+        "width": 0.5305989583333334,
+        "height": 1.0
+      }
+    }
+  },
+  {
+    "id": "nature:platanus-hispanica",
+    "dutchName": "Gewone plataan",
+    "englishName": "London plane",
+    "scientificName": "Platanus × hispanica",
+    "aliases": [],
+    "category": "Boom",
+    "summary": "Gewone plataan is een veel aangeplante stadsboom met afschilferende schors. Grote oude bomen kunnen in geschikte omstandigheden holtes en een uitgebreid takkenstelsel bieden.",
+    "recognition": [
+      "De schors laat platen los, waardoor lichte en donkere vlekken ontstaan.",
+      "Grote handvormig gelobde bladeren staan verspreid aan de twijgen.",
+      "Ronde vruchtbolletjes hangen aan lange stelen, vaak met twee bij elkaar."
+    ],
+    "confusion": "Esdoorns hebben tegenoverstaande bladeren en gevleugelde vruchten. Verschillende plataansoorten en hybriden kunnen moeilijk te onderscheiden zijn.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "De grote bladeren vormen een beschutte kroon in straten en parken."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "De afschilferende stam en hangende vruchtbollen blijven herkenbaar aan de kale boom."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN08358",
+        "kind": "Boomholtes",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan geschikte holtes in oudere stadsbomen gebruiken; niet elke plataan heeft bruikbare holtes."
+      },
+      {
+        "speciesID": "sample-parus-major",
+        "kind": "Insecten",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Kan blad en takken op ongewervelden afzoeken in een gevarieerde stadsomgeving."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia · London plane",
+        "url": "https://en.wikipedia.org/wiki/Platanus_%C3%97_hispanica"
+      }
+    ],
+    "distributionSummary": "Een cultuurhybride van westerse en oosterse plataan, wereldwijd als stads- en parkboom aangeplant. In de Lage Landen vooral in bebouwd gebied.",
+    "artworkAtlas": "nature-v11-platanus-hispanica",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.439453125,
+        "height": 0.287109375
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.287109375,
+        "width": 0.439453125,
+        "height": 0.712890625
+      },
+      "study": {
+        "x": 0.439453125,
+        "y": 0.0,
+        "width": 0.560546875,
+        "height": 1.0
+      }
+    }
+  },
+  {
+    "id": "nature:juglans-regia",
+    "dutchName": "Okkernoot",
+    "englishName": "Common walnut",
+    "scientificName": "Juglans regia",
+    "aliases": [],
+    "category": "Boom",
+    "summary": "Okkernoot draagt grote samengestelde bladeren en walnoten in groene vruchtomhulsels. Kraaiachtigen kunnen de rijpe noten benutten en soms verplaatsen.",
+    "recognition": [
+      "Geveerde bladeren dragen meestal vijf tot negen vrij grote deelblaadjes.",
+      "De deelblaadjes hebben meestal een gave of slechts zwak getande rand.",
+      "Een groene, vrij gladde buitenlaag omgeeft de harde geribde walnoot."
+    ],
+    "confusion": "Zwarte walnoot heeft doorgaans veel meer en sterker getande deelblaadjes. Kijk naar het hele samengestelde blad en de vrucht.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "De grote bladeren lopen uit en jonge groene vruchten groeien aan de boom."
+      },
+      {
+        "title": "Najaar",
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "detail": "Rijpe walnoten vallen uit hun buitenste omhulsel en kunnen vogels aantrekken."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN02619",
+        "kind": "Noten",
+        "months": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan rijpe walnoten verzamelen en openen."
+      },
+      {
+        "speciesID": "birdnet-v3:BN02626",
+        "kind": "Noten",
+        "months": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan beschikbare walnoten op de grond zoeken en meenemen."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Common walnut",
+        "url": "https://www.floravannederland.nl/planten/okkernoot/"
+      }
+    ],
+    "distributionSummary": "Al zeer lang geteeld vanuit een oorspronkelijk verspreidingsgebied in delen van Europa en Azië. In België en Nederland aangeplant en soms verwilderd.",
+    "artworkAtlas": "nature-v11-juglans-regia",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4459635416666667,
+        "height": 0.2646484375
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2646484375,
+        "width": 0.4459635416666667,
+        "height": 0.7353515625
+      },
+      "study": {
+        "x": 0.4459635416666667,
+        "y": 0.0,
+        "width": 0.5540364583333334,
+        "height": 1.0
+      }
+    }
+  },
+  {
+    "id": "nature:picea-sitchensis",
+    "dutchName": "Sitkaspar",
+    "englishName": "Sitka spruce",
+    "scientificName": "Picea sitchensis",
+    "aliases": [],
+    "category": "Boom",
+    "summary": "Sitkaspar is een hoge, groenblijvende naaldboom uit westelijk Noord-Amerika. In geschikt naaldbos bieden de fijne takken insecteneters foerageerruimte en kunnen kegels zaadeters aantrekken.",
+    "recognition": [
+      "Stijve, scherpe naalden staan afzonderlijk rondom de twijg en kunnen prikken.",
+      "De onderkant van de naalden heeft bleke banden.",
+      "Vrij kleine hangende kegels hebben dunne, wat golvende schubben."
+    ],
+    "confusion": "Fijnspar en andere sparren lijken erop. Voor zekere herkenning zijn naalden, twijgen en kegels samen nodig.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Jonge scheuten groeien uit en kleine ongewervelden leven tussen de naalden."
+      },
+      {
+        "title": "Najaar en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "De groenblijvende kroon geeft dekking en beschikbare kegelzaden kunnen vogels aantrekken."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN08800",
+        "kind": "Insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan kleine ongewervelden tussen naalden en fijne takjes zoeken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN05505",
+        "kind": "Kegelzaden",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan bij een geschikt zaadaanbod kegels openen om de zaden te eten."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia · Sitka spruce",
+        "url": "https://en.wikipedia.org/wiki/Picea_sitchensis"
+      },
+      {
+        "title": "RSPB · Crossbill",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/crossbill"
+      },
+      {
+        "title": "RSPB · Goldcrest",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/goldcrest"
+      }
+    ],
+    "distributionSummary": "Van nature langs de westkust van Noord-Amerika. In de Lage Landen aangeplant als bosboom en in grotere parken.",
+    "artworkAtlas": "nature-v11-picea-sitchensis",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.431640625,
+        "height": 0.21875
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.21875,
+        "width": 0.431640625,
+        "height": 0.78125
+      },
+      "study": {
+        "x": 0.431640625,
+        "y": 0.0,
+        "width": 0.568359375,
+        "height": 1.0
+      }
+    }
+  },
+  {
+    "id": "nature:pinus-mugo",
+    "dutchName": "Bergden",
+    "englishName": "Mountain pine",
+    "scientificName": "Pinus mugo",
+    "aliases": [],
+    "category": "Struik of boom",
+    "summary": "Bergden groeit van nature in Europese berggebieden en wordt ook als sierden geplant. De dichte naaldstructuur geeft dekking; de kegels kunnen bij een gunstig aanbod voedsel leveren.",
+    "recognition": [
+      "Korte tot middellange donkergroene naalden staan in paren.",
+      "De groei is vaak laag, breed en meerstammig, maar verschilt sterk tussen vormen.",
+      "Vrij kleine eivormige kegels dragen verdikte schubben."
+    ],
+    "confusion": "Zwarte den heeft meestal langere naalden. Cultivars en verwante bergdennen kunnen sterk in grootte en vorm verschillen.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Nieuwe kaarsachtige scheuten en jonge kegels verschijnen tussen de naalden."
+      },
+      {
+        "title": "Najaar en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "De dichte kroon blijft groen en kan vogels dekking geven."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN07294",
+        "kind": "Zaden en insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan in geschikt naaldrijk terrein naalden, twijgen en beschikbare kegels afzoeken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN05505",
+        "kind": "Kegelzaden",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan geschikte dennenkegels benutten wanneer het zaadaanbod gunstig is."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia · Mountain pine",
+        "url": "https://en.wikipedia.org/wiki/Pinus_mugo"
+      },
+      {
+        "title": "RSPB · Coal Tit",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/coal-tit"
+      },
+      {
+        "title": "RSPB · Crossbill",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/crossbill"
+      }
+    ],
+    "distributionSummary": "Van nature in gebergten van midden- en Zuid-Europa. In België en Nederland vooral aangeplant in tuinen, parken en soms duingebieden.",
+    "artworkAtlas": "nature-v11-pinus-mugo",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.5143229166666666,
+        "height": 0.3251953125
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.3251953125,
+        "width": 0.5143229166666666,
+        "height": 0.6748046875
+      },
+      "study": {
+        "x": 0.5143229166666666,
+        "y": 0.0,
+        "width": 0.4856770833333333,
+        "height": 1.0
+      }
+    }
+  },
+  {
+    "id": "nature:prunus-serotina",
+    "dutchName": "Amerikaanse vogelkers",
+    "englishName": "Black cherry",
+    "scientificName": "Prunus serotina",
+    "aliases": [],
+    "category": "Boom of struik",
+    "summary": "Amerikaanse vogelkers heeft hangende witte bloemtrossen en later donkere steenvruchten. Vogels kunnen de vruchten verspreiden. De soort kan in Europese bossen sterk uitbreiden.",
+    "recognition": [
+      "Langwerpige, glanzende bladeren hebben een fijn gezaagde rand.",
+      "Witte bloemen staan in lange smalle trossen die meestal na het uitlopen van het blad verschijnen.",
+      "Kleine vruchten kleuren van rood naar donkerpaars of zwart."
+    ],
+    "confusion": "Gewone vogelkers bloeit doorgaans eerder en heeft andere bladeren en knoppen. Ook laurierkers heeft bloemtrossen, maar veel dikkere groenblijvende bladeren.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          5,
+          6,
+          7
+        ],
+        "detail": "Witte bloemtrossen verschijnen aan de bebladerde takken."
+      },
+      {
+        "title": "Nazomer en herfst",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Donkere vruchten kunnen door vogels worden gegeten en verspreid."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN09676",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Kan rijpe vruchten van Amerikaanse vogelkers eten."
+      },
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Kan rijpe steenvruchten eten en de pitten verspreiden."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09708",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Kan kleine rijpe vruchten in struikrijke bosranden benutten."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Black cherry",
+        "url": "https://www.floravannederland.nl/planten/amerikaanse_vogelkers/"
+      },
+      {
+        "title": "RSPB · Blackbird",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+      }
+    ],
+    "distributionSummary": "Van nature in Noord-Amerika. In de Lage Landen ingevoerd en op veel plaatsen ingeburgerd, vooral op zandige bosbodems.",
+    "artworkAtlas": "nature-v11-prunus-serotina",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4485677083333333,
+        "height": 0.2158203125
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2158203125,
+        "width": 0.4485677083333333,
+        "height": 0.7841796875
+      },
+      "study": {
+        "x": 0.4485677083333333,
+        "y": 0.0,
+        "width": 0.5514322916666666,
+        "height": 1.0
+      }
+    }
+  },
+  {
+    "id": "nature:prunus-laurocerasus",
+    "dutchName": "Laurierkers",
+    "englishName": "Cherry laurel",
+    "scientificName": "Prunus laurocerasus",
+    "aliases": [],
+    "category": "Struik",
+    "summary": "Laurierkers vormt een dichte, groenblijvende struik met grote glanzende bladeren. Hoge, weinig gesnoeide struiken kunnen dekking, neststructuur en seizoensvruchten bieden.",
+    "recognition": [
+      "Grote leerachtige bladeren zijn wintergroen en glanzen sterk.",
+      "Kleine witte bloemen staan in opgerichte trossen.",
+      "Kleine steenvruchten kleuren bij rijping donker tot zwart."
+    ],
+    "confusion": "Echte laurier heeft andere bloemen en vruchten. Verschillende laurierkerscultivars verschillen in bladgrootte en groeiwijze.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Bloemtrossen verschijnen en de dichte kroon kan dekking geven."
+      },
+      {
+        "title": "Nazomer en winter",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Vruchten rijpen waar de struik mag bloeien; de bladeren blijven groen."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten en dekking",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Kan rijpe vruchten eten en een dichte struik als dekking gebruiken."
+      },
+      {
+        "speciesID": "sample-erithacus-rubecula",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan in een groene, dichte struiklaag en het strooisel eronder beschutting vinden."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia · Cherry laurel",
+        "url": "https://en.wikipedia.org/wiki/Prunus_laurocerasus"
+      },
+      {
+        "title": "RSPB · Blackbird",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+      }
+    ],
+    "distributionSummary": "Oorspronkelijk uit delen van Zuidoost-Europa en westelijk Azië. In België en Nederland veel aangeplant en plaatselijk verwilderd.",
+    "artworkAtlas": "nature-v11-prunus-laurocerasus",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4752604166666667,
+        "height": 0.2490234375
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2490234375,
+        "width": 0.4752604166666667,
+        "height": 0.7509765625
+      },
+      "study": {
+        "x": 0.4752604166666667,
+        "y": 0.0,
+        "width": 0.5247395833333334,
+        "height": 1.0
+      }
+    }
+  },
+  {
+    "id": "nature:cotoneaster-horizontalis",
+    "dutchName": "Vlakke dwergmispel",
+    "englishName": "Wall cotoneaster",
+    "scientificName": "Cotoneaster horizontalis",
+    "aliases": [],
+    "category": "Struik",
+    "summary": "Vlakke dwergmispel vormt een laag, breed patroon van twijgen met kleine bladeren. De rode vruchten kunnen in het najaar en de winter door vogels worden benut.",
+    "recognition": [
+      "De twijgen vertakken vaak in een vlak visgraatpatroon.",
+      "Kleine, ronde tot ovale blaadjes staan dicht langs de takken.",
+      "Felrode kleine appelachtige vruchten dragen een zichtbaar kelkrestje."
+    ],
+    "confusion": "Er bestaan veel dwergmispelsoorten en tuinhybriden. Het vlakke takpatroon helpt, maar niet iedere tuinplant is deze soort.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          5,
+          6,
+          7
+        ],
+        "detail": "Kleine roze bloemen verschijnen langs de fijne twijgen."
+      },
+      {
+        "title": "Najaar en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Rode vruchten vallen op tussen de kleine bladeren of aan kale takjes."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan rijpe kleine vruchten van de takken plukken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN10466",
+        "kind": "Vruchten",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan bij een goed vruchtaanbod op dwergmispels foerageren."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Wall cotoneaster",
+        "url": "https://www.floravannederland.nl/planten/vlakke_dwergmispel/"
+      },
+      {
+        "title": "RSPB · Blackbird",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+      }
+    ],
+    "distributionSummary": "Oorspronkelijk uit delen van Azië. In de Lage Landen veel als sierstruik aangeplant en plaatselijk verwilderd.",
+    "artworkAtlas": "nature-v11-cotoneaster-horizontalis",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4680989583333333,
+        "height": 0.3349609375
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.3349609375,
+        "width": 0.4680989583333333,
+        "height": 0.6650390625
+      },
+      "study": {
+        "x": 0.4680989583333333,
+        "y": 0.0,
+        "width": 0.5319010416666666,
+        "height": 1.0
+      }
+    }
+  },
+  {
+    "id": "nature:berberis-vulgaris",
+    "dutchName": "Zuurbes",
+    "englishName": "Common barberry",
+    "scientificName": "Berberis vulgaris",
+    "aliases": [],
+    "category": "Struik",
+    "summary": "Zuurbes is een doornige struik met kleine geelachtige bloemen en langwerpige rode bessen. De combinatie van dichte takken en seizoensvruchten kan vogels aantrekken.",
+    "recognition": [
+      "Kleine omgekeerd eironde bladeren staan vaak in bundeltjes aan korte scheuten.",
+      "Aan de takken zitten vaak driedelige doorns.",
+      "Gele bloemen en later langwerpige rode bessen hangen in trosjes."
+    ],
+    "confusion": "Veel sierberberissen zijn andere soorten of cultivars, soms met paars blad. Bekijk blad, doorns en vruchtvorm samen.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          5,
+          6,
+          7
+        ],
+        "detail": "Gele bloemtrosjes verschijnen tussen de jonge bladeren."
+      },
+      {
+        "title": "Najaar en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Rode bessen kunnen lang zichtbaar blijven; doornige takken bieden dekking."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan rijpe bessen benutten wanneer die beschikbaar zijn."
+      },
+      {
+        "speciesID": "sample-erithacus-rubecula",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan onder en tussen dichte struiken naar ongewervelden zoeken en schuilen."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Common barberry",
+        "url": "https://www.floravannederland.nl/planten/zuurbes/"
+      },
+      {
+        "title": "RSPB · Blackbird",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+      }
+    ],
+    "distributionSummary": "Europa en delen van westelijk Azië. In de Lage Landen zeldzaam van nature en daarnaast aangeplant of verwilderd.",
+    "artworkAtlas": "nature-v11-berberis-vulgaris",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.43713355048859937,
+        "height": 0.2587890625
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2587890625,
+        "width": 0.43713355048859937,
+        "height": 0.7412109375
+      },
+      "study": {
+        "x": 0.43713355048859937,
+        "y": 0.0,
+        "width": 0.5628664495114006,
+        "height": 1.0
+      }
+    }
+  },
+  {
+    "id": "nature:pyracantha-coccinea",
+    "dutchName": "Vuurdoorn",
+    "englishName": "Scarlet firethorn",
+    "scientificName": "Pyracantha coccinea",
+    "aliases": [],
+    "category": "Struik",
+    "summary": "Vuurdoorn vormt een dichte doornige struik met opvallende vruchttrossen. Bij weinig snoei kan de struik vogels zowel dekking als een tijdelijk vruchtaanbod geven.",
+    "recognition": [
+      "Stevige doorns staan tussen kleine glanzende ovale bladeren.",
+      "Witte bloemen staan in compacte groepjes.",
+      "Rode tot oranjerode appelachtige vruchtjes staan dicht bijeen en hebben een kelkrestje."
+    ],
+    "confusion": "Tuinplanten zijn vaak cultivars of verwante vuurdoornsoorten; vruchtkleur alleen is geen zekere soortbepaling.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          5,
+          6,
+          7
+        ],
+        "detail": "De witte bloei trekt insecten aan en vruchten beginnen te groeien."
+      },
+      {
+        "title": "Najaar en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Vruchttrossen kunnen lijsters aantrekken, zolang er nog fruit overblijft."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan rijpe vuurdoornvruchten eten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN07155",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan een voldoende dichte, doornige struik als veilige dekking of rustplek gebruiken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia · Scarlet firethorn",
+        "url": "https://en.wikipedia.org/wiki/Pyracantha_coccinea"
+      },
+      {
+        "title": "RSPB · Blackbird",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+      }
+    ],
+    "distributionSummary": "Oorspronkelijk uit delen van Zuid-Europa en westelijk Azië. In België en Nederland vooral als sier- en haagstruik aangeplant.",
+    "artworkAtlas": "nature-v11-pyracantha-coccinea",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.48046875,
+        "height": 0.23828125
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.23828125,
+        "width": 0.48046875,
+        "height": 0.76171875
+      },
+      "study": {
+        "x": 0.48046875,
+        "y": 0.0,
+        "width": 0.51953125,
+        "height": 1.0
+      }
+    }
+  },
+  {
+    "id": "nature:rosa-arvensis",
+    "dutchName": "Bosroos",
+    "englishName": "Field rose",
+    "scientificName": "Rosa arvensis",
+    "aliases": [],
+    "category": "Klimmende struik",
+    "summary": "Bosroos groeit met lange, vaak kruipende of klimmende takken langs bosranden en hagen. De takstructuur en later de kleine bottels kunnen vogels helpen.",
+    "recognition": [
+      "Geveerde bladeren dragen meestal vijf tot zeven getande deelblaadjes.",
+      "Witte bloemen hebben in het midden een opvallend zuiltje van vergroeide stijlen.",
+      "Lange stekelige takken dragen later kleine rode bottels."
+    ],
+    "confusion": "Hondsroos en andere wilde rozen lijken erop. De witte bloemen met hun stijlenzuiltje geven een belangrijk herkenningspunt.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "De lange takken bloeien wit in hagen en lichte bosranden."
+      },
+      {
+        "title": "Najaar en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kleine bottels en dichte ranken blijven onderdeel van het struweel."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Bottels",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan zachte, rijpe bottels benutten wanneer die bereikbaar zijn."
+      },
+      {
+        "speciesID": "birdnet-v3:BN02869",
+        "kind": "Struweel",
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Kan een gevarieerde rand met doornige, lage struiken als dekking en foerageergebied gebruiken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia · Field rose",
+        "url": "https://en.wikipedia.org/wiki/Rosa_arvensis"
+      },
+      {
+        "title": "RSPB · Blackbird",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+      },
+      {
+        "title": "RSPB · Whitethroat",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/whitethroat"
+      }
+    ],
+    "distributionSummary": "Vooral westelijk en midden-Europa. In België en Nederland plaatselijk inheems in hagen en bosranden, vooral op rijkere bodem.",
+    "artworkAtlas": "nature-v11-rosa-arvensis",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4680989583333333,
+        "height": 0.2744140625
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2744140625,
+        "width": 0.4680989583333333,
+        "height": 0.7255859375
+      },
+      "study": {
+        "x": 0.4680989583333333,
+        "y": 0.0,
+        "width": 0.5319010416666666,
+        "height": 1.0
+      }
+    }
+  },
+  {
+    "id": "nature:rubus-laciniatus",
+    "dutchName": "Peterseliebraam",
+    "englishName": "Cutleaf blackberry",
+    "scientificName": "Rubus laciniatus",
+    "aliases": [],
+    "category": "Struik",
+    "summary": "Peterseliebraam valt op door de diep ingesneden deelblaadjes. Net als andere bramen kan de struik met bloemen, vruchten en dichte takken bijdragen aan een gevarieerde ruigte.",
+    "recognition": [
+      "De deelblaadjes zijn opvallend diep ingesneden en fijn gelobd.",
+      "Lange stekelige takken groeien boogvormig en kunnen doorwortelen.",
+      "De rijpe verzamelvruchten zijn donkerpaars tot zwart."
+    ],
+    "confusion": "Bramen vormen een ingewikkelde groep. De diep ingesneden bladeren zijn kenmerkend, maar verwante tuin- en verwilderde vormen komen voor.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          5,
+          6,
+          7
+        ],
+        "detail": "Bloemen trekken insecten en jonge scheuten vormen dekking."
+      },
+      {
+        "title": "Nazomer en herfst",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Zachte donkere bramen rijpen tussen de stekelige ranken."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Kan rijpe bramen eten en zaden verspreiden."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09708",
+        "kind": "Vruchten en dekking",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Kan zachte vruchten benutten en tussen dichte ranken schuilen."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia · Cutleaf blackberry",
+        "url": "https://en.wikipedia.org/wiki/Rubus_laciniatus"
+      },
+      {
+        "title": "RSPB · Blackbird",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+      }
+    ],
+    "distributionSummary": "Van oude cultuur- en verwilderde oorsprong; in verschillende gematigde streken ingeburgerd. In de Lage Landen lokaal in tuinen en ruigten.",
+    "artworkAtlas": "nature-v11-rubus-laciniatus",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4798177083333333,
+        "height": 0.3232421875
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.3232421875,
+        "width": 0.4798177083333333,
+        "height": 0.6767578125
+      },
+      "study": {
+        "x": 0.4798177083333333,
+        "y": 0.0,
+        "width": 0.5201822916666666,
+        "height": 1.0
+      }
+    }
+  },
+  {
+    "id": "nature:clematis-vitalba",
+    "dutchName": "Bosrank",
+    "englishName": "Old man's beard",
+    "scientificName": "Clematis vitalba",
+    "aliases": [],
+    "category": "Klimplant",
+    "summary": "Bosrank klimt met houtige stengels door struiken en bomen. De ranken geven structuur en dekking, terwijl kleine ongewervelden tussen het blad leven.",
+    "recognition": [
+      "Tegenoverstaande bladeren bestaan meestal uit drie tot vijf deelblaadjes.",
+      "Kleine roomwitte bloemen staan in losse groepen en hebben veel meeldraden.",
+      "Vruchtjes dragen lange, pluizige uitgroeisels die samen zilverige bollen vormen."
+    ],
+    "confusion": "Sierclematissen kunnen heel andere grote bloemen hebben. De houtige klimmende groei en pluizige vruchten helpen bij de herkenning.",
+    "seasons": [
+      {
+        "title": "Zomer",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "Klimmende scheuten en roomwitte bloemen bedekken delen van de bosrand."
+      },
+      {
+        "title": "Najaar en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "De zilverige vruchtpluizen vallen op tussen de houtige ranken."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN06452",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan dichte ranken en ondergroei gebruiken als dekking en foerageerplek."
+      },
+      {
+        "speciesID": "sample-erithacus-rubecula",
+        "kind": "Insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan in een gevarieerde struikrand onder en tussen ranken naar ongewervelden zoeken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Old man's beard",
+        "url": "https://www.floravannederland.nl/planten/bosrank/"
+      }
+    ],
+    "distributionSummary": "Grote delen van Europa en aangrenzende gebieden. In België en Nederland vooral op rijkere, vaak kalkhoudende bodem in hagen en bosranden.",
+    "artworkAtlas": "nature-v11-clematis-vitalba",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.392578125,
+        "height": 0.2421875
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2421875,
+        "width": 0.392578125,
+        "height": 0.7578125
+      },
+      "study": {
+        "x": 0.392578125,
+        "y": 0.0,
+        "width": 0.607421875,
+        "height": 1.0
+      }
+    }
+  },
+  {
+    "id": "nature:humulus-lupulus",
+    "dutchName": "Hop",
+    "englishName": "Hop",
+    "scientificName": "Humulus lupulus",
+    "aliases": [],
+    "category": "Klimplant",
+    "summary": "Hop klimt ieder groeiseizoen met lange stengels door ruigten en struiken. De bladmassa en de omringende vegetatie geven insecteneters dekking en foerageerruimte.",
+    "recognition": [
+      "Tegenoverstaande ruwe bladeren zijn meestal drie- tot vijflobbig met een getande rand.",
+      "Lange ruwe stengels winden zich om steunpunten.",
+      "Vrouwelijke planten dragen kenmerkende bleekgroene hopbellen."
+    ],
+    "confusion": "Druif en bosrank hebben andere bladstand en bloemen of vruchten. Niet elke hopplant draagt bellen: mannelijke en vrouwelijke planten verschillen.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Lange scheuten klimmen snel door struiken en hoge kruiden."
+      },
+      {
+        "title": "Nazomer en herfst",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Hopbellen ontwikkelen zich aan vrouwelijke planten; de bovengrondse stengels sterven later af."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN09708",
+        "kind": "Beschutting",
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "detail": "Kan dichte, gemengde rankenvegetatie in bosranden als dekking gebruiken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN06452",
+        "kind": "Insecten",
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "detail": "Kan tussen lage ranken en hoge kruiden kleine ongewervelden zoeken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Hop",
+        "url": "https://www.floravannederland.nl/planten/hop/"
+      }
+    ],
+    "distributionSummary": "Gematigde streken van het noordelijk halfrond. In België en Nederland op vochtige voedselrijke plekken in bosranden, hagen en oeverruigten.",
+    "artworkAtlas": "nature-v11-humulus-lupulus",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3841145833333333,
+        "height": 0.26171875
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.26171875,
+        "width": 0.3841145833333333,
+        "height": 0.73828125
+      },
+      "study": {
+        "x": 0.3841145833333333,
+        "y": 0.0,
+        "width": 0.6158854166666666,
+        "height": 1.0
+      }
+    }
+  },
+  {
+    "id": "nature:solanum-dulcamara",
+    "dutchName": "Bitterzoet",
+    "englishName": "Bittersweet nightshade",
+    "scientificName": "Solanum dulcamara",
+    "aliases": [],
+    "category": "Klimmende struik",
+    "summary": "Bitterzoet groeit met soepele, deels houtige stengels door vochtige ruigten en struiken. Rode bessen kunnen vogels aantrekken; het is geen eetbare bessenplant voor mensen.",
+    "recognition": [
+      "Bladeren zijn eirond tot langwerpig en hebben soms twee kleine voetlobben.",
+      "Paarse bloemen hebben teruggeslagen kroonbladen en een geel kegeltje van meeldraden.",
+      "Rijpe bessen zijn rood, langwerpig tot ovaal en hangen in kleine groepjes."
+    ],
+    "confusion": "Zwarte nachtschade heeft gewoonlijk witte bloemen en donkere rijpe vruchten. Beoordeel bloem en vrucht samen.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Paarse bloemen verschijnen aan klimmende of overhangende stengels."
+      },
+      {
+        "title": "Nazomer en herfst",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Felrode bessen rijpen tussen de bladeren."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN09708",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Kan rijpe kleine bessen in een gevarieerde oever- of struikrand eten."
+      },
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Kan beschikbare rijpe bessen van de stengels plukken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Bittersweet nightshade",
+        "url": "https://www.floravannederland.nl/planten/bitterzoet/"
+      },
+      {
+        "title": "RSPB · Blackbird",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+      }
+    ],
+    "distributionSummary": "Europa, noordelijk Afrika en grote delen van Azië, elders ingevoerd. In België en Nederland algemeen in vochtige ruigten, hagen en oevers.",
+    "artworkAtlas": "nature-v11-solanum-dulcamara",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4127604166666667,
+        "height": 0.28125
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.28125,
+        "width": 0.4127604166666667,
+        "height": 0.71875
+      },
+      "study": {
+        "x": 0.4127604166666667,
+        "y": 0.0,
+        "width": 0.5872395833333334,
+        "height": 1.0
+      }
+    }
+  },
+  {
+    "id": "nature:typha-latifolia",
+    "dutchName": "Grote lisdodde",
+    "englishName": "Broadleaf cattail",
+    "scientificName": "Typha latifolia",
+    "aliases": [],
+    "category": "Oeverplant",
+    "summary": "Grote lisdodde vormt hoge dichte groepen langs stilstaand of langzaam stromend water. Vogels kunnen de stengels, zaden en insectenrijke oeverzone benutten.",
+    "recognition": [
+      "Brede, lange lintvormige bladeren groeien vanuit de voet.",
+      "De bloeistengel draagt een dikke bruine vrouwelijke aar met daarboven het mannelijke deel.",
+      "Tussen het mannelijke en vrouwelijke deel zit meestal weinig of geen duidelijke opening."
+    ],
+    "confusion": "Kleine lisdodde heeft doorgaans smallere bladeren en een duidelijke ruimte tussen beide aargedeelten. Kruisingen kunnen het onderscheid bemoeilijken.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Dichte bladeren en bloeiaren vormen een hoge oeverstructuur."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Bruine aren vallen uiteen in zaadpluis; oude stengels blijven dekking geven."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN07087",
+        "kind": "Zaden",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan in geschikt riet- en lisdoddenmoeras kleine zaden uit rijpe aren zoeken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN00077",
+        "kind": "Oevervegetatie",
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Kan in een gemengde hoge oevervegetatie naar ongewervelden zoeken; riet is vaak een belangrijk onderdeel."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Broadleaf cattail",
+        "url": "https://www.floravannederland.nl/planten/grote_lisdodde/"
+      }
+    ],
+    "distributionSummary": "Wijdverspreid in gematigde en warmere streken. In België en Nederland algemeen langs voedselrijk zoet water.",
+    "artworkAtlas": "nature-v11-typha-latifolia",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.52734375,
+        "height": 0.240234375
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.240234375,
+        "width": 0.52734375,
+        "height": 0.759765625
+      },
+      "study": {
+        "x": 0.52734375,
+        "y": 0.0,
+        "width": 0.47265625,
+        "height": 1.0
+      }
+    }
+  },
+  {
+    "id": "nature:typha-angustifolia",
+    "dutchName": "Kleine lisdodde",
+    "englishName": "Narrowleaf cattail",
+    "scientificName": "Typha angustifolia",
+    "aliases": [],
+    "category": "Oeverplant",
+    "summary": "Kleine lisdodde groeit in hoge groepen met smalle bladeren. De lisdoddenzone kan samen met riet en andere waterplanten foerageerruimte en dekking voor vogels vormen.",
+    "recognition": [
+      "De bladeren zijn meestal smaller dan bij grote lisdodde.",
+      "De bruine vrouwelijke aar is vaak slanker.",
+      "Tussen het mannelijke en vrouwelijke bloeideel zit gewoonlijk een duidelijk stukje kale stengel."
+    ],
+    "confusion": "Grote lisdodde en kruisingen kunnen erop lijken. Bladbreedte alleen is onvoldoende; bekijk ook de opbouw van de aar.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Smalle bladeren en lange stengels bouwen een dichte oevervegetatie op."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Oude aren en stengels blijven staan waar de oever niet volledig wordt gemaaid."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN07087",
+        "kind": "Zaden",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan rijpe lisdoddenaren afzoeken naar kleine zaden in geschikt moerashabitat."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09096",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan een gemengde moerasrand met hoge stengels als dekking en foerageergebied gebruiken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Narrowleaf cattail",
+        "url": "https://www.floravannederland.nl/planten/kleine_lisdodde/"
+      }
+    ],
+    "distributionSummary": "Wijdverspreid op het noordelijk halfrond en in andere streken. In de Lage Landen langs zoet en soms zwak brak water.",
+    "artworkAtlas": "nature-v11-typha-angustifolia",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.5071614583333334,
+        "height": 0.271484375
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.271484375,
+        "width": 0.5071614583333334,
+        "height": 0.728515625
+      },
+      "study": {
+        "x": 0.5071614583333334,
+        "y": 0.0,
+        "width": 0.4928385416666667,
+        "height": 1.0
+      }
+    }
+  },
+  {
+    "id": "nature:phalaris-arundinacea",
+    "dutchName": "Rietgras",
+    "englishName": "Reed canary-grass",
+    "scientificName": "Phalaris arundinacea",
+    "aliases": [],
+    "category": "Gras",
+    "summary": "Rietgras vormt hoge groene groepen op vochtige, voedselrijke plekken. De waarde voor vogels zit vooral in de oeverstructuur en de ongewervelden tussen het gras.",
+    "recognition": [
+      "Vrij brede vlakke bladeren staan langs stevige stengels.",
+      "Het tongetje op de overgang naar de bladschede is vliezig.",
+      "De bloeipluim is compact en spreidt zich tijdens de bloei wat uit."
+    ],
+    "confusion": "Riet heeft een ander tongetje en een veel lossere pluim. Verschillende hoge grassen lijken oppervlakkig op rietgras.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Hoge bladstengels en bloeipluimen ontwikkelen zich langs vochtige randen."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Oude stengels houden de ruigte gevarieerd waar niet alles wordt gemaaid."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN00076",
+        "kind": "Oeverruigte",
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Kan in een gevarieerde oeverzone met hoge grassen naar ongewervelden zoeken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09096",
+        "kind": "Dekking",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan een afwisselende vochtige gras- en kruidenrand als dekking benutten."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Reed canary-grass",
+        "url": "https://www.floravannederland.nl/planten/rietgras/"
+      }
+    ],
+    "distributionSummary": "Wijdverspreid in gematigde delen van het noordelijk halfrond. In België en Nederland langs water en op vochtige ruige graslanden.",
+    "artworkAtlas": "nature-v11-phalaris-arundinacea",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4440104166666667,
+        "height": 0.26171875
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.26171875,
+        "width": 0.4440104166666667,
+        "height": 0.73828125
+      },
+      "study": {
+        "x": 0.4440104166666667,
+        "y": 0.0,
+        "width": 0.5559895833333334,
+        "height": 1.0
+      }
+    }
+  },
+  {
+    "id": "nature:calamagrostis-epigejos",
+    "dutchName": "Duinriet",
+    "englishName": "Wood small-reed",
+    "scientificName": "Calamagrostis epigejos",
+    "aliases": [],
+    "category": "Gras",
+    "summary": "Duinriet vormt hoge, vaak dichte grasgroepen in duinen en ruigten. Vogels hebben vooral baat bij afwisseling met open plekken en andere vegetatie; een gesloten grasmat is niet voor elke soort geschikt.",
+    "recognition": [
+      "Vrij brede grijsgroene bladeren staan aan stijve stengels.",
+      "De bloeiwijze is een grote, vrij dichte pluim die later stroachtig wordt.",
+      "Ondergrondse uitlopers kunnen uitgestrekte groepen vormen."
+    ],
+    "confusion": "Andere struisrietgrassen lijken erop. Voor een zekere naam zijn aartjes, tongetje en beharing belangrijk.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Hoge pluimen en bladeren groeien boven de lagere vegetatie uit."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Strogele stengels blijven als structuur en mogelijke zitplaatsen aanwezig."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN09064",
+        "kind": "Uitkijkplaats",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "detail": "Kan boven de vegetatie uitstekende stengels als uitkijkpost gebruiken in open, gevarieerd terrein."
+      },
+      {
+        "speciesID": "birdnet-v3:BN00614",
+        "kind": "Foerageergebied",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "detail": "Kan open plekken tussen graspollen gebruiken om ongewervelden te zoeken; te dichte vegetatie is minder geschikt."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Wood small-reed",
+        "url": "https://www.floravannederland.nl/planten/duinriet/"
+      },
+      {
+        "title": "RSPB · Stonechat",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/stonechat"
+      }
+    ],
+    "distributionSummary": "Europa en grote delen van Azië, elders ingevoerd. In de Lage Landen algemeen in duinen, kapvlakten, bermen en ruigten.",
+    "artworkAtlas": "nature-v11-calamagrostis-epigejos",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4641927083333333,
+        "height": 0.2587890625
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2587890625,
+        "width": 0.4641927083333333,
+        "height": 0.7412109375
+      },
+      "study": {
+        "x": 0.4641927083333333,
+        "y": 0.0,
+        "width": 0.5358072916666666,
+        "height": 1.0
+      }
+    }
+  },
+  {
+    "id": "nature:juncus-effusus",
+    "dutchName": "Pitrus",
+    "englishName": "Soft rush",
+    "scientificName": "Juncus effusus",
+    "aliases": [],
+    "category": "Rus",
+    "summary": "Pitrus groeit in dichte pollen op vochtige bodem. In een mozaïek van gras, rus en open plekken kan de vegetatie vogels dekking en foerageerruimte geven.",
+    "recognition": [
+      "Gladde, ronde groene stengels groeien in dichte pollen.",
+      "Een losse bruine bloeiwijze lijkt zijdelings uit de stengel te komen.",
+      "Het binnenste van de stengel heeft aaneengesloten zacht wit merg."
+    ],
+    "confusion": "Biezenknoppen hebben een compactere bloeiwijze; zeegroene rus heeft duidelijker geribde stengels en anders opgebouwd merg.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Groene stengels en kleine bloeiwijzen verschijnen in de pollen."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "De pollen blijven structuur geven, vooral in extensief beheerd nat grasland."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN09096",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan lage, dichte pollen in een gevarieerde vochtige vegetatie als dekking benutten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN05390",
+        "kind": "Ruigte",
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Kan geschikt open terrein met een dichte lage kruiden- en pollenlaag gebruiken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Soft rush",
+        "url": "https://www.floravannederland.nl/planten/pitrus/"
+      }
+    ],
+    "distributionSummary": "Wijdverspreid in gematigde en andere vochtige streken. In België en Nederland algemeen op vochtige tot natte bodem.",
+    "artworkAtlas": "nature-v11-juncus-effusus",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.515625,
+        "height": 0.3193359375
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.3193359375,
+        "width": 0.515625,
+        "height": 0.6806640625
+      },
+      "study": {
+        "x": 0.515625,
+        "y": 0.0,
+        "width": 0.484375,
+        "height": 1.0
+      }
+    }
+  },
+  {
+    "id": "nature:carex-acutiformis",
+    "dutchName": "Moeraszegge",
+    "englishName": "Lesser pond-sedge",
+    "scientificName": "Carex acutiformis",
+    "aliases": [],
+    "category": "Zegge",
+    "summary": "Moeraszegge vormt hoge bladranden en dichte groepen in natte gebieden. Voor moerasvogels maakt zij deel uit van de structuur waarin kleine ongewervelden en dekking te vinden zijn.",
+    "recognition": [
+      "De vrij brede bladeren hebben een scherpe rand en zijn vaak blauwgroen.",
+      "Bloeistengels zijn duidelijk driekantig.",
+      "De bloeiwijze draagt bovenaan mannelijke en daaronder meerdere vrouwelijke aren."
+    ],
+    "confusion": "Oeverzegge en andere grote zeggen lijken sterk. Voor zekere herkenning zijn aren, vruchtzakjes en bladschedes van belang.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Lange bladeren en afzonderlijke aren groeien boven de natte bodem uit."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Oude bladeren en stengels vormen een beschutte lage moeraslaag."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN00076",
+        "kind": "Moerasvegetatie",
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Kan gemengde zeggen- en oevervegetatie gebruiken om ongewervelden te zoeken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09096",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan een dichte maar gevarieerde moerasrand als dekking en foerageergebied benutten."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia · Lesser pond-sedge",
+        "url": "https://en.wikipedia.org/wiki/Carex_acutiformis"
+      }
+    ],
+    "distributionSummary": "Grote delen van Europa en aangrenzend Azië en noordelijk Afrika. In de Lage Landen in moerassen, natte bossen en langs water.",
+    "artworkAtlas": "nature-v11-carex-acutiformis",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4498697916666667,
+        "height": 0.251953125
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.251953125,
+        "width": 0.4498697916666667,
+        "height": 0.748046875
+      },
+      "study": {
+        "x": 0.4498697916666667,
+        "y": 0.0,
+        "width": 0.5501302083333334,
+        "height": 1.0
+      }
+    }
+  },
+  {
+    "id": "nature:rumex-obtusifolius",
+    "dutchName": "Ridderzuring",
+    "englishName": "Broad-leaved dock",
+    "scientificName": "Rumex obtusifolius",
+    "aliases": [],
+    "category": "Kruid",
+    "summary": "Ridderzuring heeft grote brede bladeren en hoge vruchtstengels. Waar de planten mogen uitrijpen, kunnen de zaden onderdeel zijn van het winterse voedselaanbod.",
+    "recognition": [
+      "Grote onderste bladeren hebben een vrij stompe top en vaak een hartvormige voet.",
+      "Kleine bloemen en vruchten staan in vertakte, later roodbruine pluimen.",
+      "De binnenste vruchtkleppen hebben duidelijke tandjes."
+    ],
+    "confusion": "Krulzuring heeft doorgaans smallere sterk gegolfde bladeren. Hybriden tussen zuringsoorten kunnen het onderscheid bemoeilijken.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Grote bladeren en hoge bloemstengels groeien op voedselrijke grond."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Oude vruchtstengels kunnen kleine zaden beschikbaar houden."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN01973",
+        "kind": "Zaden",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan beschikbare zuringzaden in zaadrijke randen benutten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN05345",
+        "kind": "Zaden",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan kleine zaden zoeken in een open vegetatie met uitrijpende kruiden."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Broad-leaved dock",
+        "url": "https://www.floravannederland.nl/planten/ridderzuring/"
+      },
+      {
+        "title": "RSPB · Greenfinch",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/greenfinch"
+      }
+    ],
+    "distributionSummary": "Oorspronkelijk vooral Europa en aangrenzende gebieden; wereldwijd verspreid. In België en Nederland algemeen in graslanden, bermen en ruigten.",
+    "artworkAtlas": "nature-v11-rumex-obtusifolius",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4264322916666667,
+        "height": 0.2509765625
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2509765625,
+        "width": 0.4264322916666667,
+        "height": 0.7490234375
+      },
+      "study": {
+        "x": 0.4264322916666667,
+        "y": 0.0,
+        "width": 0.5735677083333334,
+        "height": 1.0
+      }
+    }
+  },
+  {
+    "id": "nature:plantago-major",
+    "dutchName": "Grote weegbree",
+    "englishName": "Greater plantain",
+    "scientificName": "Plantago major",
+    "aliases": [],
+    "category": "Kruid",
+    "summary": "Grote weegbree is een lage rozetplant van paden en andere vaak betreden plekken. Lange zaadaren kunnen kleine zaadeters voedsel bieden als ze blijven staan.",
+    "recognition": [
+      "Brede ovale bladeren hebben duidelijke sterke lengteribben.",
+      "De bladeren staan in een rozet aan de voet.",
+      "Lange smalle aren met kleine bloemen en vruchten staan op vrijwel bladloze stelen."
+    ],
+    "confusion": "Smalle weegbree heeft smallere bladeren en korte compacte hoofdjes. Ondersoorten van grote weegbree verschillen in blad- en zaadkenmerken.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Bloeiaren verschijnen boven de lage bladrozetten."
+      },
+      {
+        "title": "Nazomer en herfst",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "De lange aren bevatten rijpende zaden, vooral waar niet kort wordt gemaaid."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN01973",
+        "kind": "Zaden",
+        "months": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "detail": "Kan kleine rijpe weegbreezaden uit aren of van de grond eten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN01623",
+        "kind": "Zaden",
+        "months": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "detail": "Kan beschikbare kleine zaden in een gevarieerde kruidenvegetatie benutten."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Greater plantain",
+        "url": "https://www.floravannederland.nl/planten/grote_weegbree/"
+      },
+      {
+        "title": "RSPB · Greenfinch",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/greenfinch"
+      }
+    ],
+    "distributionSummary": "Van nature in grote delen van Europa en Azië, wereldwijd verspreid. In België en Nederland algemeen langs paden, in grasvelden en op verstoorde bodem.",
+    "artworkAtlas": "nature-v11-plantago-major",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.513671875,
+        "height": 0.2451171875
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2451171875,
+        "width": 0.513671875,
+        "height": 0.7548828125
+      },
+      "study": {
+        "x": 0.513671875,
+        "y": 0.0,
+        "width": 0.486328125,
+        "height": 1.0
+      }
+    }
+  },
+  {
+    "id": "nature:persicaria-lapathifolia",
+    "dutchName": "Beklierde duizendknoop",
+    "englishName": "Pale persicaria",
+    "scientificName": "Persicaria lapathifolia",
+    "aliases": [],
+    "category": "Kruid",
+    "summary": "Beklierde duizendknoop groeit vaak op vochtige, voedselrijke open bodem. De kleine vruchtjes kunnen in natte randen tot het voedselaanbod van grondfoeragerende vogels behoren.",
+    "recognition": [
+      "Langwerpige bladeren hebben soms een donkere vlek en kunnen onderaan bleek behaard zijn.",
+      "Kleine witgroene tot roze bloemen staan in dichte aarachtige bloeiwijzen.",
+      "Bij de stengelknopen zit een vliezig kokertje; kleine klieren kunnen aan onderblad en bloeiwijze zichtbaar zijn."
+    ],
+    "confusion": "Perzikkruid en verwante duizendknopen lijken sterk. Kokertje, beharing en klieren moeten samen worden bekeken.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "De plant groeit snel op open vochtige grond en vormt dichte bloeiaren."
+      },
+      {
+        "title": "Nazomer en herfst",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Rijpende vruchtjes kunnen op de grond en in ondiepe natte randen terechtkomen."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN00483",
+        "kind": "Zaden",
+        "months": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "detail": "Kan kleine plantenzaden op vochtige oevers of in ondiep water zoeken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN00470",
+        "kind": "Zaden",
+        "months": [
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan kleine zaden in geschikte ondiepe, natte vegetatieranden benutten."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Pale persicaria",
+        "url": "https://www.floravannederland.nl/planten/beklierde_duizendknoop/"
+      }
+    ],
+    "distributionSummary": "Wijdverspreid op het noordelijk halfrond en elders ingevoerd. In de Lage Landen algemeen op vochtige omgewerkte grond, oevers en akkers.",
+    "artworkAtlas": "nature-v11-persicaria-lapathifolia",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.466796875,
+        "height": 0.1767578125
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.1767578125,
+        "width": 0.466796875,
+        "height": 0.8232421875
+      },
+      "study": {
+        "x": 0.466796875,
+        "y": 0.0,
+        "width": 0.533203125,
+        "height": 1.0
+      }
+    }
+  },
+  {
+    "id": "nature:artemisia-vulgaris",
+    "dutchName": "Bijvoet",
+    "englishName": "Mugwort",
+    "scientificName": "Artemisia vulgaris",
+    "aliases": [],
+    "category": "Kruid",
+    "summary": "Bijvoet is een hoge ruigteplant met groene bladtoppen en een witte bladonderkant. Uitgerijpte vruchtstengels kunnen kleine zaadeters aantrekken in een afwisselende open ruigte.",
+    "recognition": [
+      "Diep ingesneden bladeren zijn bovenaan groen en onderaan opvallend witviltig.",
+      "De vertakte stengels zijn vaak roodbruin aangelopen.",
+      "Kleine onopvallende bloemhoofdjes staan in grote vertakte pluimen."
+    ],
+    "confusion": "Alsemsoorten verschillen onderling in blad, geur en beharing. Grote opvallende gele of witte bloemhoofdjes horen niet bij bijvoet.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "Hoge bladstengels en kleine bloemhoofdjes ontwikkelen zich in ruigten."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Droge vruchtpluimen kunnen lang blijven staan en een zaadaanbod behouden."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN01623",
+        "kind": "Zaden",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan kleine zaden zoeken op uitrijpende of droge ruigteplanten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN05345",
+        "kind": "Zaden",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan een open, zaadrijke kruidenrand gebruiken om kleine zaden te zoeken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Mugwort",
+        "url": "https://www.floravannederland.nl/planten/bijvoet/"
+      }
+    ],
+    "distributionSummary": "Europa, Azië en noordelijk Afrika, elders ingevoerd. In België en Nederland algemeen in bermen, ruigten en op verstoorde grond.",
+    "artworkAtlas": "nature-v11-artemisia-vulgaris",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.400390625,
+        "height": 0.2294921875
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2294921875,
+        "width": 0.400390625,
+        "height": 0.7705078125
+      },
+      "study": {
+        "x": 0.400390625,
+        "y": 0.0,
+        "width": 0.599609375,
+        "height": 1.0
       }
     }
   }

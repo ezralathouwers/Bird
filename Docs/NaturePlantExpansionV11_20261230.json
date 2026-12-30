@@ -1,0 +1,910 @@
+{
+  "addedPlants": 25,
+  "totalPlants": 130,
+  "addedBirdLinks": 51,
+  "totalBirdLinks": 349,
+  "plants": [
+    {
+      "id": "nature:aesculus-hippocastanum",
+      "scientificName": "Aesculus hippocastanum",
+      "sources": [
+        {
+          "title": "Flora van Nederland · Horse chestnut",
+          "url": "https://www.floravannederland.nl/planten/witte_paardenkastanje/"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "sample-parus-major",
+          "scientificName": "Parus major",
+          "kind": "Insecten",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN02475",
+          "scientificName": "Columba palumbus",
+          "kind": "Nestplaats",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "model curation using retrieved botanical descriptions and bird ecology profiles; all associations in this batch are conditional ecological context, not observed records or exclusive host claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:platanus-hispanica",
+      "scientificName": "Platanus × hispanica",
+      "sources": [
+        {
+          "title": "Wikipedia · London plane",
+          "url": "https://en.wikipedia.org/wiki/Platanus_%C3%97_hispanica"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN08358",
+          "scientificName": "Psittacula krameri",
+          "kind": "Boomholtes",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "sample-parus-major",
+          "scientificName": "Parus major",
+          "kind": "Insecten",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "model curation using retrieved botanical descriptions and bird ecology profiles; all associations in this batch are conditional ecological context, not observed records or exclusive host claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:juglans-regia",
+      "scientificName": "Juglans regia",
+      "sources": [
+        {
+          "title": "Flora van Nederland · Common walnut",
+          "url": "https://www.floravannederland.nl/planten/okkernoot/"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN02619",
+          "scientificName": "Corvus corone",
+          "kind": "Noten",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN02626",
+          "scientificName": "Corvus frugilegus",
+          "kind": "Noten",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "model curation using retrieved botanical descriptions and bird ecology profiles; all associations in this batch are conditional ecological context, not observed records or exclusive host claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:picea-sitchensis",
+      "scientificName": "Picea sitchensis",
+      "sources": [
+        {
+          "title": "Wikipedia · Sitka spruce",
+          "url": "https://en.wikipedia.org/wiki/Picea_sitchensis"
+        },
+        {
+          "title": "RSPB · Crossbill",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/crossbill"
+        },
+        {
+          "title": "RSPB · Goldcrest",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/goldcrest"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN08800",
+          "scientificName": "Regulus regulus",
+          "kind": "Insecten",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN05505",
+          "scientificName": "Loxia curvirostra",
+          "kind": "Kegelzaden",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "model curation using retrieved botanical descriptions and bird ecology profiles; all associations in this batch are conditional ecological context, not observed records or exclusive host claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:pinus-mugo",
+      "scientificName": "Pinus mugo",
+      "sources": [
+        {
+          "title": "Wikipedia · Mountain pine",
+          "url": "https://en.wikipedia.org/wiki/Pinus_mugo"
+        },
+        {
+          "title": "RSPB · Coal Tit",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/coal-tit"
+        },
+        {
+          "title": "RSPB · Crossbill",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/crossbill"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN07294",
+          "scientificName": "Periparus ater",
+          "kind": "Zaden en insecten",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN05505",
+          "scientificName": "Loxia curvirostra",
+          "kind": "Kegelzaden",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "model curation using retrieved botanical descriptions and bird ecology profiles; all associations in this batch are conditional ecological context, not observed records or exclusive host claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:prunus-serotina",
+      "scientificName": "Prunus serotina",
+      "sources": [
+        {
+          "title": "Flora van Nederland · Black cherry",
+          "url": "https://www.floravannederland.nl/planten/amerikaanse_vogelkers/"
+        },
+        {
+          "title": "RSPB · Blackbird",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN09676",
+          "scientificName": "Sturnus vulgaris",
+          "kind": "Vruchten",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "sample-turdus-merula",
+          "scientificName": "Turdus merula",
+          "kind": "Vruchten",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN09708",
+          "scientificName": "Sylvia atricapilla",
+          "kind": "Vruchten",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "model curation using retrieved botanical descriptions and bird ecology profiles; all associations in this batch are conditional ecological context, not observed records or exclusive host claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:prunus-laurocerasus",
+      "scientificName": "Prunus laurocerasus",
+      "sources": [
+        {
+          "title": "Wikipedia · Cherry laurel",
+          "url": "https://en.wikipedia.org/wiki/Prunus_laurocerasus"
+        },
+        {
+          "title": "RSPB · Blackbird",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "sample-turdus-merula",
+          "scientificName": "Turdus merula",
+          "kind": "Vruchten en dekking",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "sample-erithacus-rubecula",
+          "scientificName": "Erithacus rubecula",
+          "kind": "Beschutting",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "model curation using retrieved botanical descriptions and bird ecology profiles; all associations in this batch are conditional ecological context, not observed records or exclusive host claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:cotoneaster-horizontalis",
+      "scientificName": "Cotoneaster horizontalis",
+      "sources": [
+        {
+          "title": "Flora van Nederland · Wall cotoneaster",
+          "url": "https://www.floravannederland.nl/planten/vlakke_dwergmispel/"
+        },
+        {
+          "title": "RSPB · Blackbird",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "sample-turdus-merula",
+          "scientificName": "Turdus merula",
+          "kind": "Vruchten",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN10466",
+          "scientificName": "Turdus iliacus",
+          "kind": "Vruchten",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "model curation using retrieved botanical descriptions and bird ecology profiles; all associations in this batch are conditional ecological context, not observed records or exclusive host claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:berberis-vulgaris",
+      "scientificName": "Berberis vulgaris",
+      "sources": [
+        {
+          "title": "Flora van Nederland · Common barberry",
+          "url": "https://www.floravannederland.nl/planten/zuurbes/"
+        },
+        {
+          "title": "RSPB · Blackbird",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "sample-turdus-merula",
+          "scientificName": "Turdus merula",
+          "kind": "Vruchten",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "sample-erithacus-rubecula",
+          "scientificName": "Erithacus rubecula",
+          "kind": "Beschutting",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "model curation using retrieved botanical descriptions and bird ecology profiles; all associations in this batch are conditional ecological context, not observed records or exclusive host claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:pyracantha-coccinea",
+      "scientificName": "Pyracantha coccinea",
+      "sources": [
+        {
+          "title": "Wikipedia · Scarlet firethorn",
+          "url": "https://en.wikipedia.org/wiki/Pyracantha_coccinea"
+        },
+        {
+          "title": "RSPB · Blackbird",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "sample-turdus-merula",
+          "scientificName": "Turdus merula",
+          "kind": "Vruchten",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN07155",
+          "scientificName": "Passer domesticus",
+          "kind": "Beschutting",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "model curation using retrieved botanical descriptions and bird ecology profiles; all associations in this batch are conditional ecological context, not observed records or exclusive host claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:rosa-arvensis",
+      "scientificName": "Rosa arvensis",
+      "sources": [
+        {
+          "title": "Wikipedia · Field rose",
+          "url": "https://en.wikipedia.org/wiki/Rosa_arvensis"
+        },
+        {
+          "title": "RSPB · Blackbird",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+        },
+        {
+          "title": "RSPB · Whitethroat",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/whitethroat"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "sample-turdus-merula",
+          "scientificName": "Turdus merula",
+          "kind": "Bottels",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN02869",
+          "scientificName": "Curruca communis",
+          "kind": "Struweel",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "model curation using retrieved botanical descriptions and bird ecology profiles; all associations in this batch are conditional ecological context, not observed records or exclusive host claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:rubus-laciniatus",
+      "scientificName": "Rubus laciniatus",
+      "sources": [
+        {
+          "title": "Wikipedia · Cutleaf blackberry",
+          "url": "https://en.wikipedia.org/wiki/Rubus_laciniatus"
+        },
+        {
+          "title": "RSPB · Blackbird",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "sample-turdus-merula",
+          "scientificName": "Turdus merula",
+          "kind": "Vruchten",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN09708",
+          "scientificName": "Sylvia atricapilla",
+          "kind": "Vruchten en dekking",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "model curation using retrieved botanical descriptions and bird ecology profiles; all associations in this batch are conditional ecological context, not observed records or exclusive host claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:clematis-vitalba",
+      "scientificName": "Clematis vitalba",
+      "sources": [
+        {
+          "title": "Flora van Nederland · Old man's beard",
+          "url": "https://www.floravannederland.nl/planten/bosrank/"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN06452",
+          "scientificName": "Nannus troglodytes",
+          "kind": "Beschutting",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "sample-erithacus-rubecula",
+          "scientificName": "Erithacus rubecula",
+          "kind": "Insecten",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "model curation using retrieved botanical descriptions and bird ecology profiles; all associations in this batch are conditional ecological context, not observed records or exclusive host claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:humulus-lupulus",
+      "scientificName": "Humulus lupulus",
+      "sources": [
+        {
+          "title": "Flora van Nederland · Hop",
+          "url": "https://www.floravannederland.nl/planten/hop/"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN09708",
+          "scientificName": "Sylvia atricapilla",
+          "kind": "Beschutting",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN06452",
+          "scientificName": "Nannus troglodytes",
+          "kind": "Insecten",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "model curation using retrieved botanical descriptions and bird ecology profiles; all associations in this batch are conditional ecological context, not observed records or exclusive host claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:solanum-dulcamara",
+      "scientificName": "Solanum dulcamara",
+      "sources": [
+        {
+          "title": "Flora van Nederland · Bittersweet nightshade",
+          "url": "https://www.floravannederland.nl/planten/bitterzoet/"
+        },
+        {
+          "title": "RSPB · Blackbird",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN09708",
+          "scientificName": "Sylvia atricapilla",
+          "kind": "Vruchten",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "sample-turdus-merula",
+          "scientificName": "Turdus merula",
+          "kind": "Vruchten",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "model curation using retrieved botanical descriptions and bird ecology profiles; all associations in this batch are conditional ecological context, not observed records or exclusive host claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:typha-latifolia",
+      "scientificName": "Typha latifolia",
+      "sources": [
+        {
+          "title": "Flora van Nederland · Broadleaf cattail",
+          "url": "https://www.floravannederland.nl/planten/grote_lisdodde/"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN07087",
+          "scientificName": "Panurus biarmicus",
+          "kind": "Zaden",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN00077",
+          "scientificName": "Acrocephalus scirpaceus",
+          "kind": "Oevervegetatie",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "model curation using retrieved botanical descriptions and bird ecology profiles; all associations in this batch are conditional ecological context, not observed records or exclusive host claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:typha-angustifolia",
+      "scientificName": "Typha angustifolia",
+      "sources": [
+        {
+          "title": "Flora van Nederland · Narrowleaf cattail",
+          "url": "https://www.floravannederland.nl/planten/kleine_lisdodde/"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN07087",
+          "scientificName": "Panurus biarmicus",
+          "kind": "Zaden",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN09096",
+          "scientificName": "Schoeniclus schoeniclus",
+          "kind": "Beschutting",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "model curation using retrieved botanical descriptions and bird ecology profiles; all associations in this batch are conditional ecological context, not observed records or exclusive host claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:phalaris-arundinacea",
+      "scientificName": "Phalaris arundinacea",
+      "sources": [
+        {
+          "title": "Flora van Nederland · Reed canary-grass",
+          "url": "https://www.floravannederland.nl/planten/rietgras/"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN00076",
+          "scientificName": "Acrocephalus schoenobaenus",
+          "kind": "Oeverruigte",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN09096",
+          "scientificName": "Schoeniclus schoeniclus",
+          "kind": "Dekking",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "model curation using retrieved botanical descriptions and bird ecology profiles; all associations in this batch are conditional ecological context, not observed records or exclusive host claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:calamagrostis-epigejos",
+      "scientificName": "Calamagrostis epigejos",
+      "sources": [
+        {
+          "title": "Flora van Nederland · Wood small-reed",
+          "url": "https://www.floravannederland.nl/planten/duinriet/"
+        },
+        {
+          "title": "RSPB · Stonechat",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/stonechat"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN09064",
+          "scientificName": "Saxicola rubicola",
+          "kind": "Uitkijkplaats",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN00614",
+          "scientificName": "Anthus pratensis",
+          "kind": "Foerageergebied",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "model curation using retrieved botanical descriptions and bird ecology profiles; all associations in this batch are conditional ecological context, not observed records or exclusive host claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:juncus-effusus",
+      "scientificName": "Juncus effusus",
+      "sources": [
+        {
+          "title": "Flora van Nederland · Soft rush",
+          "url": "https://www.floravannederland.nl/planten/pitrus/"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN09096",
+          "scientificName": "Schoeniclus schoeniclus",
+          "kind": "Beschutting",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN05390",
+          "scientificName": "Locustella naevia",
+          "kind": "Ruigte",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "model curation using retrieved botanical descriptions and bird ecology profiles; all associations in this batch are conditional ecological context, not observed records or exclusive host claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:carex-acutiformis",
+      "scientificName": "Carex acutiformis",
+      "sources": [
+        {
+          "title": "Wikipedia · Lesser pond-sedge",
+          "url": "https://en.wikipedia.org/wiki/Carex_acutiformis"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN00076",
+          "scientificName": "Acrocephalus schoenobaenus",
+          "kind": "Moerasvegetatie",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN09096",
+          "scientificName": "Schoeniclus schoeniclus",
+          "kind": "Beschutting",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "model curation using retrieved botanical descriptions and bird ecology profiles; all associations in this batch are conditional ecological context, not observed records or exclusive host claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:rumex-obtusifolius",
+      "scientificName": "Rumex obtusifolius",
+      "sources": [
+        {
+          "title": "Flora van Nederland · Broad-leaved dock",
+          "url": "https://www.floravannederland.nl/planten/ridderzuring/"
+        },
+        {
+          "title": "RSPB · Greenfinch",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/greenfinch"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN01973",
+          "scientificName": "Chloris chloris",
+          "kind": "Zaden",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN05345",
+          "scientificName": "Linaria cannabina",
+          "kind": "Zaden",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "model curation using retrieved botanical descriptions and bird ecology profiles; all associations in this batch are conditional ecological context, not observed records or exclusive host claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:plantago-major",
+      "scientificName": "Plantago major",
+      "sources": [
+        {
+          "title": "Flora van Nederland · Greater plantain",
+          "url": "https://www.floravannederland.nl/planten/grote_weegbree/"
+        },
+        {
+          "title": "RSPB · Greenfinch",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/greenfinch"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN01973",
+          "scientificName": "Chloris chloris",
+          "kind": "Zaden",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN01623",
+          "scientificName": "Carduelis carduelis",
+          "kind": "Zaden",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "model curation using retrieved botanical descriptions and bird ecology profiles; all associations in this batch are conditional ecological context, not observed records or exclusive host claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:persicaria-lapathifolia",
+      "scientificName": "Persicaria lapathifolia",
+      "sources": [
+        {
+          "title": "Flora van Nederland · Pale persicaria",
+          "url": "https://www.floravannederland.nl/planten/beklierde_duizendknoop/"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN00483",
+          "scientificName": "Anas platyrhynchos",
+          "kind": "Zaden",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN00470",
+          "scientificName": "Anas crecca",
+          "kind": "Zaden",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "model curation using retrieved botanical descriptions and bird ecology profiles; all associations in this batch are conditional ecological context, not observed records or exclusive host claims",
+      "independentBotanicalReview": false
+    },
+    {
+      "id": "nature:artemisia-vulgaris",
+      "scientificName": "Artemisia vulgaris",
+      "sources": [
+        {
+          "title": "Flora van Nederland · Mugwort",
+          "url": "https://www.floravannederland.nl/planten/bijvoet/"
+        }
+      ],
+      "relations": [
+        {
+          "speciesID": "birdnet-v3:BN01623",
+          "scientificName": "Carduelis carduelis",
+          "kind": "Zaden",
+          "evidenceLevel": "ecological-context"
+        },
+        {
+          "speciesID": "birdnet-v3:BN05345",
+          "scientificName": "Linaria cannabina",
+          "kind": "Zaden",
+          "evidenceLevel": "ecological-context"
+        }
+      ],
+      "reviewMethod": "model curation using retrieved botanical descriptions and bird ecology profiles; all associations in this batch are conditional ecological context, not observed records or exclusive host claims",
+      "independentBotanicalReview": false
+    }
+  ],
+  "repairedPlants": [
+    {
+      "id": "nature:cirsium-arvense",
+      "scientificName": "Cirsium arvense",
+      "dutchName": "Akkerdistel",
+      "previousAsset": "nature-v9-atlas-09"
+    },
+    {
+      "id": "nature:rubus-idaeus",
+      "scientificName": "Rubus idaeus",
+      "dutchName": "Framboos",
+      "previousAsset": "nature-v9-atlas-07"
+    },
+    {
+      "id": "nature:polygonum-aviculare",
+      "scientificName": "Polygonum aviculare",
+      "dutchName": "Gewoon varkensgras",
+      "previousAsset": "nature-v9-atlas-11"
+    },
+    {
+      "id": "nature:arctium-lappa",
+      "scientificName": "Arctium lappa",
+      "dutchName": "Grote klit",
+      "previousAsset": "nature-v8-atlas-10"
+    },
+    {
+      "id": "nature:prunus-cerasifera",
+      "scientificName": "Prunus cerasifera",
+      "dutchName": "Kerspruim",
+      "previousAsset": "nature-v9-atlas-05"
+    },
+    {
+      "id": "nature:senecio-vulgaris",
+      "scientificName": "Senecio vulgaris",
+      "dutchName": "Klein kruiskruid",
+      "previousAsset": "nature-v8-atlas-12"
+    },
+    {
+      "id": "nature:centaurea-jacea",
+      "scientificName": "Centaurea jacea",
+      "dutchName": "Knoopkruid",
+      "previousAsset": "nature-v8-atlas-10"
+    },
+    {
+      "id": "nature:carduus-nutans",
+      "scientificName": "Carduus nutans",
+      "dutchName": "Knikkende distel",
+      "previousAsset": "nature-v9-atlas-10"
+    },
+    {
+      "id": "nature:brassica-napus",
+      "scientificName": "Brassica napus",
+      "dutchName": "Koolzaad",
+      "previousAsset": "nature-v9-atlas-12"
+    },
+    {
+      "id": "nature:centaurea-cyanus",
+      "scientificName": "Centaurea cyanus",
+      "dutchName": "Korenbloem",
+      "previousAsset": "nature-v9-atlas-10"
+    },
+    {
+      "id": "nature:chenopodium-album",
+      "scientificName": "Chenopodium album",
+      "dutchName": "Melganzenvoet",
+      "previousAsset": "nature-v9-atlas-11"
+    },
+    {
+      "id": "nature:sorbus-aria",
+      "scientificName": "Sorbus aria",
+      "dutchName": "Meelbes",
+      "previousAsset": "nature-v9-atlas-03"
+    },
+    {
+      "id": "nature:populus-tremula",
+      "scientificName": "Populus tremula",
+      "dutchName": "Ratelpopulier",
+      "previousAsset": "nature-v8-atlas-01"
+    },
+    {
+      "id": "nature:plantago-lanceolata",
+      "scientificName": "Plantago lanceolata",
+      "dutchName": "Smalle weegbree",
+      "previousAsset": "nature-v8-atlas-11"
+    },
+    {
+      "id": "nature:cirsium-vulgare",
+      "scientificName": "Cirsium vulgare",
+      "dutchName": "Speerdistel",
+      "previousAsset": "nature-v8-atlas-09"
+    },
+    {
+      "id": "nature:frangula-alnus",
+      "scientificName": "Frangula alnus",
+      "dutchName": "Sporkehout",
+      "previousAsset": "nature-v8-atlas-06"
+    },
+    {
+      "id": "nature:calluna-vulgaris",
+      "scientificName": "Calluna vulgaris",
+      "dutchName": "Struikhei",
+      "previousAsset": "nature-v8-atlas-09"
+    },
+    {
+      "id": "nature:castanea-sativa",
+      "scientificName": "Castanea sativa",
+      "dutchName": "Tamme kastanje",
+      "previousAsset": "nature-v8-atlas-01"
+    },
+    {
+      "id": "nature:sambucus-racemosa",
+      "scientificName": "Sambucus racemosa",
+      "dutchName": "Trosvlier",
+      "previousAsset": "nature-v9-atlas-04"
+    },
+    {
+      "id": "nature:poa-pratensis",
+      "scientificName": "Poa pratensis",
+      "dutchName": "Veldbeemdgras",
+      "previousAsset": "nature-v8-atlas-13"
+    },
+    {
+      "id": "nature:rumex-acetosa",
+      "scientificName": "Rumex acetosa",
+      "dutchName": "Veldzuring",
+      "previousAsset": "nature-v8-atlas-12"
+    },
+    {
+      "id": "nature:stellaria-media",
+      "scientificName": "Stellaria media",
+      "dutchName": "Vogelmuur",
+      "previousAsset": "nature-v8-atlas-11"
+    },
+    {
+      "id": "nature:rhamnus-cathartica",
+      "scientificName": "Rhamnus cathartica",
+      "dutchName": "Wegedoorn",
+      "previousAsset": "nature-v9-atlas-05"
+    },
+    {
+      "id": "nature:euonymus-europaeus",
+      "scientificName": "Euonymus europaeus",
+      "dutchName": "Wilde kardinaalsmuts",
+      "previousAsset": "nature-v8-atlas-06"
+    },
+    {
+      "id": "nature:ligustrum-vulgare",
+      "scientificName": "Ligustrum vulgare",
+      "dutchName": "Wilde liguster",
+      "previousAsset": "nature-v8-atlas-07"
+    },
+    {
+      "id": "nature:alnus-incana",
+      "scientificName": "Alnus incana",
+      "dutchName": "Witte els",
+      "previousAsset": "nature-v9-atlas-01"
+    },
+    {
+      "id": "nature:betula-pubescens",
+      "scientificName": "Betula pubescens",
+      "dutchName": "Zachte berk",
+      "previousAsset": "nature-v8-atlas-03"
+    },
+    {
+      "id": "nature:tilia-platyphyllos",
+      "scientificName": "Tilia platyphyllos",
+      "dutchName": "Zomerlinde",
+      "previousAsset": "nature-v8-atlas-03"
+    },
+    {
+      "id": "nature:populus-nigra",
+      "scientificName": "Populus nigra",
+      "dutchName": "Zwarte populier",
+      "previousAsset": "nature-v8-atlas-02"
+    }
+  ],
+  "notes": [
+    "Original 105 entries retain IDs, descriptions and relations; the 29 named illustrations have new asset references and cutout regions.",
+    "Species-explicit refers to the source naming the bird or its unambiguous common name. Ecological-context links are manually curated conditional habitat/foraging associations, not observed records or claims of exclusive host use.",
+    "No links inferred automatically from the broad EltonTraits food classes.",
+    "Texts are original Dutch summaries; no external photos or illustrations are copied."
+  ]
+}

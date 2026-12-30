@@ -396,6 +396,22 @@ final class LogbookProjectionTests: XCTestCase {
         XCTAssertEqual(rows.first?.firstObservedAt, Date(timeIntervalSince1970: 0))
     }
 
+    func testWingspanOrderTogglesAndMissingValuesStayLast() {
+        let small=Species(id:"span-small",taxonomyVersion:"test",dutchName:"Klein",englishName:"Small",scientificName:"Small bird")
+        let large=Species(id:"span-large",taxonomyVersion:"test",dutchName:"Groot",englishName:"Large",scientificName:"Large bird")
+        let unknown=Species(id:"span-unknown",taxonomyVersion:"test",dutchName:"Onbekend",englishName:"Unknown",scientificName:"")
+        let spans=[small.id:SpeciesWingspan(minimumCM:10,maximumCM:20,method:"reported",sourceScientificName:"Small bird",sourceURL:URL(string:"https://example.org/small")!),
+                   large.id:SpeciesWingspan(minimumCM:80,maximumCM:120,method:"reported",sourceScientificName:"Large bird",sourceURL:URL(string:"https://example.org/large")!)]
+        let logs=[record(unknown,created:1),record(large,created:2),record(small,created:3),record(small,created:4)]
+        let ascending=LogbookSort.family.selectingWingspan
+        XCTAssertEqual(ascending,.wingspanAscending)
+        XCTAssertEqual(ascending.selectingWingspan,.wingspanDescending)
+        XCTAssertEqual(ascending.selectingWingspan.selectingWingspan,ascending)
+        let birds=[unknown,large,small]
+        XCTAssertEqual(LogbookProjection.species(observations:logs,catalog:birds,sort:ascending,wingspan:{spans[$0]}).map(\.id),[small.id,large.id,unknown.id])
+        XCTAssertEqual(LogbookProjection.species(observations:logs,catalog:birds,sort:ascending.selectingWingspan,wingspan:{spans[$0]}).map(\.id),[large.id,small.id,unknown.id])
+    }
+
     func testTwoTitSpeciesShareOneFamilyAndRowsAreAlphabetical() {
         let greatTit = catalog.first { $0.scientificName == "Parus major" }!
         let blueTit = catalog.first { $0.scientificName == "Cyanistes caeruleus" }!
@@ -3358,7 +3374,7 @@ final class NatureProgressTests: XCTestCase {
         XCTAssertEqual(before, store.revision)
     }
     func testSearchFiltersAndLinksUseCatalogIDs() {
-        XCTAssertEqual(NatureCatalog.elements.count, 105)
+        XCTAssertEqual(NatureCatalog.elements.count, 130)
         let seen: Set<String> = ["nature:quercus-robur"]
         XCTAssertEqual(NatureCatalog.results(query: "oak", filter: .seen, seenIDs: seen).map(\.id), Array(seen))
         XCTAssertTrue(NatureCatalog.results(query: "Quercus robur", filter: .unseen, seenIDs: seen).isEmpty)
@@ -3396,7 +3412,7 @@ final class NatureContextTests: XCTestCase {
         XCTAssertFalse(NatureContextCatalog.matches("vis", values: ["Noten en eikels"]))
     }
     func testAtlasRegionsStayWithinSourceAndTwoPageCarouselWrapsBothWays() {
-        XCTAssertEqual(NatureCatalog.elements.filter { $0.artworkRegions != nil }.count, 95)
+        XCTAssertEqual(NatureCatalog.elements.filter { $0.artworkRegions != nil }.count, 120)
         for plant in NatureCatalog.elements {
             if let regions = plant.artworkRegions {
                 XCTAssertTrue(regions.leaf.isValid && regions.dynamic.isValid && regions.study.isValid)

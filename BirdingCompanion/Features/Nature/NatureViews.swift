@@ -287,7 +287,7 @@ private struct NatureFoodArtwork: View {
     var body: some View {
         Group {
             if let image = NatureArtworkCache.foodImage(for: food) {
-                Image(uiImage: image).resizable().scaledToFit().frame(width: 64, height: 64)
+                Image(uiImage: image).resizable().interpolation(.high).scaledToFit().frame(width: 64, height: 64)
                     .scaleEffect(food.id == "food:molluscs" ? 0.8 : (["food:buds", "food:spiders"].contains(food.id) ? 0.85 : 1))
             } else {
                 NatureFoodMark(kind: food.icon)
@@ -518,7 +518,7 @@ struct BirdNatureRelations: View {
         if !plants.isEmpty || !foods.isEmpty {
             VStack(alignment: .leading, spacing: 0) {
                 if !plants.isEmpty {
-                    sectionTitle("HABITAT").padding(.bottom, 8)
+                    sectionTitle("HABITAT").padding(.bottom, 11)
                     ForEach(plants) { plant in
                         Divider()
                         NavigationLink { NatureElementView(element: plant) } label: {
@@ -528,7 +528,7 @@ struct BirdNatureRelations: View {
                     }
                 }
                 if !foods.isEmpty {
-                    sectionTitle("VOEDSEL").padding(.top, 15).padding(.bottom, 8)
+                    sectionTitle("VOEDSEL").padding(.top, 21).padding(.bottom, 11)
                     ForEach(foods) { food in
                         Divider()
                         NavigationLink {
@@ -766,7 +766,7 @@ private struct NatureArtworkSlide: View {
                 let fitted = SpeciesArtworkLayout.size(image: image.size, viewport: viewport, horizontalBleed: false)
                 let requestedRise: CGFloat = role == .dynamic ? 50 : 100
                 let rise = min(requestedRise, max(0, geometry.size.height - 32 - fitted.height))
-                Image(uiImage: image).resizable().scaledToFit()
+                Image(uiImage: image).resizable().interpolation(.high).scaledToFit()
                     .frame(width: fitted.width, height: fitted.height)
                     .frame(width: geometry.size.width, height: geometry.size.height, alignment: .bottom)
                     .offset(y: -32 - rise)
@@ -790,7 +790,7 @@ private struct NatureArtwork: View {
     var body: some View {
         Group {
             if let element, let image = NatureArtworkCache.image(for: element, role: .leaf) {
-                Image(uiImage: image).resizable().scaledToFit()
+                Image(uiImage: image).resizable().interpolation(.high).scaledToFit()
             } else {
                 NatureCategoryMark(category: .plants).stroke(style: FieldGuideTheme.navigationStroke).padding(18)
             }

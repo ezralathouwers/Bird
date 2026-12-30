@@ -1,0 +1,176 @@
+[
+  {
+    "id": "nature:cirsium-arvense",
+    "scientificName": "Cirsium arvense",
+    "dutchName": "Akkerdistel",
+    "previousAsset": "nature-v9-atlas-09"
+  },
+  {
+    "id": "nature:rubus-idaeus",
+    "scientificName": "Rubus idaeus",
+    "dutchName": "Framboos",
+    "previousAsset": "nature-v9-atlas-07"
+  },
+  {
+    "id": "nature:polygonum-aviculare",
+    "scientificName": "Polygonum aviculare",
+    "dutchName": "Gewoon varkensgras",
+    "previousAsset": "nature-v9-atlas-11"
+  },
+  {
+    "id": "nature:arctium-lappa",
+    "scientificName": "Arctium lappa",
+    "dutchName": "Grote klit",
+    "previousAsset": "nature-v8-atlas-10"
+  },
+  {
+    "id": "nature:prunus-cerasifera",
+    "scientificName": "Prunus cerasifera",
+    "dutchName": "Kerspruim",
+    "previousAsset": "nature-v9-atlas-05"
+  },
+  {
+    "id": "nature:senecio-vulgaris",
+    "scientificName": "Senecio vulgaris",
+    "dutchName": "Klein kruiskruid",
+    "previousAsset": "nature-v8-atlas-12"
+  },
+  {
+    "id": "nature:centaurea-jacea",
+    "scientificName": "Centaurea jacea",
+    "dutchName": "Knoopkruid",
+    "previousAsset": "nature-v8-atlas-10"
+  },
+  {
+    "id": "nature:carduus-nutans",
+    "scientificName": "Carduus nutans",
+    "dutchName": "Knikkende distel",
+    "previousAsset": "nature-v9-atlas-10"
+  },
+  {
+    "id": "nature:brassica-napus",
+    "scientificName": "Brassica napus",
+    "dutchName": "Koolzaad",
+    "previousAsset": "nature-v9-atlas-12"
+  },
+  {
+    "id": "nature:centaurea-cyanus",
+    "scientificName": "Centaurea cyanus",
+    "dutchName": "Korenbloem",
+    "previousAsset": "nature-v9-atlas-10"
+  },
+  {
+    "id": "nature:chenopodium-album",
+    "scientificName": "Chenopodium album",
+    "dutchName": "Melganzenvoet",
+    "previousAsset": "nature-v9-atlas-11"
+  },
+  {
+    "id": "nature:sorbus-aria",
+    "scientificName": "Sorbus aria",
+    "dutchName": "Meelbes",
+    "previousAsset": "nature-v9-atlas-03"
+  },
+  {
+    "id": "nature:populus-tremula",
+    "scientificName": "Populus tremula",
+    "dutchName": "Ratelpopulier",
+    "previousAsset": "nature-v8-atlas-01"
+  },
+  {
+    "id": "nature:plantago-lanceolata",
+    "scientificName": "Plantago lanceolata",
+    "dutchName": "Smalle weegbree",
+    "previousAsset": "nature-v8-atlas-11"
+  },
+  {
+    "id": "nature:cirsium-vulgare",
+    "scientificName": "Cirsium vulgare",
+    "dutchName": "Speerdistel",
+    "previousAsset": "nature-v8-atlas-09"
+  },
+  {
+    "id": "nature:frangula-alnus",
+    "scientificName": "Frangula alnus",
+    "dutchName": "Sporkehout",
+    "previousAsset": "nature-v8-atlas-06"
+  },
+  {
+    "id": "nature:calluna-vulgaris",
+    "scientificName": "Calluna vulgaris",
+    "dutchName": "Struikhei",
+    "previousAsset": "nature-v8-atlas-09"
+  },
+  {
+    "id": "nature:castanea-sativa",
+    "scientificName": "Castanea sativa",
+    "dutchName": "Tamme kastanje",
+    "previousAsset": "nature-v8-atlas-01"
+  },
+  {
+    "id": "nature:sambucus-racemosa",
+    "scientificName": "Sambucus racemosa",
+    "dutchName": "Trosvlier",
+    "previousAsset": "nature-v9-atlas-04"
+  },
+  {
+    "id": "nature:poa-pratensis",
+    "scientificName": "Poa pratensis",
+    "dutchName": "Veldbeemdgras",
+    "previousAsset": "nature-v8-atlas-13"
+  },
+  {
+    "id": "nature:rumex-acetosa",
+    "scientificName": "Rumex acetosa",
+    "dutchName": "Veldzuring",
+    "previousAsset": "nature-v8-atlas-12"
+  },
+  {
+    "id": "nature:stellaria-media",
+    "scientificName": "Stellaria media",
+    "dutchName": "Vogelmuur",
+    "previousAsset": "nature-v8-atlas-11"
+  },
+  {
+    "id": "nature:rhamnus-cathartica",
+    "scientificName": "Rhamnus cathartica",
+    "dutchName": "Wegedoorn",
+    "previousAsset": "nature-v9-atlas-05"
+  },
+  {
+    "id": "nature:euonymus-europaeus",
+    "scientificName": "Euonymus europaeus",
+    "dutchName": "Wilde kardinaalsmuts",
+    "previousAsset": "nature-v8-atlas-06"
+  },
+  {
+    "id": "nature:ligustrum-vulgare",
+    "scientificName": "Ligustrum vulgare",
+    "dutchName": "Wilde liguster",
+    "previousAsset": "nature-v8-atlas-07"
+  },
+  {
+    "id": "nature:alnus-incana",
+    "scientificName": "Alnus incana",
+    "dutchName": "Witte els",
+    "previousAsset": "nature-v9-atlas-01"
+  },
+  {
+    "id": "nature:betula-pubescens",
+    "scientificName": "Betula pubescens",
+    "dutchName": "Zachte berk",
+    "previousAsset": "nature-v8-atlas-03"
+  },
+  {
+    "id": "nature:tilia-platyphyllos",
+    "scientificName": "Tilia platyphyllos",
+    "dutchName": "Zomerlinde",
+    "previousAsset": "nature-v8-atlas-03"
+  },
+  {
+    "id": "nature:populus-nigra",
+    "scientificName": "Populus nigra",
+    "dutchName": "Zwarte populier",
+    "previousAsset": "nature-v8-atlas-02"
+  }
+]

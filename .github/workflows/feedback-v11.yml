@@ -1,0 +1,90 @@
+name: Verify feedback v11 installer and plants
+on:
+  push:
+    branches: [phase1/kingfisher-swiftui]
+    paths:
+      - BirdingCompanion/Features/Logbook/**
+      - BirdingCompanion/Features/Nature/**
+      - BirdingCompanion/Models/SpeciesDetails.swift
+      - BirdingCompanion/Models/Species.swift
+      - BirdingCompanion/Features/SpeciesGuide/SpeciesComponents.swift
+      - BirdingCompanion/Models/NatureElement.swift
+      - BirdingCompanion/Resources/NatureElements.json
+      - BirdingCompanion/Resources/NatureFoods.json
+      - BirdingCompanion/Resources/NatureArtworkProvenance.json
+      - BirdingCompanion/Resources/Assets.xcassets/nature-v11-*/**
+      - Scripts/*feedback_v11*
+      - Scripts/extend_nature_plants_v11.py
+      - Scripts/test_nature_plants_v11.py
+      - Scripts/enrich_nature_foods.py
+      - Scripts/Birder-Feedback-v11-illustraties-*-20261230.zip
+      - Scripts/Birder-Feedback-v11-update-20261230.zip
+      - Docs/FeedbackV11*
+      - Docs/FEEDBACK_V11*
+      - Docs/NaturePlantExpansionV11_20261230.json
+      - Docs/Data/**
+      - .github/workflows/feedback-v11.yml
+permissions:
+  contents: read
+concurrency:
+  group: feedback-v11-verification
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /BirdingCompanion/Features/Logbook/LogbookModels.swift
+            /BirdingCompanion/Features/Logbook/LogbookView.swift
+            /BirdingCompanion/Features/Nature/NatureViews.swift
+            /BirdingCompanion/Models/SpeciesDetails.swift
+            /BirdingCompanion/Models/Species.swift
+            /BirdingCompanion/Features/SpeciesGuide/SpeciesComponents.swift
+            /BirdingCompanion/Models/NatureElement.swift
+            /BirdingCompanion/Resources/WorldSpeciesCatalog.json
+            /BirdingCompanion/Resources/NatureElements.json
+            /BirdingCompanion/Resources/NatureFoods.json
+            /BirdingCompanion/Resources/NatureArtworkProvenance.json
+            /BirdingCompanion/Resources/Assets.xcassets/nature-v11-*/
+            /BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-*/
+            /BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-*/
+            /BirdingCompanion/Resources/Assets.xcassets/food-atlas-v7.imageset/
+            /Docs/Data/
+            /Docs/NaturePlantExpansionV11_20261230.json
+            /Docs/NatureFoodCoverage20261229.json
+            /Docs/FeedbackV11BaseFixture20261230.json
+            /Scripts/Birder-Feedback-v11-update-20261230.zip
+            /Scripts/Birder-Feedback-v11-update-20261230.zip.sha256
+            /Scripts/Birder-Feedback-v11-illustraties-*-20261230.zip
+            /Scripts/Birder-Feedback-v11-illustraties-*-20261230.zip.sha256
+            /Scripts/test_feedback_v11_logic.py
+            /Docs/FEEDBACK_V11_ARTWORK.json
+            /Scripts/test_feedback_v11_update.py
+            /Scripts/test_feedback_v11_model.py
+            /Scripts/extend_nature_plants_v11.py
+            /Scripts/test_nature_plants_v11.py
+            /Scripts/enrich_nature_foods.py
+            /Scripts/test_nature_food_enrichment.py
+            /Tests/Phase1Tests.swift
+      - run: sha256sum --check Scripts/Birder-Feedback-v11-*.zip.sha256
+      - run: python3 -m pip install Pillow==11.3.0
+      - name: Verify the exact downloadable package
+        run: python3 Scripts/test_feedback_v11_update.py
+      - name: Verify new plants, media and retained food data
+        run: |
+          python3 Scripts/test_nature_plants_v11.py
+          python3 Scripts/test_nature_food_enrichment.py
+      - name: Parse production Swift models and repository tests
+        run: |
+          swiftc --version
+          swiftc -frontend -parse BirdingCompanion/Models/NatureElement.swift BirdingCompanion/Models/Species.swift BirdingCompanion/Features/SpeciesGuide/SpeciesComponents.swift BirdingCompanion/Features/Logbook/LogbookModels.swift BirdingCompanion/Features/Logbook/LogbookView.swift BirdingCompanion/Features/Nature/NatureViews.swift Tests/Phase1Tests.swift
+      - name: Compile and test production Foundation nature model
+        run: python3 Scripts/test_feedback_v11_model.py
+      - name: Compile and test production wingspan sorting
+        run: python3 Scripts/test_feedback_v11_logic.py

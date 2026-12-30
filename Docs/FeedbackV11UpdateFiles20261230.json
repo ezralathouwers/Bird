@@ -1,0 +1,647 @@
+{
+  "version": 11,
+  "baseCommit": "6a96e92",
+  "files": {
+    "BirdingCompanion/Resources/NatureElements.json": {
+      "sha256": "d831dcdd58971d381f736a955550a50d02770f44d26c8c5d765f87969ba94ab7",
+      "knownOld": [
+        "ab5ecf420f293fcaa1e5736ec4bd5bbf995bb7094d0b5bfa0a84f0dd12224b0f"
+      ],
+      "requiredExisting": true
+    },
+    "BirdingCompanion/Resources/NatureArtworkProvenance.json": {
+      "sha256": "359342f3391180c2e16665a1dd0cccc217570e53c620b21e144eaff2861be9db",
+      "knownOld": [
+        "fc671e9b64c0fa1b8eaf30fac3cca88b4999fe37e4d850e83440553e5ec12afb"
+      ],
+      "requiredExisting": true
+    },
+    "BirdingCompanion/Features/Nature/NatureViews.swift": {
+      "sha256": "7ddd577b1818fe0ea880a1fa85c167a00c85181fa606574164a6690c56fa69d4",
+      "knownOld": [
+        "bd3198bf5239bc3c2f5ebf558674b1d2900bf282eb6f01bb20064e0fb46ff2cc"
+      ],
+      "requiredExisting": true
+    },
+    "BirdingCompanion/Features/Logbook/LogbookModels.swift": {
+      "sha256": "fddd701578fa3fff0dcb1496278d5ecb8fede48fa9f2cce8b1feb453e5cb89b2",
+      "knownOld": [
+        "98b4501fd32844b7a0deb82b8241a1e99b708dbdaa8f51016290982e0c5ea837"
+      ],
+      "requiredExisting": true
+    },
+    "BirdingCompanion/Features/Logbook/LogbookView.swift": {
+      "sha256": "d99d6768edf0b93e560c09b6c0397ce4fe670237685b00320708c16dfe884b15",
+      "knownOld": [
+        "06a7ddbd3d4bc865150c755bd91319b66bfef64f3d3fbe205d1d4f7c33362e7d"
+      ],
+      "requiredExisting": true
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-castanea-sativa.imageset/illustration.png": {
+      "sha256": "ede3a72462fd56558211480857fd6f62148c89f6635be7f06ddd2dc3ebeff580",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-castanea-sativa.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-populus-tremula.imageset/illustration.png": {
+      "sha256": "9ff6ffb83e755698d79a9589a2440d2f41201d2f965c41aab806d92247c85ba6",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-populus-tremula.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-populus-nigra.imageset/illustration.png": {
+      "sha256": "38d51031a33b5d435a7fcb2188d8c62ab62137f758370173fe28d97386bd7a36",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-populus-nigra.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-betula-pubescens.imageset/illustration.png": {
+      "sha256": "3e43df9bd33831cb2f4944d86923d3f96c3a36bd41e54f1231e78c3ff81ca791",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-betula-pubescens.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-tilia-platyphyllos.imageset/illustration.png": {
+      "sha256": "26d015992f3e7cd374e2620d51124ed90f7a9232cf7575b025d8efe4090e9e49",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-tilia-platyphyllos.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-euonymus-europaeus.imageset/illustration.png": {
+      "sha256": "1eb54a13997360deecfec9d2519dab3d89c73e7e4dd1daa11b1df77100d6265f",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-euonymus-europaeus.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-frangula-alnus.imageset/illustration.png": {
+      "sha256": "78aaa925de965b5fc835a56aeca271b2ba9c1292c9d402777439d5c4cbabe261",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-frangula-alnus.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-ligustrum-vulgare.imageset/illustration.png": {
+      "sha256": "5c09428c0f6c24596bb704de800a20be5cd4d8ef8bc4ba9dd8e6ec7aa73b32e0",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-ligustrum-vulgare.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-calluna-vulgaris.imageset/illustration.png": {
+      "sha256": "cfb0c116d847d8fdb8f23d9bae212ce54252868e3d06aa89a73da15a6b1188b4",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-calluna-vulgaris.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-cirsium-vulgare.imageset/illustration.png": {
+      "sha256": "399b9f37c7c61134f6e383b36b169cd583bd56b0e7184f9984a18b1818d8178d",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-cirsium-vulgare.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-arctium-lappa.imageset/illustration.png": {
+      "sha256": "4b6b4709489376c1cf27cf177705f418ffc3bdabd483144e3ece9b1cf80c08fe",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-arctium-lappa.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-centaurea-jacea.imageset/illustration.png": {
+      "sha256": "64e2838c90603dc5f94372e3d73054cde3200712c8b9a39911bee75d4dc5da00",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-centaurea-jacea.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-plantago-lanceolata.imageset/illustration.png": {
+      "sha256": "4895c6c819671f98a576735f0b0a56a896644502d7f85a20a22bc8a1ed6ea254",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-plantago-lanceolata.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-stellaria-media.imageset/illustration.png": {
+      "sha256": "3f468899693639b8b89389c5764b9f7ea829d906d072177ace68a2a7036013a7",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-stellaria-media.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-senecio-vulgaris.imageset/illustration.png": {
+      "sha256": "7bea4a7de87d94e840f8c5d119b9825ba1eb35bfacc897c1ea419f3a7467877c",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-senecio-vulgaris.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-rumex-acetosa.imageset/illustration.png": {
+      "sha256": "d58c8b10d816e04ca9ed1e5bf71f9acc13fea89334415c1c94929fa69341e4c3",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-rumex-acetosa.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-poa-pratensis.imageset/illustration.png": {
+      "sha256": "04766ea270a799d4e7aa3ed133b3512a17111f53af2a5360fb741ef4631662df",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-poa-pratensis.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-alnus-incana.imageset/illustration.png": {
+      "sha256": "18f86be8b84c9b9c1a8564acb529a4ed54bad66da4ab62c071878b22c3f2267a",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-alnus-incana.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-sorbus-aria.imageset/illustration.png": {
+      "sha256": "261a9068c9344b10362a73179c85dc40e8ac772271ead58edebf0da885c05398",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-sorbus-aria.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-sambucus-racemosa.imageset/illustration.png": {
+      "sha256": "38a19a0cd2ff6af87b3c606fb503bc86ddd2914615712785b1e0d3241a1219c2",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-sambucus-racemosa.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-rhamnus-cathartica.imageset/illustration.png": {
+      "sha256": "c91f0f8b9c92fea212400250ccc094f8e17e4eeeb41a01085662ae4fb703f950",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-rhamnus-cathartica.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-prunus-cerasifera.imageset/illustration.png": {
+      "sha256": "c8779ba46e4abed02196cdac710d5a1d28413630717d659a200e964221d4343a",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-prunus-cerasifera.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-rubus-idaeus.imageset/illustration.png": {
+      "sha256": "12b1ded51590b186af31b7a05c4ea52b094836b0cba704a04787e78a487c714c",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-rubus-idaeus.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-cirsium-arvense.imageset/illustration.png": {
+      "sha256": "322d28cc6c5e6a84feb1c32306e192866f34755f94c93a4bb06f997b0546df4c",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-cirsium-arvense.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-carduus-nutans.imageset/illustration.png": {
+      "sha256": "c6551adbac466d420e5aa6e8bb69d9c624d075753ae3a2c96969da5e1a87e620",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-carduus-nutans.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-centaurea-cyanus.imageset/illustration.png": {
+      "sha256": "b43d3d9a7d4188d08a034cd238d817a47d8881bf5ee1331e575f252684df27ce",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-centaurea-cyanus.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-chenopodium-album.imageset/illustration.png": {
+      "sha256": "43c073a257a3911ad00e62cdea6c9eab0754956fc7879dd50c0c13c00ede9d60",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-chenopodium-album.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-polygonum-aviculare.imageset/illustration.png": {
+      "sha256": "d19d21fd6e28b062cb545a008e00a5a65afbeb0a6ce85438caa69c3abba05b8b",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-polygonum-aviculare.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-brassica-napus.imageset/illustration.png": {
+      "sha256": "0b844e87e23a736ac608e65a1a06a723816d9781e0796af6be2bd89403ba1913",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-brassica-napus.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-aesculus-hippocastanum.imageset/illustration.png": {
+      "sha256": "b9e24d3c820999db0f8b51092db3ca7cf04eb5296c9f83249e6960a81565a960",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-aesculus-hippocastanum.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-platanus-hispanica.imageset/illustration.png": {
+      "sha256": "cee1216c01fe31d880c33ccab48dd35e190c3f125bfc95532a2e9e3a0d4bbd97",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-platanus-hispanica.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-juglans-regia.imageset/illustration.png": {
+      "sha256": "dfbf1778e098be689d0dcab756afb9974c7e55994f2ca539f901f85e209a6562",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-juglans-regia.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-picea-sitchensis.imageset/illustration.png": {
+      "sha256": "24809402e35d05029d5dd7b0464289daee4744db37d562f7166e4315a97dad11",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-picea-sitchensis.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-pinus-mugo.imageset/illustration.png": {
+      "sha256": "5b389ca7c5d26ea31fc5507c3eb49cab00766f42f1d5ec243d645af9bbf93747",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-pinus-mugo.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-prunus-serotina.imageset/illustration.png": {
+      "sha256": "a695cf32eeff87a435660b50f80c11afe6aeb3cb7ddac593159e1ae5f615787c",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-prunus-serotina.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-prunus-laurocerasus.imageset/illustration.png": {
+      "sha256": "e550b08c72a3f0aae959be63ff1913d9158119c15714111e9fadc566851ca158",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-prunus-laurocerasus.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-cotoneaster-horizontalis.imageset/illustration.png": {
+      "sha256": "5e8fa2fd43fb6c9dbd59530e9c5fd22cb59bded0b6d851df80ce191371bb80d5",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-cotoneaster-horizontalis.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-berberis-vulgaris.imageset/illustration.png": {
+      "sha256": "6d61e8210b6869b309dd646d7fe0587b8abe4d634e6875a339b6b621928c6bd7",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-berberis-vulgaris.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-pyracantha-coccinea.imageset/illustration.png": {
+      "sha256": "7cabfff26420d1c7b440ed713d8ccfb652565266a068f1072d2c559ac5aeefda",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-pyracantha-coccinea.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-rosa-arvensis.imageset/illustration.png": {
+      "sha256": "29419fc2fcd3f61ca8814325eafde2a83b8ff241d185061aac984ce113b79a0b",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-rosa-arvensis.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-rubus-laciniatus.imageset/illustration.png": {
+      "sha256": "9b0d18803fcda5d3bca9cb5a583178c7c92d09f390861cb1f8d2ab16956c918f",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-rubus-laciniatus.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-clematis-vitalba.imageset/illustration.png": {
+      "sha256": "a3fad68408d750e9912df4fe869bbfb5761c4e83c984244dee53cfe527d2204f",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-clematis-vitalba.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-humulus-lupulus.imageset/illustration.png": {
+      "sha256": "966c248b3174848a10f23231ac62139dc8d567b39e375cba906549b9388df62e",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-humulus-lupulus.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-solanum-dulcamara.imageset/illustration.png": {
+      "sha256": "fa6310959f1360aafb180047218e0ee2ffc751a04294171675c646ec7ed24e7e",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-solanum-dulcamara.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-typha-latifolia.imageset/illustration.png": {
+      "sha256": "9f00ec2333de10d9b77933f7bbdbf11951747cd7d24add0a02a919a98756454d",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-typha-latifolia.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-typha-angustifolia.imageset/illustration.png": {
+      "sha256": "61a77e723a90c81194fa8fa82af2a058077335c3ffce130c70e0dc3cce6acf31",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-typha-angustifolia.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-phalaris-arundinacea.imageset/illustration.png": {
+      "sha256": "8cf5c54667f86accf9fd04ebe8dcc5d693c128496d5eb2dece93eb4b1ff2983a",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-phalaris-arundinacea.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-calamagrostis-epigejos.imageset/illustration.png": {
+      "sha256": "c308a05270650ac9f037db15c1e2e03fd304a459fbacace90740cdc59e7a5dd0",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-calamagrostis-epigejos.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-juncus-effusus.imageset/illustration.png": {
+      "sha256": "e4ecfab42804d1dc8e17a2d801e6461f2e2f44a0a73756167e68e4281af13bb1",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-juncus-effusus.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-carex-acutiformis.imageset/illustration.png": {
+      "sha256": "711b7122964515adf460a0332415a820e75b1a558ee0d503529a957239945628",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-carex-acutiformis.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-rumex-obtusifolius.imageset/illustration.png": {
+      "sha256": "ec70f90e84d1e841fd1115e96c2ba2e087416579891b6ae0c8aaf8d2f244a0a5",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-rumex-obtusifolius.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-plantago-major.imageset/illustration.png": {
+      "sha256": "93d9b77f2fd15bf692e307d915199611429fb661edb3d287824cb732d874262b",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-plantago-major.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-persicaria-lapathifolia.imageset/illustration.png": {
+      "sha256": "d9026bd2fb888d7cc8bd4bfdcde40a7d85a87ea903eece89f72f2b5490feac69",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-B-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-persicaria-lapathifolia.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-artemisia-vulgaris.imageset/illustration.png": {
+      "sha256": "1538a13229cb18cb92e20588d1a77619c4ade3e8d3f374e22c403a660572f3ef",
+      "knownOld": [],
+      "requiredExisting": false,
+      "archive": "Birder-Feedback-v11-illustraties-A-20261230.zip"
+    },
+    "BirdingCompanion/Resources/Assets.xcassets/nature-v11-artemisia-vulgaris.imageset/Contents.json": {
+      "sha256": "9ae887bcc9d699d9560163809a8938d17b196d27089e94b7f642de7e1ffa278c",
+      "knownOld": [],
+      "requiredExisting": false
+    }
+  },
+  "archives": {
+    "Birder-Feedback-v11-illustraties-A-20261230.zip": {
+      "file": "Scripts/Birder-Feedback-v11-illustraties-A-20261230.zip",
+      "bytes": 65522870,
+      "sha256": "b834fc5f2a44405845c5c55536494b6e307a468b54266e5569074ed237d7b002"
+    },
+    "Birder-Feedback-v11-illustraties-B-20261230.zip": {
+      "file": "Scripts/Birder-Feedback-v11-illustraties-B-20261230.zip",
+      "bytes": 65539039,
+      "sha256": "504b1b3f853a7c3eec0929695d936e4bdd54d4c87d04f98fc2b9b8f2b45b05c7"
+    }
+  }
+}

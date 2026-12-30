@@ -196,8 +196,17 @@ struct BirdFamily: Identifiable, Hashable, Sendable {
 }
 
 enum LogbookSort: String, CaseIterable {
-    case family, lastLogged
-    var label: String { self == .family ? "Per familie" : "Laatst ontdekt" }
+    case family, lastLogged, wingspanAscending, wingspanDescending
+    var label: String {
+        switch self {
+        case .family: "Per familie"
+        case .lastLogged: "Laatst ontdekt"
+        case .wingspanAscending: "Spanwijdte · klein naar groot"
+        case .wingspanDescending: "Spanwijdte · groot naar klein"
+        }
+    }
+    var usesWingspan: Bool { self == .wingspanAscending || self == .wingspanDescending }
+    var selectingWingspan: Self { self == .wingspanAscending ? .wingspanDescending : .wingspanAscending }
 }
 
 struct LoggedSpecies: Identifiable, Sendable {
@@ -213,18 +222,33 @@ struct LoggedFamily: Identifiable, Sendable {
 }
 
 struct LogbookProjection {
-    static func species(observations: [Observation], catalog: [Species], sort: LogbookSort) -> [LoggedSpecies] {
+    static func species(observations: [Observation], catalog: [Species], sort: LogbookSort,
+                        wingspan: (String) -> SpeciesWingspan? = { SpeciesDetailsCatalog.details(for: $0)?.wingspan }) -> [LoggedSpecies] {
         var earliest: [String: Observation] = [:]
         for observation in observations {
             if let existing = earliest[observation.speciesID], existing.observedAt <= observation.observedAt { continue }
             earliest[observation.speciesID] = observation
         }
         let known = catalog.reduce(into: [String: Species]()) { $0[$1.id] = $1 }
+        let spans: [String: Double] = sort.usesWingspan ? earliest.keys.reduce(into: [:]) { values, id in
+            if let span = wingspan(id), span.isValid {
+                values[id] = (span.minimumCM + span.maximumCM) / 2
+            }
+        } : [:]
         return earliest.values.map { record in
             let bird = known[record.speciesID] ?? BirdNETSpeciesLookup.species(id: record.speciesID) ?? Species(id: record.speciesID, taxonomyVersion: record.taxonomyVersion,
                 dutchName: "Onbekende soort", englishName: "Unknown species", scientificName: "")
             return LoggedSpecies(species: bird, firstObservedAt: record.observedAt)
         }.sorted {
+            if sort.usesWingspan {
+                switch (spans[$0.id], spans[$1.id]) {
+                case let (left?, right?) where left != right:
+                    return sort == .wingspanAscending ? left < right : left > right
+                case (_?, nil): return true
+                case (nil, _?): return false
+                default: break
+                }
+            }
             if sort == .lastLogged, $0.firstObservedAt != $1.firstObservedAt { return $0.firstObservedAt > $1.firstObservedAt }
             return nameComesBefore($0.species, $1.species)
         }

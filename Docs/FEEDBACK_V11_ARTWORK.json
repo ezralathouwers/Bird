@@ -1,0 +1,4138 @@
+[
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-castanea-sativa.imageset/illustration.png",
+    "asset": "nature-v11-castanea-sativa",
+    "id": "nature:castanea-sativa",
+    "scientificName": "Castanea sativa",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.455078125,
+        "height": 0.2744140625
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2744140625,
+        "width": 0.455078125,
+        "height": 0.7255859375
+      },
+      "study": {
+        "x": 0.455078125,
+        "y": 0.0,
+        "width": 0.544921875,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "ede3a72462fd56558211480857fd6f62148c89f6635be7f06ddd2dc3ebeff580",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 699,
+        "panelHeight": 281,
+        "paintWidth": 294,
+        "paintHeight": 192,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 699,
+        "panelHeight": 743,
+        "paintWidth": 611,
+        "paintHeight": 656,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 837,
+        "panelHeight": 1024,
+        "paintWidth": 745,
+        "paintHeight": 987,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": true,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-01.imageset/illustration.png",
+      "sha256": "09cfc73499d7030adcb1a722f1ad71a2062e2e0e9b315e3840e880df5300099b",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 374,
+          "paintHeight": 386,
+          "longSideIncrease": 1.699
+        },
+        "study": {
+          "paintWidth": 413,
+          "paintHeight": 386,
+          "longSideIncrease": 2.39
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-populus-tremula.imageset/illustration.png",
+    "asset": "nature-v11-populus-tremula",
+    "id": "nature:populus-tremula",
+    "scientificName": "Populus tremula",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4440104166666667,
+        "height": 0.25
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.25,
+        "width": 0.4440104166666667,
+        "height": 0.75
+      },
+      "study": {
+        "x": 0.4440104166666667,
+        "y": 0.0,
+        "width": 0.5559895833333334,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "9ff6ffb83e755698d79a9589a2440d2f41201d2f965c41aab806d92247c85ba6",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 682,
+        "panelHeight": 256,
+        "paintWidth": 303,
+        "paintHeight": 238,
+        "edgeAlpha": 3
+      },
+      "dynamic": {
+        "panelWidth": 682,
+        "panelHeight": 768,
+        "paintWidth": 570,
+        "paintHeight": 741,
+        "edgeAlpha": 3
+      },
+      "study": {
+        "panelWidth": 854,
+        "panelHeight": 1024,
+        "paintWidth": 745,
+        "paintHeight": 951,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-01.imageset/illustration.png",
+      "sha256": "09cfc73499d7030adcb1a722f1ad71a2062e2e0e9b315e3840e880df5300099b",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 349,
+          "paintHeight": 433,
+          "longSideIncrease": 1.711
+        },
+        "study": {
+          "paintWidth": 384,
+          "paintHeight": 360,
+          "longSideIncrease": 2.477
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-populus-nigra.imageset/illustration.png",
+    "asset": "nature-v11-populus-nigra",
+    "id": "nature:populus-nigra",
+    "scientificName": "Populus nigra",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4915364583333333,
+        "height": 0.275390625
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.275390625,
+        "width": 0.4915364583333333,
+        "height": 0.724609375
+      },
+      "study": {
+        "x": 0.4915364583333333,
+        "y": 0.0,
+        "width": 0.5084635416666666,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "38d51031a33b5d435a7fcb2188d8c62ab62137f758370173fe28d97386bd7a36",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 755,
+        "panelHeight": 282,
+        "paintWidth": 366,
+        "paintHeight": 266,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 755,
+        "panelHeight": 742,
+        "paintWidth": 685,
+        "paintHeight": 721,
+        "edgeAlpha": 2
+      },
+      "study": {
+        "panelWidth": 781,
+        "panelHeight": 1024,
+        "paintWidth": 718,
+        "paintHeight": 972,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-02.imageset/illustration.png",
+      "sha256": "089cf2113e3ec9cd280a7df4ef46a2a82746e44541b1fdae634dc3864b7e6297",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 343,
+          "paintHeight": 330,
+          "longSideIncrease": 2.102
+        },
+        "study": {
+          "paintWidth": 276,
+          "paintHeight": 325,
+          "longSideIncrease": 2.991
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-betula-pubescens.imageset/illustration.png",
+    "asset": "nature-v11-betula-pubescens",
+    "id": "nature:betula-pubescens",
+    "scientificName": "Betula pubescens",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.451171875,
+        "height": 0.248046875
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.248046875,
+        "width": 0.451171875,
+        "height": 0.751953125
+      },
+      "study": {
+        "x": 0.451171875,
+        "y": 0.0,
+        "width": 0.548828125,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "3e43df9bd33831cb2f4944d86923d3f96c3a36bd41e54f1231e78c3ff81ca791",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 253,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 693,
+        "panelHeight": 254,
+        "paintWidth": 396,
+        "paintHeight": 237,
+        "edgeAlpha": 8
+      },
+      "dynamic": {
+        "panelWidth": 693,
+        "panelHeight": 770,
+        "paintWidth": 540,
+        "paintHeight": 754,
+        "edgeAlpha": 8
+      },
+      "study": {
+        "panelWidth": 843,
+        "panelHeight": 1024,
+        "paintWidth": 754,
+        "paintHeight": 988,
+        "edgeAlpha": 2
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-03.imageset/illustration.png",
+      "sha256": "298b2588b133071e1dab7ff0fd1d813e8375cdc497be47598283eabff65ec29b",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 255,
+          "paintHeight": 351,
+          "longSideIncrease": 2.148
+        },
+        "study": {
+          "paintWidth": 252,
+          "paintHeight": 313,
+          "longSideIncrease": 3.157
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-tilia-platyphyllos.imageset/illustration.png",
+    "asset": "nature-v11-tilia-platyphyllos",
+    "id": "nature:tilia-platyphyllos",
+    "scientificName": "Tilia platyphyllos",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4388020833333333,
+        "height": 0.2783203125
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2783203125,
+        "width": 0.4388020833333333,
+        "height": 0.7216796875
+      },
+      "study": {
+        "x": 0.4388020833333333,
+        "y": 0.0,
+        "width": 0.5611979166666666,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "26d015992f3e7cd374e2620d51124ed90f7a9232cf7575b025d8efe4090e9e49",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 674,
+        "panelHeight": 285,
+        "paintWidth": 294,
+        "paintHeight": 205,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 674,
+        "panelHeight": 739,
+        "paintWidth": 594,
+        "paintHeight": 674,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 862,
+        "panelHeight": 1024,
+        "paintWidth": 759,
+        "paintHeight": 885,
+        "edgeAlpha": 0
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-03.imageset/illustration.png",
+      "sha256": "298b2588b133071e1dab7ff0fd1d813e8375cdc497be47598283eabff65ec29b",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 307,
+          "paintHeight": 322,
+          "longSideIncrease": 2.093
+        },
+        "study": {
+          "paintWidth": 289,
+          "paintHeight": 271,
+          "longSideIncrease": 3.062
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-euonymus-europaeus.imageset/illustration.png",
+    "asset": "nature-v11-euonymus-europaeus",
+    "id": "nature:euonymus-europaeus",
+    "scientificName": "Euonymus europaeus",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.462890625,
+        "height": 0.2333984375
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2333984375,
+        "width": 0.462890625,
+        "height": 0.7666015625
+      },
+      "study": {
+        "x": 0.462890625,
+        "y": 0.0,
+        "width": 0.537109375,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "1eb54a13997360deecfec9d2519dab3d89c73e7e4dd1daa11b1df77100d6265f",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 253,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 711,
+        "panelHeight": 239,
+        "paintWidth": 338,
+        "paintHeight": 208,
+        "edgeAlpha": 3
+      },
+      "dynamic": {
+        "panelWidth": 711,
+        "panelHeight": 785,
+        "paintWidth": 660,
+        "paintHeight": 754,
+        "edgeAlpha": 3
+      },
+      "study": {
+        "panelWidth": 825,
+        "panelHeight": 1024,
+        "paintWidth": 784,
+        "paintHeight": 975,
+        "edgeAlpha": 2
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-06.imageset/illustration.png",
+      "sha256": "77eca86b3f1a069649c8f9da72862e2a2e246ff43a8d373de311d6dd18f93ab2",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 300,
+          "paintHeight": 320,
+          "longSideIncrease": 2.356
+        },
+        "study": {
+          "paintWidth": 273,
+          "paintHeight": 278,
+          "longSideIncrease": 3.507
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-frangula-alnus.imageset/illustration.png",
+    "asset": "nature-v11-frangula-alnus",
+    "id": "nature:frangula-alnus",
+    "scientificName": "Frangula alnus",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4811197916666667,
+        "height": 0.2548828125
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2548828125,
+        "width": 0.4811197916666667,
+        "height": 0.7451171875
+      },
+      "study": {
+        "x": 0.4811197916666667,
+        "y": 0.0,
+        "width": 0.5188802083333334,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "78aaa925de965b5fc835a56aeca271b2ba9c1292c9d402777439d5c4cbabe261",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 739,
+        "panelHeight": 261,
+        "paintWidth": 352,
+        "paintHeight": 230,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 739,
+        "panelHeight": 763,
+        "paintWidth": 659,
+        "paintHeight": 718,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 797,
+        "panelHeight": 1024,
+        "paintWidth": 724,
+        "paintHeight": 990,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-06.imageset/illustration.png",
+      "sha256": "77eca86b3f1a069649c8f9da72862e2a2e246ff43a8d373de311d6dd18f93ab2",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 312,
+          "paintHeight": 322,
+          "longSideIncrease": 2.23
+        },
+        "study": {
+          "paintWidth": 282,
+          "paintHeight": 285,
+          "longSideIncrease": 3.474
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-ligustrum-vulgare.imageset/illustration.png",
+    "asset": "nature-v11-ligustrum-vulgare",
+    "id": "nature:ligustrum-vulgare",
+    "scientificName": "Ligustrum vulgare",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4908854166666667,
+        "height": 0.2578125
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2578125,
+        "width": 0.4908854166666667,
+        "height": 0.7421875
+      },
+      "study": {
+        "x": 0.4908854166666667,
+        "y": 0.0,
+        "width": 0.5091145833333334,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "5c09428c0f6c24596bb704de800a20be5cd4d8ef8bc4ba9dd8e6ec7aa73b32e0",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 754,
+        "panelHeight": 264,
+        "paintWidth": 318,
+        "paintHeight": 240,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 754,
+        "panelHeight": 760,
+        "paintWidth": 686,
+        "paintHeight": 721,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 782,
+        "panelHeight": 1024,
+        "paintWidth": 660,
+        "paintHeight": 968,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-07.imageset/illustration.png",
+      "sha256": "da28012739c543efdbd1cdfd0e429485723626e9a9cd07fc0e59ffa2dd264ea4",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 358,
+          "paintHeight": 329,
+          "longSideIncrease": 2.014
+        },
+        "study": {
+          "paintWidth": 263,
+          "paintHeight": 325,
+          "longSideIncrease": 2.978
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-calluna-vulgaris.imageset/illustration.png",
+    "asset": "nature-v11-calluna-vulgaris",
+    "id": "nature:calluna-vulgaris",
+    "scientificName": "Calluna vulgaris",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.5169270833333334,
+        "height": 0.333984375
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.333984375,
+        "width": 0.5169270833333334,
+        "height": 0.666015625
+      },
+      "study": {
+        "x": 0.5169270833333334,
+        "y": 0.0,
+        "width": 0.4830729166666667,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "cfb0c116d847d8fdb8f23d9bae212ce54252868e3d06aa89a73da15a6b1188b4",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 794,
+        "panelHeight": 342,
+        "paintWidth": 206,
+        "paintHeight": 317,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 794,
+        "panelHeight": 682,
+        "paintWidth": 713,
+        "paintHeight": 624,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 742,
+        "panelHeight": 1024,
+        "paintWidth": 617,
+        "paintHeight": 995,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-09.imageset/illustration.png",
+      "sha256": "4bf50070cc782d9a02efe6d20e5b354ce61fe7a97c7ab97e75c0ad6a7a583bac",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 363,
+          "paintHeight": 328,
+          "longSideIncrease": 1.964
+        },
+        "study": {
+          "paintWidth": 221,
+          "paintHeight": 359,
+          "longSideIncrease": 2.772
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-cirsium-vulgare.imageset/illustration.png",
+    "asset": "nature-v11-cirsium-vulgare",
+    "id": "nature:cirsium-vulgare",
+    "scientificName": "Cirsium vulgare",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4264322916666667,
+        "height": 0.19921875
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.19921875,
+        "width": 0.4264322916666667,
+        "height": 0.80078125
+      },
+      "study": {
+        "x": 0.4264322916666667,
+        "y": 0.0,
+        "width": 0.5735677083333334,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "399b9f37c7c61134f6e383b36b169cd583bd56b0e7184f9984a18b1818d8178d",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 655,
+        "panelHeight": 204,
+        "paintWidth": 416,
+        "paintHeight": 185,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 655,
+        "panelHeight": 820,
+        "paintWidth": 527,
+        "paintHeight": 798,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 881,
+        "panelHeight": 1024,
+        "paintWidth": 817,
+        "paintHeight": 994,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-09.imageset/illustration.png",
+      "sha256": "4bf50070cc782d9a02efe6d20e5b354ce61fe7a97c7ab97e75c0ad6a7a583bac",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 331,
+          "paintHeight": 370,
+          "longSideIncrease": 2.157
+        },
+        "study": {
+          "paintWidth": 362,
+          "paintHeight": 344,
+          "longSideIncrease": 2.746
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-arctium-lappa.imageset/illustration.png",
+    "asset": "nature-v11-arctium-lappa",
+    "id": "nature:arctium-lappa",
+    "scientificName": "Arctium lappa",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.44140625,
+        "height": 0.244140625
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.244140625,
+        "width": 0.44140625,
+        "height": 0.755859375
+      },
+      "study": {
+        "x": 0.44140625,
+        "y": 0.0,
+        "width": 0.55859375,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "4b6b4709489376c1cf27cf177705f418ffc3bdabd483144e3ece9b1cf80c08fe",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 678,
+        "panelHeight": 250,
+        "paintWidth": 301,
+        "paintHeight": 235,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 678,
+        "panelHeight": 774,
+        "paintWidth": 546,
+        "paintHeight": 754,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 858,
+        "panelHeight": 1024,
+        "paintWidth": 772,
+        "paintHeight": 997,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": true,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-10.imageset/illustration.png",
+      "sha256": "3b39187c04241c8ada5e64d310424c9f6959e010a4bfaf37e0065d72c2bf0dbc",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 287,
+          "paintHeight": 346,
+          "longSideIncrease": 2.179
+        },
+        "study": {
+          "paintWidth": 264,
+          "paintHeight": 323,
+          "longSideIncrease": 3.087
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-centaurea-jacea.imageset/illustration.png",
+    "asset": "nature-v11-centaurea-jacea",
+    "id": "nature:centaurea-jacea",
+    "scientificName": "Centaurea jacea",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4270833333333333,
+        "height": 0.2421875
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2421875,
+        "width": 0.4270833333333333,
+        "height": 0.7578125
+      },
+      "study": {
+        "x": 0.4270833333333333,
+        "y": 0.0,
+        "width": 0.5729166666666666,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "64e2838c90603dc5f94372e3d73054cde3200712c8b9a39911bee75d4dc5da00",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 656,
+        "panelHeight": 248,
+        "paintWidth": 285,
+        "paintHeight": 222,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 656,
+        "panelHeight": 776,
+        "paintWidth": 500,
+        "paintHeight": 742,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 880,
+        "panelHeight": 1024,
+        "paintWidth": 768,
+        "paintHeight": 983,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-10.imageset/illustration.png",
+      "sha256": "3b39187c04241c8ada5e64d310424c9f6959e010a4bfaf37e0065d72c2bf0dbc",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 261,
+          "paintHeight": 333,
+          "longSideIncrease": 2.228
+        },
+        "study": {
+          "paintWidth": 257,
+          "paintHeight": 315,
+          "longSideIncrease": 3.121
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-plantago-lanceolata.imageset/illustration.png",
+    "asset": "nature-v11-plantago-lanceolata",
+    "id": "nature:plantago-lanceolata",
+    "scientificName": "Plantago lanceolata",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4765625,
+        "height": 0.2490234375
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2490234375,
+        "width": 0.4765625,
+        "height": 0.7509765625
+      },
+      "study": {
+        "x": 0.4765625,
+        "y": 0.0,
+        "width": 0.5234375,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "4895c6c819671f98a576735f0b0a56a896644502d7f85a20a22bc8a1ed6ea254",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 732,
+        "panelHeight": 255,
+        "paintWidth": 278,
+        "paintHeight": 235,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 732,
+        "panelHeight": 769,
+        "paintWidth": 553,
+        "paintHeight": 735,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 804,
+        "panelHeight": 1024,
+        "paintWidth": 660,
+        "paintHeight": 1007,
+        "edgeAlpha": 3
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-11.imageset/illustration.png",
+      "sha256": "263ecd8a8e560b374179103924e6a86eea35104467940f9cfb6df71778f409f7",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 348,
+          "paintHeight": 406,
+          "longSideIncrease": 1.81
+        },
+        "study": {
+          "paintWidth": 193,
+          "paintHeight": 387,
+          "longSideIncrease": 2.602
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-stellaria-media.imageset/illustration.png",
+    "asset": "nature-v11-stellaria-media",
+    "id": "nature:stellaria-media",
+    "scientificName": "Stellaria media",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4967447916666667,
+        "height": 0.267578125
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.267578125,
+        "width": 0.4967447916666667,
+        "height": 0.732421875
+      },
+      "study": {
+        "x": 0.4967447916666667,
+        "y": 0.0,
+        "width": 0.5032552083333334,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "3f468899693639b8b89389c5764b9f7ea829d906d072177ace68a2a7036013a7",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 763,
+        "panelHeight": 274,
+        "paintWidth": 302,
+        "paintHeight": 181,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 763,
+        "panelHeight": 750,
+        "paintWidth": 579,
+        "paintHeight": 670,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 773,
+        "panelHeight": 1024,
+        "paintWidth": 572,
+        "paintHeight": 928,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-11.imageset/illustration.png",
+      "sha256": "263ecd8a8e560b374179103924e6a86eea35104467940f9cfb6df71778f409f7",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 432,
+          "paintHeight": 364,
+          "longSideIncrease": 1.551
+        },
+        "study": {
+          "paintWidth": 250,
+          "paintHeight": 376,
+          "longSideIncrease": 2.468
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-senecio-vulgaris.imageset/illustration.png",
+    "asset": "nature-v11-senecio-vulgaris",
+    "id": "nature:senecio-vulgaris",
+    "scientificName": "Senecio vulgaris",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4381510416666667,
+        "height": 0.2099609375
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2099609375,
+        "width": 0.4381510416666667,
+        "height": 0.7900390625
+      },
+      "study": {
+        "x": 0.4381510416666667,
+        "y": 0.0,
+        "width": 0.5618489583333334,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "7bea4a7de87d94e840f8c5d119b9825ba1eb35bfacc897c1ea419f3a7467877c",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 673,
+        "panelHeight": 215,
+        "paintWidth": 321,
+        "paintHeight": 197,
+        "edgeAlpha": 3
+      },
+      "dynamic": {
+        "panelWidth": 673,
+        "panelHeight": 809,
+        "paintWidth": 521,
+        "paintHeight": 791,
+        "edgeAlpha": 2
+      },
+      "study": {
+        "panelWidth": 863,
+        "panelHeight": 1024,
+        "paintWidth": 766,
+        "paintHeight": 969,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": true,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-12.imageset/illustration.png",
+      "sha256": "5937763e050ad72fda9a744086a2bdd986da6402de3b9a6de75fb2a7bb6fa4b8",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 267,
+          "paintHeight": 343,
+          "longSideIncrease": 2.306
+        },
+        "study": {
+          "paintWidth": 242,
+          "paintHeight": 335,
+          "longSideIncrease": 2.893
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-rumex-acetosa.imageset/illustration.png",
+    "asset": "nature-v11-rumex-acetosa",
+    "id": "nature:rumex-acetosa",
+    "scientificName": "Rumex acetosa",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4544270833333333,
+        "height": 0.28125
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.28125,
+        "width": 0.4544270833333333,
+        "height": 0.71875
+      },
+      "study": {
+        "x": 0.4544270833333333,
+        "y": 0.0,
+        "width": 0.5455729166666666,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "d58c8b10d816e04ca9ed1e5bf71f9acc13fea89334415c1c94929fa69341e4c3",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 698,
+        "panelHeight": 288,
+        "paintWidth": 142,
+        "paintHeight": 217,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 698,
+        "panelHeight": 736,
+        "paintWidth": 450,
+        "paintHeight": 689,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 838,
+        "panelHeight": 1024,
+        "paintWidth": 568,
+        "paintHeight": 985,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-12.imageset/illustration.png",
+      "sha256": "5937763e050ad72fda9a744086a2bdd986da6402de3b9a6de75fb2a7bb6fa4b8",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 260,
+          "paintHeight": 391,
+          "longSideIncrease": 1.762
+        },
+        "study": {
+          "paintWidth": 210,
+          "paintHeight": 380,
+          "longSideIncrease": 2.592
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-poa-pratensis.imageset/illustration.png",
+    "asset": "nature-v11-poa-pratensis",
+    "id": "nature:poa-pratensis",
+    "scientificName": "Poa pratensis",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.5104166666666666,
+        "height": 0.2734375
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2734375,
+        "width": 0.5104166666666666,
+        "height": 0.7265625
+      },
+      "study": {
+        "x": 0.5104166666666666,
+        "y": 0.0,
+        "width": 0.4895833333333333,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "04766ea270a799d4e7aa3ed133b3512a17111f53af2a5360fb741ef4631662df",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 784,
+        "panelHeight": 280,
+        "paintWidth": 261,
+        "paintHeight": 261,
+        "edgeAlpha": 2
+      },
+      "dynamic": {
+        "panelWidth": 784,
+        "panelHeight": 744,
+        "paintWidth": 629,
+        "paintHeight": 726,
+        "edgeAlpha": 2
+      },
+      "study": {
+        "panelWidth": 752,
+        "panelHeight": 1024,
+        "paintWidth": 589,
+        "paintHeight": 987,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v8-atlas-13.imageset/illustration.png",
+      "sha256": "9375dcf1b051924cb8f36dce257e676d3079ae68153f75599fdd944787e0d5e2",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 298,
+          "paintHeight": 398,
+          "longSideIncrease": 1.824
+        },
+        "study": {
+          "paintWidth": 243,
+          "paintHeight": 393,
+          "longSideIncrease": 2.511
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-alnus-incana.imageset/illustration.png",
+    "asset": "nature-v11-alnus-incana",
+    "id": "nature:alnus-incana",
+    "scientificName": "Alnus incana",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4537760416666667,
+        "height": 0.2421875
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2421875,
+        "width": 0.4537760416666667,
+        "height": 0.7578125
+      },
+      "study": {
+        "x": 0.4537760416666667,
+        "y": 0.0,
+        "width": 0.5462239583333334,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "18f86be8b84c9b9c1a8564acb529a4ed54bad66da4ab62c071878b22c3f2267a",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 697,
+        "panelHeight": 248,
+        "paintWidth": 350,
+        "paintHeight": 229,
+        "edgeAlpha": 2
+      },
+      "dynamic": {
+        "panelWidth": 697,
+        "panelHeight": 776,
+        "paintWidth": 588,
+        "paintHeight": 751,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 839,
+        "panelHeight": 1024,
+        "paintWidth": 789,
+        "paintHeight": 967,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-01.imageset/illustration.png",
+      "sha256": "1487de34e681fcd10bba958ecb3fcb373fb9844401d92a3cacd709f2f10039be",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 298,
+          "paintHeight": 378,
+          "longSideIncrease": 1.987
+        },
+        "study": {
+          "paintWidth": 299,
+          "paintHeight": 316,
+          "longSideIncrease": 3.06
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-sorbus-aria.imageset/illustration.png",
+    "asset": "nature-v11-sorbus-aria",
+    "id": "nature:sorbus-aria",
+    "scientificName": "Sorbus aria",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.443359375,
+        "height": 0.26171875
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.26171875,
+        "width": 0.443359375,
+        "height": 0.73828125
+      },
+      "study": {
+        "x": 0.443359375,
+        "y": 0.0,
+        "width": 0.556640625,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "261a9068c9344b10362a73179c85dc40e8ac772271ead58edebf0da885c05398",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 681,
+        "panelHeight": 268,
+        "paintWidth": 367,
+        "paintHeight": 243,
+        "edgeAlpha": 6
+      },
+      "dynamic": {
+        "panelWidth": 681,
+        "panelHeight": 756,
+        "paintWidth": 608,
+        "paintHeight": 728,
+        "edgeAlpha": 6
+      },
+      "study": {
+        "panelWidth": 855,
+        "panelHeight": 1024,
+        "paintWidth": 765,
+        "paintHeight": 949,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": true,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-03.imageset/illustration.png",
+      "sha256": "53d87847bc80cc6b61685552dd5a72dcf1875ceeea15d15cea5664601999bd1f",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 340,
+          "paintHeight": 359,
+          "longSideIncrease": 2.028
+        },
+        "study": {
+          "paintWidth": 317,
+          "paintHeight": 332,
+          "longSideIncrease": 2.858
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-sambucus-racemosa.imageset/illustration.png",
+    "asset": "nature-v11-sambucus-racemosa",
+    "id": "nature:sambucus-racemosa",
+    "scientificName": "Sambucus racemosa",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4186197916666667,
+        "height": 0.296875
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.296875,
+        "width": 0.4186197916666667,
+        "height": 0.703125
+      },
+      "study": {
+        "x": 0.4186197916666667,
+        "y": 0.0,
+        "width": 0.5813802083333334,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "38a19a0cd2ff6af87b3c606fb503bc86ddd2914615712785b1e0d3241a1219c2",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 643,
+        "panelHeight": 304,
+        "paintWidth": 233,
+        "paintHeight": 227,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 643,
+        "panelHeight": 720,
+        "paintWidth": 562,
+        "paintHeight": 648,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 893,
+        "panelHeight": 1024,
+        "paintWidth": 808,
+        "paintHeight": 940,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-04.imageset/illustration.png",
+      "sha256": "ede198d12d43e4cb2fe4107d7009543dbf0e5bbef24a23b3792f655f6c56d830",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 349,
+          "paintHeight": 322,
+          "longSideIncrease": 1.857
+        },
+        "study": {
+          "paintWidth": 291,
+          "paintHeight": 283,
+          "longSideIncrease": 3.23
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-rhamnus-cathartica.imageset/illustration.png",
+    "asset": "nature-v11-rhamnus-cathartica",
+    "id": "nature:rhamnus-cathartica",
+    "scientificName": "Rhamnus cathartica",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.443359375,
+        "height": 0.2470703125
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2470703125,
+        "width": 0.443359375,
+        "height": 0.7529296875
+      },
+      "study": {
+        "x": 0.443359375,
+        "y": 0.0,
+        "width": 0.556640625,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "c91f0f8b9c92fea212400250ccc094f8e17e4eeeb41a01085662ae4fb703f950",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 681,
+        "panelHeight": 253,
+        "paintWidth": 339,
+        "paintHeight": 199,
+        "edgeAlpha": 2
+      },
+      "dynamic": {
+        "panelWidth": 681,
+        "panelHeight": 771,
+        "paintWidth": 630,
+        "paintHeight": 729,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 855,
+        "panelHeight": 1024,
+        "paintWidth": 812,
+        "paintHeight": 981,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-05.imageset/illustration.png",
+      "sha256": "91dd7b2fa7038619d3c3f6a23edc682e8a0948322b03dfe14bba8146e6fe0306",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 318,
+          "paintHeight": 309,
+          "longSideIncrease": 2.292
+        },
+        "study": {
+          "paintWidth": 292,
+          "paintHeight": 263,
+          "longSideIncrease": 3.36
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-prunus-cerasifera.imageset/illustration.png",
+    "asset": "nature-v11-prunus-cerasifera",
+    "id": "nature:prunus-cerasifera",
+    "scientificName": "Prunus cerasifera",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4791666666666667,
+        "height": 0.2587890625
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2587890625,
+        "width": 0.4791666666666667,
+        "height": 0.7412109375
+      },
+      "study": {
+        "x": 0.4791666666666667,
+        "y": 0.0,
+        "width": 0.5208333333333334,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "c8779ba46e4abed02196cdac710d5a1d28413630717d659a200e964221d4343a",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 736,
+        "panelHeight": 265,
+        "paintWidth": 338,
+        "paintHeight": 247,
+        "edgeAlpha": 2
+      },
+      "dynamic": {
+        "panelWidth": 736,
+        "panelHeight": 759,
+        "paintWidth": 680,
+        "paintHeight": 741,
+        "edgeAlpha": 2
+      },
+      "study": {
+        "panelWidth": 800,
+        "panelHeight": 1024,
+        "paintWidth": 756,
+        "paintHeight": 990,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": true,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-05.imageset/illustration.png",
+      "sha256": "91dd7b2fa7038619d3c3f6a23edc682e8a0948322b03dfe14bba8146e6fe0306",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 306,
+          "paintHeight": 298,
+          "longSideIncrease": 2.422
+        },
+        "study": {
+          "paintWidth": 308,
+          "paintHeight": 258,
+          "longSideIncrease": 3.214
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-rubus-idaeus.imageset/illustration.png",
+    "asset": "nature-v11-rubus-idaeus",
+    "id": "nature:rubus-idaeus",
+    "scientificName": "Rubus idaeus",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4518229166666667,
+        "height": 0.263671875
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.263671875,
+        "width": 0.4518229166666667,
+        "height": 0.736328125
+      },
+      "study": {
+        "x": 0.4518229166666667,
+        "y": 0.0,
+        "width": 0.5481770833333334,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "12b1ded51590b186af31b7a05c4ea52b094836b0cba704a04787e78a487c714c",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 694,
+        "panelHeight": 270,
+        "paintWidth": 334,
+        "paintHeight": 251,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 694,
+        "panelHeight": 754,
+        "paintWidth": 652,
+        "paintHeight": 725,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 842,
+        "panelHeight": 1024,
+        "paintWidth": 787,
+        "paintHeight": 970,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": true,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-07.imageset/illustration.png",
+      "sha256": "096438aeeb515116266d9a183fa4509cd106e3cf85f86b81dee44bbeaf70b51e",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 331,
+          "paintHeight": 313,
+          "longSideIncrease": 2.19
+        },
+        "study": {
+          "paintWidth": 290,
+          "paintHeight": 253,
+          "longSideIncrease": 3.345
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-cirsium-arvense.imageset/illustration.png",
+    "asset": "nature-v11-cirsium-arvense",
+    "id": "nature:cirsium-arvense",
+    "scientificName": "Cirsium arvense",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4322916666666667,
+        "height": 0.20703125
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.20703125,
+        "width": 0.4322916666666667,
+        "height": 0.79296875
+      },
+      "study": {
+        "x": 0.4322916666666667,
+        "y": 0.0,
+        "width": 0.5677083333333334,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "322d28cc6c5e6a84feb1c32306e192866f34755f94c93a4bb06f997b0546df4c",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 664,
+        "panelHeight": 212,
+        "paintWidth": 300,
+        "paintHeight": 136,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 664,
+        "panelHeight": 812,
+        "paintWidth": 458,
+        "paintHeight": 728,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 872,
+        "panelHeight": 1024,
+        "paintWidth": 727,
+        "paintHeight": 958,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-09.imageset/illustration.png",
+      "sha256": "c7ad10fb0c80bfe99280512abcafda52bec2c76d461376565c196e219e045888",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 361,
+          "paintHeight": 449,
+          "longSideIncrease": 1.621
+        },
+        "study": {
+          "paintWidth": 298,
+          "paintHeight": 441,
+          "longSideIncrease": 2.172
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-carduus-nutans.imageset/illustration.png",
+    "asset": "nature-v11-carduus-nutans",
+    "id": "nature:carduus-nutans",
+    "scientificName": "Carduus nutans",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.435546875,
+        "height": 0.2294921875
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2294921875,
+        "width": 0.435546875,
+        "height": 0.7705078125
+      },
+      "study": {
+        "x": 0.435546875,
+        "y": 0.0,
+        "width": 0.564453125,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "c6551adbac466d420e5aa6e8bb69d9c624d075753ae3a2c96969da5e1a87e620",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 669,
+        "panelHeight": 235,
+        "paintWidth": 426,
+        "paintHeight": 223,
+        "edgeAlpha": 4
+      },
+      "dynamic": {
+        "panelWidth": 669,
+        "panelHeight": 789,
+        "paintWidth": 510,
+        "paintHeight": 771,
+        "edgeAlpha": 4
+      },
+      "study": {
+        "panelWidth": 867,
+        "panelHeight": 1024,
+        "paintWidth": 793,
+        "paintHeight": 1005,
+        "edgeAlpha": 5
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-10.imageset/illustration.png",
+      "sha256": "730cdf62956147eed9f084b2aad66f8e8809a52a6f46ca65ebf06598b738ca78",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 265,
+          "paintHeight": 344,
+          "longSideIncrease": 2.241
+        },
+        "study": {
+          "paintWidth": 263,
+          "paintHeight": 272,
+          "longSideIncrease": 3.695
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-centaurea-cyanus.imageset/illustration.png",
+    "asset": "nature-v11-centaurea-cyanus",
+    "id": "nature:centaurea-cyanus",
+    "scientificName": "Centaurea cyanus",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4329427083333333,
+        "height": 0.2451171875
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2451171875,
+        "width": 0.4329427083333333,
+        "height": 0.7548828125
+      },
+      "study": {
+        "x": 0.4329427083333333,
+        "y": 0.0,
+        "width": 0.5670572916666666,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "b43d3d9a7d4188d08a034cd238d817a47d8881bf5ee1331e575f252684df27ce",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 665,
+        "panelHeight": 251,
+        "paintWidth": 256,
+        "paintHeight": 236,
+        "edgeAlpha": 6
+      },
+      "dynamic": {
+        "panelWidth": 665,
+        "panelHeight": 773,
+        "paintWidth": 511,
+        "paintHeight": 758,
+        "edgeAlpha": 7
+      },
+      "study": {
+        "panelWidth": 871,
+        "panelHeight": 1024,
+        "paintWidth": 739,
+        "paintHeight": 1010,
+        "edgeAlpha": 8
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": true,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-10.imageset/illustration.png",
+      "sha256": "730cdf62956147eed9f084b2aad66f8e8809a52a6f46ca65ebf06598b738ca78",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 241,
+          "paintHeight": 357,
+          "longSideIncrease": 2.123
+        },
+        "study": {
+          "paintWidth": 231,
+          "paintHeight": 310,
+          "longSideIncrease": 3.258
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-chenopodium-album.imageset/illustration.png",
+    "asset": "nature-v11-chenopodium-album",
+    "id": "nature:chenopodium-album",
+    "scientificName": "Chenopodium album",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4407552083333333,
+        "height": 0.2177734375
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2177734375,
+        "width": 0.4407552083333333,
+        "height": 0.7822265625
+      },
+      "study": {
+        "x": 0.4407552083333333,
+        "y": 0.0,
+        "width": 0.5592447916666666,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "43c073a257a3911ad00e62cdea6c9eab0754956fc7879dd50c0c13c00ede9d60",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 677,
+        "panelHeight": 223,
+        "paintWidth": 308,
+        "paintHeight": 209,
+        "edgeAlpha": 7
+      },
+      "dynamic": {
+        "panelWidth": 677,
+        "panelHeight": 801,
+        "paintWidth": 547,
+        "paintHeight": 788,
+        "edgeAlpha": 6
+      },
+      "study": {
+        "panelWidth": 859,
+        "panelHeight": 1024,
+        "paintWidth": 762,
+        "paintHeight": 1008,
+        "edgeAlpha": 8
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-11.imageset/illustration.png",
+      "sha256": "f630d9b9df40a0dacac92f2973c575bb3a2221fc95ae628ace0397a959e55247",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 341,
+          "paintHeight": 481,
+          "longSideIncrease": 1.638
+        },
+        "study": {
+          "paintWidth": 267,
+          "paintHeight": 454,
+          "longSideIncrease": 2.22
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-polygonum-aviculare.imageset/illustration.png",
+    "asset": "nature-v11-polygonum-aviculare",
+    "id": "nature:polygonum-aviculare",
+    "scientificName": "Polygonum aviculare",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.515625,
+        "height": 0.259765625
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.259765625,
+        "width": 0.515625,
+        "height": 0.740234375
+      },
+      "study": {
+        "x": 0.515625,
+        "y": 0.0,
+        "width": 0.484375,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "d19d21fd6e28b062cb545a008e00a5a65afbeb0a6ce85438caa69c3abba05b8b",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 792,
+        "panelHeight": 266,
+        "paintWidth": 384,
+        "paintHeight": 240,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 792,
+        "panelHeight": 758,
+        "paintWidth": 708,
+        "paintHeight": 736,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 744,
+        "panelHeight": 1024,
+        "paintWidth": 675,
+        "paintHeight": 943,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-11.imageset/illustration.png",
+      "sha256": "f630d9b9df40a0dacac92f2973c575bb3a2221fc95ae628ace0397a959e55247",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 485,
+          "paintHeight": 332,
+          "longSideIncrease": 1.518
+        },
+        "study": {
+          "paintWidth": 235,
+          "paintHeight": 417,
+          "longSideIncrease": 2.261
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-brassica-napus.imageset/illustration.png",
+    "asset": "nature-v11-brassica-napus",
+    "id": "nature:brassica-napus",
+    "scientificName": "Brassica napus",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4134114583333333,
+        "height": 0.21875
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.21875,
+        "width": 0.4134114583333333,
+        "height": 0.78125
+      },
+      "study": {
+        "x": 0.4134114583333333,
+        "y": 0.0,
+        "width": 0.5865885416666666,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "0b844e87e23a736ac608e65a1a06a723816d9781e0796af6be2bd89403ba1913",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 635,
+        "panelHeight": 224,
+        "paintWidth": 263,
+        "paintHeight": 204,
+        "edgeAlpha": 3
+      },
+      "dynamic": {
+        "panelWidth": 635,
+        "panelHeight": 800,
+        "paintWidth": 460,
+        "paintHeight": 785,
+        "edgeAlpha": 2
+      },
+      "study": {
+        "panelWidth": 901,
+        "panelHeight": 1024,
+        "paintWidth": 753,
+        "paintHeight": 1003,
+        "edgeAlpha": 2
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    },
+    "previous": {
+      "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v9-atlas-12.imageset/illustration.png",
+      "sha256": "ccdaf8845dc55f9bb905a9832feb2708c51e620093cd2bc9fb9f53f1dfe6134c",
+      "roles": {
+        "dynamic": {
+          "paintWidth": 282,
+          "paintHeight": 455,
+          "longSideIncrease": 1.725
+        },
+        "study": {
+          "paintWidth": 250,
+          "paintHeight": 419,
+          "longSideIncrease": 2.394
+        }
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-aesculus-hippocastanum.imageset/illustration.png",
+    "asset": "nature-v11-aesculus-hippocastanum",
+    "id": "nature:aesculus-hippocastanum",
+    "scientificName": "Aesculus hippocastanum",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4694010416666667,
+        "height": 0.267578125
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.267578125,
+        "width": 0.4694010416666667,
+        "height": 0.732421875
+      },
+      "study": {
+        "x": 0.4694010416666667,
+        "y": 0.0,
+        "width": 0.5305989583333334,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "b9e24d3c820999db0f8b51092db3ca7cf04eb5296c9f83249e6960a81565a960",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 721,
+        "panelHeight": 274,
+        "paintWidth": 266,
+        "paintHeight": 245,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 721,
+        "panelHeight": 750,
+        "paintWidth": 680,
+        "paintHeight": 704,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 815,
+        "panelHeight": 1024,
+        "paintWidth": 746,
+        "paintHeight": 961,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": true,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-platanus-hispanica.imageset/illustration.png",
+    "asset": "nature-v11-platanus-hispanica",
+    "id": "nature:platanus-hispanica",
+    "scientificName": "Platanus × hispanica",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.439453125,
+        "height": 0.287109375
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.287109375,
+        "width": 0.439453125,
+        "height": 0.712890625
+      },
+      "study": {
+        "x": 0.439453125,
+        "y": 0.0,
+        "width": 0.560546875,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "cee1216c01fe31d880c33ccab48dd35e190c3f125bfc95532a2e9e3a0d4bbd97",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 675,
+        "panelHeight": 294,
+        "paintWidth": 162,
+        "paintHeight": 192,
+        "edgeAlpha": 2
+      },
+      "dynamic": {
+        "panelWidth": 675,
+        "panelHeight": 730,
+        "paintWidth": 557,
+        "paintHeight": 598,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 861,
+        "panelHeight": 1024,
+        "paintWidth": 707,
+        "paintHeight": 709,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-juglans-regia.imageset/illustration.png",
+    "asset": "nature-v11-juglans-regia",
+    "id": "nature:juglans-regia",
+    "scientificName": "Juglans regia",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4459635416666667,
+        "height": 0.2646484375
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2646484375,
+        "width": 0.4459635416666667,
+        "height": 0.7353515625
+      },
+      "study": {
+        "x": 0.4459635416666667,
+        "y": 0.0,
+        "width": 0.5540364583333334,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "dfbf1778e098be689d0dcab756afb9974c7e55994f2ca539f901f85e209a6562",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 685,
+        "panelHeight": 271,
+        "paintWidth": 275,
+        "paintHeight": 169,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 685,
+        "panelHeight": 753,
+        "paintWidth": 594,
+        "paintHeight": 630,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 851,
+        "panelHeight": 1024,
+        "paintWidth": 734,
+        "paintHeight": 927,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-picea-sitchensis.imageset/illustration.png",
+    "asset": "nature-v11-picea-sitchensis",
+    "id": "nature:picea-sitchensis",
+    "scientificName": "Picea sitchensis",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.431640625,
+        "height": 0.21875
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.21875,
+        "width": 0.431640625,
+        "height": 0.78125
+      },
+      "study": {
+        "x": 0.431640625,
+        "y": 0.0,
+        "width": 0.568359375,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "24809402e35d05029d5dd7b0464289daee4744db37d562f7166e4315a97dad11",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 663,
+        "panelHeight": 224,
+        "paintWidth": 364,
+        "paintHeight": 203,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 663,
+        "panelHeight": 800,
+        "paintWidth": 555,
+        "paintHeight": 780,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 873,
+        "panelHeight": 1024,
+        "paintWidth": 808,
+        "paintHeight": 866,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-pinus-mugo.imageset/illustration.png",
+    "asset": "nature-v11-pinus-mugo",
+    "id": "nature:pinus-mugo",
+    "scientificName": "Pinus mugo",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.5143229166666666,
+        "height": 0.3251953125
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.3251953125,
+        "width": 0.5143229166666666,
+        "height": 0.6748046875
+      },
+      "study": {
+        "x": 0.5143229166666666,
+        "y": 0.0,
+        "width": 0.4856770833333333,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "5b389ca7c5d26ea31fc5507c3eb49cab00766f42f1d5ec243d645af9bbf93747",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 790,
+        "panelHeight": 333,
+        "paintWidth": 229,
+        "paintHeight": 202,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 790,
+        "panelHeight": 691,
+        "paintWidth": 652,
+        "paintHeight": 495,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 746,
+        "panelHeight": 1024,
+        "paintWidth": 592,
+        "paintHeight": 897,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-prunus-serotina.imageset/illustration.png",
+    "asset": "nature-v11-prunus-serotina",
+    "id": "nature:prunus-serotina",
+    "scientificName": "Prunus serotina",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4485677083333333,
+        "height": 0.2158203125
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2158203125,
+        "width": 0.4485677083333333,
+        "height": 0.7841796875
+      },
+      "study": {
+        "x": 0.4485677083333333,
+        "y": 0.0,
+        "width": 0.5514322916666666,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "a695cf32eeff87a435660b50f80c11afe6aeb3cb7ddac593159e1ae5f615787c",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 689,
+        "panelHeight": 221,
+        "paintWidth": 501,
+        "paintHeight": 171,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 689,
+        "panelHeight": 803,
+        "paintWidth": 620,
+        "paintHeight": 746,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 847,
+        "panelHeight": 1024,
+        "paintWidth": 777,
+        "paintHeight": 930,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-prunus-laurocerasus.imageset/illustration.png",
+    "asset": "nature-v11-prunus-laurocerasus",
+    "id": "nature:prunus-laurocerasus",
+    "scientificName": "Prunus laurocerasus",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4752604166666667,
+        "height": 0.2490234375
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2490234375,
+        "width": 0.4752604166666667,
+        "height": 0.7509765625
+      },
+      "study": {
+        "x": 0.4752604166666667,
+        "y": 0.0,
+        "width": 0.5247395833333334,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "e550b08c72a3f0aae959be63ff1913d9158119c15714111e9fadc566851ca158",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 730,
+        "panelHeight": 255,
+        "paintWidth": 328,
+        "paintHeight": 127,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 730,
+        "panelHeight": 769,
+        "paintWidth": 585,
+        "paintHeight": 623,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 806,
+        "panelHeight": 1024,
+        "paintWidth": 677,
+        "paintHeight": 924,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-cotoneaster-horizontalis.imageset/illustration.png",
+    "asset": "nature-v11-cotoneaster-horizontalis",
+    "id": "nature:cotoneaster-horizontalis",
+    "scientificName": "Cotoneaster horizontalis",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4680989583333333,
+        "height": 0.3349609375
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.3349609375,
+        "width": 0.4680989583333333,
+        "height": 0.6650390625
+      },
+      "study": {
+        "x": 0.4680989583333333,
+        "y": 0.0,
+        "width": 0.5319010416666666,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "5e8fa2fd43fb6c9dbd59530e9c5fd22cb59bded0b6d851df80ce191371bb80d5",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 719,
+        "panelHeight": 343,
+        "paintWidth": 264,
+        "paintHeight": 150,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 719,
+        "panelHeight": 681,
+        "paintWidth": 655,
+        "paintHeight": 333,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 817,
+        "panelHeight": 1024,
+        "paintWidth": 728,
+        "paintHeight": 793,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": true,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-berberis-vulgaris.imageset/illustration.png",
+    "asset": "nature-v11-berberis-vulgaris",
+    "id": "nature:berberis-vulgaris",
+    "scientificName": "Berberis vulgaris",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.43713355048859937,
+        "height": 0.2587890625
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2587890625,
+        "width": 0.43713355048859937,
+        "height": 0.7412109375
+      },
+      "study": {
+        "x": 0.43713355048859937,
+        "y": 0.0,
+        "width": 0.5628664495114006,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "6d61e8210b6869b309dd646d7fe0587b8abe4d634e6875a339b6b621928c6bd7",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1535,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 255,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 671,
+        "panelHeight": 265,
+        "paintWidth": 312,
+        "paintHeight": 235,
+        "edgeAlpha": 2
+      },
+      "dynamic": {
+        "panelWidth": 671,
+        "panelHeight": 759,
+        "paintWidth": 629,
+        "paintHeight": 718,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 864,
+        "panelHeight": 1024,
+        "paintWidth": 783,
+        "paintHeight": 869,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-pyracantha-coccinea.imageset/illustration.png",
+    "asset": "nature-v11-pyracantha-coccinea",
+    "id": "nature:pyracantha-coccinea",
+    "scientificName": "Pyracantha coccinea",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.48046875,
+        "height": 0.23828125
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.23828125,
+        "width": 0.48046875,
+        "height": 0.76171875
+      },
+      "study": {
+        "x": 0.48046875,
+        "y": 0.0,
+        "width": 0.51953125,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "7cabfff26420d1c7b440ed713d8ccfb652565266a068f1072d2c559ac5aeefda",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 738,
+        "panelHeight": 244,
+        "paintWidth": 319,
+        "paintHeight": 219,
+        "edgeAlpha": 5
+      },
+      "dynamic": {
+        "panelWidth": 738,
+        "panelHeight": 780,
+        "paintWidth": 676,
+        "paintHeight": 749,
+        "edgeAlpha": 2
+      },
+      "study": {
+        "panelWidth": 798,
+        "panelHeight": 1024,
+        "paintWidth": 734,
+        "paintHeight": 939,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-rosa-arvensis.imageset/illustration.png",
+    "asset": "nature-v11-rosa-arvensis",
+    "id": "nature:rosa-arvensis",
+    "scientificName": "Rosa arvensis",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4680989583333333,
+        "height": 0.2744140625
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2744140625,
+        "width": 0.4680989583333333,
+        "height": 0.7255859375
+      },
+      "study": {
+        "x": 0.4680989583333333,
+        "y": 0.0,
+        "width": 0.5319010416666666,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "29419fc2fcd3f61ca8814325eafde2a83b8ff241d185061aac984ce113b79a0b",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 719,
+        "panelHeight": 281,
+        "paintWidth": 287,
+        "paintHeight": 266,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 719,
+        "panelHeight": 743,
+        "paintWidth": 643,
+        "paintHeight": 715,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 817,
+        "panelHeight": 1024,
+        "paintWidth": 738,
+        "paintHeight": 940,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-rubus-laciniatus.imageset/illustration.png",
+    "asset": "nature-v11-rubus-laciniatus",
+    "id": "nature:rubus-laciniatus",
+    "scientificName": "Rubus laciniatus",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4798177083333333,
+        "height": 0.3232421875
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.3232421875,
+        "width": 0.4798177083333333,
+        "height": 0.6767578125
+      },
+      "study": {
+        "x": 0.4798177083333333,
+        "y": 0.0,
+        "width": 0.5201822916666666,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "9b0d18803fcda5d3bca9cb5a583178c7c92d09f390861cb1f8d2ab16956c918f",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 737,
+        "panelHeight": 331,
+        "paintWidth": 326,
+        "paintHeight": 250,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 737,
+        "panelHeight": 693,
+        "paintWidth": 631,
+        "paintHeight": 608,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 799,
+        "panelHeight": 1024,
+        "paintWidth": 704,
+        "paintHeight": 935,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-clematis-vitalba.imageset/illustration.png",
+    "asset": "nature-v11-clematis-vitalba",
+    "id": "nature:clematis-vitalba",
+    "scientificName": "Clematis vitalba",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.392578125,
+        "height": 0.2421875
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2421875,
+        "width": 0.392578125,
+        "height": 0.7578125
+      },
+      "study": {
+        "x": 0.392578125,
+        "y": 0.0,
+        "width": 0.607421875,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "a3fad68408d750e9912df4fe869bbfb5761c4e83c984244dee53cfe527d2204f",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 603,
+        "panelHeight": 248,
+        "paintWidth": 216,
+        "paintHeight": 198,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 603,
+        "panelHeight": 776,
+        "paintWidth": 415,
+        "paintHeight": 718,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 933,
+        "panelHeight": 1024,
+        "paintWidth": 767,
+        "paintHeight": 913,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": true,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-humulus-lupulus.imageset/illustration.png",
+    "asset": "nature-v11-humulus-lupulus",
+    "id": "nature:humulus-lupulus",
+    "scientificName": "Humulus lupulus",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3841145833333333,
+        "height": 0.26171875
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.26171875,
+        "width": 0.3841145833333333,
+        "height": 0.73828125
+      },
+      "study": {
+        "x": 0.3841145833333333,
+        "y": 0.0,
+        "width": 0.6158854166666666,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "966c248b3174848a10f23231ac62139dc8d567b39e375cba906549b9388df62e",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 590,
+        "panelHeight": 268,
+        "paintWidth": 214,
+        "paintHeight": 209,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 590,
+        "panelHeight": 756,
+        "paintWidth": 363,
+        "paintHeight": 711,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 946,
+        "panelHeight": 1024,
+        "paintWidth": 795,
+        "paintHeight": 966,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": true,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-solanum-dulcamara.imageset/illustration.png",
+    "asset": "nature-v11-solanum-dulcamara",
+    "id": "nature:solanum-dulcamara",
+    "scientificName": "Solanum dulcamara",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4127604166666667,
+        "height": 0.28125
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.28125,
+        "width": 0.4127604166666667,
+        "height": 0.71875
+      },
+      "study": {
+        "x": 0.4127604166666667,
+        "y": 0.0,
+        "width": 0.5872395833333334,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "fa6310959f1360aafb180047218e0ee2ffc751a04294171675c646ec7ed24e7e",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 634,
+        "panelHeight": 288,
+        "paintWidth": 140,
+        "paintHeight": 264,
+        "edgeAlpha": 2
+      },
+      "dynamic": {
+        "panelWidth": 634,
+        "panelHeight": 736,
+        "paintWidth": 548,
+        "paintHeight": 692,
+        "edgeAlpha": 2
+      },
+      "study": {
+        "panelWidth": 902,
+        "panelHeight": 1024,
+        "paintWidth": 829,
+        "paintHeight": 971,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-typha-latifolia.imageset/illustration.png",
+    "asset": "nature-v11-typha-latifolia",
+    "id": "nature:typha-latifolia",
+    "scientificName": "Typha latifolia",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.52734375,
+        "height": 0.240234375
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.240234375,
+        "width": 0.52734375,
+        "height": 0.759765625
+      },
+      "study": {
+        "x": 0.52734375,
+        "y": 0.0,
+        "width": 0.47265625,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "9f00ec2333de10d9b77933f7bbdbf11951747cd7d24add0a02a919a98756454d",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 810,
+        "panelHeight": 246,
+        "paintWidth": 357,
+        "paintHeight": 225,
+        "edgeAlpha": 2
+      },
+      "dynamic": {
+        "panelWidth": 810,
+        "panelHeight": 778,
+        "paintWidth": 634,
+        "paintHeight": 748,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 726,
+        "panelHeight": 1024,
+        "paintWidth": 458,
+        "paintHeight": 978,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-typha-angustifolia.imageset/illustration.png",
+    "asset": "nature-v11-typha-angustifolia",
+    "id": "nature:typha-angustifolia",
+    "scientificName": "Typha angustifolia",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.5071614583333334,
+        "height": 0.271484375
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.271484375,
+        "width": 0.5071614583333334,
+        "height": 0.728515625
+      },
+      "study": {
+        "x": 0.5071614583333334,
+        "y": 0.0,
+        "width": 0.4928385416666667,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "61a77e723a90c81194fa8fa82af2a058077335c3ffce130c70e0dc3cce6acf31",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 779,
+        "panelHeight": 278,
+        "paintWidth": 191,
+        "paintHeight": 199,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 779,
+        "panelHeight": 746,
+        "paintWidth": 503,
+        "paintHeight": 677,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 757,
+        "panelHeight": 1024,
+        "paintWidth": 332,
+        "paintHeight": 982,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-phalaris-arundinacea.imageset/illustration.png",
+    "asset": "nature-v11-phalaris-arundinacea",
+    "id": "nature:phalaris-arundinacea",
+    "scientificName": "Phalaris arundinacea",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4440104166666667,
+        "height": 0.26171875
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.26171875,
+        "width": 0.4440104166666667,
+        "height": 0.73828125
+      },
+      "study": {
+        "x": 0.4440104166666667,
+        "y": 0.0,
+        "width": 0.5559895833333334,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "8cf5c54667f86accf9fd04ebe8dcc5d693c128496d5eb2dece93eb4b1ff2983a",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 253,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 682,
+        "panelHeight": 268,
+        "paintWidth": 307,
+        "paintHeight": 193,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 682,
+        "panelHeight": 756,
+        "paintWidth": 450,
+        "paintHeight": 688,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 854,
+        "panelHeight": 1024,
+        "paintWidth": 630,
+        "paintHeight": 953,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-calamagrostis-epigejos.imageset/illustration.png",
+    "asset": "nature-v11-calamagrostis-epigejos",
+    "id": "nature:calamagrostis-epigejos",
+    "scientificName": "Calamagrostis epigejos",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4641927083333333,
+        "height": 0.2587890625
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2587890625,
+        "width": 0.4641927083333333,
+        "height": 0.7412109375
+      },
+      "study": {
+        "x": 0.4641927083333333,
+        "y": 0.0,
+        "width": 0.5358072916666666,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "c308a05270650ac9f037db15c1e2e03fd304a459fbacace90740cdc59e7a5dd0",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 713,
+        "panelHeight": 265,
+        "paintWidth": 296,
+        "paintHeight": 183,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 713,
+        "panelHeight": 759,
+        "paintWidth": 504,
+        "paintHeight": 685,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 823,
+        "panelHeight": 1024,
+        "paintWidth": 642,
+        "paintHeight": 951,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": true,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-juncus-effusus.imageset/illustration.png",
+    "asset": "nature-v11-juncus-effusus",
+    "id": "nature:juncus-effusus",
+    "scientificName": "Juncus effusus",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.515625,
+        "height": 0.3193359375
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.3193359375,
+        "width": 0.515625,
+        "height": 0.6806640625
+      },
+      "study": {
+        "x": 0.515625,
+        "y": 0.0,
+        "width": 0.484375,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "e4ecfab42804d1dc8e17a2d801e6461f2e2f44a0a73756167e68e4281af13bb1",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 792,
+        "panelHeight": 327,
+        "paintWidth": 79,
+        "paintHeight": 220,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 792,
+        "panelHeight": 697,
+        "paintWidth": 541,
+        "paintHeight": 627,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 744,
+        "panelHeight": 1024,
+        "paintWidth": 388,
+        "paintHeight": 945,
+        "edgeAlpha": 0
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": true,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-carex-acutiformis.imageset/illustration.png",
+    "asset": "nature-v11-carex-acutiformis",
+    "id": "nature:carex-acutiformis",
+    "scientificName": "Carex acutiformis",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4498697916666667,
+        "height": 0.251953125
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.251953125,
+        "width": 0.4498697916666667,
+        "height": 0.748046875
+      },
+      "study": {
+        "x": 0.4498697916666667,
+        "y": 0.0,
+        "width": 0.5501302083333334,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "711b7122964515adf460a0332415a820e75b1a558ee0d503529a957239945628",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 691,
+        "panelHeight": 258,
+        "paintWidth": 471,
+        "paintHeight": 234,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 691,
+        "panelHeight": 766,
+        "paintWidth": 606,
+        "paintHeight": 731,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 845,
+        "panelHeight": 1024,
+        "paintWidth": 777,
+        "paintHeight": 998,
+        "edgeAlpha": 2
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-rumex-obtusifolius.imageset/illustration.png",
+    "asset": "nature-v11-rumex-obtusifolius",
+    "id": "nature:rumex-obtusifolius",
+    "scientificName": "Rumex obtusifolius",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.4264322916666667,
+        "height": 0.2509765625
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2509765625,
+        "width": 0.4264322916666667,
+        "height": 0.7490234375
+      },
+      "study": {
+        "x": 0.4264322916666667,
+        "y": 0.0,
+        "width": 0.5735677083333334,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "ec70f90e84d1e841fd1115e96c2ba2e087416579891b6ae0c8aaf8d2f244a0a5",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 655,
+        "panelHeight": 257,
+        "paintWidth": 269,
+        "paintHeight": 152,
+        "edgeAlpha": 1
+      },
+      "dynamic": {
+        "panelWidth": 655,
+        "panelHeight": 767,
+        "paintWidth": 501,
+        "paintHeight": 677,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 881,
+        "panelHeight": 1024,
+        "paintWidth": 745,
+        "paintHeight": 958,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-plantago-major.imageset/illustration.png",
+    "asset": "nature-v11-plantago-major",
+    "id": "nature:plantago-major",
+    "scientificName": "Plantago major",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.513671875,
+        "height": 0.2451171875
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2451171875,
+        "width": 0.513671875,
+        "height": 0.7548828125
+      },
+      "study": {
+        "x": 0.513671875,
+        "y": 0.0,
+        "width": 0.486328125,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "93d9b77f2fd15bf692e307d915199611429fb661edb3d287824cb732d874262b",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 789,
+        "panelHeight": 251,
+        "paintWidth": 247,
+        "paintHeight": 154,
+        "edgeAlpha": 0
+      },
+      "dynamic": {
+        "panelWidth": 789,
+        "panelHeight": 773,
+        "paintWidth": 609,
+        "paintHeight": 692,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 747,
+        "panelHeight": 1024,
+        "paintWidth": 513,
+        "paintHeight": 964,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-persicaria-lapathifolia.imageset/illustration.png",
+    "asset": "nature-v11-persicaria-lapathifolia",
+    "id": "nature:persicaria-lapathifolia",
+    "scientificName": "Persicaria lapathifolia",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.466796875,
+        "height": 0.1767578125
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.1767578125,
+        "width": 0.466796875,
+        "height": 0.8232421875
+      },
+      "study": {
+        "x": 0.466796875,
+        "y": 0.0,
+        "width": 0.533203125,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "d9026bd2fb888d7cc8bd4bfdcde40a7d85a87ea903eece89f72f2b5490feac69",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 717,
+        "panelHeight": 181,
+        "paintWidth": 466,
+        "paintHeight": 119,
+        "edgeAlpha": 3
+      },
+      "dynamic": {
+        "panelWidth": 717,
+        "panelHeight": 843,
+        "paintWidth": 556,
+        "paintHeight": 789,
+        "edgeAlpha": 3
+      },
+      "study": {
+        "panelWidth": 819,
+        "panelHeight": 1024,
+        "paintWidth": 713,
+        "paintHeight": 962,
+        "edgeAlpha": 1
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v11-artemisia-vulgaris.imageset/illustration.png",
+    "asset": "nature-v11-artemisia-vulgaris",
+    "id": "nature:artemisia-vulgaris",
+    "scientificName": "Artemisia vulgaris",
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.400390625,
+        "height": 0.2294921875
+      },
+      "dynamic": {
+        "x": 0.0,
+        "y": 0.2294921875,
+        "width": 0.400390625,
+        "height": 0.7705078125
+      },
+      "study": {
+        "x": 0.400390625,
+        "y": 0.0,
+        "width": 0.599609375,
+        "height": 1.0
+      }
+    },
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "sha256": "1538a13229cb18cb92e20588d1a77619c4ade3e8d3f374e22c403a660572f3ef",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "ownerApproval": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "metrics": {
+      "leaf": {
+        "panelWidth": 615,
+        "panelHeight": 235,
+        "paintWidth": 321,
+        "paintHeight": 217,
+        "edgeAlpha": 2
+      },
+      "dynamic": {
+        "panelWidth": 615,
+        "panelHeight": 789,
+        "paintWidth": 454,
+        "paintHeight": 763,
+        "edgeAlpha": 1
+      },
+      "study": {
+        "panelWidth": 921,
+        "panelHeight": 1024,
+        "paintWidth": 872,
+        "paintHeight": 1006,
+        "edgeAlpha": 2
+      }
+    },
+    "review": {
+      "technicalFileAndCropQA": true,
+      "fullImageModelViewed": false,
+      "independentReview": false,
+      "notes": "Species-specific botanical prompts use the cited descriptions. Pixel/cutout checks do not certify botanical identification. No independent botanical review or owner approval claimed."
+    }
+  }
+]
