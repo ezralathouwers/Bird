@@ -8784,5 +8784,2457 @@
         "height": 0.5
       }
     }
+  },
+  {
+    "id": "nature:acer-platanoides",
+    "dutchName": "Noorse esdoorn",
+    "englishName": "Norway maple",
+    "scientificName": "Acer platanoides",
+    "aliases": [],
+    "category": "Boom",
+    "summary": "Noorse esdoorn draagt in het voorjaar opvallend geelgroene bloemen. In een gemengd park of bos kunnen vogels in de kroon naar ongewervelden zoeken en de beschutting benutten.",
+    "recognition": [
+      "Handvormige bladeren hebben meestal vijf lange, spitse lobben.",
+      "Geelgroene bloemtuilen verschijnen kort voor of tegelijk met het jonge blad.",
+      "De vleugels van de dubbele vruchten staan zeer wijd uiteen."
+    ],
+    "confusion": "Gewone esdoorn heeft minder lang toegespitste bladlobben en afhangende bloemtrossen. Bekijk blad en vruchten samen.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Bloei en jong blad brengen leven in de kroon; bladbewonende insecten kunnen vogels aantrekken."
+      },
+      {
+        "title": "Najaar",
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "detail": "De gevleugelde zaden rijpen en het blad verkleurt geel."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-cyanistes-caeruleus",
+        "kind": "Insecten",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Kan in een gemengde boomkroon kleine ongewervelden van bladeren en twijgen halen."
+      },
+      {
+        "speciesID": "sample-parus-major",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan de kroon gebruiken als dekking en om te foerageren in een gevarieerd park of bos."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Norway maple",
+        "url": "https://www.floravannederland.nl/planten/noorse_esdoorn/"
+      }
+    ],
+    "distributionSummary": "Van nature in delen van Europa en westelijk Azië; in België en Nederland veel aangeplant en plaatselijk verwilderd.",
+    "artworkAtlas": "nature-v10-atlas-01",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:populus-alba",
+    "dutchName": "Witte abeel",
+    "englishName": "White poplar",
+    "scientificName": "Populus alba",
+    "aliases": [],
+    "category": "Boom",
+    "summary": "Witte abeel is van ver herkenbaar aan het zilverwitte oplichten van het blad. Oudere bomen kunnen in een geschikte omgeving rustplaatsen en later ook holtes bieden.",
+    "recognition": [
+      "Bladeren zijn bovenaan groen en onderaan opvallend witviltig.",
+      "Vooral bladeren op lange scheuten zijn onregelmatig handvormig gelobd.",
+      "De lichte schors heeft donkere ruitachtige vlekken en wordt onderaan ruwer."
+    ],
+    "confusion": "Grauwe abeel is een kruising met ratelpopulier en heeft vaak minder diep gelobde bladeren met een grijzere onderkant.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Katjes verschijnen vroeg; later kunnen insecteneters tussen het blad zoeken."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "De takstructuur biedt zitplaatsen; geschikte holtes in oudere bomen blijven het hele jaar bruikbaar."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-dendrocopos-major",
+        "kind": "Oudere bomen",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan in geschikte oude of deels afgestorven bomen naar voedsel zoeken en een nestholte uithakken."
+      },
+      {
+        "speciesID": "sample-cyanistes-caeruleus",
+        "kind": "Insecten",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Kan in de kroon rupsen en andere kleine ongewervelden zoeken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · White poplar",
+        "url": "https://www.floravannederland.nl/planten/witte_abeel/"
+      }
+    ],
+    "distributionSummary": "Van Europa tot westelijk en centraal Azië. In de Lage Landen veel aangeplant en verwilderd, onder meer in duin- en rivierlandschappen.",
+    "artworkAtlas": "nature-v10-atlas-01",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:salix-viminalis",
+    "dutchName": "Katwilg",
+    "englishName": "Common osier",
+    "scientificName": "Salix viminalis",
+    "aliases": [],
+    "category": "Struik",
+    "summary": "Katwilg vormt lange, buigzame scheuten met bijzonder smalle bladeren. Dichte wilgenbegroeiing langs water kan insecteneters voedsel en dekking bieden.",
+    "recognition": [
+      "De bladeren zijn zeer lang en smal, met een enigszins omgerolde rand.",
+      "De bladonderkant is grijsgroen tot zilverachtig behaard.",
+      "Veel lange, grotendeels rechtopstaande scheuten vertrekken laag uit de struik."
+    ],
+    "confusion": "Andere smalbladige wilgen en kruisingen kunnen sterk lijken. Bladbeharing, knoppen en katjes samen geven meer houvast.",
+    "seasons": [
+      {
+        "title": "Voorjaar",
+        "months": [
+          3,
+          4,
+          5
+        ],
+        "detail": "Katjes verschijnen vroeg, voor het meeste blad zich heeft ontvouwd."
+      },
+      {
+        "title": "Zomer",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "Het blad en de jonge twijgen kunnen veel kleine ongewervelden dragen."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN07656",
+        "kind": "Struweel",
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Kan lage wilgenvegetatie gebruiken om ongewervelden te zoeken."
+      },
+      {
+        "speciesID": "sample-cyanistes-caeruleus",
+        "kind": "Insecten",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Kan blad en dunne twijgen afzoeken naar rupsen en andere kleine dieren."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Common osier",
+        "url": "https://www.floravannederland.nl/planten/katwilg/"
+      }
+    ],
+    "distributionSummary": "Europa en delen van Azië; in België en Nederland langs water en op vochtige grond, ook aangeplant voor wilgenteelt.",
+    "artworkAtlas": "nature-v10-atlas-02",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:salix-purpurea",
+    "dutchName": "Bittere wilg",
+    "englishName": "Purple willow",
+    "scientificName": "Salix purpurea",
+    "aliases": [],
+    "category": "Struik",
+    "summary": "Bittere wilg heeft fijne, vaak roodachtige twijgen en smalle blauwgroene bladeren. Als onderdeel van oeverstruweel biedt de struik vooral structuur en insectenrijk blad.",
+    "recognition": [
+      "Smalle bladeren zijn vaak het breedst boven het midden en hebben een dof blauwgroene onderkant.",
+      "Een deel van de bladeren en knoppen staat bijna tegenover elkaar.",
+      "Jonge, buigzame twijgen zijn vaak roodbruin tot paarsachtig."
+    ],
+    "confusion": "Katwilg heeft veel langere bladeren met sterkere zilverige beharing. Kruisingen maken wilgen soms moeilijk op naam te brengen.",
+    "seasons": [
+      {
+        "title": "Voorjaar",
+        "months": [
+          3,
+          4,
+          5
+        ],
+        "detail": "Kleine katjes ontwikkelen zich vroeg in het jaar."
+      },
+      {
+        "title": "Zomer",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "Een dichte struik kan insecteneters dekking en foerageerruimte geven."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN07656",
+        "kind": "Struweel",
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Kan tussen lage wilgentakken naar ongewervelden zoeken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN02869",
+        "kind": "Beschutting",
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Kan een open landschap met lage, dichte struiken als dekking en foerageergebied benutten."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia · Purple willow",
+        "url": "https://en.wikipedia.org/wiki/Salix_purpurea"
+      },
+      {
+        "title": "RSPB · Whitethroat",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/whitethroat"
+      }
+    ],
+    "distributionSummary": "Een wilg van Europa, noordelijk Afrika en westelijk Azië. In België en Nederland vooral langs rivieren en op vochtige, open plaatsen, deels aangeplant.",
+    "artworkAtlas": "nature-v10-atlas-02",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:tilia-tomentosa",
+    "dutchName": "Zilverlinde",
+    "englishName": "Silver lime",
+    "scientificName": "Tilia tomentosa",
+    "aliases": [],
+    "category": "Boom",
+    "summary": "Zilverlinde toont bij wind een opvallend zilveren bladonderkant. De boom wordt veel in parken en straten aangeplant en kan in een groene omgeving dekking aan vogels geven.",
+    "recognition": [
+      "De hartvormige bladeren hebben een gezaagde rand.",
+      "De onderkant is dicht wit tot grijs viltig behaard.",
+      "Kleine bloeiwijzen en later nootjes hangen aan een lang, bleek schutblad."
+    ],
+    "confusion": "Winter- en zomerlinde hebben geen gelijkmatig dicht witviltige bladonderkant. Kijk ook naar beharing en knoppen.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          5,
+          6,
+          7
+        ],
+        "detail": "De dichte kroon ontwikkelt zich; bloemen verschijnen later dan bij veel andere lindes."
+      },
+      {
+        "title": "Najaar",
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "detail": "Bladeren vergelen en nootjes rijpen aan hun schutbladen."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-parus-major",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan de kroon in een gevarieerde groene omgeving als dekking of foerageerplek gebruiken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN02475",
+        "kind": "Nestplaats",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "detail": "Kan een voldoende dichte, geschikte kroon gebruiken om een nest te bouwen."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia · Silver lime",
+        "url": "https://en.wikipedia.org/wiki/Tilia_tomentosa"
+      }
+    ],
+    "distributionSummary": "Van nature vooral Zuidoost-Europa en aangrenzend westelijk Azië. In de Lage Landen voornamelijk een aangeplante park- en straatboom.",
+    "artworkAtlas": "nature-v10-atlas-03",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:abies-alba",
+    "dutchName": "Gewone zilverspar",
+    "englishName": "European silver fir",
+    "scientificName": "Abies alba",
+    "aliases": [],
+    "category": "Boom",
+    "summary": "Gewone zilverspar is een grote groenblijvende naaldboom met rechtopstaande kegels. Naaldrijk bos biedt gespecialiseerde kleine insecteneters veel fijne twijgen om af te zoeken.",
+    "recognition": [
+      "Platte naalden hebben onderaan twee lichte huidmondjesbanden.",
+      "De naaldtop is vaak afgerond of licht ingedeukt en de naalden staan grotendeels zijdelings.",
+      "Kegels staan rechtop op hogere takken en vallen bij rijpheid uiteen."
+    ],
+    "confusion": "Fijnspar draagt hangende kegels en scherpere naalden. Douglasspar heeft hangende kegels met opvallende drietandige uitsteeksels.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Nieuwe scheuten groeien uit en kleine insecteneters zoeken tussen de naalden."
+      },
+      {
+        "title": "Najaar en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "De groenblijvende takken blijven dekking en foerageerruimte bieden."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN08800",
+        "kind": "Insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan kleine ongewervelden van naalden en fijne takjes halen in geschikt naaldbos."
+      },
+      {
+        "speciesID": "birdnet-v3:BN07294",
+        "kind": "Naaldbos",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan naaldrijke bomen gebruiken om voedsel te zoeken en dekking te vinden."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia · European silver fir",
+        "url": "https://en.wikipedia.org/wiki/Abies_alba"
+      },
+      {
+        "title": "RSPB · Coal Tit",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/coal-tit"
+      },
+      {
+        "title": "RSPB · Goldcrest",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/goldcrest"
+      }
+    ],
+    "distributionSummary": "Van nature vooral in bergbossen van midden- en Zuid-Europa. In België en Nederland doorgaans aangeplant in bossen, parken en tuinen.",
+    "artworkAtlas": "nature-v10-atlas-03",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:larix-decidua",
+    "dutchName": "Europese lariks",
+    "englishName": "European larch",
+    "scientificName": "Larix decidua",
+    "aliases": [],
+    "category": "Boom",
+    "summary": "Europese lariks is een naaldboom die in de herfst zijn naalden verliest. De kleine kegels bevatten zaden die voor naaldbosvogels interessant kunnen zijn.",
+    "recognition": [
+      "Zachte naalden staan in bundeltjes op korte zijtakjes.",
+      "De naalden kleuren in de herfst goudgeel en vallen daarna af.",
+      "Kleine, vrij ronde kegels blijven vaak langer aan de twijgen zitten."
+    ],
+    "confusion": "Japanse lariks heeft vaak sterker naar buiten omgebogen kegelschubben. Hybriden komen veel voor in aanplant.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Frisgroene naaldbundels en jonge kegels verschijnen aan de takken."
+      },
+      {
+        "title": "Najaar en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "De boom wordt goudgeel en daarna kaal; kleine kegels blijven zichtbaar."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN09448",
+        "kind": "Zaden",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan kleine zaden uit geschikte larikskegels halen."
+      },
+      {
+        "speciesID": "birdnet-v3:BN05505",
+        "kind": "Kegelzaden",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan bij een geschikt zaadaanbod larikskegels openen; voedselkeuze verschilt met plaats en jaar."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · European larch",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/european-larch/"
+      },
+      {
+        "title": "RSPB · Crossbill",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/crossbill"
+      }
+    ],
+    "distributionSummary": "Van nature in gebergten van midden-Europa, waaronder de Alpen. In de Lage Landen veel aangeplant in bossen en parken.",
+    "artworkAtlas": "nature-v10-atlas-04",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:pseudotsuga-menziesii",
+    "dutchName": "Douglasspar",
+    "englishName": "Douglas fir",
+    "scientificName": "Pseudotsuga menziesii",
+    "aliases": [],
+    "category": "Boom",
+    "summary": "Douglasspar is in Europese bossen een aangeplante Noord-Amerikaanse naaldboom. De hangende kegels met drietandige dekschubben zijn een goed herkenningspunt.",
+    "recognition": [
+      "Zachte, platte naalden blijven groen in de winter.",
+      "Onder de kegelschubben steken opvallende drietandige dekschubben uit.",
+      "Oudere bomen krijgen een dikke, diep gegroefde schors."
+    ],
+    "confusion": "Bij fijnspar ontbreken de uitstekende drietandige dekschubben. Zilversparren dragen rechtopstaande kegels.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Nieuwe scheuten en ongewervelden in het naalddek bieden foerageermogelijkheden."
+      },
+      {
+        "title": "Najaar en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Rijpende kegels kunnen zaden leveren; de kroon blijft groen."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN08800",
+        "kind": "Insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan in een geschikte naaldbosomgeving fijne twijgen en naalden afzoeken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN07294",
+        "kind": "Zaden en insecten",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan in naaldboomkronen ongewervelden en beschikbare zaden zoeken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Douglas fir",
+        "url": "https://www.floravannederland.nl/planten/douglasspar/"
+      },
+      {
+        "title": "RSPB · Coal Tit",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/coal-tit"
+      },
+      {
+        "title": "RSPB · Goldcrest",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/goldcrest"
+      }
+    ],
+    "distributionSummary": "Van nature in westelijk Noord-Amerika. In België en Nederland veel aangeplant als bosboom en soms in parken.",
+    "artworkAtlas": "nature-v10-atlas-04",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:pinus-nigra",
+    "dutchName": "Zwarte den",
+    "englishName": "Black pine",
+    "scientificName": "Pinus nigra",
+    "aliases": [],
+    "category": "Boom",
+    "summary": "Zwarte den heeft een donkere stam en lange, stevige naalden. De kegels kunnen zaadetende vogels aantrekken, vooral waar geschikte bomen in een gevarieerd bos staan.",
+    "recognition": [
+      "Stevige, donkergroene naalden staan in paren en zijn vaak duidelijk langer dan bij grove den.",
+      "De stam blijft tot hoog in de boom grijsbruin tot donker van kleur.",
+      "Eivormige kegels dragen verdikte, enigszins puntige schubben."
+    ],
+    "confusion": "Grove den heeft meestal kortere naalden en een duidelijk oranjerode bovenstam. Verschillende ondersoorten van zwarte den verschillen onderling.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Nieuwe scheuten en jonge kegels ontwikkelen zich."
+      },
+      {
+        "title": "Najaar en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Beschikbare kegelzaden en de groenblijvende kroon blijven van belang voor naaldbosvogels."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN05505",
+        "kind": "Kegelzaden",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan bij geschikte kegels en een gunstig zaadaanbod dennenzaden losmaken."
+      },
+      {
+        "speciesID": "sample-dendrocopos-major",
+        "kind": "Kegelzaden",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan geschikte dennenkegels vastklemmen en openen om de zaden te eten."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Black pine",
+        "url": "https://www.floravannederland.nl/planten/zwarte_den/"
+      },
+      {
+        "title": "RSPB · Crossbill",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/crossbill"
+      }
+    ],
+    "distributionSummary": "Van nature verspreid in Zuid-Europa en aangrenzend westelijk Azië. In de Lage Landen aangeplant, onder meer in bossen en duingebieden.",
+    "artworkAtlas": "nature-v10-atlas-05",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:prunus-domestica",
+    "dutchName": "Pruim",
+    "englishName": "European plum",
+    "scientificName": "Prunus domestica",
+    "aliases": [],
+    "category": "Boom",
+    "summary": "Pruimenbomen leveren bloesem, blad en later zachte steenvruchten. Rijpe of beschadigde vruchten kunnen in een vogelvriendelijke boomgaard voedsel bieden.",
+    "recognition": [
+      "Ovale bladeren hebben een gekartelde tot gezaagde rand.",
+      "Witte bloemen verschijnen in het voorjaar, vaak rond het uitlopen van het blad.",
+      "De vlezige steenvruchten verschillen sterk in kleur, vorm en grootte tussen rassen."
+    ],
+    "confusion": "Kerspruim, sleedoorn en kruisingen kunnen erop lijken. Vruchten en groeiwijze samen zijn nuttiger dan alleen een blad.",
+    "seasons": [
+      {
+        "title": "Voorjaar",
+        "months": [
+          3,
+          4,
+          5
+        ],
+        "detail": "De witte bloei valt op in boomgaarden en tuinen."
+      },
+      {
+        "title": "Zomer en nazomer",
+        "months": [
+          7,
+          8,
+          9
+        ],
+        "detail": "Vruchten rijpen afhankelijk van ras en weer; gevallen fruit kan vogels aantrekken."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          7,
+          8,
+          9
+        ],
+        "detail": "Kan rijpe, opengebarsten of gevallen pruimen eten."
+      },
+      {
+        "speciesID": "sample-cyanistes-caeruleus",
+        "kind": "Insecten",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Kan in een onbespoten, gevarieerde boomgaard ongewervelden tussen het blad zoeken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia · European plum",
+        "url": "https://en.wikipedia.org/wiki/Prunus_domestica"
+      },
+      {
+        "title": "RSPB · Blackbird",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+      }
+    ],
+    "distributionSummary": "Een oud cultuurgewas dat in veel delen van de wereld wordt geteeld. In België en Nederland vooral in tuinen en boomgaarden, soms verwilderd.",
+    "artworkAtlas": "nature-v10-atlas-05",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:prunus-mahaleb",
+    "dutchName": "Weichselboom",
+    "englishName": "St Lucie cherry",
+    "scientificName": "Prunus mahaleb",
+    "aliases": [],
+    "category": "Boom of struik",
+    "summary": "Weichselboom draagt kleine witte bloemen en later donkere steenvruchten. In een passende bosrand kunnen de vruchten en dichte takken vogels aantrekken.",
+    "recognition": [
+      "Kleine, breed eironde tot bijna ronde bladeren hebben een fijn getande rand.",
+      "Witte bloemen staan in korte trossen of schermachtige groepen.",
+      "Kleine steenvruchten worden bij rijpheid donker tot zwart."
+    ],
+    "confusion": "Zoete kers heeft doorgaans grotere, langwerpiger bladeren en grotere vruchten. Bekijk bloemen, blad en vruchtgrootte samen.",
+    "seasons": [
+      {
+        "title": "Voorjaar",
+        "months": [
+          4,
+          5
+        ],
+        "detail": "Witte bloeiwijzen trekken insecten aan."
+      },
+      {
+        "title": "Zomer",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "Kleine donkere steenvruchten rijpen aan de twijgen."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "Kan rijpe kleine steenvruchten benutten wanneer die beschikbaar zijn."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09708",
+        "kind": "Vruchten en dekking",
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "detail": "Kan vruchten en beschutting vinden in een gevarieerde struikrijke rand."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia · St Lucie cherry",
+        "url": "https://en.wikipedia.org/wiki/Prunus_mahaleb"
+      },
+      {
+        "title": "RSPB · Blackbird",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+      }
+    ],
+    "distributionSummary": "Van nature in delen van Europa, noordelijk Afrika en westelijk Azië, vooral op warme kalkrijke plaatsen. In de Lage Landen lokaal aangeplant of verwilderd.",
+    "artworkAtlas": "nature-v10-atlas-06",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:amelanchier-lamarckii",
+    "dutchName": "Amerikaans krentenboompje",
+    "englishName": "Juneberry",
+    "scientificName": "Amelanchier lamarckii",
+    "aliases": [],
+    "category": "Struik",
+    "summary": "Amerikaans krentenboompje bloeit uitbundig wit en draagt later kleine donkere vruchten. Vogels kunnen de rijpe vruchten snel vinden, soms nog voor je ze zelf opmerkt.",
+    "recognition": [
+      "Ovale bladeren hebben een fijne gezaagde rand en lopen vaak koperkleurig uit.",
+      "Witte bloemen met smalle kroonbladen staan in losse trosjes.",
+      "Kleine besachtige vruchten kleuren van rood naar donkerpaars tot zwart."
+    ],
+    "confusion": "Andere krentenboompjes en kruisingen kunnen sterk lijken. De soortnaam kan bij aangeplante cultivars onzeker zijn.",
+    "seasons": [
+      {
+        "title": "Voorjaar",
+        "months": [
+          4,
+          5
+        ],
+        "detail": "De witte bloemen verschijnen samen met het jonge blad."
+      },
+      {
+        "title": "Zomer",
+        "months": [
+          6,
+          7
+        ],
+        "detail": "De donker rijpende vruchten vormen een tijdelijk voedselaanbod."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          6,
+          7
+        ],
+        "detail": "Kan rijpe krenten van de takken plukken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09708",
+        "kind": "Vruchten",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "Kan zachte, rijpe vruchten in struikrijke tuinen en bosranden benutten."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Juneberry",
+        "url": "https://www.floravannederland.nl/planten/amerikaans_krentenboompje/"
+      },
+      {
+        "title": "RSPB · Blackbird",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+      }
+    ],
+    "distributionSummary": "Een uit Noord-Amerika afkomstige, veel aangeplante soortgroep. In België en Nederland ook verwilderd, onder meer in bosranden op zandgrond.",
+    "artworkAtlas": "nature-v10-atlas-06",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:hippophae-rhamnoides",
+    "dutchName": "Duindoorn",
+    "englishName": "Sea buckthorn",
+    "scientificName": "Hippophae rhamnoides",
+    "aliases": [],
+    "category": "Struik",
+    "summary": "Duindoorn vormt stekelig struweel met smalle zilverige bladeren. De vrouwelijke struiken kunnen zeer veel oranje vruchten dragen die in herfst en winter vogels aantrekken.",
+    "recognition": [
+      "Smalle bladeren zijn groenig tot grijs bovenaan en zilverachtig onderaan.",
+      "De stijve takken dragen stevige doorns.",
+      "Oranje vruchten staan dicht tegen de takken op vrouwelijke struiken."
+    ],
+    "confusion": "Wilgen hebben geen dichte trossen oranje vruchten. Niet elke duindoorn draagt fruit: mannelijke en vrouwelijke bloemen zitten op verschillende planten.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "detail": "Stekelig struweel geeft beschutting en later ontwikkelen de vruchten zich."
+      },
+      {
+        "title": "Najaar en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Rijpe oranje vruchten kunnen voedsel bieden, afhankelijk van aanbod en vogelbezoek."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN10505",
+        "kind": "Vruchten",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan in duinstruweel op rijpe duindoornvruchten foerageren."
+      },
+      {
+        "speciesID": "birdnet-v3:BN10466",
+        "kind": "Vruchten",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Kan het seizoensaanbod aan vruchten in duindoornstruweel benutten."
+      },
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten en dekking",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan vruchten eten en in dicht, stekelig struweel schuilen."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Sea buckthorn",
+        "url": "https://www.floravannederland.nl/planten/duindoorn/"
+      },
+      {
+        "title": "RSPB · Blackbird",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+      }
+    ],
+    "distributionSummary": "Grote delen van Europa en Azië. In België en Nederland vooral karakteristiek voor kalkrijke kustduinen; ook aangeplant buiten de kust.",
+    "artworkAtlas": "nature-v10-atlas-07",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:lonicera-periclymenum",
+    "dutchName": "Wilde kamperfoelie",
+    "englishName": "Honeysuckle",
+    "scientificName": "Lonicera periclymenum",
+    "aliases": [],
+    "category": "Klimplant",
+    "summary": "Wilde kamperfoelie slingert met houtige stengels door struiken en bosranden. De geurende bloemen trekken insecten; later kunnen rode bessen en dichte ranken vogels interesseren.",
+    "recognition": [
+      "Ovale bladeren staan tegenover elkaar aan windende stengels.",
+      "Lange, tweelippige bloemen zijn roomwit tot geel en soms rood aangelopen.",
+      "Groepjes rode bessen volgen op de bloemen."
+    ],
+    "confusion": "Rode kamperfoelie groeit als een rechtopstaande struik en draagt bloemen en vruchten vaak per twee. Tuinkamperfoelies kunnen sterk verschillen.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "De bloemen geuren vooral in de avond en worden onder meer door nachtvlinders bezocht."
+      },
+      {
+        "title": "Nazomer en herfst",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Rode vruchten rijpen tussen de ranken."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN09708",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Kan rijpe bessen in een gevarieerde bosrand benutten."
+      },
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan dichte ranken tussen struiken als dekking gebruiken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Honeysuckle",
+        "url": "https://www.floravannederland.nl/planten/wilde_kamperfoelie/"
+      },
+      {
+        "title": "RSPB · Blackbird",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+      }
+    ],
+    "distributionSummary": "Westelijk en midden-Europa en aangrenzende gebieden. In België en Nederland inheems in bossen, houtkanten en struweel.",
+    "artworkAtlas": "nature-v10-atlas-07",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:lonicera-xylosteum",
+    "dutchName": "Rode kamperfoelie",
+    "englishName": "Fly honeysuckle",
+    "scientificName": "Lonicera xylosteum",
+    "aliases": [],
+    "category": "Struik",
+    "summary": "Rode kamperfoelie is een lage tot middelhoge struik met zachte bladeren en rode bessen in paren. In een gemengde haag kan de struik beschutting en seizoensvoedsel bieden.",
+    "recognition": [
+      "Zacht behaarde, ovale bladeren staan tegenover elkaar.",
+      "Kleine geelwitte, tweelippige bloemen groeien meestal per twee vanuit een bladoksel.",
+      "Ronde rode bessen staan vaak in herkenbare paren."
+    ],
+    "confusion": "Wilde kamperfoelie klimt met windende stengels. Verschillende aangeplante struikkamperfoelies kunnen op rode kamperfoelie lijken.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          5,
+          6,
+          7
+        ],
+        "detail": "Bloemen en blad dragen bij aan een gevarieerde struiklaag."
+      },
+      {
+        "title": "Nazomer",
+        "months": [
+          7,
+          8,
+          9
+        ],
+        "detail": "Rode vruchten rijpen, terwijl de struik dicht in blad staat."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN09708",
+        "kind": "Vruchten",
+        "months": [
+          7,
+          8,
+          9
+        ],
+        "detail": "Kan rijpe kleine bessen in gemengd struweel eten."
+      },
+      {
+        "speciesID": "sample-erithacus-rubecula",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan een dichte lage struiklaag gebruiken als dekking en om eronder naar ongewervelden te zoeken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Fly honeysuckle",
+        "url": "https://www.floravannederland.nl/planten/rode_kamperfoelie/"
+      }
+    ],
+    "distributionSummary": "Europa en delen van Azië. In de Lage Landen plaatselijk inheems op kalkrijke bosbodems en daarnaast aangeplant.",
+    "artworkAtlas": "nature-v10-atlas-08",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:erica-tetralix",
+    "dutchName": "Gewone dophei",
+    "englishName": "Cross-leaved heath",
+    "scientificName": "Erica tetralix",
+    "aliases": [],
+    "category": "Dwergstruik",
+    "summary": "Gewone dophei hoort bij vochtige heide en veenranden. De lage vegetatie levert vooral structuur en een plek waar insecteneters prooien kunnen zoeken.",
+    "recognition": [
+      "Kleine naaldachtige blaadjes staan meestal in kransen van vier.",
+      "De bladranden rollen naar onderen om.",
+      "Roze, urnvormige bloemen staan in dichte groepjes aan de toppen."
+    ],
+    "confusion": "Struikhei heeft kleine schubachtige blaadjes en andere, minder bolle bloemen. Dophei groeit meestal op vochtigere plekken.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "De lage heidevegetatie groeit en roze bloemen trekken insecten."
+      },
+      {
+        "title": "Najaar en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "De dwergstruik blijft structuur bieden in het open heidelandschap."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN09064",
+        "kind": "Heidevegetatie",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "detail": "Kan een afwisselend heidelandschap met lage struiken en open plekken gebruiken om insecten te zoeken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN00614",
+        "kind": "Open vegetatie",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "detail": "Kan in open, structuurrijke natte heide naar ongewervelden zoeken; het landschap is belangrijker dan één plant."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Cross-leaved heath",
+        "url": "https://www.floravannederland.nl/planten/gewone_dophei/"
+      },
+      {
+        "title": "RSPB · Stonechat",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/stonechat"
+      }
+    ],
+    "distributionSummary": "Vooral Atlantisch Europa. In België en Nederland op natte, voedselarme zure bodem in heide- en veengebieden.",
+    "artworkAtlas": "nature-v10-atlas-08",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:myrica-gale",
+    "dutchName": "Wilde gagel",
+    "englishName": "Bog myrtle",
+    "scientificName": "Myrica gale",
+    "aliases": [],
+    "category": "Struik",
+    "summary": "Wilde gagel groeit in vochtige, voedselarme heide- en veengebieden. De struik geeft lage dekking en kan samen met ruigtekruiden en wilgen een gevarieerde oeverzone vormen.",
+    "recognition": [
+      "Omgekeerd eironde bladeren zijn vooral naar de top toe getand.",
+      "Blad en knoppen dragen harskliertjes en hebben een opvallende geur.",
+      "Glanzende bruine twijgen dragen vroeg in het voorjaar korte katjes."
+    ],
+    "confusion": "Wilgen missen doorgaans de combinatie van harsgeur en vooral aan de top getande bladeren. Let op de bladstand en knoppen.",
+    "seasons": [
+      {
+        "title": "Voorjaar",
+        "months": [
+          3,
+          4,
+          5
+        ],
+        "detail": "Katjes verschijnen voor het blad en jonge scheuten lopen uit."
+      },
+      {
+        "title": "Zomer en nazomer",
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "detail": "De dichte lage struiklaag biedt beschutting en een plek om ongewervelden te zoeken."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN07656",
+        "kind": "Struweel",
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Kan in gevarieerd laag struikgewas rond natte heide naar ongewervelden zoeken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09064",
+        "kind": "Uitkijkplaats",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "detail": "Kan boven de lage vegetatie uitstekende takken als uitkijkpost gebruiken in geschikt open terrein."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Bog myrtle",
+        "url": "https://www.floravannederland.nl/planten/wilde_gagel/"
+      },
+      {
+        "title": "RSPB · Stonechat",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/stonechat"
+      }
+    ],
+    "distributionSummary": "Koele delen van het noordelijk halfrond. In België en Nederland plaatselijk op natte, zure, voedselarme grond.",
+    "artworkAtlas": "nature-v10-atlas-09",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:cornus-mas",
+    "dutchName": "Gele kornoelje",
+    "englishName": "Cornelian cherry",
+    "scientificName": "Cornus mas",
+    "aliases": [],
+    "category": "Struik",
+    "summary": "Gele kornoelje bloeit geel aan nog kale takken en draagt later rode, langwerpige vruchten. Zowel de struikstructuur als het seizoensvoedsel kan vogels helpen.",
+    "recognition": [
+      "Kleine gele bloemen staan vroeg in het jaar in groepjes aan kale twijgen.",
+      "Ovale bladeren staan tegenover elkaar en hebben duidelijk gebogen zijnerven.",
+      "Rijpe vruchten zijn rood en langwerpig met één harde steen."
+    ],
+    "confusion": "Rode kornoelje bloeit later met witte bloemen en draagt donkere vruchten. Bladeren van beide soorten kunnen sterk op elkaar lijken.",
+    "seasons": [
+      {
+        "title": "Late winter en voorjaar",
+        "months": [
+          2,
+          3,
+          4
+        ],
+        "detail": "Gele bloei verschijnt voor het blad en kan vroege insecten aantrekken."
+      },
+      {
+        "title": "Nazomer en herfst",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Rode vruchten rijpen in de dichte kroon."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Kan rijpe, bereikbare vruchten eten."
+      },
+      {
+        "speciesID": "sample-erithacus-rubecula",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan een dichte struiklaag en het strooisel eronder gebruiken als dekking en foerageerplek."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Cornelian cherry",
+        "url": "https://www.floravannederland.nl/planten/gele_kornoelje/"
+      },
+      {
+        "title": "RSPB · Blackbird",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+      }
+    ],
+    "distributionSummary": "Midden- en Zuid-Europa en aangrenzend westelijk Azië. In de Lage Landen lokaal inheems op kalkrijke plekken en veel aangeplant.",
+    "artworkAtlas": "nature-v10-atlas-09",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:viburnum-lantana",
+    "dutchName": "Wollige sneeuwbal",
+    "englishName": "Wayfaring tree",
+    "scientificName": "Viburnum lantana",
+    "aliases": [],
+    "category": "Struik",
+    "summary": "Wollige sneeuwbal heeft dikke, behaarde bladeren en vruchttrossen die van rood naar zwart verkleuren. De struik past vooral bij kalkrijke bosranden en hagen.",
+    "recognition": [
+      "Ovale, gezaagde bladeren zijn sterk gerimpeld en onderaan dicht grijs behaard.",
+      "Jonge twijgen en knoppen zijn wollig behaard.",
+      "Vruchttrossen kunnen tegelijk rode en al zwarte vruchten dragen."
+    ],
+    "confusion": "Gelderse roos heeft gelobde bladeren en rode rijpe vruchten. Wollige sneeuwbal heeft ongelobde, veel sterker behaarde bladeren.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          5,
+          6,
+          7
+        ],
+        "detail": "Roomwitte bloeiwijzen verschijnen boven het behaarde blad."
+      },
+      {
+        "title": "Nazomer en herfst",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Vruchten kleuren van rood naar zwart en kunnen vogels aantrekken."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "sample-turdus-merula",
+        "kind": "Vruchten",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Kan rijpe vruchten uit geschikte struiken plukken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09708",
+        "kind": "Vruchten en dekking",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Kan het najaarsaanbod van vruchten en dichte takken benutten."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Woodland Trust · Wayfaring tree",
+        "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/wayfaring-tree/"
+      },
+      {
+        "title": "RSPB · Blackbird",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird"
+      }
+    ],
+    "distributionSummary": "Vooral midden- en Zuid-Europa en aangrenzende gebieden. In België plaatselijk inheems; in Nederland hoofdzakelijk aangeplant of verwilderd.",
+    "artworkAtlas": "nature-v10-atlas-10",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:deschampsia-cespitosa",
+    "dutchName": "Ruwe smele",
+    "englishName": "Tufted hair-grass",
+    "scientificName": "Deschampsia cespitosa",
+    "aliases": [],
+    "category": "Gras",
+    "summary": "Ruwe smele vormt stevige pollen met hoge, luchtige bloeipluimen. In vochtig grasland zijn vooral de afwisseling tussen pollen, lage vegetatie en open bodem van belang voor vogels.",
+    "recognition": [
+      "Dichte, stijve pollen bestaan uit ruw aanvoelende bladeren met duidelijke ribben.",
+      "Fijne pluimen steken hoog boven de pol uit en spreiden zich tijdens de bloei.",
+      "Aan de overgang van bladschijf naar schede zit een opvallend lang tongetje."
+    ],
+    "confusion": "Bochtige smele heeft veel fijnere bladeren en groeit meestal op drogere, zuurdere plekken. Voor grasdeterminatie zijn kleine details belangrijk.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "De hoge pluimen verschijnen en ongewervelden leven tussen het gras."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Pollen en oude stengels blijven structuur geven waar niet alles wordt gemaaid."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN00614",
+        "kind": "Foerageergebied",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "detail": "Kan in een open, niet te dichte graslandmozaïek rond pollen naar ongewervelden zoeken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09096",
+        "kind": "Dekking",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan structuurrijke vochtige ruigte met grassen als dekking en foerageergebied benutten."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Tufted hair-grass",
+        "url": "https://www.floravannederland.nl/planten/ruwe_smele/"
+      }
+    ],
+    "distributionSummary": "Wijdverspreid in gematigde en koelere streken. In België en Nederland op vochtige graslanden, in open bossen en langs water.",
+    "artworkAtlas": "nature-v10-atlas-10",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:festuca-rubra",
+    "dutchName": "Rood zwenkgras",
+    "englishName": "Red fescue",
+    "scientificName": "Festuca rubra",
+    "aliases": [],
+    "category": "Gras",
+    "summary": "Rood zwenkgras is een fijnbladig gras van uiteenlopende graslanden, duinen en soms zilte plekken. Voor vogels zijn zaadaanbod en een open, gevarieerde grasstructuur van belang.",
+    "recognition": [
+      "Vegetatieve scheuten dragen zeer smalle, vaak opgerolde borstelvormige bladeren.",
+      "De bloeistengels dragen een smalle tot losse pluim, soms rood aangelopen.",
+      "Planten vormen pollen of losse zoden, afhankelijk van ondersoort en standplaats."
+    ],
+    "confusion": "De groep bevat meerdere ondersoorten en lijkt op andere fijnbladige zwenkgrassen. Een exacte naam vraagt vaak een loep en extra kenmerken.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          5,
+          6,
+          7
+        ],
+        "detail": "Bloeipluimen ontwikkelen kleine graszaden."
+      },
+      {
+        "title": "Nazomer en herfst",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Waar vegetatie niet te snel wordt gemaaid kunnen zaden langer beschikbaar blijven."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN05345",
+        "kind": "Graszaden",
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "detail": "Kan kleine graszaden benutten waar die in een open vegetatie bereikbaar zijn."
+      },
+      {
+        "speciesID": "birdnet-v3:BN00614",
+        "kind": "Foerageergebied",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "detail": "Kan in geschikt kort en afwisselend grasland naar ongewervelden zoeken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Red fescue",
+        "url": "https://www.floravannederland.nl/planten/rood_zwenkgras/"
+      }
+    ],
+    "distributionSummary": "Wijdverspreid op het noordelijk halfrond en elders ingevoerd. In België en Nederland algemeen in graslanden, bermen en kustgebieden.",
+    "artworkAtlas": "nature-v10-atlas-11",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:achillea-millefolium",
+    "dutchName": "Duizendblad",
+    "englishName": "Yarrow",
+    "scientificName": "Achillea millefolium",
+    "aliases": [],
+    "category": "Kruid",
+    "summary": "Duizendblad heeft fijn geveerd blad en platte witte bloemgroepen. Het is vooral een onderdeel van bloemrijke vegetatie waar insecteneters voedsel kunnen zoeken.",
+    "recognition": [
+      "Het langwerpige blad is zeer fijn verdeeld en lijkt op een zachte veer.",
+      "Veel kleine bloemhoofdjes staan samen in vrij vlakke tuilen.",
+      "Bloemen zijn meestal wit, soms lichtroze."
+    ],
+    "confusion": "Wilde peen heeft echte schermen en anders gevormd blad. Siercultivars van duizendblad kunnen sterk afwijken in bloemkleur.",
+    "seasons": [
+      {
+        "title": "Voorjaar en zomer",
+        "months": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "De bloei trekt uiteenlopende kleine insecten aan."
+      },
+      {
+        "title": "Nazomer en herfst",
+        "months": [
+          9,
+          10
+        ],
+        "detail": "Late bloei en oude stengels houden de berm of ruigte gevarieerd."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN09064",
+        "kind": "Insecten",
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "detail": "Kan in bloemrijke, open vegetatie met uitkijkposten op insecten jagen; de hele vegetatie telt."
+      },
+      {
+        "speciesID": "birdnet-v3:BN02869",
+        "kind": "Ruigte",
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Kan in een mengsel van hoge kruiden en lage struiken naar ongewervelden zoeken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Yarrow",
+        "url": "https://www.floravannederland.nl/planten/duizendblad/"
+      },
+      {
+        "title": "RSPB · Stonechat",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/stonechat"
+      },
+      {
+        "title": "RSPB · Whitethroat",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/whitethroat"
+      }
+    ],
+    "distributionSummary": "Grote delen van het noordelijk halfrond en elders ingevoerd. In België en Nederland algemeen in bermen, graslanden en ruigten.",
+    "artworkAtlas": "nature-v10-atlas-11",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:filipendula-ulmaria",
+    "dutchName": "Moerasspirea",
+    "englishName": "Meadowsweet",
+    "scientificName": "Filipendula ulmaria",
+    "aliases": [],
+    "category": "Kruid",
+    "summary": "Moerasspirea vormt hoge, roomwit bloeiende groepen op vochtige grond. De ruigte biedt insecten en beschutting, vooral als er ook open plekken en andere oeverplanten aanwezig zijn.",
+    "recognition": [
+      "Geveerde bladeren dragen grotere getande deelblaadjes met kleine deelblaadjes ertussen.",
+      "Het eindblaadje is groter en vaak drie- tot vijflobbig.",
+      "Roomwitte, fijn vertakte bloeipluimen staan boven de bladeren."
+    ],
+    "confusion": "Knolspirea heeft fijner gedeeld blad en groeit meestal droger. Moerasspirea heeft geen echte bloemschermen zoals veel schermbloemigen.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Hoge bloeipluimen trekken insecten aan in vochtige ruigten."
+      },
+      {
+        "title": "Herfst en winter",
+        "months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "detail": "Ongemaaide stengels geven dekking en dragen bij aan ruigtestructuur."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN00076",
+        "kind": "Oeverruigte",
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Kan een gemengde oevervegetatie van hoge kruiden, riet en lage struiken gebruiken om ongewervelden te zoeken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09096",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan in vochtige, structuurrijke ruigte dekking en foerageerruimte vinden."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Meadowsweet",
+        "url": "https://www.floravannederland.nl/planten/moerasspirea/"
+      }
+    ],
+    "distributionSummary": "Europa en grote delen van westelijk Azië. In België en Nederland langs water, in natte hooilanden en vochtige ruigten.",
+    "artworkAtlas": "nature-v10-atlas-12",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:lythrum-salicaria",
+    "dutchName": "Grote kattenstaart",
+    "englishName": "Purple loosestrife",
+    "scientificName": "Lythrum salicaria",
+    "aliases": [],
+    "category": "Kruid",
+    "summary": "Grote kattenstaart kleurt natte oevers en ruigten paars. De hoge bloeistengels brengen structuur in een insectenrijke oevervegetatie.",
+    "recognition": [
+      "Langwerpige, bijna zittende bladeren staan tegenover elkaar of in kransen.",
+      "De stevige stengels zijn kantig.",
+      "Paarse bloemen staan in dichte kransen die samen lange aarachtige bloeiwijzen vormen."
+    ],
+    "confusion": "Wilgenroosjes hebben doorgaans vier kroonbladen en andere vruchten. Grote kattenstaart heeft meestal zes kroonbladen per bloem.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "detail": "De paarse bloei trekt insecten aan boven de natte oevervegetatie."
+      },
+      {
+        "title": "Nazomer en herfst",
+        "months": [
+          9,
+          10
+        ],
+        "detail": "Zaaddozen en oude stengels blijven staan waar de oever niet volledig wordt gemaaid."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN00076",
+        "kind": "Oeverruigte",
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Kan tussen gemengde hoge oeverplanten naar kleine ongewervelden zoeken."
+      },
+      {
+        "speciesID": "birdnet-v3:BN09096",
+        "kind": "Beschutting",
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "detail": "Kan een afwisselende oeverzone met hoge kruiden als dekking en foerageergebied gebruiken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Purple loosestrife",
+        "url": "https://www.floravannederland.nl/planten/grote_kattenstaart/"
+      }
+    ],
+    "distributionSummary": "Europa, Azië en noordelijk Afrika; elders ook ingevoerd. In België en Nederland op vochtige tot natte bodems en langs zoet water.",
+    "artworkAtlas": "nature-v10-atlas-12",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "id": "nature:trifolium-pratense",
+    "dutchName": "Rode klaver",
+    "englishName": "Red clover",
+    "scientificName": "Trifolium pratense",
+    "aliases": [],
+    "category": "Kruid",
+    "summary": "Rode klaver brengt ronde roze bloemhoofdjes in graslanden en bermen. De bloemen trekken bestuivers; later kunnen kleine zaden deel uitmaken van het aanbod voor zaadeters.",
+    "recognition": [
+      "Elk blad bestaat uit drie ovale deelblaadjes, vaak met een lichte V-vormige vlek.",
+      "Ronde tot eivormige bloemhoofdjes bestaan uit veel roze tot roodpaarse vlinderbloemen.",
+      "De plant groeit rechtop of schuin opstijgend, anders dan de kruipende witte klaver."
+    ],
+    "confusion": "Witte klaver heeft meestal witte bloemen en kruipende stengels. Basterdklaver heeft lichtere bloemhoofdjes en andere groeikenmerken.",
+    "seasons": [
+      {
+        "title": "Lente en zomer",
+        "months": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "detail": "Roze bloemhoofdjes bieden nectar aan onder meer hommels."
+      },
+      {
+        "title": "Nazomer en herfst",
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "detail": "Uitgebloeide hoofdjes kunnen zaden dragen als de vegetatie mag uitrijpen."
+      }
+    ],
+    "relations": [
+      {
+        "speciesID": "birdnet-v3:BN05345",
+        "kind": "Zaden",
+        "months": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "detail": "Kan kleine zaden in een gevarieerde, open en zaadrijke grasvegetatie benutten."
+      },
+      {
+        "speciesID": "birdnet-v3:BN01973",
+        "kind": "Zaden",
+        "months": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "detail": "Kan beschikbare kleine zaden in kruidenrijke randen zoeken."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flora van Nederland · Red clover",
+        "url": "https://www.floravannederland.nl/planten/rode_klaver/"
+      },
+      {
+        "title": "RSPB · Greenfinch",
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/greenfinch"
+      }
+    ],
+    "distributionSummary": "Van nature Europa en aangrenzende delen van Azië en noordelijk Afrika; als voedergewas wereldwijd verspreid. In België en Nederland algemeen in graslanden en bermen.",
+    "artworkAtlas": "nature-v10-atlas-13",
+    "artworkRegions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
   }
 ]

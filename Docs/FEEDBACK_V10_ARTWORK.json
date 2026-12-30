@@ -1,0 +1,326 @@
+[
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-01.imageset/illustration.png",
+    "asset": "nature-v10-atlas-01",
+    "sha256": "a25fa1af11604548341c072cff19f13c39da0d6d5e8a80bd5811f983415d9920",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:acer-platanoides",
+      "nature:populus-alba"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Maple pointed five-lobed leaf and wide samaras; white poplar contrasting white leaf undersides and pale trunk. Free cell edges and transparency checked separately; no independent botanical certification.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-02.imageset/illustration.png",
+    "asset": "nature-v10-atlas-02",
+    "sha256": "92c04163a203a6f00d1234c516a4d15874f08d7252c0995f970e382fed2e9d81",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:salix-viminalis",
+      "nature:salix-purpurea"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Osier long narrow leaves and upright rods; purple willow shorter blue-green leaves and reddish fine twigs. Free cell edges and transparency checked separately; no independent botanical certification.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-03.imageset/illustration.png",
+    "asset": "nature-v10-atlas-03",
+    "sha256": "742a674bfcee0b6ea2fa344035ed11b14d0ce3838caf1e628306d67bd7a6b2e5",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:tilia-tomentosa",
+      "nature:abies-alba"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Silver lime heart-shaped serrated leaves with white-felted underside and pale fruit bract; silver fir flat needles with pale underside stripes and upright cones. Free cell edges and transparency checked separately; no independent botanical certification.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-04.imageset/illustration.png",
+    "asset": "nature-v10-atlas-04",
+    "sha256": "c77e20067dbd437749c2bf1b4f84e7f83f7082e0651ba48062d4baabe262e0fa",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:larix-decidua",
+      "nature:pseudotsuga-menziesii"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Larch needles in short-shoot rosettes with small cones; Douglas fir separate flat needles and hanging cones with protruding bracts. Free cell edges and transparency checked separately; no independent botanical certification.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-05.imageset/illustration.png",
+    "asset": "nature-v10-atlas-05",
+    "sha256": "b44966567261eda8ebf8de94cae7b27ea26c2dd480238d7a281dca3ab5c6edf4",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:pinus-nigra",
+      "nature:prunus-domestica"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Black pine dark trunk and long paired needles; plum oval serrated leaves and blue-purple drupes. Free cell edges and transparency checked separately; no independent botanical certification.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-06.imageset/illustration.png",
+    "asset": "nature-v10-atlas-06",
+    "sha256": "938f0474c25acf4fcb48c72fbc4bf4674386c09e6f91e998f954bbf4d7985ee7",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:prunus-mahaleb",
+      "nature:amelanchier-lamarckii"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Mahaleb small rounded serrated leaves with black drupes; Juneberry oval fine-serrated leaves and dark pomes. Free cell edges and transparency checked separately; no independent botanical certification.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-07.imageset/illustration.png",
+    "asset": "nature-v10-atlas-07",
+    "sha256": "25be3154a4ce6fb682165182636d008efdd20ab3c46e48fa80027004581ea0fe",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:hippophae-rhamnoides",
+      "nature:lonicera-periclymenum"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Sea buckthorn narrow silver leaves and crowded orange fruit; wild honeysuckle twining habit and long tubular flowers. Free cell edges and transparency checked separately; no independent botanical certification.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-08.imageset/illustration.png",
+    "asset": "nature-v10-atlas-08",
+    "sha256": "feb7c085e5680e12ffeb783af48ac525af8a4b067f6c2b93866cc9379c099134",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:lonicera-xylosteum",
+      "nature:erica-tetralix"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Fly honeysuckle upright habit and paired red fruit; cross-leaved heath narrow whorled leaves and pink urn flowers. Free cell edges and transparency checked separately; no independent botanical certification.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-09.imageset/illustration.png",
+    "asset": "nature-v10-atlas-09",
+    "sha256": "d4deb3992390abaac95d17935fed8094f734c9138d7401ded24476280b968042",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:myrica-gale",
+      "nature:cornus-mas"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Bog myrtle obovate leaves toothed toward tips; Cornelian cherry opposite arched-veined leaves and red oblong drupes. Free cell edges and transparency checked separately; no independent botanical certification.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-10.imageset/illustration.png",
+    "asset": "nature-v10-atlas-10",
+    "sha256": "a52279458a001916a1c273a54ab325b4410886805bfc844e6a4f2e15d62d4db0",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:viburnum-lantana",
+      "nature:deschampsia-cespitosa"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Wayfaring tree wrinkled felted oval leaves and mixed red/black fruit; tufted hair-grass dense basal tussock and airy panicles. Free cell edges and transparency checked separately; no independent botanical certification.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-11.imageset/illustration.png",
+    "asset": "nature-v10-atlas-11",
+    "sha256": "5c974f8d5fc36ac168d1f28419dc4db44c01590dc57a78bacbb3065cf6d81590",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:festuca-rubra",
+      "nature:achillea-millefolium"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Red fescue fine bristle leaves with narrow panicles; yarrow finely divided featherlike leaf and flat compound flower clusters. Free cell edges and transparency checked separately; no independent botanical certification.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-12.imageset/illustration.png",
+    "asset": "nature-v10-atlas-12",
+    "sha256": "2a93ed9080643fe1b52f1e391f52d74380a6bd8e9f70ef9c16f6129e61ad76fb",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "ids": [
+      "nature:filipendula-ulmaria",
+      "nature:lythrum-salicaria"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Meadowsweet interrupted pinnate leaves and cream plumes; purple loosestrife narrow opposite leaves and purple flower spikes. Free cell edges and transparency checked separately; no independent botanical certification.",
+      "independentReview": false
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-13.imageset/illustration.png",
+    "asset": "nature-v10-atlas-13",
+    "sha256": "4f162db802d814f22329c972615c9b2d0465d37289e9165c9fbbc0e0f94d34b9",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 253,
+    "ids": [
+      "nature:trifolium-pratense"
+    ],
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "visualReview": {
+      "method": "model full-image compositional review",
+      "notes": "Red clover trifoliate leaves with pale chevron marks and rounded pink flower heads; bottom three cells intentionally empty. Free cell edges and transparency checked separately; no independent botanical certification.",
+      "independentReview": false
+    }
+  }
+]

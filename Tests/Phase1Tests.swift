@@ -3358,11 +3358,11 @@ final class NatureProgressTests: XCTestCase {
         XCTAssertEqual(before, store.revision)
     }
     func testSearchFiltersAndLinksUseCatalogIDs() {
-        XCTAssertEqual(NatureCatalog.elements.count, 80)
+        XCTAssertEqual(NatureCatalog.elements.count, 105)
         let seen: Set<String> = ["nature:quercus-robur"]
         XCTAssertEqual(NatureCatalog.results(query: "oak", filter: .seen, seenIDs: seen).map(\.id), Array(seen))
         XCTAssertTrue(NatureCatalog.results(query: "Quercus robur", filter: .unseen, seenIDs: seen).isEmpty)
-        XCTAssertEqual(NatureCatalog.results(query: "wilg", filter: .all, seenIDs: []).count, 3)
+        XCTAssertEqual(NatureCatalog.results(query: "wilg", filter: .all, seenIDs: []).count, 5)
         let birdIDs = Set(SpeciesGuideCatalog.species.map(\.id))
         for plant in NatureCatalog.elements {
             for relation in plant.relations { XCTAssertTrue(birdIDs.contains(relation.speciesID)) }
@@ -3396,7 +3396,7 @@ final class NatureContextTests: XCTestCase {
         XCTAssertFalse(NatureContextCatalog.matches("vis", values: ["Noten en eikels"]))
     }
     func testAtlasRegionsStayWithinSourceAndTwoPageCarouselWrapsBothWays() {
-        XCTAssertEqual(NatureCatalog.elements.filter { $0.artworkRegions != nil }.count, 70)
+        XCTAssertEqual(NatureCatalog.elements.filter { $0.artworkRegions != nil }.count, 95)
         for plant in NatureCatalog.elements {
             if let regions = plant.artworkRegions {
                 XCTAssertTrue(regions.leaf.isValid && regions.dynamic.isValid && regions.study.isValid)

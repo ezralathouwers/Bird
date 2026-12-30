@@ -3078,5 +3078,930 @@
         "height": 0.5
       }
     }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-01.imageset/illustration.png",
+    "sha256": "a25fa1af11604548341c072cff19f13c39da0d6d5e8a80bd5811f983415d9920",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "id": "nature:acer-platanoides",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-01.imageset/illustration.png",
+    "sha256": "a25fa1af11604548341c072cff19f13c39da0d6d5e8a80bd5811f983415d9920",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "id": "nature:populus-alba",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-02.imageset/illustration.png",
+    "sha256": "92c04163a203a6f00d1234c516a4d15874f08d7252c0995f970e382fed2e9d81",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "id": "nature:salix-viminalis",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-02.imageset/illustration.png",
+    "sha256": "92c04163a203a6f00d1234c516a4d15874f08d7252c0995f970e382fed2e9d81",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "id": "nature:salix-purpurea",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-03.imageset/illustration.png",
+    "sha256": "742a674bfcee0b6ea2fa344035ed11b14d0ce3838caf1e628306d67bd7a6b2e5",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "id": "nature:tilia-tomentosa",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-03.imageset/illustration.png",
+    "sha256": "742a674bfcee0b6ea2fa344035ed11b14d0ce3838caf1e628306d67bd7a6b2e5",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "id": "nature:abies-alba",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-04.imageset/illustration.png",
+    "sha256": "c77e20067dbd437749c2bf1b4f84e7f83f7082e0651ba48062d4baabe262e0fa",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "id": "nature:larix-decidua",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-04.imageset/illustration.png",
+    "sha256": "c77e20067dbd437749c2bf1b4f84e7f83f7082e0651ba48062d4baabe262e0fa",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "id": "nature:pseudotsuga-menziesii",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-05.imageset/illustration.png",
+    "sha256": "b44966567261eda8ebf8de94cae7b27ea26c2dd480238d7a281dca3ab5c6edf4",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "id": "nature:pinus-nigra",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-05.imageset/illustration.png",
+    "sha256": "b44966567261eda8ebf8de94cae7b27ea26c2dd480238d7a281dca3ab5c6edf4",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "id": "nature:prunus-domestica",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-06.imageset/illustration.png",
+    "sha256": "938f0474c25acf4fcb48c72fbc4bf4674386c09e6f91e998f954bbf4d7985ee7",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "id": "nature:prunus-mahaleb",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-06.imageset/illustration.png",
+    "sha256": "938f0474c25acf4fcb48c72fbc4bf4674386c09e6f91e998f954bbf4d7985ee7",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "id": "nature:amelanchier-lamarckii",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-07.imageset/illustration.png",
+    "sha256": "25be3154a4ce6fb682165182636d008efdd20ab3c46e48fa80027004581ea0fe",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "id": "nature:hippophae-rhamnoides",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-07.imageset/illustration.png",
+    "sha256": "25be3154a4ce6fb682165182636d008efdd20ab3c46e48fa80027004581ea0fe",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "id": "nature:lonicera-periclymenum",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-08.imageset/illustration.png",
+    "sha256": "feb7c085e5680e12ffeb783af48ac525af8a4b067f6c2b93866cc9379c099134",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "id": "nature:lonicera-xylosteum",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-08.imageset/illustration.png",
+    "sha256": "feb7c085e5680e12ffeb783af48ac525af8a4b067f6c2b93866cc9379c099134",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "id": "nature:erica-tetralix",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-09.imageset/illustration.png",
+    "sha256": "d4deb3992390abaac95d17935fed8094f734c9138d7401ded24476280b968042",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "id": "nature:myrica-gale",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-09.imageset/illustration.png",
+    "sha256": "d4deb3992390abaac95d17935fed8094f734c9138d7401ded24476280b968042",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "id": "nature:cornus-mas",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-10.imageset/illustration.png",
+    "sha256": "a52279458a001916a1c273a54ab325b4410886805bfc844e6a4f2e15d62d4db0",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "id": "nature:viburnum-lantana",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-10.imageset/illustration.png",
+    "sha256": "a52279458a001916a1c273a54ab325b4410886805bfc844e6a4f2e15d62d4db0",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "id": "nature:deschampsia-cespitosa",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-11.imageset/illustration.png",
+    "sha256": "5c974f8d5fc36ac168d1f28419dc4db44c01590dc57a78bacbb3065cf6d81590",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "id": "nature:festuca-rubra",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-11.imageset/illustration.png",
+    "sha256": "5c974f8d5fc36ac168d1f28419dc4db44c01590dc57a78bacbb3065cf6d81590",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "id": "nature:achillea-millefolium",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-12.imageset/illustration.png",
+    "sha256": "2a93ed9080643fe1b52f1e391f52d74380a6bd8e9f70ef9c16f6129e61ad76fb",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "id": "nature:filipendula-ulmaria",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-12.imageset/illustration.png",
+    "sha256": "2a93ed9080643fe1b52f1e391f52d74380a6bd8e9f70ef9c16f6129e61ad76fb",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "id": "nature:lythrum-salicaria",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
+  },
+  {
+    "file": "BirdingCompanion/Resources/Assets.xcassets/nature-v10-atlas-13.imageset/illustration.png",
+    "sha256": "4f162db802d814f22329c972615c9b2d0465d37289e9165c9fbbc0e0f94d34b9",
+    "generatedWith": "ChatGPT native image generator",
+    "independentBotanicalReview": false,
+    "width": 1536,
+    "height": 1024,
+    "minAlpha": 0,
+    "maxAlpha": 253,
+    "id": "nature:trifolium-pratense",
+    "role": "botanical-atlas",
+    "roles": [
+      "leaf",
+      "dynamic",
+      "study"
+    ],
+    "regions": {
+      "leaf": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "dynamic": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "study": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      }
+    }
   }
 ]
